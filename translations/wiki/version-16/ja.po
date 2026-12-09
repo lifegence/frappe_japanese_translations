@@ -1,0 +1,5788 @@
+# Translations template for Wiki.
+# Copyright (C) 2026 Frappe
+# This file is distributed under the same license as the Wiki project.
+# Automatically generated, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Wiki VERSION\n"
+"Report-Msgid-Bugs-To: developers@frappe.io\n"
+"POT-Creation-Date: 2026-12-09 05:33+0000\n"
+"PO-Revision-Date: 2026-12-09 05:33+0000\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: none\n"
+"Language: ja\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.18.0\n"
+
+#. Label of the head_html (Code) field in DocType 'Wiki Settings'
+#: wiki/wiki/doctype/wiki_settings/wiki_settings.json:127
+#, fuzzy
+msgid "&lt;head&gt; HTML"
+msgstr "&lt;head&gt; HTML"
+
+#: frontend/src/pages/Contributions.vue:278
+#, fuzzy
+msgid "1 change request"
+msgstr "1件の変更リクエスト"
+
+#: frontend/src/components/ChangeRequestsPanel.vue:141
+#: frontend/src/components/HistoryPanel.vue:218
+#: frontend/src/components/SpaceSettings/GeneralPanel.vue:177
+#: frontend/src/pages/ContributionReview.vue:413
+#, fuzzy
+msgid "1 page"
+msgstr "1ページ"
+
+#: frontend/src/components/PageDiff.vue:217
+#, fuzzy
+msgid "1 unchanged block"
+msgstr "1件の変更なしブロック"
+
+#: frontend/src/components/PageMetaLine.vue:86
+#, fuzzy
+msgid "1 view in last 30 days"
+msgstr "過去30日間の1回あたりの閲覧"
+
+#: frontend/src/pages/Overview.vue:196
+#, fuzzy
+msgid "30 days"
+msgstr "30日間"
+
+#: frontend/src/pages/Overview.vue:195
+#, fuzzy
+msgid "7 days"
+msgstr "7日間"
+
+#: frontend/src/pages/Overview.vue:197
+#, fuzzy
+msgid "90 days"
+msgstr "90日間"
+
+#. Content of the 'Compare' (HTML) field in DocType 'Wiki Page Patch'
+#: wiki/wiki/doctype/wiki_page_patch/wiki_page_patch.json:65
+#, fuzzy
+msgid ""
+"<div class=\"mt-6\">\n"
+"\t<div class=\"wiki-diff like-disabled-input\">\n"
+"\t</div>\n"
+"</div>"
+msgstr ""
+"<div class=\"mt-6\">\n"
+"\t<div class=\"wiki-diff like-disabled-input\">\n"
+"\t</div>\n"
+"</div>"
+
+#: frontend/src/components/WikiSettings/CodePanel.vue:5
+#, fuzzy
+msgid "<head> HTML"
+msgstr "<head> HTML"
+
+#. Content of the 'github_app_intro' (HTML) field in DocType 'Wiki Settings'
+#: wiki/wiki/doctype/wiki_settings/wiki_settings.json:138
+#, fuzzy
+msgid ""
+"<p class=\"text-muted\">Configure a <a "
+"href=\"https://docs.github.com/en/apps/creating-github-apps\" "
+"target=\"_blank\">GitHub App</a> to let Wiki Spaces sync from GitHub "
+"repositories (including private ones). Installation access tokens are minted"
+" on demand from the App private key &mdash; no per-space secrets are "
+"stored.</p>"
+msgstr ""
+"<p class=\"text-muted\">Configure a <a "
+"href=\"https://docs.github.com/en/apps/creating-github-apps\" "
+"target=\"_blank\">GitHub App</a> to let Wiki Spaces sync from GitHub "
+"repositories (including private ones). Installation access tokens are minted"
+" on demand from the App private key &mdash; no per-space secrets are "
+"stored.</p>"
+
+#. Header text in the Wiki Workspace
+#: wiki/wiki/workspace/wiki/wiki.json:4
+#, fuzzy
+msgid "<span class=\"h4\"><b>Reports</b></span>"
+msgstr "<span class=\"h4\"><b>レポート</b></span>"
+
+#. Header text in the Wiki Workspace
+#: wiki/wiki/workspace/wiki/wiki.json:4
+#, fuzzy
+msgid "<span class=\"h4\">Wiki</span>"
+msgstr "<span class=\"h4\">Wiki</span>"
+
+#. Description of the 'Space Icon' (Data) field in DocType 'Wiki Space'
+#: wiki/wiki/doctype/wiki_space/wiki_space.json:122
+#, fuzzy
+msgid ""
+"A lucide class name from the curated picker list, e.g. lucide-book-open-"
+"text."
+msgstr "厳選されたピッカーリストからのlucideクラス名（例: lucide-book-open-text）。"
+
+#: frontend/src/components/PageSettingsPanel.vue:96
+#, fuzzy
+msgid "A short summary shown in search results and link previews"
+msgstr "検索結果やリンクプレビューに表示される短いサマリー"
+
+#: frontend/src/components/SpaceSettings/SpaceSettings.vue:100
+#, fuzzy
+msgid ""
+"A space is connected to GitHub when it is created. A connected space is "
+"read-only in the editor — its pages come from the repository."
+msgstr ""
+"スペースは作成時にGitHubに接続されます。接続されたスペースはエディターでは読み取り専用になり、そのページはリポジトリから取得されます。"
+
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.py:483
+#, fuzzy
+msgid ""
+"A tab must stay at the top level. Remove the tab flag first to move it."
+msgstr "タブは最上位に維持する必要があります。移動するには、まずタブフラグを削除してください。"
+
+#. Label of the allow_contributions (Check) field in DocType 'Wiki Space'
+#: frontend/src/components/SpaceSettings/AccessPanel.vue:94
+#: wiki/wiki/doctype/wiki_space/wiki_space.json:192
+#, fuzzy
+msgid "Accept Contributions"
+msgstr "貢献を受け入れる"
+
+#: frontend/src/components/SpaceSettings/AccessPanel.vue:32
+#: frontend/src/components/SpaceSettings/SpaceSettings.vue:46
+#: frontend/src/components/SpaceSettings/SpaceSettings.vue:169
+#, fuzzy
+msgid "Access"
+msgstr "アクセス"
+
+#. Label of the access_control_tab (Tab Break) field in DocType 'Wiki Space'
+#: wiki/wiki/doctype/wiki_space/wiki_space.json:169
+#, fuzzy
+msgid "Access Control"
+msgstr "アクセス制御"
+
+#: frontend/src/layouts/MainLayout.vue:88
+#, fuzzy
+msgid "Access Denied"
+msgstr "アクセスが拒否されました"
+
+#. Label of the access_token (Password) field in DocType 'Wiki GitHub
+#. Connection'
+#: wiki/wiki/doctype/wiki_github_connection/wiki_github_connection.json:59
+#, fuzzy
+msgid "Access Token"
+msgstr "アクセストークン"
+
+#. Label of the expires_at (Datetime) field in DocType 'Wiki GitHub
+#. Connection'
+#: wiki/wiki/doctype/wiki_github_connection/wiki_github_connection.json:42
+#, fuzzy
+msgid "Access Token Expires At"
+msgstr "アクセストークンの有効期限"
+
+#: frontend/src/components/SpaceSettings/AccessPanel.vue:375
+#, fuzzy
+msgid "Access control updated"
+msgstr "アクセス制御が更新されました"
+
+#: frontend/src/components/CommandPalette.vue:414
+#: wiki/templates/wiki/includes/search_modal.html:60
+msgid "Actions"
+msgstr "アクション"
+
+#: frontend/src/components/NewSpaceDialog.vue:124
+#: frontend/src/components/SpaceSettings/AccessPanel.vue:22
+msgid "Add"
+msgstr "追加"
+
+#: frontend/src/components/WikiDocumentList.vue:200
+#, fuzzy
+msgid "Add External Link"
+msgstr "外部リンクを追加"
+
+#: frontend/src/components/WikiDocumentList.vue:96
+#, fuzzy
+msgid "Add a group or link"
+msgstr "グループまたはリンクを追加"
+
+#: frontend/src/composables/useStartEditing.js:27
+#, fuzzy
+msgid "Add initial content"
+msgstr "初期コンテンツを追加"
+
+#: frontend/src/components/PageDiff.vue:66
+msgid "After"
+msgstr "後"
+
+#. Name of a role
+#: frontend/src/components/ChangeRequestsPanel.vue:114
+#: frontend/src/pages/AllSpaces.vue:349
+#: wiki/wiki/doctype/wiki_feedback/wiki_feedback.json:101
+#: wiki/wiki/doctype/wiki_page_patch/wiki_page_patch.json:161
+#, fuzzy
+msgid "All"
+msgstr "すべて"
+
+#: frontend/src/components/CommandPalette.vue:240
+#: frontend/src/components/LibrarySidebar.vue:255
+#: frontend/src/pages/AllSpaces.vue:3 frontend/src/pages/AllSpaces.vue:21
+#: frontend/src/pages/AllSpaces.vue:402
+#, fuzzy
+msgid "All Spaces"
+msgstr "すべてのスペース"
+
+#: frontend/src/pages/Contributions.vue:200
+#, fuzzy
+msgid "All in review"
+msgstr "すべてレビュー中"
+
+#: frontend/src/components/SpaceSettings/GeneralPanel.vue:176
+#, fuzzy
+msgid "All its pages"
+msgstr "すべてのページ"
+
+#: frontend/src/components/HistoryPanel.vue:139
+#, fuzzy
+msgid "All pages"
+msgstr "すべてのページ"
+
+#: frontend/src/pages/Overview.vue:257
+#, fuzzy
+msgid "All spaces"
+msgstr "すべてのスペース"
+
+#. Label of the allow_guest (Check) field in DocType 'Wiki Page'
+#: wiki/wiki/doctype/wiki_page/wiki_page.json:76
+#, fuzzy
+msgid "Allow Guest"
+msgstr "ゲストを許可"
+
+#: frontend/src/components/SpaceSettings/AccessPanel.vue:118
+#, fuzzy
+msgid "Allow PDF Download"
+msgstr "PDFのダウンロードを許可"
+
+#. Label of the allow_pdf_download (Check) field in DocType 'Wiki Space'
+#: wiki/wiki/doctype/wiki_space/wiki_space.json:257
+#, fuzzy
+msgid "Allow PDF Download?"
+msgstr "PDFのダウンロードを許可しますか？"
+
+#. Description of the 'Accept Contributions' (Check) field in DocType 'Wiki
+#. Space'
+#: wiki/wiki/doctype/wiki_space/wiki_space.json:189
+#, fuzzy
+msgid ""
+"Allow readers to propose edits via Change Requests. Users with write/merge "
+"access can always edit, even when this is off."
+msgstr "読者が変更リクエストによる編集を提案できるようにします。書き込み/マージ権限を持つユーザーは、これがオフの場合でも常に編集できます。"
+
+#. Label of the amended_from (Link) field in DocType 'Wiki Page Patch'
+#: wiki/wiki/doctype/wiki_page_patch/wiki_page_patch.json:84
+#, fuzzy
+msgid "Amended From"
+msgstr "修正元"
+
+#: frontend/src/components/SpaceSettings/SpaceSettings.vue:66
+#: frontend/src/components/SpaceSettings/SpaceSettings.vue:170
+msgid "Analytics"
+msgstr "分析"
+
+#: wiki/api/wiki_space.py:451
+#, fuzzy
+msgid "Another change was just published to this space. Please try again."
+msgstr "このスペースに対して別の変更が公開されました。もう一度やり直してください。"
+
+#: wiki/frappe_wiki/doctype/wiki_document/wiki_document.py:252
+#, python-brace-format, fuzzy
+msgid "Another page with the route '{0}' already exists: {1}"
+msgstr "ルート '{0}' を持つ別のページがすでに存在します: {1}"
+
+#: wiki/templates/wiki/includes/feedback_widget.html:44
+#, fuzzy
+msgid "Anything you'd like to add?"
+msgstr "追加したいものはありますか？"
+
+#: frontend/src/components/WikiSettings/GitHubAppPanel.vue:19
+#, fuzzy
+msgid "App ID"
+msgstr "アプリID"
+
+#. Label of the app_name (Data) field in DocType 'Migrate To Wiki'
+#: wiki/wiki/doctype/migrate_to_wiki/migrate_to_wiki.json:21
+msgid "App Name"
+msgstr "アプリ名"
+
+#. Label of the github_app_public_link (Data) field in DocType 'Wiki Settings'
+#: frontend/src/components/WikiSettings/GitHubAppPanel.vue:28
+#: wiki/wiki/doctype/wiki_settings/wiki_settings.json:154
+#, fuzzy
+msgid "App Public Link"
+msgstr "アプリパブリックリンク"
+
+#. Label of the app_switcher_logo (Attach Image) field in DocType 'Wiki Space'
+#: wiki/wiki/doctype/wiki_space/wiki_space.json:118
+#, fuzzy
+msgid "App Switcher Logo"
+msgstr "アプリスイッチャーロゴ"
+
+#. Label of the app_title (Data) field in DocType 'Wiki App Switcher List
+#. Table'
+#: wiki/wiki/doctype/wiki_app_switcher_list_table/wiki_app_switcher_list_table.json:18
+#, fuzzy
+msgid "App Title"
+msgstr "アプリタイトル"
+
+#: frontend/src/pages/ContributionReview.vue:41
+msgid "Approve"
+msgstr "承認"
+
+#: frontend/src/pages/ContributionReview.vue:221
+#: frontend/src/pages/ContributionReview.vue:236
+#, fuzzy
+msgid "Approve & Merge"
+msgstr "承認してマージ"
+
+#: frontend/src/pages/ContributionReview.vue:587
+#, fuzzy
+msgid "Approve & merge"
+msgstr "承認してマージ"
+
+#: frontend/src/pages/ContributionReview.vue:588
+#, fuzzy
+msgid "Approve and merge in one step"
+msgstr "1ステップで承認してマージ"
+
+#. Option for the 'Status' (Select) field in DocType 'Wiki Change Request'
+#. Option for the 'Status' (Select) field in DocType 'Wiki Page Patch'
+#: frontend/src/components/SpaceModeStrip.vue:352
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.json:56
+#: wiki/wiki/doctype/wiki_page_patch/wiki_page_patch.json:53
+msgid "Approved"
+msgstr "承認済"
+
+#. Label of the approved_by (Link) field in DocType 'Wiki Page Patch'
+#: wiki/wiki/doctype/wiki_page_patch/wiki_page_patch.json:44
+#, fuzzy
+msgid "Approved By"
+msgstr "承認者"
+
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.py:1536
+#, fuzzy
+msgid "Approved this change request."
+msgstr "この変更リクエストを承認しました。"
+
+#. Option for the 'Status' (Select) field in DocType 'Wiki Change Request'
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.json:56
+msgid "Archived"
+msgstr "アーカイブ済"
+
+#. Label of the archived_at (Datetime) field in DocType 'Wiki Change Request'
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.json:117
+#, fuzzy
+msgid "Archived At"
+msgstr "アーカイブ日時"
+
+#: frontend/src/components/WikiDocumentList.vue:141
+#, fuzzy
+msgid "Are you sure you want to delete this"
+msgstr "これを本当に削除しますか？"
+
+#: wiki/templates/wiki/document.html:72
+#, fuzzy
+msgid "Ask ChatGPT about this page"
+msgstr "このページについてChatGPTに質問する"
+
+#: wiki/templates/wiki/document.html:73
+#, fuzzy
+msgid "Ask Claude about this page"
+msgstr "このページについてClaudeに質問する"
+
+#: frontend/src/components/Analytics/TrackingNotice.vue:9
+#, fuzzy
+msgid "Ask a Wiki Manager to turn on page view tracking."
+msgstr "Wikiマネージャーにページビュー追跡を有効にするよう依頼してください。"
+
+#. Label of the ask_for_contact_details (Check) field in DocType 'Wiki
+#. Settings'
+#: wiki/wiki/doctype/wiki_settings/wiki_settings.json:102
+#, fuzzy
+msgid "Ask for contact details"
+msgstr "連絡先の詳細を求める"
+
+#. Label of the assets_directory (Data) field in DocType 'Migrate To Wiki'
+#: wiki/wiki/doctype/migrate_to_wiki/migrate_to_wiki.json:31
+#, fuzzy
+msgid "Assets Directory"
+msgstr "アセットディレクトリ"
+
+#. Label of the assets_prepend (Data) field in DocType 'Migrate To Wiki'
+#: wiki/wiki/doctype/migrate_to_wiki/migrate_to_wiki.json:42
+#, fuzzy
+msgid "Assets Prepend"
+msgstr "アセットプリペンド"
+
+#: frontend/src/components/AssignDialog.vue:27
+#: frontend/src/components/ContributionsPanel.vue:142
+msgid "Assign"
+msgstr "割り当て"
+
+#: frontend/src/components/AssignDialog.vue:4
+#, fuzzy
+msgid "Assign Reviewer"
+msgstr "レビュー担当者を割り当て"
+
+#: frontend/src/pages/ContributionReview.vue:601
+#, fuzzy
+msgid "Assign reviewer"
+msgstr "レビュー担当者を割り当て"
+
+#: frontend/src/components/AssignDialog.vue:9
+#, fuzzy
+msgid ""
+"Assign this change request to a reviewer. They will be notified and it will "
+"appear in their \"Assigned to me\" list."
+msgstr "この変更リクエストをレビュー担当者に割り当てます。通知が送信され、「自分に割り当てられた」リストに表示されます。"
+
+#: frontend/src/components/ContributionsPanel.vue:205
+#, fuzzy
+msgid "Assigned to"
+msgstr "担当者"
+
+#: frontend/src/pages/Contributions.vue:180
+#, fuzzy
+msgid "Assigned to me"
+msgstr "自分に割り当てられた"
+
+#: frontend/src/pages/ContributionReview.vue:614
+msgid "Author"
+msgstr "著者"
+
+#: frontend/src/components/WikiSettings/GeneralPanel.vue:13
+#, fuzzy
+msgid "Auto Convert Image to WebP"
+msgstr "画像をWebPに自動変換"
+
+#. Label of the auto_generate_meta_images (Check) field in DocType 'Wiki
+#. Settings'
+#: frontend/src/components/WikiSettings/GeneralPanel.vue:23
+#: wiki/wiki/doctype/wiki_settings/wiki_settings.json:84
+#, fuzzy
+msgid "Auto Generate Meta Images"
+msgstr "メタ画像を自動生成"
+
+#: frontend/src/components/PageSettingsPanel.vue:195
+#, fuzzy
+msgid "Auto-generated from the page metadata. Upload an image to override it."
+msgstr "ページメタデータから自動生成されます。上書きするには画像をアップロードしてください。"
+
+#: frontend/src/components/WikiSettings/GeneralPanel.vue:15
+#, fuzzy
+msgid ""
+"Automatically convert uploaded PNG/JPEG images to WebP to reduce page size"
+msgstr "アップロードされたPNG/JPEG画像をWebPに自動的に変換してページサイズを削減します"
+
+#. Description of the 'Convert Uploaded Images to WebP' (Check) field in
+#. DocType 'Wiki Settings'
+#: wiki/wiki/doctype/wiki_settings/wiki_settings.json:74
+#, fuzzy
+msgid ""
+"Automatically convert uploaded PNG/JPEG images to WebP to reduce page size."
+msgstr "アップロードされたPNG/JPEG画像をWebPに自動的に変換してページサイズを削減します。"
+
+#. Label of the avatar (Long Text) field in DocType 'Wiki Space'
+#: wiki/wiki/doctype/wiki_space/wiki_space.json:138
+#, fuzzy
+msgid "Avatar"
+msgstr "アバター"
+
+#. Label of the avatar_seed (Data) field in DocType 'Wiki Space'
+#: wiki/wiki/doctype/wiki_space/wiki_space.json:150
+#, fuzzy
+msgid "Avatar Seed"
+msgstr "アバターシード"
+
+#. Label of the avatar_style (Data) field in DocType 'Wiki Space'
+#: wiki/wiki/doctype/wiki_space/wiki_space.json:143
+#, fuzzy
+msgid "Avatar Style"
+msgstr "アバターのスタイル"
+
+#: frontend/src/components/SpaceSidebar.vue:13
+#: frontend/src/components/SpaceSidebar.vue:17
+#: frontend/src/components/SpaceTreePanel.vue:9
+#: frontend/src/components/SpaceTreePanel.vue:13
+#, fuzzy
+msgid "Back to All Spaces"
+msgstr "すべてのスペースに戻る"
+
+#: frontend/src/components/VersionDiff.vue:6
+#: frontend/src/components/VersionDiff.vue:9
+#, fuzzy
+msgid "Back to current version"
+msgstr "現在のバージョンに戻る"
+
+#. Option for the 'Type' (Select) field in DocType 'Wiki Feedback'
+#: wiki/templates/wiki/includes/feedback_widget.html:8
+#: wiki/wiki/doctype/wiki_feedback/wiki_feedback.json:53
+#, fuzzy
+msgid "Bad"
+msgstr "悪い"
+
+#. Label of the base_payload (JSON) field in DocType 'Wiki Merge Conflict'
+#: wiki/frappe_wiki/doctype/wiki_merge_conflict/wiki_merge_conflict.json:59
+#, fuzzy
+msgid "Base Payload"
+msgstr "ベースペイロード"
+
+#. Label of the base_revision (Link) field in DocType 'Wiki Change Request'
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.json:72
+#, fuzzy
+msgid "Base Revision"
+msgstr "ベースリビジョン"
+
+#: frontend/src/components/PageDiff.vue:65
+msgid "Before"
+msgstr "前"
+
+#: frontend/src/components/SpaceSettings/SpaceSettings.vue:49
+msgid "Beta"
+msgstr "ベータ"
+
+#. Label of the branch (Data) field in DocType 'Wiki GitHub Webhook Log'
+#. Label of the branch (Data) field in DocType 'Wiki Space'
+#: frontend/src/components/NewSpaceDialog.vue:154
+#: wiki/wiki/doctype/wiki_github_webhook_log/wiki_github_webhook_log.json:79
+#: wiki/wiki/doctype/wiki_space/wiki_space.json:304
+#, fuzzy
+msgid "Branch"
+msgstr "支店"
+
+#: wiki/wiki/report/wiki_broken_links/wiki_broken_links.py:37
+#, fuzzy
+msgid "Broken Link"
+msgstr "リンク切れ"
+
+#. Label of a shortcut in the Wiki Workspace
+#: wiki/wiki/workspace/wiki/wiki.json:40
+#, fuzzy
+msgid "Broken Links Report"
+msgstr "リンク切れレポート"
+
+#: wiki/wiki/doctype/wiki_space/wiki_space.js:37
+#, fuzzy
+msgid "Bulk Update Routes"
+msgstr "ルートの一括更新"
+
+#: frontend/src/components/AssignDialog.vue:20
+#: frontend/src/components/DraftContributionPanel.vue:126
+#: frontend/src/components/SpaceModeStrip.vue:161
+#: frontend/src/components/SpaceSettings/GeneralPanel.vue:112
+#: frontend/src/components/StartEditingDialog.vue:29
+#: frontend/src/components/SubmitForReviewButton.vue:143
+#: frontend/src/components/WikiDocumentList.vue:124
+#: frontend/src/components/WikiDocumentList.vue:165
+#: frontend/src/components/WikiDocumentList.vue:188
+#: frontend/src/components/WikiDocumentList.vue:213
+#: frontend/src/components/WikiDocumentList.vue:237
+#: frontend/src/pages/ContributionReview.vue:230
+#: frontend/src/pages/ContributionReview.vue:262
+#: frontend/src/pages/ContributionReview.vue:295
+#: frontend/src/pages/SpaceDetails.vue:105
+#: frontend/src/pages/SpaceDetails.vue:135
+msgid "Cancel"
+msgstr "キャンセル"
+
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.py:1698
+#, fuzzy
+msgid "Cannot resolve conflicts for a finalized Change Request."
+msgstr "最終決定された変更リクエストの競合を解決できません。"
+
+#. Label of the change_request (Link) field in DocType 'Wiki Merge Conflict'
+#. Label of the change_request (Link) field in DocType 'Wiki Revision'
+#: wiki/frappe_wiki/doctype/wiki_merge_conflict/wiki_merge_conflict.json:27
+#: wiki/frappe_wiki/doctype/wiki_revision/wiki_revision.json:38
+#, fuzzy
+msgid "Change Request"
+msgstr "変更リクエスト"
+
+#: frontend/src/components/CommandPalette.vue:246
+#: frontend/src/components/LibrarySidebar.vue:261
+#: frontend/src/layouts/MainLayout.vue:40
+#: frontend/src/pages/Contributions.vue:4
+#: frontend/src/pages/Contributions.vue:10
+#: frontend/src/pages/Contributions.vue:110
+#, fuzzy
+msgid "Change Requests"
+msgstr "変更リクエスト"
+
+#: frontend/src/components/WikiDocumentList.vue:177
+#: frontend/src/components/WikiTree.vue:407
+#, fuzzy
+msgid "Change Title"
+msgstr "タイトルの変更"
+
+#: frontend/src/components/SpaceModeStrip.vue:137
+#, fuzzy
+msgid "Change request"
+msgstr "変更リクエスト"
+
+#: frontend/src/pages/ContributionReview.vue:712
+#, fuzzy
+msgid "Change request approved"
+msgstr "変更リクエストが承認されました"
+
+#: frontend/src/composables/useChangeRequestActions.js:98
+#, fuzzy
+msgid "Change request archived"
+msgstr "変更リクエストがアーカイブされました"
+
+#: frontend/src/composables/useChangeRequestActions.js:126
+#: frontend/src/pages/ContributionReview.vue:682
+#, fuzzy
+msgid "Change request merged"
+msgstr "変更リクエストがマージされました"
+
+#: frontend/src/pages/ContributionReview.vue:795
+#, fuzzy
+msgid "Change request rejected"
+msgstr "変更リクエストが却下されました"
+
+#: frontend/src/composables/useChangeRequestActions.js:79
+#, fuzzy
+msgid "Change request submitted for review"
+msgstr "変更リクエストがレビュー用に提出されました"
+
+#: frontend/src/pages/ContributionReview.vue:808
+#, fuzzy
+msgid "Change request withdrawn"
+msgstr "変更リクエストが取り下げられました"
+
+#: frontend/src/components/ChangeRequestsPanel.vue:10
+#: frontend/src/pages/ContributionReview.vue:468
+#, fuzzy
+msgid "Change requests"
+msgstr "変更リクエスト"
+
+#: frontend/src/pages/Contributions.vue:189
+#, fuzzy
+msgid "Change requests assigned to you for review will appear here."
+msgstr "レビュー用に割り当てられた変更リクエストがここに表示されます。"
+
+#: frontend/src/components/DraftContributionPanel.vue:418
+#, fuzzy
+msgid "Change route"
+msgstr "ルートを変更"
+
+#: frontend/src/components/SpaceIdentityPicker.vue:12
+#, fuzzy
+msgid "Change space logo"
+msgstr "スペースロゴを変更"
+
+#: frontend/src/composables/useSyncState.js:41
+#, fuzzy
+msgid "Changed elsewhere"
+msgstr "他で変更されました"
+
+#: frontend/src/pages/ContributionReview.vue:187
+msgid "Changes"
+msgstr "変更"
+
+#. Label of the counts_section (Section Break) field in DocType 'Wiki Git Sync
+#. Log'
+#: wiki/wiki/doctype/wiki_git_sync_log/wiki_git_sync_log.json:79
+#, fuzzy
+msgid "Changes Applied"
+msgstr "変更が適用されました"
+
+#. Option for the 'Status' (Select) field in DocType 'Wiki Change Request'
+#. Option for the 'Status' (Select) field in DocType 'Wiki Page Patch'
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.json:56
+#: wiki/wiki/doctype/wiki_page_patch/wiki_page_patch.json:53
+#, fuzzy
+msgid "Changes Requested"
+msgstr "変更が要求されました"
+
+#: frontend/src/components/SpaceModeStrip.vue:344
+#, fuzzy
+msgid "Changes requested"
+msgstr "変更が要求されました"
+
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.py:1566
+#, python-brace-format, fuzzy
+msgid "Changes were requested on your change request “{0}”."
+msgstr "変更リクエスト「{0}」に変更が要求されました。"
+
+#. Label of the checkpoint_revision (Link) field in DocType 'Wiki Revision'
+#: wiki/frappe_wiki/doctype/wiki_revision/wiki_revision.json:51
+#, fuzzy
+msgid "Checkpoint Revision"
+msgstr "チェックポイントリビジョン"
+
+#: frontend/src/components/SpaceWelcome.vue:40
+#, fuzzy
+msgid "Choose a page from the tree on the left."
+msgstr "左側のツリーからページを選択してください。"
+
+#: frontend/src/components/WikiDocumentList.vue:17
+#: frontend/src/components/WikiDocumentList.vue:18
+#, fuzzy
+msgid "Clear search"
+msgstr "検索をクリア"
+
+#: frontend/src/components/Analytics/AnalyticsDashboard.vue:154
+#, fuzzy
+msgid "Click a month to see its days"
+msgstr "月をクリックしてその日を表示"
+
+#: frontend/src/components/Analytics/AnalyticsDashboard.vue:152
+#, fuzzy
+msgid "Click a week to see its days"
+msgstr "週をクリックしてその日を表示"
+
+#: frontend/src/components/SpaceSettings/GeneralPanel.vue:95
+msgid "Click to copy"
+msgstr "クリックしてコピー"
+
+#. Label of the github_app_client_id (Data) field in DocType 'Wiki Settings'
+#: frontend/src/components/WikiSettings/GitHubAppPanel.vue:23
+#: wiki/wiki/doctype/wiki_settings/wiki_settings.json:148
+#, fuzzy
+msgid "Client ID"
+msgstr "クライアントID"
+
+#. Label of the github_app_client_secret (Password) field in DocType 'Wiki
+#. Settings'
+#: frontend/src/components/WikiSettings/GitHubAppPanel.vue:66
+#: wiki/wiki/doctype/wiki_settings/wiki_settings.json:164
+#, fuzzy
+msgid "Client Secret"
+msgstr "クライアントシークレット"
+
+#: frontend/src/components/SpaceSettings/GeneralPanel.vue:56
+#, fuzzy
+msgid "Clone"
+msgstr "複製"
+
+#: frontend/src/components/SpaceSettings/GeneralPanel.vue:52
+#, fuzzy
+msgid "Clone Space"
+msgstr "スペースを複製"
+
+#: frontend/src/pages/SpaceDetails.vue:120
+#: wiki/wiki/doctype/wiki_space/wiki_space.js:8
+#: wiki/wiki/doctype/wiki_space/wiki_space.js:31
+#, fuzzy
+msgid "Clone Wiki Space"
+msgstr "Wikiスペースを複製"
+
+#: frontend/src/pages/SpaceDetails.vue:283
+#, fuzzy
+msgid "Cloning started in background"
+msgstr "バックグラウンドでクローン作成が開始されました"
+
+#: wiki/wiki/doctype/wiki_space/wiki_space.js:28
+#, fuzzy
+msgid "Cloning started in background."
+msgstr "バックグラウンドでクローン作成が開始されました。"
+
+#: frontend/src/components/ChangeRequestsPanel.vue:14
+#, fuzzy
+msgid "Close change requests"
+msgstr "変更リクエストを閉じる"
+
+#: frontend/src/components/PageSettingsPanel.vue:17
+#, fuzzy
+msgid "Close page settings"
+msgstr "ページ設定を閉じる"
+
+#: wiki/templates/wiki/includes/mobile_header.html:135
+#, fuzzy
+msgid "Close sidebar"
+msgstr "サイドバーを閉じる"
+
+#: frontend/src/components/HistoryPanel.vue:14
+#, fuzzy
+msgid "Close version history"
+msgstr "バージョン履歴を閉じる"
+
+#. Option for the 'Status' (Select) field in DocType 'Wiki Feedback'
+#: wiki/wiki/doctype/wiki_feedback/wiki_feedback.json:46
+#, fuzzy
+msgid "Closed"
+msgstr "クローズ済"
+
+#. Label of the code (Section Break) field in DocType 'Wiki Page Patch'
+#: wiki/wiki/doctype/wiki_page_patch/wiki_page_patch.json:70
+#, fuzzy
+msgid "Code"
+msgstr "コード"
+
+#: frontend/src/components/WikiTree.vue:23
+msgid "Collapse"
+msgstr "折りたたむ"
+
+#: frontend/src/components/SpaceSettings/AccessPanel.vue:105
+#, fuzzy
+msgid "Collect Feedback"
+msgstr "フィードバックを収集"
+
+#. Label of the commit_sha (Data) field in DocType 'Wiki Git Sync Log'
+#: wiki/wiki/doctype/wiki_git_sync_log/wiki_git_sync_log.json:57
+#, fuzzy
+msgid "Commit SHA"
+msgstr "コミットSHA"
+
+#. Label of the compare (HTML) field in DocType 'Wiki Page Patch'
+#: wiki/wiki/doctype/wiki_page_patch/wiki_page_patch.json:64
+#, fuzzy
+msgid "Compare"
+msgstr "比較"
+
+#. Label of the compare_changes_section (Section Break) field in DocType 'Wiki
+#. Page Patch'
+#: wiki/wiki/doctype/wiki_page_patch/wiki_page_patch.json:59
+#, fuzzy
+msgid "Compare Changes"
+msgstr "変更の比較"
+
+#: frontend/src/components/WikiSettings/GitHubAppPanel.vue:221
+#, fuzzy
+msgid "Configuration saved"
+msgstr "設定が保存されました"
+
+#: frontend/src/components/WikiSettings/GitHubAppPanel.vue:8
+#, fuzzy
+msgid ""
+"Configure a GitHub App so Wiki Spaces can sync from GitHub repositories, "
+"including private ones. Access tokens are minted on demand from the App "
+"private key — no per-space secrets are stored."
+msgstr ""
+"GitHub "
+"Appを設定すると、プライベートリポジトリを含め、GitHubリポジトリからWikiスペースを同期できるようになります。アクセストークンはAppのプライベートキーからオンデマンドで生成されるため、スペースごとのシークレットは保存されません。"
+
+#: frontend/src/components/WikiSettings/GitHubAppPanel.vue:68
+#: frontend/src/components/WikiSettings/GitHubAppPanel.vue:83
+#: frontend/src/components/WikiSettings/GitHubAppPanel.vue:103
+#, fuzzy
+msgid "Configured"
+msgstr "設定済"
+
+#: frontend/src/components/WikiSettings/GitHubAppPanel.vue:95
+#, fuzzy
+msgid "Configured — paste a new key to replace"
+msgstr "設定済 — 新しいキーを貼り付けて置換"
+
+#. Label of the conflict_type (Select) field in DocType 'Wiki Merge Conflict'
+#: wiki/frappe_wiki/doctype/wiki_merge_conflict/wiki_merge_conflict.json:40
+#, fuzzy
+msgid "Conflict Type"
+msgstr "競合の種類"
+
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.py:1701
+#, fuzzy
+msgid "Conflict is already resolved."
+msgstr "競合はすでに解決されています。"
+
+#: frontend/src/pages/ContributionReview.vue:115
+#, fuzzy
+msgid "Conflicts"
+msgstr "競合"
+
+#: frontend/src/pages/ContributionReview.vue:770
+#, fuzzy
+msgid "Conflicts resolved and change request merged"
+msgstr "競合が解決され、変更リクエストがマージされました"
+
+#: frontend/src/components/NewSpaceDialog.vue:79
+#, fuzzy
+msgid "Connect GitHub"
+msgstr "GitHubを接続"
+
+#: frontend/src/components/NewSpaceDialog.vue:72
+#, fuzzy
+msgid ""
+"Connect your GitHub account to pick a repository (private repos supported)."
+msgstr "GitHubアカウントを接続して、リポジトリを選択してください（プライベートリポジトリもサポートされています）。"
+
+#: frontend/src/components/NewSpaceDialog.vue:62
+#, fuzzy
+msgid "Connecting to GitHub…"
+msgstr "GitHubに接続中…"
+
+#. Label of the content (Long Text) field in DocType 'Wiki Content Blob'
+#. Label of the content (Code) field in DocType 'Wiki Document'
+#. Label of the content (Markdown Editor) field in DocType 'Wiki Page'
+#. Label of the content (Code) field in DocType 'Wiki Page Revision'
+#: wiki/frappe_wiki/doctype/wiki_content_blob/wiki_content_blob.json:27
+#: wiki/frappe_wiki/doctype/wiki_document/wiki_document.json:128
+#: wiki/wiki/doctype/wiki_page/wiki_page.json:34
+#: wiki/wiki/doctype/wiki_page_revision/wiki_page_revision.json:25
+msgid "Content"
+msgstr "コンテンツ"
+
+#. Label of the content_blob (Link) field in DocType 'Wiki Revision Item'
+#: wiki/frappe_wiki/doctype/wiki_revision_item/wiki_revision_item.json:108
+#, fuzzy
+msgid "Content Blob"
+msgstr "コンテンツBLOB"
+
+#. Label of the content_hash (Data) field in DocType 'Wiki Revision'
+#: wiki/frappe_wiki/doctype/wiki_revision/wiki_revision.json:125
+#, fuzzy
+msgid "Content Hash"
+msgstr "コンテンツハッシュ"
+
+#. Label of the content_type (Data) field in DocType 'Wiki Content Blob'
+#: wiki/frappe_wiki/doctype/wiki_content_blob/wiki_content_blob.json:33
+msgid "Content Type"
+msgstr "コンテンツ種類"
+
+#: frontend/src/composables/useChangeTypeDisplay.js:83
+#, fuzzy
+msgid "Content or metadata updated"
+msgstr "コンテンツまたはメタデータが更新されました"
+
+#. Label of the contributions_section (Section Break) field in DocType 'Wiki
+#. Space'
+#: wiki/wiki/doctype/wiki_space/wiki_space.json:185
+#, fuzzy
+msgid "Contributions"
+msgstr "貢献"
+
+#: frontend/src/components/SpaceSettings/AccessPanel.vue:323
+#, fuzzy
+msgid "Contributions disabled"
+msgstr "貢献は無効です"
+
+#: frontend/src/components/SpaceSettings/AccessPanel.vue:323
+#, fuzzy
+msgid "Contributions enabled"
+msgstr "貢献は有効です"
+
+#. Label of the auto_convert_images_to_webp (Check) field in DocType 'Wiki
+#. Settings'
+#: wiki/wiki/doctype/wiki_settings/wiki_settings.json:77
+#, fuzzy
+msgid "Convert Uploaded Images to WebP"
+msgstr "アップロードされた画像をWebPに変換"
+
+#: wiki/templates/wiki/document.html:45
+msgid "Copied!"
+msgstr "コピーしました！"
+
+#: wiki/templates/wiki/document.html:45
+#, fuzzy
+msgid "Copy"
+msgstr "コピー"
+
+#: frontend/src/components/LibrarySidebar.vue:195
+msgid "Copy link"
+msgstr "リンクをコピー"
+
+#: wiki/templates/wiki/document.html:62
+#, fuzzy
+msgid "Copy page as Markdown"
+msgstr "ページをMarkdownとしてコピー"
+
+#: frontend/src/components/SpaceSettings/GitSyncPanel.vue:79
+#: frontend/src/components/SpaceSettings/GitSyncPanel.vue:84
+#, fuzzy
+msgid "Copy webhook URL"
+msgstr "webhook URLをコピー"
+
+#: frontend/src/components/SpaceSettings/GitSyncPanel.vue:221
+#, fuzzy
+msgid "Could not copy URL"
+msgstr "URLをコピーできませんでした"
+
+#: frontend/src/components/SpaceSettings/GeneralPanel.vue:245
+#, fuzzy
+msgid "Could not copy the space name"
+msgstr "スペース名をコピーできませんでした"
+
+#: frontend/src/components/SpaceIdentityPicker.vue:259
+#, fuzzy
+msgid "Could not generate a logo"
+msgstr "ロゴを生成できませんでした"
+
+#: frontend/src/components/SpaceModeStrip.vue:251
+#, fuzzy
+msgid "Could not reload from server"
+msgstr "サーバーから再読み込みできませんでした"
+
+#: frontend/src/components/StartEditingDialog.vue:85
+#: frontend/src/composables/useStartEditing.js:30
+#, fuzzy
+msgid "Could not start editing"
+msgstr "編集を開始できませんでした"
+
+#: frontend/src/components/SpaceSettings/GitSyncPanel.vue:265
+#: frontend/src/stores/space.js:324
+#, fuzzy
+msgid "Could not start sync"
+msgstr "同期を開始できませんでした"
+
+#: frontend/src/components/NewSpaceDialog.vue:543
+#, fuzzy
+msgid "Could not verify the branch on GitHub."
+msgstr "GitHub上でブランチを確認できませんでした。"
+
+#: frontend/src/components/WikiSettings/ViewTrackingToggle.vue:5
+#, fuzzy
+msgid "Count visits to published pages, which is what the Overview reports"
+msgstr "公開ページの訪問数をカウントします（概要レポートの集計対象）"
+
+#: frontend/src/components/NewSpaceDialog.vue:12
+msgid "Create"
+msgstr "作成"
+
+#: frontend/src/components/WikiSettings/GitHubAppPanel.vue:12
+#: wiki/wiki/doctype/wiki_settings/wiki_settings.js:8
+#, fuzzy
+msgid "Create GitHub App"
+msgstr "GitHub Appを作成"
+
+#. Label of the create_new_assets (Check) field in DocType 'Migrate To Wiki'
+#: wiki/wiki/doctype/migrate_to_wiki/migrate_to_wiki.json:54
+#, fuzzy
+msgid "Create New Assets "
+msgstr "新規資産を作成 "
+
+#: frontend/src/components/WikiDocumentList.vue:467
+#, fuzzy
+msgid "Create New Group"
+msgstr "新規グループを作成"
+
+#. Description of the 'Create New Assets ' (Check) field in DocType 'Migrate
+#. To
+#. Wiki'
+#: wiki/wiki/doctype/migrate_to_wiki/migrate_to_wiki.json:51
+#, fuzzy
+msgid "Create New Images if they exist on Disk"
+msgstr "ディスク上に存在する場合は新しい画像を作成"
+
+#: frontend/src/components/WikiDocumentList.vue:467
+#, fuzzy
+msgid "Create New Page"
+msgstr "新規ページを作成"
+
+#: frontend/src/components/NewSpaceDialog.vue:8
+#, fuzzy
+msgid "Create Wiki Space"
+msgstr "Wikiスペースを作成"
+
+#: frontend/src/components/SpaceSettings/GeneralPanel.vue:53
+#, fuzzy
+msgid "Create a new space with the same structure"
+msgstr "同じ構造で新しいスペースを作成"
+
+#: frontend/src/components/SpaceWelcome.vue:102
+#, fuzzy
+msgid "Create your first page"
+msgstr "最初のページを作成"
+
+#: frontend/src/components/WikiDocumentList.vue:43
+#, fuzzy
+msgid "Create your first page to get started"
+msgstr "最初のページを作成して始めましょう"
+
+#: frontend/src/pages/AllSpaces.vue:399
+#, fuzzy
+msgid "Create your first wiki space from the sidebar to get started"
+msgstr "サイドバーから最初のWikiスペースを作成して始めましょう"
+
+#: frontend/src/pages/AllSpaces.vue:398
+#, fuzzy
+msgid "Create your first wiki space to get started"
+msgstr "最初のWikiスペースを作成して始めましょう"
+
+#. Label of the created_count (Int) field in DocType 'Wiki Git Sync Log'
+#: wiki/wiki/doctype/wiki_git_sync_log/wiki_git_sync_log.json:85
+msgid "Created"
+msgstr "作成済"
+
+#. Label of the created_at (Datetime) field in DocType 'Wiki Content Blob'
+#. Label of the created_at (Datetime) field in DocType 'Wiki Revision'
+#: wiki/frappe_wiki/doctype/wiki_content_blob/wiki_content_blob.json:51
+#: wiki/frappe_wiki/doctype/wiki_revision/wiki_revision.json:113
+#, fuzzy
+msgid "Created At"
+msgstr "作成日時"
+
+#. Label of the created_by (Link) field in DocType 'Wiki Content Blob'
+#. Label of the created_by (Link) field in DocType 'Wiki Revision'
+#: wiki/frappe_wiki/doctype/wiki_content_blob/wiki_content_blob.json:44
+#: wiki/frappe_wiki/doctype/wiki_revision/wiki_revision.json:106
+#, fuzzy
+msgid "Created By"
+msgstr "作成者"
+
+#: frontend/src/pages/SpaceDetails.vue:91
+#: wiki/wiki/doctype/wiki_space/wiki_space.js:44
+#, fuzzy
+msgid "Current Base Route"
+msgstr "現在のベースルート"
+
+#: frontend/src/components/HistoryPanel.vue:38
+#, fuzzy
+msgid "Current version"
+msgstr "現在のバージョン"
+
+#: frontend/src/components/Analytics/AnalyticsDashboard.vue:117
+#, fuzzy
+msgid "Custom range"
+msgstr "カスタム範囲"
+
+#: frontend/src/components/WikiTree.vue:421
+#, fuzzy
+msgid "Danger"
+msgstr "危険"
+
+#. Label of the dark_mode_logo (Attach Image) field in DocType 'Wiki Space'
+#: wiki/wiki/doctype/wiki_space/wiki_space.json:104
+#, fuzzy
+msgid "Dark Mode Logo"
+msgstr "ダークモード用ロゴ"
+
+#: wiki/api/analytics.py:217
+#, python-brace-format, fuzzy
+msgid "Date range cannot be longer than {0} days"
+msgstr "日付範囲は{0}日より長くすることはできません"
+
+#: frontend/src/pages/ContributionReview.vue:632
+#, fuzzy
+msgid "Decline this review"
+msgstr "このレビューを辞退"
+
+#. Label of the default_wiki_space (Autocomplete) field in DocType 'Wiki
+#. Settings'
+#: wiki/wiki/doctype/wiki_settings/wiki_settings.json:54
+#, fuzzy
+msgid "Default Wiki Space"
+msgstr "デフォルトWikiスペース"
+
+#: frontend/src/components/SpaceSettings/GeneralPanel.vue:66
+#: frontend/src/components/WikiDocumentList.vue:135
+#: frontend/src/components/WikiDocumentList.vue:168
+#: frontend/src/components/WikiTree.vue:425
+msgid "Delete"
+msgstr "削除"
+
+#: frontend/src/components/DraftContributionPanel.vue:423
+#, fuzzy
+msgid "Delete Draft"
+msgstr "下書きを削除"
+
+#: frontend/src/components/SpaceSettings/GeneralPanel.vue:62
+#: frontend/src/components/SpaceSettings/GeneralPanel.vue:121
+#, fuzzy
+msgid "Delete Space"
+msgstr "スペースを削除"
+
+#: frontend/src/components/SpaceSettings/GeneralPanel.vue:73
+#, python-brace-format, fuzzy
+msgid "Delete Space {0}"
+msgstr "スペース {0} を削除"
+
+#. Label of the deleted_count (Int) field in DocType 'Wiki Git Sync Log'
+#: frontend/src/components/WikiTree.vue:67
+#: frontend/src/composables/useChangeTypeDisplay.js:24
+#: wiki/wiki/doctype/wiki_git_sync_log/wiki_git_sync_log.json:103
+msgid "Deleted"
+msgstr "削除済"
+
+#: frontend/src/components/WikiTree.vue:66
+#, fuzzy
+msgid "Deleted in this draft. Merge to remove it for everyone."
+msgstr "この下書きで削除されました。全員に対して削除するにはマージしてください。"
+
+#. Description of the 'Enable Tabbed Navigation' (Check) field in DocType
+#. 'Wiki
+#. Space'
+#. Description of the 'Home Tab Title' (Data) field in DocType 'Wiki Space'
+#. Description of the 'Home Tab Icon' (Data) field in DocType 'Wiki Space'
+#: wiki/wiki/doctype/wiki_space/wiki_space.json:224
+#, fuzzy
+msgid "Deprecated: tabs were removed. Kept for backwards compatibility."
+msgstr "非推奨: タブは削除されました。下位互換性のために保持されています。"
+
+#. Description of the 'Is Tab' (Check) field in DocType 'Wiki Document'
+#. Description of the 'Tab Icon' (Data) field in DocType 'Wiki Document'
+#: wiki/frappe_wiki/doctype/wiki_document/wiki_document.json:68
+#, fuzzy
+msgid ""
+"Deprecated: tabs were removed. Kept so old revisions and change requests "
+"still apply."
+msgstr "非推奨: タブは削除されました。古いリビジョンや変更リクエストが引き続き適用されるように保持されています。"
+
+#: frontend/src/components/SpaceModeStrip.vue:153
+#: frontend/src/components/StartEditingDialog.vue:22
+#, fuzzy
+msgid "Describe the change"
+msgstr "変更内容の説明"
+
+#. Label of the description (Small Text) field in DocType 'Wiki Change
+#. Request'
+#. Label of the meta_description (Small Text) field in DocType 'Wiki Page'
+#: frontend/src/components/SpaceModeStrip.vue:151
+#: frontend/src/components/StartEditingDialog.vue:20
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.json:62
+#: wiki/wiki/doctype/wiki_page/wiki_page.json:86
+msgid "Description"
+msgstr "説明"
+
+#. Label of the details_section (Section Break) field in DocType 'Wiki Git
+#. Sync
+#. Log'
+#: frontend/src/components/PageSettingsPanel.vue:201
+#: wiki/wiki/doctype/wiki_git_sync_log/wiki_git_sync_log.json:116
+msgid "Details"
+msgstr "詳細"
+
+#: frontend/src/components/Analytics/AnalyticsDashboard.vue:190
+#: frontend/src/pages/Overview.vue:152
+#, fuzzy
+msgid "Direct"
+msgstr "直接"
+
+#: frontend/src/lib/versionHistory.js:18
+#, fuzzy
+msgid "Direct edit"
+msgstr "直接編集"
+
+#. Label of the disable_indexing (Check) field in DocType 'Wiki Document'
+#: frontend/src/components/PageSettingsPanel.vue:68
+#: frontend/src/components/PageSettingsPanel.vue:76
+#: wiki/frappe_wiki/doctype/wiki_document/wiki_document.json:213
+#, fuzzy
+msgid "Disable Indexing"
+msgstr "インデックス作成を無効化"
+
+#: frontend/src/components/SpaceModeStrip.vue:129
+#, fuzzy
+msgid "Discard"
+msgstr "破棄"
+
+#: frontend/src/components/SpaceModeStrip.vue:328
+#, fuzzy
+msgid "Discard Changes"
+msgstr "変更を破棄"
+
+#: frontend/src/components/SpaceModeStrip.vue:106
+#, fuzzy
+msgid "Discard local failed changes and adopt server state"
+msgstr "ローカルの失敗した変更を破棄し、サーバーの状態を適用する"
+
+#. Label of the doc_count (Int) field in DocType 'Wiki Revision'
+#: wiki/frappe_wiki/doctype/wiki_revision/wiki_revision.json:131
+#, fuzzy
+msgid "Doc Count"
+msgstr "ドキュメント数"
+
+#. Label of the doc_key (Data) field in DocType 'Wiki Document'
+#. Label of the doc_key (Data) field in DocType 'Wiki Merge Conflict'
+#. Label of the doc_key (Data) field in DocType 'Wiki Revision Item'
+#: wiki/frappe_wiki/doctype/wiki_document/wiki_document.json:119
+#: wiki/frappe_wiki/doctype/wiki_merge_conflict/wiki_merge_conflict.json:34
+#: wiki/frappe_wiki/doctype/wiki_revision_item/wiki_revision_item.json:38
+#, fuzzy
+msgid "Doc Key"
+msgstr "ドキュメントキー"
+
+#. Label of the docs_base_url (Data) field in DocType 'Migrate To Wiki'
+#: wiki/wiki/doctype/migrate_to_wiki/migrate_to_wiki.json:47
+#, fuzzy
+msgid "Docs Base Utl"
+msgstr "ドキュメントベースURL"
+
+#. Label of the docs_directory (Data) field in DocType 'Migrate To Wiki'
+#: wiki/wiki/doctype/migrate_to_wiki/migrate_to_wiki.json:26
+#, fuzzy
+msgid "Docs Directory"
+msgstr "ドキュメントディレクトリ"
+
+#: frontend/src/components/SpaceSettings/GitSyncPanel.vue:36
+#, fuzzy
+msgid "Docs Folder"
+msgstr "ドキュメントフォルダー"
+
+#. Label of the docs_subdir (Data) field in DocType 'Wiki Space'
+#: wiki/wiki/doctype/wiki_space/wiki_space.json:311
+#, fuzzy
+msgid "Docs Subdirectory"
+msgstr "ドキュメントサブディレクトリ"
+
+#: frontend/src/components/NewSpaceDialog.vue:164
+#, fuzzy
+msgid "Docs folder"
+msgstr "ドキュメントフォルダー"
+
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.py:394
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.py:442
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.py:479
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.py:837
+#, fuzzy
+msgid "Document not found in change request"
+msgstr "変更リクエストにドキュメントが見つかりません"
+
+#: wiki/templates/wiki/document.html:35
+#: wiki/templates/wiki/macros/buttons.html:44
+#, fuzzy
+msgid "Download"
+msgstr "ダウンロード"
+
+#: wiki/templates/wiki/macros/buttons.html:45
+#, fuzzy
+msgid "Download this page as a PDF"
+msgstr "このページをPDFとしてダウンロード"
+
+#. Option for the 'Status' (Select) field in DocType 'Wiki Change Request'
+#. Option for the 'Status' (Select) field in DocType 'Wiki Page Patch'
+#: frontend/src/components/DraftContributionPanel.vue:48
+#: frontend/src/components/DraftContributionPanel.vue:69
+#: frontend/src/components/SpaceModeStrip.vue:340
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.json:56
+#: wiki/wiki/doctype/wiki_page_patch/wiki_page_patch.json:53
+msgid "Draft"
+msgstr "下書き"
+
+#: frontend/src/components/DraftContributionPanel.vue:109
+#, fuzzy
+msgid "Draft not found"
+msgstr "下書きが見つかりません"
+
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.py:1189
+#, fuzzy
+msgid "Each operation must be an object"
+msgstr "各操作はオブジェクトである必要があります"
+
+#: frontend/src/components/HistoryPanel.vue:192
+#, fuzzy
+msgid "Earlier"
+msgstr "以前"
+
+#: frontend/src/components/WikiDocumentPanel.vue:47
+#: frontend/src/pages/ContributionReview.vue:11
+#: frontend/src/pages/ContributionReview.vue:12
+msgid "Edit"
+msgstr "編集"
+
+#: frontend/src/components/WikiDocumentList.vue:224
+#, fuzzy
+msgid "Edit External Link"
+msgstr "外部リンクを編集"
+
+#: frontend/src/components/DraftContributionPanel.vue:114
+#, fuzzy
+msgid "Edit Route"
+msgstr "ルートを編集"
+
+#: frontend/src/pages/ContributionReview.vue:212
+#, fuzzy
+msgid "Edit a page and it shows up here."
+msgstr "ページを編集するとここに表示されます。"
+
+#: frontend/src/components/WikiDocumentPanel.vue:35
+#, fuzzy
+msgid "Edit on GitHub"
+msgstr "GitHubで編集"
+
+#: wiki/templates/wiki/document.html:57
+#, fuzzy
+msgid "Edit page"
+msgstr "ページを編集"
+
+#: frontend/src/components/SpaceModeStrip.vue:63
+#, fuzzy
+msgid "Edit title and description"
+msgstr "タイトルと説明を編集"
+
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.py:158
+#, fuzzy
+msgid "Edited after approval. Back in review."
+msgstr "承認後に編集されました。レビューに戻ります。"
+
+#: frontend/src/components/PageSettingsPanel.vue:218
+#, fuzzy
+msgid "Edited by"
+msgstr "編集者:"
+
+#: frontend/src/components/PageMetaLine.vue:92
+#, python-brace-format, fuzzy
+msgid "Edited {0}"
+msgstr "{0} に編集"
+
+#. Label of the email_id (Data) field in DocType 'Wiki Feedback'
+#: wiki/wiki/doctype/wiki_feedback/wiki_feedback.json:39
+#, fuzzy
+msgid "Email Id"
+msgstr "メールID"
+
+#. Label of the enable_feedback (Check) field in DocType 'Wiki Settings'
+#: frontend/src/components/WikiSettings/FeedbackPanel.vue:6
+#: wiki/wiki/doctype/wiki_settings/wiki_settings.json:96
+#, fuzzy
+msgid "Enable Feedback"
+msgstr "フィードバックを有効化"
+
+#. Label of the enable_feedback_collection (Check) field in DocType 'Wiki
+#. Space'
+#: wiki/wiki/doctype/wiki_space/wiki_space.json:250
+#, fuzzy
+msgid "Enable Feedback Collection?"
+msgstr "フィードバックの収集を有効化しますか？"
+
+#. Label of the enable_tabs (Check) field in DocType 'Wiki Space'
+#: wiki/wiki/doctype/wiki_space/wiki_space.json:228
+#, fuzzy
+msgid "Enable Tabbed Navigation"
+msgstr "タブ付きナビゲーションを有効化"
+
+#. Label of the enable_table_of_contents (Check) field in DocType 'Wiki
+#. Settings'
+#: frontend/src/components/WikiSettings/GeneralPanel.vue:6
+#: wiki/wiki/doctype/wiki_settings/wiki_settings.json:70
+#, fuzzy
+msgid "Enable Table of Contents"
+msgstr "目次を有効化"
+
+#: frontend/src/components/WikiSettings/ViewTrackingToggle.vue:3
+#, fuzzy
+msgid "Enable View Tracking"
+msgstr "閲覧追跡を有効化"
+
+#: frontend/src/components/WikiSettings/GitHubAppPanel.vue:62
+#, fuzzy
+msgid "Enter client secret"
+msgstr "クライアントシークレットを入力"
+
+#: frontend/src/components/WikiDocumentList.vue:183
+#: frontend/src/components/WikiDocumentList.vue:471
+#, fuzzy
+msgid "Enter group name"
+msgstr "グループ名を入力"
+
+#: frontend/src/components/WikiDocumentList.vue:206
+#: frontend/src/components/WikiDocumentList.vue:230
+#, fuzzy
+msgid "Enter link title"
+msgstr "リンクタイトルを入力"
+
+#: frontend/src/pages/SpaceDetails.vue:99
+#: frontend/src/pages/SpaceDetails.vue:129
+#, fuzzy
+msgid "Enter new route (without leading slash)"
+msgstr "新しいルートを入力（先頭の斜線なし）"
+
+#: frontend/src/components/WikiDocumentList.vue:183
+#: frontend/src/components/WikiDocumentList.vue:471
+#, fuzzy
+msgid "Enter page title"
+msgstr "ページタイトルを入力"
+
+#: wiki/wiki/doctype/wiki_space/wiki_space.js:16
+#: wiki/wiki/doctype/wiki_space/wiki_space.js:53
+#, fuzzy
+msgid "Enter the new base route (without leading slash)"
+msgstr "新しいベースルートを入力（先頭の斜線なし）"
+
+#: frontend/src/pages/ContributionReview.vue:288
+#, fuzzy
+msgid "Enter the reason for rejection..."
+msgstr "却下理由を入力..."
+
+#: frontend/src/components/WikiSettings/GitHubAppPanel.vue:77
+#, fuzzy
+msgid "Enter webhook secret"
+msgstr "webhookシークレットを入力"
+
+#: frontend/src/pages/ContributionReview.vue:255
+#, fuzzy
+msgid "Enter your feedback..."
+msgstr "フィードバックを入力..."
+
+#. Option for the 'Status' (Select) field in DocType 'Wiki Git Sync Log'
+#. Label of the error (Code) field in DocType 'Wiki Git Sync Log'
+#. Option for the 'Last Sync Status' (Select) field in DocType 'Wiki Space'
+#: wiki/wiki/doctype/wiki_git_sync_log/wiki_git_sync_log.json:41
+#: wiki/wiki/doctype/wiki_git_sync_log/wiki_git_sync_log.json:127
+#: wiki/wiki/doctype/wiki_space/wiki_space.json:329
+msgid "Error"
+msgstr "エラー"
+
+#: frontend/src/pages/ContributionReview.vue:715
+#: frontend/src/pages/ContributionReview.vue:725
+#, fuzzy
+msgid "Error approving change request"
+msgstr "変更リクエストの承認中にエラーが発生しました"
+
+#: frontend/src/composables/useChangeRequestActions.js:102
+#, fuzzy
+msgid "Error archiving change request"
+msgstr "変更リクエストのアーカイブ中にエラーが発生しました"
+
+#: frontend/src/components/AssignDialog.vue:92
+#, fuzzy
+msgid "Error assigning reviewer"
+msgstr "レビュアーの割り当て中にエラーが発生しました"
+
+#: frontend/src/composables/useTreeDialogs.js:186
+#: frontend/src/composables/useTreeDialogs.js:204
+#: frontend/src/composables/useTreeDialogs.js:278
+#, fuzzy
+msgid "Error creating draft"
+msgstr "下書きの作成中にエラーが発生しました"
+
+#: frontend/src/components/DraftContributionPanel.vue:491
+#, fuzzy
+msgid "Error deleting draft"
+msgstr "下書きの削除中にエラーが発生しました"
+
+#: frontend/src/pages/ContributionReview.vue:673
+#, fuzzy
+msgid "Error loading conflicts"
+msgstr "競合の読み込み中にエラーが発生しました"
+
+#: frontend/src/composables/useChangeRequestActions.js:156
+#: frontend/src/pages/ContributionReview.vue:694
+#: frontend/src/pages/ContributionReview.vue:697
+#, fuzzy
+msgid "Error merging change request"
+msgstr "変更リクエストのマージ中にエラーが発生しました"
+
+#: frontend/src/pages/ContributionReview.vue:800
+#, fuzzy
+msgid "Error rejecting change request"
+msgstr "変更リクエストの却下中にエラーが発生しました"
+
+#: frontend/src/pages/ContributionReview.vue:748
+#, fuzzy
+msgid "Error requesting changes"
+msgstr "変更の要求中にエラーが発生しました"
+
+#: frontend/src/pages/ContributionReview.vue:779
+#, fuzzy
+msgid "Error resolving conflicts"
+msgstr "競合の解決中にエラーが発生しました"
+
+#: frontend/src/components/WikiTree.vue:361
+#, fuzzy
+msgid "Error restoring page"
+msgstr "ページの復元中にエラーが発生しました"
+
+#: frontend/src/components/DraftContributionPanel.vue:319
+#: frontend/src/components/DraftContributionPanel.vue:360
+#: frontend/src/components/DraftContributionPanel.vue:479
+#: frontend/src/components/WikiDocumentPanel.vue:737
+#: frontend/src/components/WikiDocumentPanel.vue:760
+#: frontend/src/composables/useChangeRequestActions.js:52
+#, fuzzy
+msgid "Error saving draft"
+msgstr "下書きの保存中にエラーが発生しました"
+
+#: frontend/src/components/PageSettingsPanel.vue:531
+#, fuzzy
+msgid "Error saving page settings"
+msgstr "ページ設定の保存中にエラーが発生しました"
+
+#: frontend/src/pages/SpaceDetails.vue:287
+#, fuzzy
+msgid "Error starting clone"
+msgstr "クローンの開始中にエラーが発生しました"
+
+#: frontend/src/composables/useChangeRequestActions.js:87
+#, fuzzy
+msgid "Error submitting for review"
+msgstr "レビュー提出中にエラーが発生しました"
+
+#: frontend/src/components/SpaceModeStrip.vue:304
+#, fuzzy
+msgid "Error updating change request"
+msgstr "変更リクエストの更新中にエラーが発生しました"
+
+#: frontend/src/composables/useTreeDialogs.js:322
+#, fuzzy
+msgid "Error updating external link"
+msgstr "外部リンクの更新中にエラーが発生しました"
+
+#: frontend/src/components/WikiTree.vue:353
+#, fuzzy
+msgid "Error updating publish status"
+msgstr "公開ステータスの更新中にエラーが発生しました"
+
+#: frontend/src/components/DraftContributionPanel.vue:458
+#, fuzzy
+msgid "Error updating route"
+msgstr "ルートの更新中にエラーが発生しました"
+
+#: frontend/src/components/DraftContributionPanel.vue:437
+#: frontend/src/components/SubmitForReviewButton.vue:161
+#: frontend/src/components/WikiDocumentPanel.vue:721
+#: frontend/src/composables/useTreeDialogs.js:232
+#, fuzzy
+msgid "Error updating title"
+msgstr "タイトルの更新中にエラーが発生しました"
+
+#: frontend/src/pages/ContributionReview.vue:815
+#, fuzzy
+msgid "Error withdrawing change request"
+msgstr "変更リクエストの取り下げ中にエラーが発生しました"
+
+#. Label of the event (Data) field in DocType 'Wiki GitHub Webhook Log'
+#: wiki/wiki/doctype/wiki_github_webhook_log/wiki_github_webhook_log.json:29
+msgid "Event"
+msgstr "イベント"
+
+#: frontend/src/components/SpaceSettings/GeneralPanel.vue:85
+#, fuzzy
+msgid "Every change request"
+msgstr "すべての変更リクエスト"
+
+#: frontend/src/components/WikiTree.vue:23
+msgid "Expand"
+msgstr "展開する"
+
+#. Label of the is_external_link (Check) field in DocType 'Wiki Document'
+#. Label of the is_external_link (Check) field in DocType 'Wiki Revision Item'
+#: frontend/src/components/WikiDocumentList.vue:460
+#: frontend/src/components/WikiTree.vue:392
+#: wiki/frappe_wiki/doctype/wiki_document/wiki_document.json:174
+#: wiki/frappe_wiki/doctype/wiki_revision_item/wiki_revision_item.json:88
+#, fuzzy
+msgid "External Link"
+msgstr "外部リンク"
+
+#. Label of the external_url (Data) field in DocType 'Wiki Document'
+#. Label of the external_url (Data) field in DocType 'Wiki Revision Item'
+#: wiki/frappe_wiki/doctype/wiki_document/wiki_document.json:180
+#: wiki/frappe_wiki/doctype/wiki_revision_item/wiki_revision_item.json:93
+#, fuzzy
+msgid "External URL"
+msgstr "外部URL"
+
+#: frontend/src/composables/useTreeDialogs.js:258
+#: frontend/src/composables/useTreeDialogs.js:304
+#: wiki/frappe_wiki/doctype/wiki_document/wiki_document.py:119
+#, fuzzy
+msgid "External links must start with http://, https:// or mailto:"
+msgstr "外部リンクは http://、https:// または mailto: で始まる必要があります"
+
+#: frontend/src/components/SpaceSettings/GeneralPanel.vue:253
+#, fuzzy
+msgid "Failed to delete the space"
+msgstr "スペースの削除に失敗しました"
+
+#: frontend/src/components/SpaceSettings/GeneralPanel.vue:228
+#, fuzzy
+msgid "Failed to rename the space"
+msgstr "スペースの名前変更に失敗しました"
+
+#: frontend/src/components/WikiSettings/GitHubAppPanel.vue:224
+#, fuzzy
+msgid "Failed to save configuration"
+msgstr "設定の保存に失敗しました"
+
+#: frontend/src/components/WikiSettings/GitHubAppPanel.vue:247
+#, fuzzy
+msgid "Failed to save secrets"
+msgstr "シークレットの保存に失敗しました"
+
+#: frontend/src/components/SpaceSettings/AccessPanel.vue:377
+#, fuzzy
+msgid "Failed to update access control"
+msgstr "アクセス制御の更新に失敗しました"
+
+#: frontend/src/components/SpaceSettings/AccessPanel.vue:328
+#, fuzzy
+msgid "Failed to update contributions setting"
+msgstr "貢献設定の更新に失敗しました"
+
+#: frontend/src/components/SpaceSettings/AccessPanel.vue:360
+#, fuzzy
+msgid "Failed to update the PDF download setting"
+msgstr "PDFダウンロード設定の更新に失敗しました"
+
+#: frontend/src/components/SpaceSettings/AccessPanel.vue:344
+#, fuzzy
+msgid "Failed to update the feedback setting"
+msgstr "フィードバック設定の更新に失敗しました"
+
+#: frontend/src/components/SpaceSettings/NavigationPanel.vue:87
+#, fuzzy
+msgid "Failed to update the order"
+msgstr "順序の更新に失敗しました"
+
+#: frontend/src/composables/useSpaceIdentitySaver.js:26
+#, fuzzy
+msgid "Failed to update the space logo"
+msgstr "スペースロゴの更新に失敗しました"
+
+#: frontend/src/components/SpaceSettings/NavigationPanel.vue:66
+#, fuzzy
+msgid "Failed to update the switcher"
+msgstr "スイッチャーの更新に失敗しました"
+
+#: frontend/src/components/PageSettingsPanel.vue:474
+#, fuzzy
+msgid "Failed to upload image"
+msgstr "画像のアップロードに失敗しました"
+
+#: frontend/src/components/SpaceIdentityPicker.vue:300
+#, fuzzy
+msgid "Failed to upload logo"
+msgstr "ロゴのアップロードに失敗しました"
+
+#. Label of the favicon (Attach Image) field in DocType 'Wiki Space'
+#: wiki/wiki/doctype/wiki_space/wiki_space.json:156
+#, fuzzy
+msgid "Favicon"
+msgstr "ファビコン"
+
+#. Label of the feedback (Small Text) field in DocType 'Wiki Feedback'
+#. Label of the feedback_section (Section Break) field in DocType 'Wiki
+#. Settings'
+#. Label of the feedback_tab (Tab Break) field in DocType 'Wiki Settings'
+#: frontend/src/components/WikiSettings/WikiSettings.vue:103
+#: frontend/src/pages/ContributionReview.vue:254
+#: wiki/wiki/doctype/wiki_feedback/wiki_feedback.json:34
+#: wiki/wiki/doctype/wiki_settings/wiki_settings.json:89
+msgid "Feedback"
+msgstr "フィードバック"
+
+#. Label of the feedback_submission_limit (Int) field in DocType 'Wiki
+#. Settings'
+#: frontend/src/components/WikiSettings/FeedbackPanel.vue:14
+#: wiki/wiki/doctype/wiki_settings/wiki_settings.json:115
+#, fuzzy
+msgid "Feedback Submission Limit"
+msgstr "フィードバック送信制限"
+
+#: wiki/templates/wiki/includes/feedback_widget.html:12
+#, fuzzy
+msgid "Feedback rating"
+msgstr "フィードバック評価"
+
+#: wiki/wiki/doctype/migrate_to_wiki/migrate_to_wiki.py:250
+#, python-brace-format, fuzzy
+msgid "File {0} does not exist"
+msgstr "ファイル{0}は存在しません"
+
+#. Label of the finished_at (Datetime) field in DocType 'Wiki Git Sync Log'
+#: wiki/wiki/doctype/wiki_git_sync_log/wiki_git_sync_log.json:73
+#, fuzzy
+msgid "Finished At"
+msgstr "終了日時"
+
+#: frontend/src/lib/versionHistory.js:17
+#, fuzzy
+msgid "First version"
+msgstr "初版"
+
+#: frontend/src/components/NewSpaceDialog.vue:167
+#, fuzzy
+msgid "Folder in the repo to sync. Supports nested paths like docs/guide."
+msgstr "同期するリポジトリ内のフォルダ。docs/guide のようなネストされたパスをサポートしています。"
+
+#: wiki/wiki/git_sync.py:657
+#, python-brace-format, fuzzy
+msgid "Found {0}. Keep only one sidebar config file."
+msgstr "{0}が見つかりました。サイドバーの設定ファイルは1つだけ保持してください。"
+
+#: frontend/src/components/LibrarySidebar.vue:11
+#: wiki/templates/wiki/layout.html:9
+#, fuzzy
+msgid "Frappe Wiki"
+msgstr "Frappe Wiki"
+
+#: wiki/api/analytics.py:214
+#, fuzzy
+msgid "From Date must be on or before To Date"
+msgstr "開始日は終了日以前である必要があります"
+
+#: frontend/src/components/PageSettingsPanel.vue:34
+#, fuzzy
+msgid "From the repo"
+msgstr "リポジトリから"
+
+#. Label of the general_tab (Tab Break) field in DocType 'Wiki Settings'
+#. Label of the general_tab (Tab Break) field in DocType 'Wiki Space'
+#: frontend/src/components/PageSettingsPanel.vue:32
+#: frontend/src/components/SpaceSettings/SpaceSettings.vue:26
+#: frontend/src/components/SpaceSettings/SpaceSettings.vue:167
+#: frontend/src/components/WikiSettings/WikiSettings.vue:97
+#: wiki/wiki/doctype/wiki_settings/wiki_settings.json:48
+#: wiki/wiki/doctype/wiki_space/wiki_space.json:78
+msgid "General"
+msgstr "一般"
+
+#: frontend/src/components/SpaceIdentityPicker.vue:67
+#, fuzzy
+msgid "Generate"
+msgstr "生成"
+
+#: frontend/src/components/WikiSettings/GeneralPanel.vue:25
+#, fuzzy
+msgid ""
+"Generate a branded social preview image for pages that have no Meta Image "
+"uploaded"
+msgstr "メタ画像がアップロードされていないページ用のブランドソーシャルプレビュー画像を生成する"
+
+#. Description of the 'Auto Generate Meta Images' (Check) field in DocType
+#. 'Wiki Settings'
+#: wiki/wiki/doctype/wiki_settings/wiki_settings.json:81
+#, fuzzy
+msgid ""
+"Generate a branded social preview image for pages that have no Meta Image "
+"uploaded."
+msgstr "メタ画像がアップロードされていないページ用のブランドソーシャルプレビュー画像を生成します。"
+
+#. Description of the 'Avatar' (Long Text) field in DocType 'Wiki Space'
+#: wiki/wiki/doctype/wiki_space/wiki_space.json:134
+#, fuzzy
+msgid ""
+"Generated mark as an SVG data URI. Hidden because it is a wall of text in a "
+"form."
+msgstr "SVGデータURIとしてマークを生成しました。フォーム内のテキストの壁になるため非表示になっています。"
+
+#. Label of the git_reference_type (Select) field in DocType 'Wiki GitHub
+#. Webhook Log'
+#: wiki/wiki/doctype/wiki_github_webhook_log/wiki_github_webhook_log.json:70
+#, fuzzy
+msgid "Git Reference Type"
+msgstr "Git参照タイプ"
+
+#. Label of the git_sync_tab (Tab Break) field in DocType 'Wiki Space'
+#: frontend/src/components/SpaceSettings/SpaceSettings.vue:76
+#: frontend/src/components/SpaceSettings/SpaceSettings.vue:172
+#: wiki/wiki/doctype/wiki_space/wiki_space.json:284
+#, fuzzy
+msgid "Git Sync"
+msgstr "Git同期"
+
+#: wiki/wiki/doctype/wiki_space/wiki_space.py:173
+#, fuzzy
+msgid "Git Sync cannot be toggled after a space is created."
+msgstr "スペース作成後にGit同期を切り替えることはできません。"
+
+#. Label of the git_synced (Check) field in DocType 'Wiki Space'
+#: wiki/wiki/doctype/wiki_space/wiki_space.json:291
+#, fuzzy
+msgid "Git Synced?"
+msgstr "Git同期済?"
+
+#: frontend/src/components/NewSpaceDialog.vue:110
+#, fuzzy
+msgid "GitHub Account or Organization"
+msgstr "GitHubアカウントまたは組織"
+
+#. Label of the github_app_tab (Tab Break) field in DocType 'Wiki Settings'
+#: wiki/wiki/doctype/wiki_settings/wiki_settings.json:133
+#, fuzzy
+msgid "GitHub App"
+msgstr "GitHub App"
+
+#. Label of the github_app_id (Data) field in DocType 'Wiki Settings'
+#: wiki/wiki/doctype/wiki_settings/wiki_settings.json:143
+#, fuzzy
+msgid "GitHub App ID"
+msgstr "GitHub App ID"
+
+#: wiki/www/github/manifest_redirect.py:29
+#, python-brace-format, fuzzy
+msgid "GitHub App creation failed: {0}"
+msgstr "GitHub Appの作成に失敗しました: {0}"
+
+#. Description of the 'GitHub Installation ID' (Data) field in DocType 'Wiki
+#. Space'
+#: wiki/wiki/doctype/wiki_space/wiki_space.json:315
+#, fuzzy
+msgid ""
+"GitHub App installation that grants access to the repo. Set via the connect-"
+"and-pick flow; lets the engine mint a token for private repos."
+msgstr ""
+"リポジトリへのアクセスを付与するGitHub "
+"Appインストール。接続と選択のフローで設定され、プライベートリポジトリ用のトークンを発行できるようにします。"
+
+#: wiki/api/github.py:63 wiki/api/github.py:350 wiki/api/github.py:366
+#, fuzzy
+msgid "GitHub App is not configured in Wiki Settings."
+msgstr "Wiki設定でGitHub Appが設定されていません。"
+
+#. Label of the github_installation_id (Data) field in DocType 'Wiki GitHub
+#. Webhook Log'
+#. Label of the github_installation_id (Data) field in DocType 'Wiki Space'
+#: wiki/wiki/doctype/wiki_github_webhook_log/wiki_github_webhook_log.json:85
+#: wiki/wiki/doctype/wiki_space/wiki_space.json:318
+#, fuzzy
+msgid "GitHub Installation ID"
+msgstr "GitHubインストールID"
+
+#. Label of the github_login (Data) field in DocType 'Wiki GitHub Connection'
+#: wiki/wiki/doctype/wiki_github_connection/wiki_github_connection.json:31
+#, fuzzy
+msgid "GitHub Login"
+msgstr "GitHubログイン"
+
+#: frontend/src/components/WikiSettings/GitHubAppPanel.vue:6
+#: frontend/src/components/WikiSettings/WikiSettings.vue:115
+#, fuzzy
+msgid "GitHub Sync"
+msgstr "GitHub同期"
+
+#: wiki/api/github.py:498
+#, fuzzy
+msgid "GitHub account is not connected."
+msgstr "GitHubアカウントが接続されていません。"
+
+#: wiki/www/github/redirect.py:27
+#, python-brace-format, fuzzy
+msgid "GitHub authorization failed: {0}"
+msgstr "GitHub認証に失敗しました: {0}"
+
+#: wiki/api/github.py:383
+#, python-brace-format, fuzzy
+msgid "GitHub did not return an access token: {0}"
+msgstr "GitHubからアクセストークンが返されませんでした: {0}"
+
+#. Description of the 'Repository' (Data) field in DocType 'Wiki Space'
+#: wiki/wiki/doctype/wiki_space/wiki_space.json:295
+#, fuzzy
+msgid "GitHub repository, e.g. frappe/wiki"
+msgstr "GitHubリポジトリ（例: frappe/wiki）"
+
+#. Option for the 'Type' (Select) field in DocType 'Wiki Feedback'
+#: wiki/templates/wiki/includes/feedback_widget.html:10
+#: wiki/wiki/doctype/wiki_feedback/wiki_feedback.json:53
+#, fuzzy
+msgid "Good"
+msgstr "良好"
+
+#: frontend/src/components/DraftContributionPanel.vue:70
+msgid "Group"
+msgstr "グループ"
+
+#: frontend/src/components/DraftContributionPanel.vue:64
+msgid "Group name"
+msgstr "グループ名"
+
+#: frontend/src/components/DraftContributionPanel.vue:78
+#, fuzzy
+msgid "Groups organize pages but have no content."
+msgstr "グループはページを整理しますが、コンテンツはありません。"
+
+#. Name of a role
+#: wiki/wiki/doctype/wiki_feedback/wiki_feedback.json:111
+#: wiki/wiki/doctype/wiki_page_patch/wiki_page_patch.json:183
+#, fuzzy
+msgid "Guest"
+msgstr "ゲスト"
+
+#. Label of the hash (Data) field in DocType 'Wiki Content Blob'
+#: wiki/frappe_wiki/doctype/wiki_content_blob/wiki_content_blob.json:19
+#, fuzzy
+msgid "Hash"
+msgstr "ハッシュ"
+
+#. Label of the hashes_stale (Check) field in DocType 'Wiki Revision'
+#: wiki/frappe_wiki/doctype/wiki_revision/wiki_revision.json:95
+#, fuzzy
+msgid "Hashes Stale"
+msgstr "期限切れのハッシュ"
+
+#. Label of the head_revision (Link) field in DocType 'Wiki Change Request'
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.json:79
+#, fuzzy
+msgid "Head Revision"
+msgstr "ヘッドリビジョン"
+
+#: frontend/src/components/WikiSettings/WikiSettings.vue:109
+#, fuzzy
+msgid "Header & Robots"
+msgstr "ヘッダーとロボット"
+
+#. Label of the header__robots_tab (Tab Break) field in DocType 'Wiki
+#. Settings'
+#: wiki/wiki/doctype/wiki_settings/wiki_settings.json:121
+#, fuzzy
+msgid "Header / Robots"
+msgstr "ヘッダー / ロボット"
+
+#. Label of the hide_on_sidebar (Check) field in DocType 'Wiki Group Item'
+#: wiki/wiki/doctype/wiki_group_item/wiki_group_item.json:34
+#, fuzzy
+msgid "Hide on sidebar"
+msgstr "サイドバーで非表示"
+
+#. Label of the home_tab_icon (Data) field in DocType 'Wiki Space'
+#: wiki/wiki/doctype/wiki_space/wiki_space.json:244
+#, fuzzy
+msgid "Home Tab Icon"
+msgstr "ホームタブアイコン"
+
+#. Label of the home_tab_title (Data) field in DocType 'Wiki Space'
+#: wiki/wiki/doctype/wiki_space/wiki_space.json:236
+#, fuzzy
+msgid "Home Tab Title"
+msgstr "ホームタブタイトル"
+
+#: frontend/src/components/WikiSettings/FeedbackPanel.vue:15
+#, fuzzy
+msgid "Hourly rate limit on feedback submissions"
+msgstr "フィードバック送信の時間単位のレート制限"
+
+#. Description of the 'Feedback Submission Limit' (Int) field in DocType 'Wiki
+#. Settings'
+#: wiki/wiki/doctype/wiki_settings/wiki_settings.json:112
+#, fuzzy
+msgid "Hourly rate limit on submitting feedbacks"
+msgstr "フィードバック送信の時間単位のレート制限"
+
+#: frontend/src/components/SpaceIdentityPicker.vue:167
+msgid "Icon"
+msgstr "アイコン"
+
+#: frontend/src/components/SpaceIdentityPicker.vue:63
+#, fuzzy
+msgid "Icons"
+msgstr "アイコン"
+
+#. Description of the 'Image' (Attach Image) field in DocType 'Wiki Page'
+#: wiki/wiki/doctype/wiki_page/wiki_page.json:89
+#, fuzzy
+msgid "Ideally should be 1200 x 630 pixels."
+msgstr "理想的には 1200 x 630 ピクセルである必要があります。"
+
+#. Label of the meta_image (Attach Image) field in DocType 'Wiki Page'
+#: wiki/wiki/doctype/wiki_page/wiki_page.json:92
+msgid "Image"
+msgstr "画像"
+
+#. Option for the 'Status' (Select) field in DocType 'Wiki Change Request'
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.json:56
+#, fuzzy
+msgid "In Review"
+msgstr "レビュー中"
+
+#: frontend/src/components/SpaceModeStrip.vue:348
+#, fuzzy
+msgid "In review"
+msgstr "レビュー中"
+
+#: wiki/wiki/report/wiki_broken_links/wiki_broken_links.js:14
+#, fuzzy
+msgid "Include images?"
+msgstr "画像を含めますか?"
+
+#: wiki/wiki/report/wiki_broken_links/wiki_broken_links.js:20
+#, fuzzy
+msgid "Include internal links?"
+msgstr "内部リンクを含めますか?"
+
+#: frontend/src/components/WikiSettings/CodePanel.vue:6
+#, fuzzy
+msgid "Injected into the <head> of all public wiki pages"
+msgstr "すべてのパブリックWikiページの <head> にインジェクトされます"
+
+#: frontend/src/composables/useDiffView.js:22
+#, fuzzy
+msgid "Inline"
+msgstr "インライン"
+
+#: frontend/src/components/NewSpaceDialog.vue:97
+#, fuzzy
+msgid "Install GitHub App"
+msgstr "GitHub Appをインストール"
+
+#: frontend/src/components/NewSpaceDialog.vue:118
+#, fuzzy
+msgid "Install the GitHub App on another account or organization"
+msgstr "別のアカウントまたは組織にGitHub Appをインストールする"
+
+#: wiki/api/analytics.py:210
+#, python-brace-format, fuzzy
+msgid "Interval must be one of {0}"
+msgstr "間隔は次のいずれかである必要があります: {0}"
+
+#: wiki/wiki/doctype/wiki_feedback/wiki_feedback.py:104
+#, fuzzy
+msgid "Invalid feedback submission parameters"
+msgstr "無効なフィードバック送信パラメータ"
+
+#: wiki/www/github/manifest_redirect.py:32
+#, fuzzy
+msgid "Invalid or expired GitHub App creation. Please try again."
+msgstr "無効または期限切れのGitHub App作成です。もう一度お試しください。"
+
+#: wiki/www/github/redirect.py:30
+#, fuzzy
+msgid "Invalid or expired GitHub authorization. Please try connecting again."
+msgstr "無効または期限切れのGitHub認証です。もう一度接続してみてください。"
+
+#: wiki/wiki/doctype/wiki_github_webhook_log/wiki_github_webhook_log.py:47
+#, fuzzy
+msgid "Invalid webhook signature."
+msgstr "無効なWebhook署名です。"
+
+#: wiki/wiki/git_sync.py:664
+#, python-brace-format, fuzzy
+msgid "Invalid {0}: {1}"
+msgstr "無効な{0}: {1}"
+
+#. Label of the is_deleted (Check) field in DocType 'Wiki Revision Item'
+#: wiki/frappe_wiki/doctype/wiki_revision_item/wiki_revision_item.json:115
+#, fuzzy
+msgid "Is Deleted"
+msgstr "削除済"
+
+#. Label of the is_group (Check) field in DocType 'Wiki Document'
+#. Label of the is_group (Check) field in DocType 'Wiki Revision Item'
+#: wiki/frappe_wiki/doctype/wiki_document/wiki_document.json:64
+#: wiki/frappe_wiki/doctype/wiki_revision_item/wiki_revision_item.json:65
+#, fuzzy
+msgid "Is Group"
+msgstr "グループである"
+
+#. Label of the is_merge (Check) field in DocType 'Wiki Revision'
+#: wiki/frappe_wiki/doctype/wiki_revision/wiki_revision.json:76
+#, fuzzy
+msgid "Is Merge"
+msgstr "マージ"
+
+#. Label of the is_overlay (Check) field in DocType 'Wiki Revision'
+#: wiki/frappe_wiki/doctype/wiki_revision/wiki_revision.json:88
+#, fuzzy
+msgid "Is Overlay"
+msgstr "オーバーレイ"
+
+#. Label of the is_published (Check) field in DocType 'Wiki Revision Item'
+#: wiki/frappe_wiki/doctype/wiki_revision_item/wiki_revision_item.json:82
+#, fuzzy
+msgid "Is Published"
+msgstr "公開済"
+
+#. Label of the is_published (Check) field in DocType 'Wiki Document'
+#. Label of the is_published (Check) field in DocType 'Wiki Space'
+#: wiki/frappe_wiki/doctype/wiki_document/wiki_document.json:144
+#: wiki/wiki/doctype/wiki_space/wiki_space.json:272
+#, fuzzy
+msgid "Is Published?"
+msgstr "公開済?"
+
+#. Label of the is_tab (Check) field in DocType 'Wiki Document'
+#. Label of the is_tab (Check) field in DocType 'Wiki Revision Item'
+#: wiki/frappe_wiki/doctype/wiki_document/wiki_document.json:72
+#: wiki/frappe_wiki/doctype/wiki_revision_item/wiki_revision_item.json:71
+#, fuzzy
+msgid "Is Tab"
+msgstr "タブ"
+
+#. Label of the is_working (Check) field in DocType 'Wiki Revision'
+#: wiki/frappe_wiki/doctype/wiki_revision/wiki_revision.json:82
+#, fuzzy
+msgid "Is Working"
+msgstr "稼働中"
+
+#. Description of the 'Content' (Markdown Editor) field in DocType 'Wiki Page'
+#: wiki/wiki/doctype/wiki_page/wiki_page.json:29
+#, fuzzy
+msgid ""
+"It is recommended that you start your first heading with h2, as the title "
+"will be the h1."
+msgstr "タイトルがh1になるため、最初の見出しはh2から始めることをお勧めします。"
+
+#: frontend/src/components/WikiDocumentList.vue:145
+#, fuzzy
+msgid ""
+"It stays in your draft, marked as deleted, until the change request is "
+"merged."
+msgstr "変更リクエストがマージされるまで、削除済みとしてマークされた状態で下書きに残ります。"
+
+#. Description of the 'Enable Feedback' (Check) field in DocType 'Wiki
+#. Settings'
+#: wiki/wiki/doctype/wiki_settings/wiki_settings.json:93
+#, fuzzy
+msgid ""
+"It will show a feedback widget on every Wiki Page when enabled. It will "
+"collect the rating, email and related info about the Wiki Page."
+msgstr ""
+"有効にすると、すべてのWikiページにフィードバックウィジェットが表示されます。Wikiページに関する評価、メール、関連情報が収集されます。"
+
+#. Label of the javascript (Code) field in DocType 'Wiki Settings'
+#: wiki/wiki/doctype/wiki_settings/wiki_settings.json:38
+#, fuzzy
+msgid "Javascript"
+msgstr "Javascript"
+
+#: frontend/src/components/CommandPalette.vue:410
+#, fuzzy
+msgid "Jump to"
+msgstr "ジャンプ"
+
+#: frontend/src/pages/ContributionReview.vue:147
+#: frontend/src/pages/ContributionReview.vue:161
+#, fuzzy
+msgid "Keep Main"
+msgstr "メインを維持"
+
+#: frontend/src/pages/ContributionReview.vue:147
+#: frontend/src/pages/ContributionReview.vue:167
+#, fuzzy
+msgid "Keep Your Changes"
+msgstr "変更を維持"
+
+#. Label of the meta_keywords (Small Text) field in DocType 'Wiki Page'
+#: wiki/wiki/doctype/wiki_page/wiki_page.json:98
+msgid "Keywords"
+msgstr "キーワード"
+
+#: frontend/src/components/Analytics/AnalyticsDashboard.vue:113
+#, fuzzy
+msgid "Last 12 months"
+msgstr "過去12ヶ月"
+
+#: frontend/src/components/Analytics/AnalyticsDashboard.vue:112
+#, fuzzy
+msgid "Last 180 days"
+msgstr "過去180日"
+
+#: frontend/src/components/Analytics/AnalyticsDashboard.vue:110
+#: frontend/src/pages/Overview.vue:191
+#, fuzzy
+msgid "Last 30 days"
+msgstr "過去30日"
+
+#: frontend/src/components/Analytics/AnalyticsDashboard.vue:109
+#: frontend/src/pages/Overview.vue:190
+#, fuzzy
+msgid "Last 7 days"
+msgstr "過去7日"
+
+#: frontend/src/components/Analytics/AnalyticsDashboard.vue:111
+#: frontend/src/pages/Overview.vue:192
+#, fuzzy
+msgid "Last 90 days"
+msgstr "過去90日"
+
+#. Label of the last_edited (Datetime) field in DocType 'Wiki Space'
+#: wiki/wiki/doctype/wiki_space/wiki_space.json:218
+#, fuzzy
+msgid "Last Edited"
+msgstr "最終編集日時"
+
+#. Label of the last_sync_error (Small Text) field in DocType 'Wiki Space'
+#: wiki/wiki/doctype/wiki_space/wiki_space.json:347
+#, fuzzy
+msgid "Last Sync Error"
+msgstr "前回の同期エラー"
+
+#. Label of the last_sync_status (Select) field in DocType 'Wiki Space'
+#: wiki/wiki/doctype/wiki_space/wiki_space.json:328
+#, fuzzy
+msgid "Last Sync Status"
+msgstr "前回の同期ステータス"
+
+#. Label of the last_sync_time (Datetime) field in DocType 'Wiki Space'
+#: wiki/wiki/doctype/wiki_space/wiki_space.json:341
+#, fuzzy
+msgid "Last Sync Time"
+msgstr "前回の同期時刻"
+
+#: frontend/src/components/SpaceSettings/GitSyncPanel.vue:50
+#, fuzzy
+msgid "Last Synced"
+msgstr "同期済み"
+
+#. Label of the last_synced_commit_sha (Data) field in DocType 'Wiki Space'
+#: wiki/wiki/doctype/wiki_space/wiki_space.json:335
+#, fuzzy
+msgid "Last Synced Commit"
+msgstr "最終同期コミット"
+
+#: frontend/src/pages/AllSpaces.vue:112
+#: wiki/frappe_wiki/print_format/standard_wiki_document/standard_wiki_document.html:212
+#, fuzzy
+msgid "Last Updated"
+msgstr "最終更新"
+
+#: frontend/src/components/PageSettingsPanel.vue:214
+#, fuzzy
+msgid "Last edited"
+msgstr "最終編集日時"
+
+#: frontend/src/components/SpaceModeStrip.vue:229
+#, python-brace-format, fuzzy
+msgid "Last synced {0}"
+msgstr "最終同期: {0}"
+
+#: wiki/templates/wiki/document.html:128
+#: wiki/templates/wiki/includes/sidebar.html:209
+#, python-brace-format, fuzzy
+msgid "Last updated {0}"
+msgstr "最終更新日: {0}"
+
+#. Description of the 'access_control_section' (Section Break) field in
+#. DocType
+#. 'Wiki Space'
+#: wiki/wiki/doctype/wiki_space/wiki_space.json:172
+#, fuzzy
+msgid ""
+"Leave empty for open access to all logged-in users. Add the <b>Guest</b> "
+"role for public/anonymous access."
+msgstr ""
+"ログインユーザー全員にアクセスを許可する場合は空のままにします。公開/匿名アクセスを許可するには <b>Guest</b> ロールを追加します。"
+
+#. Description of the 'Meta Title' (Data) field in DocType 'Wiki Document'
+#: frontend/src/components/PageSettingsPanel.vue:88
+#: wiki/frappe_wiki/doctype/wiki_document/wiki_document.json:190
+#, fuzzy
+msgid "Leave empty to use the page title"
+msgstr "ページタイトルを使用する場合は空のままにします"
+
+#. Label of the lft (Int) field in DocType 'Wiki Document'
+#: wiki/frappe_wiki/doctype/wiki_document/wiki_document.json:46
+msgid "Left"
+msgstr "左"
+
+#: frontend/src/components/SpaceSettings/AccessPanel.vue:119
+#, fuzzy
+msgid "Let readers download wiki pages as PDF"
+msgstr "読者がWikiページをPDFとしてダウンロードできるようにする"
+
+#: frontend/src/components/SpaceSettings/AccessPanel.vue:186
+#, fuzzy
+msgid ""
+"Let readers propose edits via change requests. Users with write access can "
+"always edit."
+msgstr "読者が変更リクエストを通じて編集を提案できるようにする。書き込み権限を持つユーザーは常に編集できます。"
+
+#. Label of the light_mode_logo (Attach Image) field in DocType 'Wiki Space'
+#: wiki/wiki/doctype/wiki_space/wiki_space.json:99
+#, fuzzy
+msgid "Light Mode Logo"
+msgstr "ライトモード用ロゴ"
+
+#: frontend/src/components/LibrarySidebar.vue:226
+msgid "Link copied"
+msgstr "リンクをコピーしました"
+
+#. Group in Wiki Page's connections
+#: wiki/wiki/doctype/wiki_page/wiki_page.json:106
+#, fuzzy
+msgid "Linked Documents"
+msgstr "リンクされたドキュメント"
+
+#: frontend/src/components/SpaceSettings/NavigationPanel.vue:6
+#, fuzzy
+msgid "List this space in the switcher and on the overview page"
+msgstr "切り替えツールおよび概要ページにこのスペースをリストする"
+
+#: frontend/src/components/HistoryPanel.vue:39
+#, fuzzy
+msgid "Live now"
+msgstr "ライブ中"
+
+#: frontend/src/components/ContributionsPanel.vue:162
+#: frontend/src/pages/AllSpaces.vue:263
+#, fuzzy
+msgid "Load more"
+msgstr "さらに読み込む"
+
+#: frontend/src/components/Autocomplete.vue:84
+#, fuzzy
+msgid "Load more…"
+msgstr "さらに読み込む…"
+
+#: frontend/src/components/NewSpaceDialog.vue:135
+#, fuzzy
+msgid "Loading repositories…"
+msgstr "リポジトリを読み込み中…"
+
+#: frontend/src/components/Autocomplete.vue:70
+#, fuzzy
+msgid "Loading…"
+msgstr "読み込み中…"
+
+#. Option for the 'Trigger' (Select) field in DocType 'Wiki Git Sync Log'
+#: wiki/wiki/doctype/wiki_git_sync_log/wiki_git_sync_log.json:51
+msgid "Local"
+msgstr "ローカル"
+
+#. Label of the log (Code) field in DocType 'Wiki Git Sync Log'
+#: wiki/wiki/doctype/wiki_git_sync_log/wiki_git_sync_log.json:121
+msgid "Log"
+msgstr "ログ"
+
+#: frontend/src/components/CommandPalette.vue:380
+#: frontend/src/components/LibrarySidebar.vue:240
+#: frontend/src/components/MobileAppMenu.vue:36
+msgid "Log out"
+msgstr "ログアウト"
+
+#. Label of the logo_section (Section Break) field in DocType 'Wiki Space'
+#: wiki/wiki/doctype/wiki_space/wiki_space.json:94
+#, fuzzy
+msgid "Logo"
+msgstr "ロゴ"
+
+#: frontend/src/components/SpaceSettings/NavigationPanel.vue:19
+#, fuzzy
+msgid "Lower numbers come first; spaces that tie are ordered by name"
+msgstr "数字が小さい方が優先されます。同値の場合は名前順で並び替えられます"
+
+#. Label of the main_revision (Link) field in DocType 'Wiki Space'
+#: wiki/wiki/doctype/wiki_space/wiki_space.json:210
+#, fuzzy
+msgid "Main Revision"
+msgstr "メインリビジョン"
+
+#: frontend/src/components/SpaceSettings/GeneralPanel.vue:29
+#, fuzzy
+msgid "Make this wiki space publicly accessible"
+msgstr "このWikiスペースを一般公開する"
+
+#. Option for the 'Trigger' (Select) field in DocType 'Wiki Git Sync Log'
+#: wiki/wiki/doctype/wiki_git_sync_log/wiki_git_sync_log.json:51
+#, fuzzy
+msgid "Manual"
+msgstr "手動"
+
+#: frontend/src/composables/useDiffView.js:23
+#, fuzzy
+msgid "Markdown"
+msgstr "マークダウン"
+
+#: frontend/src/components/MobileAppMenu.vue:3
+#: wiki/templates/wiki/includes/mobile_header.html:85
+#, fuzzy
+msgid "Menu"
+msgstr "メニュー"
+
+#: frontend/src/components/MergeChangeRequestButton.vue:13
+#: frontend/src/pages/ContributionReview.vue:33
+#, fuzzy
+msgid "Merge"
+msgstr "マージ"
+
+#: frontend/src/pages/ContributionReview.vue:100
+#, fuzzy
+msgid "Merge Conflicts"
+msgstr "マージ競合"
+
+#. Label of the merge_revision (Link) field in DocType 'Wiki Change Request'
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.json:86
+#, fuzzy
+msgid "Merge Revision"
+msgstr "マージリビジョン"
+
+#: frontend/src/composables/useChangeRequestActions.js:148
+#, fuzzy
+msgid "Merge conflict — resolve it to continue"
+msgstr "マージ競合 — 続行するには解決してください"
+
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.py:1953
+#, fuzzy
+msgid "Merge conflicts detected"
+msgstr "マージ競合が検出されました"
+
+#. Option for the 'Status' (Select) field in DocType 'Wiki Change Request'
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.json:56
+#, fuzzy
+msgid "Merged"
+msgstr "マージ済"
+
+#. Label of the merged_at (Datetime) field in DocType 'Wiki Change Request'
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.json:111
+#, fuzzy
+msgid "Merged At"
+msgstr "マージ日時"
+
+#. Label of the merged_by (Link) field in DocType 'Wiki Change Request'
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.json:104
+#, fuzzy
+msgid "Merged By"
+msgstr "マージ者"
+
+#. Label of the message (Data) field in DocType 'Wiki Revision'
+#. Label of the message (Text) field in DocType 'Wiki Page Patch'
+#. Label of the message (Text) field in DocType 'Wiki Page Revision'
+#: wiki/frappe_wiki/doctype/wiki_revision/wiki_revision.json:63
+#: wiki/wiki/doctype/wiki_page_patch/wiki_page_patch.json:93
+#: wiki/wiki/doctype/wiki_page_revision/wiki_page_revision.json:20
+msgid "Message"
+msgstr "メッセージ"
+
+#. Label of the meta_description (Small Text) field in DocType 'Wiki Document'
+#: wiki/frappe_wiki/doctype/wiki_document/wiki_document.json:199
+#, fuzzy
+msgid "Meta Description"
+msgstr "メタディスクリプション"
+
+#. Label of the meta_image (Attach Image) field in DocType 'Wiki Document'
+#: wiki/frappe_wiki/doctype/wiki_document/wiki_document.json:205
+#, fuzzy
+msgid "Meta Image"
+msgstr "メタ画像"
+
+#. Label of the meta_tags_section (Section Break) field in DocType 'Wiki
+#. Document'
+#. Label of the meta_tags_section (Section Break) field in DocType 'Wiki Page'
+#: wiki/frappe_wiki/doctype/wiki_document/wiki_document.json:187
+#: wiki/wiki/doctype/wiki_page/wiki_page.json:81
+#, fuzzy
+msgid "Meta Tags"
+msgstr "メタタグ"
+
+#. Label of the meta_title (Data) field in DocType 'Wiki Document'
+#: wiki/frappe_wiki/doctype/wiki_document/wiki_document.json:193
+#, fuzzy
+msgid "Meta Title"
+msgstr "メタタイトル"
+
+#: frontend/src/components/PageSettingsPanel.vue:94
+#, fuzzy
+msgid "Meta description"
+msgstr "メタディスクリプション"
+
+#: frontend/src/components/PageSettingsPanel.vue:101
+#, fuzzy
+msgid "Meta image"
+msgstr "メタ画像"
+
+#: frontend/src/components/PageSettingsPanel.vue:86
+#, fuzzy
+msgid "Meta title"
+msgstr "メタタイトル"
+
+#. Label of the section_break_meta (Section Break) field in DocType 'Wiki
+#. Revision'
+#: wiki/frappe_wiki/doctype/wiki_revision/wiki_revision.json:100
+msgid "Metadata"
+msgstr "メタデータ"
+
+#. Name of a DocType
+#: wiki/wiki/doctype/migrate_to_wiki/migrate_to_wiki.json:67
+#, fuzzy
+msgid "Migrate To Wiki"
+msgstr "Wikiへ移行"
+
+#: wiki/wiki/doctype/wiki_space/wiki_space.js:84
+#, fuzzy
+msgid "Migrate to Version 3"
+msgstr "バージョン3へ移行"
+
+#: wiki/wiki/doctype/wiki_space/wiki_space.js:89
+#, fuzzy
+msgid "Migration completed successfully."
+msgstr "移行が正常に完了しました。"
+
+#: frontend/src/components/ContributionsPanel.vue:209
+#: frontend/src/composables/useChangeTypeDisplay.js:17
+#, fuzzy
+msgid "Modified"
+msgstr "変更済"
+
+#: frontend/src/components/SpaceModeStrip.vue:77
+#: frontend/src/pages/ContributionReview.vue:45
+#, fuzzy
+msgid "More actions"
+msgstr "その他のアクション"
+
+#: wiki/templates/wiki/macros/buttons.html:5
+#, fuzzy
+msgid "More page actions"
+msgstr "その他のページアクション"
+
+#. Label of the moved_count (Int) field in DocType 'Wiki Git Sync Log'
+#: wiki/wiki/doctype/wiki_git_sync_log/wiki_git_sync_log.json:110
+#, fuzzy
+msgid "Moved"
+msgstr "移動済"
+
+#: frontend/src/pages/Contributions.vue:166
+#, fuzzy
+msgid "My Change Requests"
+msgstr "自分の変更リクエスト"
+
+#: frontend/src/components/NewSpaceDialog.vue:35
+#, fuzzy
+msgid "My Wiki Space"
+msgstr "マイWikiスペース"
+
+#: frontend/src/components/WikiDocumentList.vue:182
+msgid "Name"
+msgstr "名前"
+
+#: frontend/src/composables/useTreeDialogs.js:219
+msgid "Name is required"
+msgstr "名前は必須です"
+
+#. Label of the navbar_tab (Tab Break) field in DocType 'Wiki Space'
+#: wiki/wiki/doctype/wiki_space/wiki_space.json:83
+#, fuzzy
+msgid "Navbar"
+msgstr "ナビゲーションバー"
+
+#. Label of the navbar_items (Table) field in DocType 'Wiki Space'
+#: wiki/wiki/doctype/wiki_space/wiki_space.json:88
+#, fuzzy
+msgid "Navbar Items"
+msgstr "ナビバーアイテム"
+
+#: frontend/src/components/SpaceSettings/SpaceSettings.vue:37
+#: frontend/src/components/SpaceSettings/SpaceSettings.vue:168
+msgid "Navigation"
+msgstr "ナビゲーション"
+
+#: frontend/src/components/SpaceSettings/GitSyncPanel.vue:51
+msgid "Never"
+msgstr "しない"
+
+#: frontend/src/components/SpaceModeStrip.vue:228
+#, fuzzy
+msgid "Never synced"
+msgstr "未同期"
+
+#. Label of the new (Check) field in DocType 'Wiki Page Patch'
+#: frontend/src/composables/useChangeTypeDisplay.js:10
+#: wiki/wiki/doctype/wiki_page_patch/wiki_page_patch.json:104
+msgid "New"
+msgstr "新規"
+
+#: frontend/src/pages/SpaceDetails.vue:97
+#: wiki/wiki/doctype/wiki_space/wiki_space.js:51
+#, fuzzy
+msgid "New Base Route"
+msgstr "新規ベースルート"
+
+#. Label of the documentation_route (Data) field in DocType 'Migrate To Wiki'
+#: wiki/wiki/doctype/migrate_to_wiki/migrate_to_wiki.json:36
+#, fuzzy
+msgid "New Documentation Route"
+msgstr "新規ドキュメントルート"
+
+#: frontend/src/components/WikiDocumentList.vue:455
+#: frontend/src/components/WikiTree.vue:387
+#, fuzzy
+msgid "New Group"
+msgstr "新規グループ"
+
+#. Label of the new_code (Code) field in DocType 'Wiki Page Patch'
+#: wiki/wiki/doctype/wiki_page_patch/wiki_page_patch.json:75
+#, fuzzy
+msgid "New HTML"
+msgstr "新規HTML"
+
+#: frontend/src/components/WikiTree.vue:382
+#, fuzzy
+msgid "New Page"
+msgstr "新規ページ"
+
+#. Label of the new_sidebar_group (Data) field in DocType 'Wiki Page Patch'
+#: wiki/wiki/doctype/wiki_page_patch/wiki_page_patch.json:123
+#, fuzzy
+msgid "New Sidebar Group"
+msgstr "新規サイドバーグループ"
+
+#: frontend/src/components/LibrarySidebar.vue:95
+#: frontend/src/pages/AllSpaces.vue:10 frontend/src/pages/AllSpaces.vue:42
+#, fuzzy
+msgid "New Space"
+msgstr "新規スペース"
+
+#: frontend/src/pages/SpaceDetails.vue:127
+#: wiki/wiki/doctype/wiki_space/wiki_space.js:14
+#, fuzzy
+msgid "New Space Route"
+msgstr "新規スペースールート"
+
+#. Label of the new_title (Data) field in DocType 'Wiki Page Patch'
+#: wiki/wiki/doctype/wiki_page_patch/wiki_page_patch.json:111
+#, fuzzy
+msgid "New Title"
+msgstr "新規タイトル"
+
+#: frontend/src/components/StartEditingDialog.vue:5
+#, fuzzy
+msgid "New change request"
+msgstr "新規変更リクエスト"
+
+#: frontend/src/composables/useChangeTypeDisplay.js:80
+#, fuzzy
+msgid "New external link added"
+msgstr "新しい外部リンクが追加されました"
+
+#: frontend/src/composables/useChangeTypeDisplay.js:79
+#, fuzzy
+msgid "New group to be created"
+msgstr "作成する新しいグループ"
+
+#: frontend/src/components/CommandPalette.vue:315
+#: frontend/src/components/SpaceWelcome.vue:46
+#: frontend/src/components/WikiDocumentList.vue:90
+#, fuzzy
+msgid "New page"
+msgstr "新規ページ"
+
+#: frontend/src/composables/useChangeTypeDisplay.js:81
+#, fuzzy
+msgid "New page to be created"
+msgstr "作成する新しいページ"
+
+#: wiki/wiki/doctype/wiki_space/wiki_space.py:294
+#: wiki/wiki/doctype/wiki_space/wiki_space.py:372
+#, fuzzy
+msgid "New route is the same as current route"
+msgstr "新しいルートが現在のルートと同じです"
+
+#: frontend/src/components/CommandPalette.vue:326
+#, fuzzy
+msgid "New space"
+msgstr "新規スペース"
+
+#: frontend/src/components/Analytics/AnalyticsDashboard.vue:44
+#: frontend/src/components/Analytics/AnalyticsDashboard.vue:136
+#: frontend/src/pages/Overview.vue:202 frontend/src/pages/Overview.vue:227
+#, fuzzy
+msgid "New visitors"
+msgstr "新規訪問者"
+
+#. Description of the 'Last Edited' (Datetime) field in DocType 'Wiki Space'
+#: wiki/wiki/doctype/wiki_space/wiki_space.json:215
+#, fuzzy
+msgid ""
+"Newest save or merge of a page in this space. The sidebar orders spaces by "
+"it."
+msgstr "このスペース内のページの最新の保存またはマージ。サイドバーはこの値でスペースを並び替えます。"
+
+#: frontend/src/components/SpaceSettings/GitSyncPanel.vue:173
+#, fuzzy
+msgid ""
+"No .wiki.yml or .wiki.json in the docs folder — the page tree is inferred "
+"from the docs folder."
+msgstr ""
+"docsフォルダーに .wiki.yml または .wiki.json がありません — ページツリーはdocsフォルダーから推測されます。"
+
+#. Option for the 'Status' (Select) field in DocType 'Wiki Git Sync Log'
+#: wiki/wiki/doctype/wiki_git_sync_log/wiki_git_sync_log.json:41
+#, fuzzy
+msgid "No Change"
+msgstr "変更なし"
+
+#: frontend/src/pages/Contributions.vue:170
+#, fuzzy
+msgid "No Change Requests"
+msgstr "変更リクエストなし"
+
+#: frontend/src/components/ContributionsPanel.vue:281
+#, fuzzy
+msgid "No Space"
+msgstr "スペースなし"
+
+#: frontend/src/components/LibrarySidebar.vue:82
+#: frontend/src/pages/AllSpaces.vue:33
+#, fuzzy
+msgid "No Wiki Spaces"
+msgstr "Wikiスペースなし"
+
+#: frontend/src/components/PageSettingsPanel.vue:519
+#: frontend/src/components/WikiDocumentPanel.vue:745
+#, fuzzy
+msgid "No active change request"
+msgstr "有効な変更リクエストはありません"
+
+#: frontend/src/pages/Overview.vue:306
+#, fuzzy
+msgid "No change"
+msgstr "変更なし"
+
+#: frontend/src/pages/Contributions.vue:205
+#, fuzzy
+msgid "No change requests in review"
+msgstr "レビュー中の変更リクエストはありません"
+
+#: frontend/src/components/ChangeRequestsPanel.vue:47
+#, fuzzy
+msgid "No change requests with this status"
+msgstr "このステータスの変更リクエストはありません"
+
+#: frontend/src/components/SpaceSettings/GitSyncPanel.vue:299
+#, fuzzy
+msgid "No changes"
+msgstr "変更なし"
+
+#: frontend/src/components/SpaceModeStrip.vue:365
+#: frontend/src/pages/ContributionReview.vue:211
+#, fuzzy
+msgid "No changes yet"
+msgstr "まだ変更はありません"
+
+#: frontend/src/components/PageDiff.vue:192
+#, fuzzy
+msgid "No content changes"
+msgstr "コンテンツの変更はありません"
+
+#: frontend/src/components/PageSettingsPanel.vue:190
+#, fuzzy
+msgid "No description set"
+msgstr "説明が設定されていません"
+
+#: frontend/src/components/HistoryPanel.vue:60
+#, fuzzy
+msgid "No history yet"
+msgstr "まだ履歴がありません"
+
+#: frontend/src/components/Autocomplete.vue:76
+msgid "No matches"
+msgstr "一致なし"
+
+#: frontend/src/components/ChangeRequestsPanel.vue:48
+#, fuzzy
+msgid "No open change requests"
+msgstr "オープンな変更リクエストはありません"
+
+#: frontend/src/components/SpaceWelcome.vue:107
+#, fuzzy
+msgid "No pages have come across from the repository."
+msgstr "リポジトリから取り込まれたページはありません。"
+
+#: frontend/src/components/WikiDocumentList.vue:42
+#, fuzzy
+msgid "No pages have synced from the repository yet"
+msgstr "リポジトリからまだ同期されたページはありません"
+
+#: frontend/src/components/WikiDocumentList.vue:31
+#, python-brace-format, fuzzy
+msgid "No pages match \"{0}\""
+msgstr "\"{0}\" に一致するページはありません"
+
+#: frontend/src/components/WikiDocumentList.vue:39
+#, fuzzy
+msgid "No pages yet"
+msgstr "まだページがありません"
+
+#: frontend/src/components/SpaceSettings/GitSyncPanel.vue:21
+#, fuzzy
+msgid "No repository configured"
+msgstr "リポジトリが設定されていません"
+
+#: frontend/src/components/CommandPalette.vue:96
+#, fuzzy
+msgid "No results"
+msgstr "結果なし"
+
+#: wiki/templates/wiki/includes/mobile_header.html:181
+#: wiki/templates/wiki/includes/search_modal.html:99
+#, fuzzy
+msgid "No results for"
+msgstr "一致する結果なし:"
+
+#: frontend/src/components/SpaceSettings/AccessPanel.vue:76
+#, fuzzy
+msgid "No roles configured (open to all logged-in users)."
+msgstr "ロールが設定されていません（ログインユーザー全員に公開）。"
+
+#: frontend/src/components/SpaceSettings/AccessPanel.vue:17
+#, fuzzy
+msgid "No roles found"
+msgstr "ロールが見つかりません"
+
+#: frontend/src/pages/AllSpaces.vue:72
+#, fuzzy
+msgid "No spaces found"
+msgstr "スペースが見つかりません"
+
+#: frontend/src/components/SpaceSettings/GitSyncPanel.vue:162
+#, fuzzy
+msgid "No sync runs yet"
+msgstr "まだ同期の実行はありません"
+
+#: frontend/src/components/Analytics/AnalyticsDashboard.vue:74
+#: frontend/src/components/Analytics/AnalyticsDashboard.vue:82
+#: frontend/src/pages/Overview.vue:81 frontend/src/pages/Overview.vue:110
+#: frontend/src/pages/Overview.vue:142
+#, fuzzy
+msgid "No views in this range"
+msgstr "この期間のビューはありません"
+
+#: frontend/src/pages/AllSpaces.vue:396
+#, fuzzy
+msgid "No wiki spaces available"
+msgstr "利用可能なWikiスペースはありません"
+
+#: frontend/src/components/SpaceSettings/SpaceSettings.vue:96
+#, fuzzy
+msgid "Not connected to a repository"
+msgstr "リポジトリに接続されていません"
+
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.py:913
+#, fuzzy
+msgid "Not permitted"
+msgstr "許可されていません"
+
+#: wiki/api/analytics.py:185
+#, fuzzy
+msgid "Not permitted to change page view tracking"
+msgstr "ページビュー追跡の変更が許可されていません"
+
+#: wiki/api/github.py:569
+#, fuzzy
+msgid "Not permitted to configure the GitHub App."
+msgstr "GitHub Appの設定が許可されていません。"
+
+#: wiki/api/github.py:545
+#, fuzzy
+msgid "Not permitted to read Wiki Settings."
+msgstr "Wiki設定の読み取りが許可されていません。"
+
+#: wiki/api/analytics.py:177
+#, fuzzy
+msgid "Not permitted to read the page view tracking setting"
+msgstr "ページビュー追跡設定の読み取りが許可されていません"
+
+#: wiki/api/analytics.py:245
+#, fuzzy
+msgid "Not permitted to view analytics for this space"
+msgstr "このスペースの分析の表示が許可されていません"
+
+#: wiki/api/analytics.py:46 wiki/api/analytics.py:238
+#, fuzzy
+msgid "Not permitted to view wiki analytics"
+msgstr "Wiki分析の表示が許可されていません"
+
+#: frontend/src/components/WikiSettings/GitHubAppPanel.vue:68
+#: frontend/src/components/WikiSettings/GitHubAppPanel.vue:83
+#: frontend/src/components/WikiSettings/GitHubAppPanel.vue:103
+#, fuzzy
+msgid "Not set"
+msgstr "未設定"
+
+#: frontend/src/pages/Contributions.vue:188
+#, fuzzy
+msgid "Nothing assigned to you"
+msgstr "割り当てられたアイテムはありません"
+
+#: frontend/src/components/SpaceWelcome.vue:101
+#, fuzzy
+msgid "Nothing synced yet"
+msgstr "まだ同期されたものはありません"
+
+#. Option for the 'Type' (Select) field in DocType 'Wiki Feedback'
+#: wiki/templates/wiki/includes/feedback_widget.html:9
+#: wiki/wiki/doctype/wiki_feedback/wiki_feedback.json:53
+#, fuzzy
+msgid "Ok"
+msgstr "OK"
+
+#. Label of the old_parent (Link) field in DocType 'Wiki Document'
+#: wiki/frappe_wiki/doctype/wiki_document/wiki_document.json:84
+#, fuzzy
+msgid "Old Parent"
+msgstr "古い親"
+
+#: frontend/src/components/EditorTableOfContents.vue:29
+#: frontend/src/components/EditorTableOfContents.vue:69
+#: wiki/templates/wiki/includes/mobile_header.html:47
+#: wiki/templates/wiki/includes/sidebar.html:247
+#: wiki/templates/wiki/includes/toc.html:17
+#, fuzzy
+msgid "On this page"
+msgstr "このページ内"
+
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.py:323
+#, fuzzy
+msgid "Only a group can be marked as a tab."
+msgstr "タブとしてマークできるのはグループのみです。"
+
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.py:325
+#, fuzzy
+msgid ""
+"Only a top-level group can be marked as a tab. Nested tabs are not "
+"supported."
+msgstr "タブとしてマークできるのはトップレベルのグループのみです。ネストされたタブはサポートされていません。"
+
+#: frontend/src/components/SpaceSettings/AccessPanel.vue:88
+#, fuzzy
+msgid "Only space admins can change access control."
+msgstr "スペース管理者のみがアクセス制御を変更できます。"
+
+#: wiki/permissions.py:166
+#, fuzzy
+msgid "Only space editors can create or change tabs."
+msgstr "スペースエディターのみがタブを作成または変更できます。"
+
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.py:1611
+#, fuzzy
+msgid "Only the author can withdraw this change request."
+msgstr "作成者のみがこの変更リクエストを取り下げることができます。"
+
+#. Option for the 'Status' (Select) field in DocType 'Wiki Merge Conflict'
+#. Option for the 'Status' (Select) field in DocType 'Wiki Feedback'
+#: frontend/src/pages/Overview.vue:46
+#: wiki/frappe_wiki/doctype/wiki_merge_conflict/wiki_merge_conflict.json:49
+#: wiki/wiki/doctype/wiki_feedback/wiki_feedback.json:46
+msgid "Open"
+msgstr "未処理"
+
+#: frontend/src/components/VersionDiff.vue:25
+#: frontend/src/components/VersionDiff.vue:34
+#, fuzzy
+msgid "Open change request"
+msgstr "変更リクエストを開く"
+
+#: frontend/src/pages/Overview.vue:203
+#, fuzzy
+msgid "Open change requests"
+msgstr "変更リクエストを開く"
+
+#: frontend/src/pages/Overview.vue:40
+#, fuzzy
+msgid "Open change requests by space"
+msgstr "スペースごとの変更リクエストを開く"
+
+#: wiki/templates/wiki/document.html:72
+#, fuzzy
+msgid "Open in ChatGPT"
+msgstr "ChatGPTで開く"
+
+#: wiki/templates/wiki/document.html:73
+#, fuzzy
+msgid "Open in Claude"
+msgstr "Claudeで開く"
+
+#: frontend/src/components/WikiDocumentPanel.vue:11
+#: frontend/src/components/WikiDocumentPanel.vue:16
+#, fuzzy
+msgid "Open live page"
+msgstr "ライブページを開く"
+
+#: wiki/templates/wiki/includes/mobile_header.html:81
+#, fuzzy
+msgid "Open navigation menu"
+msgstr "ナビゲーションメニューを開く"
+
+#: frontend/src/components/PageMetaLine.vue:12
+#, fuzzy
+msgid "Open page analytics"
+msgstr "ページアナリティクスを開く"
+
+#: wiki/templates/wiki/includes/header.html:65
+#, fuzzy
+msgid "Open search"
+msgstr "検索を開く"
+
+#: frontend/src/components/PageMetaLine.vue:23
+#, fuzzy
+msgid "Open version history"
+msgstr "バージョン履歴を開く"
+
+#. Label of the operation_version (Int) field in DocType 'Wiki Change Request'
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.json:125
+#, fuzzy
+msgid "Operation Version"
+msgstr "操作バージョン"
+
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.py:1192
+#, fuzzy
+msgid "Operation is missing 'type'"
+msgstr "操作に「type」がありません"
+
+#. Description of the 'Docs Subdirectory' (Data) field in DocType 'Wiki Space'
+#: wiki/wiki/doctype/wiki_space/wiki_space.json:308
+#, fuzzy
+msgid ""
+"Optional sub-folder in the repo to sync (e.g. docs). Leave empty to sync "
+"from the repo root."
+msgstr "同期するリポジトリ内のオプションのサブフォルダ（例: docs）。リポジトリのルートから同期する場合は空のままにしてください。"
+
+#: frontend/src/components/SpaceSettings/NavigationPanel.vue:17
+msgid "Order"
+msgstr "注文"
+
+#. Label of the order_index (Int) field in DocType 'Wiki Revision Item'
+#: wiki/frappe_wiki/doctype/wiki_revision_item/wiki_revision_item.json:103
+#, fuzzy
+msgid "Order Index"
+msgstr "順序インデックス"
+
+#: frontend/src/composables/useChangeTypeDisplay.js:87
+#, fuzzy
+msgid "Order updated"
+msgstr "順序が更新されました"
+
+#. Label of the orignal_code (Code) field in DocType 'Wiki Page Patch'
+#: wiki/wiki/doctype/wiki_page_patch/wiki_page_patch.json:118
+#, fuzzy
+msgid "Original HTML"
+msgstr "元のHTML"
+
+#. Label of the ours_payload (JSON) field in DocType 'Wiki Merge Conflict'
+#: wiki/frappe_wiki/doctype/wiki_merge_conflict/wiki_merge_conflict.json:64
+#, fuzzy
+msgid "Ours Payload"
+msgstr "独自のペイロード"
+
+#. Label of the outdated (Check) field in DocType 'Wiki Change Request'
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.json:98
+#, fuzzy
+msgid "Outdated"
+msgstr "期限切れ"
+
+#: frontend/src/components/LibrarySidebar.vue:247
+#: frontend/src/layouts/MainLayout.vue:18 frontend/src/pages/Overview.vue:4
+#: frontend/src/pages/Overview.vue:313
+msgid "Overview"
+msgstr "概要"
+
+#: wiki/frappe_wiki/doctype/wiki_document/wiki_document.py:1242
+#, fuzzy
+msgid "PDF download is turned off for this space"
+msgstr "このスペースではPDFダウンロードが無効になっています"
+
+#: frontend/src/components/WikiSettings/GitHubAppPanel.vue:93
+#, fuzzy
+msgid "PEM-encoded private key generated for the GitHub App"
+msgstr "GitHub App用に生成されたPEMエンコードされたプライベートキー"
+
+#. Description of the 'Private Key' (Password) field in DocType 'Wiki
+#. Settings'
+#: wiki/wiki/doctype/wiki_settings/wiki_settings.json:167
+#, fuzzy
+msgid "PEM-encoded private key generated for the GitHub App."
+msgstr "GitHub App用に生成されたPEMエンコードされたプライベートキー。"
+
+#: frontend/src/components/SpaceIdentityPicker.vue:113
+#, fuzzy
+msgid "PNG or SVG, shown at a small size."
+msgstr "PNGまたはSVG、小サイズで表示されます。"
+
+#: frontend/src/components/Analytics/AnalyticsDashboard.vue:20
+msgid "Page"
+msgstr "ページ"
+
+#: frontend/src/components/DraftContributionPanel.vue:14
+#: frontend/src/components/DraftContributionPanel.vue:15
+#, fuzzy
+msgid "Page actions"
+msgstr "ページアクション"
+
+#: wiki/api/og_image.py:87 wiki/api/og_image.py:236 wiki/api/og_image.py:488
+#: wiki/frappe_wiki/doctype/wiki_document/wiki_document.py:481
+#: wiki/frappe_wiki/doctype/wiki_document/wiki_document.py:490
+#: wiki/frappe_wiki/doctype/wiki_document/wiki_document.py:500
+#: wiki/frappe_wiki/doctype/wiki_document/wiki_document.py:1223
+#: wiki/frappe_wiki/doctype/wiki_document/wiki_document.py:1235
+msgid "Page not found"
+msgstr "ページが見つかりません"
+
+#: frontend/src/components/PageSettingsPanel.vue:13
+#: frontend/src/components/WikiDocumentPanel.vue:84
+#: frontend/src/components/WikiDocumentPanel.vue:87
+#, fuzzy
+msgid "Page settings"
+msgstr "ページ設定"
+
+#: frontend/src/components/PageSettingsPanel.vue:525
+#, fuzzy
+msgid "Page settings saved"
+msgstr "ページ設定が保存されました"
+
+#: frontend/src/components/DraftContributionPanel.vue:35
+#: frontend/src/components/WikiDocumentPanel.vue:124
+#, fuzzy
+msgid "Page title"
+msgstr "ページタイトル"
+
+#: frontend/src/pages/Overview.vue:55 frontend/src/pages/Overview.vue:201
+#, fuzzy
+msgid "Page views"
+msgstr "ページビュー"
+
+#: frontend/src/components/Analytics/TrackingNotice.vue:5
+#, fuzzy
+msgid "Page views are not being recorded"
+msgstr "ページビューが記録されていません"
+
+#: frontend/src/components/CommandPalette.vue:412
+#: frontend/src/pages/SpaceDetails.vue:12
+#: frontend/src/pages/SpaceDetails.vue:35
+#, fuzzy
+msgid "Pages"
+msgstr "ページ"
+
+#: frontend/src/components/SpaceSettings/GitSyncPanel.vue:40
+#, fuzzy
+msgid "Pages are read from the repository root"
+msgstr "ページはリポジトリのルートから読み込まれます"
+
+#: frontend/src/components/SpaceSettings/GitSyncPanel.vue:39
+#, fuzzy
+msgid "Pages are read from this folder in the repository"
+msgstr "ページはリポジトリ内のこのフォルダから読み込まれます"
+
+#: frontend/src/components/SpaceSettings/GeneralPanel.vue:184
+#, python-brace-format, fuzzy
+msgid "Pages live under {0}"
+msgstr "ページは {0} の下に存在します"
+
+#. Label of the parent_key (Data) field in DocType 'Wiki Revision Item'
+#: wiki/frappe_wiki/doctype/wiki_revision_item/wiki_revision_item.json:98
+#, fuzzy
+msgid "Parent Key"
+msgstr "親キー"
+
+#. Label of the parent_label (Data) field in DocType 'Wiki Group Item'
+#. Label of the parent_label (Data) field in DocType 'Wiki Sidebar'
+#: wiki/wiki/doctype/wiki_group_item/wiki_group_item.json:19
+#: wiki/wiki/doctype/wiki_sidebar/wiki_sidebar.json:19
+#, fuzzy
+msgid "Parent Label"
+msgstr "親ラベル"
+
+#. Label of the parent_revision (Link) field in DocType 'Wiki Revision'
+#: wiki/frappe_wiki/doctype/wiki_revision/wiki_revision.json:44
+#, fuzzy
+msgid "Parent Revision"
+msgstr "親リビジョン"
+
+#. Label of the parent_wiki_document (Link) field in DocType 'Wiki Document'
+#: wiki/frappe_wiki/doctype/wiki_document/wiki_document.json:91
+#, fuzzy
+msgid "Parent Wiki Document"
+msgstr "親Wikiドキュメント"
+
+#: wiki/api/analytics.py:224
+#, fuzzy
+msgid "Pass either a space or a document, not both"
+msgstr "スペースまたはドキュメントのいずれかを指定してください（両方は不可）"
+
+#: frontend/src/components/WikiSettings/GitHubAppPanel.vue:95
+#, fuzzy
+msgid "Paste PEM private key"
+msgstr "PEMプライベートキーを貼り付け"
+
+#. Label of the section_break_payload (Section Break) field in DocType 'Wiki
+#. Merge Conflict'
+#. Label of the payload_section (Section Break) field in DocType 'Wiki GitHub
+#. Webhook Log'
+#. Label of the payload (Code) field in DocType 'Wiki GitHub Webhook Log'
+#: wiki/frappe_wiki/doctype/wiki_merge_conflict/wiki_merge_conflict.json:54
+#: wiki/wiki/doctype/wiki_github_webhook_log/wiki_github_webhook_log.json:103
+#, fuzzy
+msgid "Payload"
+msgstr "ペイロード"
+
+#. Option for the 'Last Sync Status' (Select) field in DocType 'Wiki Space'
+#: wiki/wiki/doctype/wiki_space/wiki_space.json:329
+msgid "Pending"
+msgstr "保留中"
+
+#: frontend/src/components/SpaceSettings/GeneralPanel.vue:63
+#, fuzzy
+msgid "Permanently delete this space and all its pages"
+msgstr "このスペースおよびすべてのページを完全に削除する"
+
+#. Label of the permission_level (Select) field in DocType 'Wiki Space Role'
+#: wiki/wiki/doctype/wiki_space_role/wiki_space_role.json:24
+#, fuzzy
+msgid "Permission Level"
+msgstr "権限レベル"
+
+#: frontend/src/components/SpaceWelcome.vue:37
+#, fuzzy
+msgid "Pick a page to edit"
+msgstr "編集するページを選択"
+
+#: frontend/src/components/LibrarySidebar.vue:185
+#, fuzzy
+msgid "Pin to top"
+msgstr "トップに固定"
+
+#: frontend/src/components/LibrarySidebar.vue:63
+#: frontend/src/pages/AllSpaces.vue:177
+#, fuzzy
+msgid "Pinned to top"
+msgstr "トップに固定済"
+
+#: frontend/src/layouts/MainLayout.vue:94
+#, fuzzy
+msgid "Please contact your administrator to request access."
+msgstr "アクセスをリクエストするには管理者に連絡してください。"
+
+#: wiki/www/github/authorize.py:22 wiki/www/github/redirect.py:22
+#, fuzzy
+msgid "Please log in to connect your GitHub account."
+msgstr "GitHubアカウントを接続するにはログインしてください。"
+
+#: wiki/www/github/manifest_redirect.py:22 wiki/www/github/new_app.py:24
+#, fuzzy
+msgid "Please log in to create a GitHub App."
+msgstr "GitHub Appを作成するにはログインしてください。"
+
+#: frontend/src/components/NewSpaceDialog.vue:558
+#, fuzzy
+msgid "Please pick a GitHub repository"
+msgstr "GitHubリポジトリを選択してください"
+
+#: frontend/src/components/NewSpaceDialog.vue:562
+#, fuzzy
+msgid "Please pick or enter a branch"
+msgstr "ブランチを選択または入力してください"
+
+#: frontend/src/pages/ContributionReview.vue:787
+#, fuzzy
+msgid "Please provide a reason"
+msgstr "理由を入力してください"
+
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.py:1579
+#, fuzzy
+msgid "Please provide a reason for rejecting this change request."
+msgstr "この変更リクエストを却下する理由を入力してください。"
+
+#: frontend/src/pages/ContributionReview.vue:735
+#, fuzzy
+msgid "Please provide feedback"
+msgstr "フィードバックを提供してください"
+
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.py:1549
+#, fuzzy
+msgid "Please provide feedback explaining what needs to change."
+msgstr "変更が必要な理由を説明するフィードバックを提供してください。"
+
+#: frontend/src/pages/ContributionReview.vue:249
+#, fuzzy
+msgid ""
+"Please provide feedback explaining what needs to change. This is sent back "
+"to the author."
+msgstr "変更が必要な理由を説明するフィードバックを提供してください。これは作成者に送り返されます。"
+
+#: frontend/src/components/MergeChangeRequestButton.vue:61
+#: frontend/src/composables/useChangeRequestActions.js:111
+#, fuzzy
+msgid "Please wait for reordering to finish before merging"
+msgstr "マージする前に並び替えが完了するのを待ってください"
+
+#: frontend/src/components/PageDiff.vue:227
+msgid "Position"
+msgstr "位置"
+
+#: wiki/templates/wiki/document.html:35
+#: wiki/templates/wiki/macros/buttons.html:44
+#, fuzzy
+msgid "Preparing…"
+msgstr "準備中..."
+
+#. Description of the 'Disable Indexing' (Check) field in DocType 'Wiki
+#. Document'
+#: frontend/src/components/PageSettingsPanel.vue:70
+#: wiki/frappe_wiki/doctype/wiki_document/wiki_document.json:210
+#, fuzzy
+msgid "Prevent search engines from indexing this page"
+msgstr "検索エンジンがこのページをインデックスしないようにする"
+
+#: frontend/src/components/PageSettingsPanel.vue:155
+msgid "Preview"
+msgstr "プレビュー"
+
+#: wiki/wiki/git_sync.py:1158
+#, fuzzy
+msgid "Previewing local docs needs developer mode."
+msgstr "ローカルドキュメントのプレビューには開発者モードが必要です。"
+
+#. Label of the github_app_private_key (Password) field in DocType 'Wiki
+#. Settings'
+#: frontend/src/components/WikiSettings/GitHubAppPanel.vue:101
+#: wiki/wiki/doctype/wiki_settings/wiki_settings.json:170
+#, fuzzy
+msgid "Private Key"
+msgstr "プライベートキー"
+
+#. Description of the 'App Public Link' (Data) field in DocType 'Wiki
+#. Settings'
+#: frontend/src/components/WikiSettings/GitHubAppPanel.vue:30
+#: wiki/wiki/doctype/wiki_settings/wiki_settings.json:151
+#, fuzzy
+msgid ""
+"Public installation link, e.g. https://github.com/apps/your-"
+"app/installations/new"
+msgstr "公開インストールリンク（例: https://github.com/apps/your-app/installations/new）"
+
+#: frontend/src/components/WikiTree.vue:412
+#, fuzzy
+msgid "Publish"
+msgstr "公開"
+
+#. Label of the published (Check) field in DocType 'Wiki Page'
+#: frontend/src/components/PageSettingsPanel.vue:55
+#: frontend/src/components/PageSettingsPanel.vue:63
+#: frontend/src/components/SpaceSettings/GeneralPanel.vue:28
+#: frontend/src/pages/AllSpaces.vue:350
+#: wiki/wiki/doctype/wiki_page/wiki_page.json:41
+msgid "Published"
+msgstr "公開済"
+
+#: wiki/wiki/report/wiki_broken_links/wiki_broken_links.js:26
+#, fuzzy
+msgid "Published pages only?"
+msgstr "公開済ページのみ？"
+
+#: frontend/src/components/SpaceWelcome.vue:21
+#, fuzzy
+msgid "Pulling the latest pages from GitHub. This will only take a moment."
+msgstr "GitHubから最新のページを取得しています。しばらくお待ちください。"
+
+#: frontend/src/components/SpaceSettings/GitSyncPanel.vue:71
+#, fuzzy
+msgid "Pushes to the repository sync automatically via this webhook URL:"
+msgstr "リポジトリへのプッシュはこのWebhook URL経由で自動的に同期されます:"
+
+#. Label of the raised_by (Link) field in DocType 'Wiki Page Patch'
+#. Label of the raised_by (Link) field in DocType 'Wiki Page Revision'
+#: wiki/wiki/doctype/wiki_page_patch/wiki_page_patch.json:36
+#: wiki/wiki/doctype/wiki_page_revision/wiki_page_revision.json:31
+#, fuzzy
+msgid "Raised By"
+msgstr "起票者"
+
+#. Label of the raised_by_username (Data) field in DocType 'Wiki Page
+#. Revision'
+#: wiki/wiki/doctype/wiki_page_revision/wiki_page_revision.json:39
+#, fuzzy
+msgid "Raised By Username"
+msgstr "起票者ユーザー名"
+
+#. Label of the rating (Rating) field in DocType 'Wiki Feedback'
+#: wiki/wiki/doctype/wiki_feedback/wiki_feedback.json:28
+#, fuzzy
+msgid "Rating"
+msgstr "評価"
+
+#. Description of the 'Avatar Seed' (Data) field in DocType 'Wiki Space'
+#: wiki/wiki/doctype/wiki_space/wiki_space.json:147
+#, fuzzy
+msgid ""
+"Re-rolled by Shuffle. Stored so the same mark can be rebuilt from the style."
+msgstr "Shuffleにより再生成されました。スタイルから同じマークを再構築できるように保存されています。"
+
+#. Option for the 'Permission Level' (Select) field in DocType 'Wiki Space
+#. Role'
+#: wiki/wiki/doctype/wiki_space_role/wiki_space_role.json:25
+msgid "Read"
+msgstr "読み取り"
+
+#: frontend/src/components/WikiDocumentPanel.vue:25
+#, fuzzy
+msgid "Read-only"
+msgstr "読み取り専用"
+
+#: frontend/src/components/SpaceSettings/AccessPanel.vue:85
+#, fuzzy
+msgid ""
+"Readable by all logged-in users if no roles are set. Add the Guest role for "
+"public/anonymous access."
+msgstr ""
+"ロールが設定されていない場合、ログインしているすべてのユーザーが読み取り可能です。パブリック/匿名アクセスにはゲストロールを追加してください。"
+
+#: frontend/src/components/PageSettingsPanel.vue:208
+#, fuzzy
+msgid "Reading time"
+msgstr "読取時間"
+
+#: frontend/src/components/SpaceSettings/GitSyncPanel.vue:68
+#, fuzzy
+msgid "Real-time Sync"
+msgstr "リアルタイム同期"
+
+#: frontend/src/pages/ContributionReview.vue:287
+msgid "Reason"
+msgstr "理由"
+
+#: frontend/src/components/CommandPalette.vue:413
+#, fuzzy
+msgid "Recent"
+msgstr "最近"
+
+#: frontend/src/components/PageSettingsPanel.vue:142
+#, fuzzy
+msgid "Recommended 1200×630"
+msgstr "推奨 1200×630"
+
+#. Description of the 'Meta Image' (Attach Image) field in DocType 'Wiki
+#. Document'
+#: wiki/frappe_wiki/doctype/wiki_document/wiki_document.json:202
+#, fuzzy
+msgid "Recommended size: 1200x630px"
+msgstr "推奨サイズ: 1200x630px"
+
+#. Description of the 'Meta Description' (Small Text) field in DocType 'Wiki
+#. Document'
+#: wiki/frappe_wiki/doctype/wiki_document/wiki_document.json:196
+#, fuzzy
+msgid "Recommended: 150-160 characters"
+msgstr "推奨: 150〜160文字"
+
+#. Label of the refresh_token (Password) field in DocType 'Wiki GitHub
+#. Connection'
+#: wiki/wiki/doctype/wiki_github_connection/wiki_github_connection.json:64
+#, fuzzy
+msgid "Refresh Token"
+msgstr "リフレッシュトークン"
+
+#. Label of the refresh_token_expires_at (Datetime) field in DocType 'Wiki
+#. GitHub Connection'
+#: wiki/wiki/doctype/wiki_github_connection/wiki_github_connection.json:48
+#, fuzzy
+msgid "Refresh Token Expires At"
+msgstr "リフレッシュトークン有効期限"
+
+#: frontend/src/pages/ContributionReview.vue:302
+#: frontend/src/pages/ContributionReview.vue:627
+#, fuzzy
+msgid "Reject"
+msgstr "却下"
+
+#: frontend/src/pages/ContributionReview.vue:277
+#, fuzzy
+msgid "Reject Change Request"
+msgstr "変更リクエストを却下"
+
+#: frontend/src/pages/ContributionReview.vue:631
+#, fuzzy
+msgid "Reject review"
+msgstr "レビューを却下"
+
+#. Option for the 'Status' (Select) field in DocType 'Wiki Change Request'
+#. Option for the 'Status' (Select) field in DocType 'Wiki Page Patch'
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.json:56
+#: wiki/wiki/doctype/wiki_page_patch/wiki_page_patch.json:53
+msgid "Rejected"
+msgstr "却下"
+
+#. Label of the rejected_at (Datetime) field in DocType 'Wiki Change Request'
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.json:150
+#, fuzzy
+msgid "Rejected At"
+msgstr "却下日時"
+
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.py:1595
+#, python-brace-format, fuzzy
+msgid "Rejected this change request: {0}"
+msgstr "この変更リクエストを却下しました: {0}"
+
+#: frontend/src/pages/ContributionReview.vue:282
+#, fuzzy
+msgid ""
+"Rejecting is final — this change request cannot be merged. Please explain "
+"why it is being rejected."
+msgstr "却下は最終決定であり、この変更リクエストをマージすることはできません。却下する理由を説明してください。"
+
+#: frontend/src/components/SpaceModeStrip.vue:109
+#, fuzzy
+msgid "Reload latest"
+msgstr "最新を再読み込み"
+
+#: frontend/src/components/MergeChangeRequestButton.vue:47
+#, fuzzy
+msgid "Reload latest before merging"
+msgstr "マージする前に最新を再読み込み"
+
+#: frontend/src/components/SubmitForReviewButton.vue:114
+#, fuzzy
+msgid "Reload latest before submitting"
+msgstr "提出する前に最新を再読み込み"
+
+#: frontend/src/composables/useChangeRequestActions.js:25
+#, python-brace-format, fuzzy
+msgid "Reload latest before {0}"
+msgstr "{0}の前に最新を再読み込み"
+
+#: frontend/src/components/PageSettingsPanel.vue:120
+#: frontend/src/components/SpaceIdentityPicker.vue:109
+msgid "Remove"
+msgstr "削除"
+
+#: frontend/src/components/MergeChangeRequestButton.vue:55
+#, fuzzy
+msgid "Remove failed uploads before merging"
+msgstr "マージする前に失敗したアップロードを削除"
+
+#: frontend/src/components/SubmitForReviewButton.vue:123
+#, fuzzy
+msgid "Remove failed uploads before submitting"
+msgstr "提出する前に失敗したアップロードを削除"
+
+#: frontend/src/composables/useChangeRequestActions.js:34
+#, python-brace-format, fuzzy
+msgid "Remove failed uploads before {0}"
+msgstr "{0}の前に失敗したアップロードを削除"
+
+#: frontend/src/components/WikiTree.vue:397
+msgid "Rename"
+msgstr "名前変更"
+
+#: frontend/src/components/WikiDocumentList.vue:177
+#, fuzzy
+msgid "Rename Group"
+msgstr "グループ名変更"
+
+#: frontend/src/composables/useChangeTypeDisplay.js:31
+#, fuzzy
+msgid "Reordered"
+msgstr "並び替え済"
+
+#: frontend/src/components/PageSettingsPanel.vue:117
+#: frontend/src/components/SpaceIdentityPicker.vue:88
+#, fuzzy
+msgid "Replace"
+msgstr "置換"
+
+#. Description of the 'Source Path' (Data) field in DocType 'Wiki Document'
+#: wiki/frappe_wiki/doctype/wiki_document/wiki_document.json:132
+#, fuzzy
+msgid ""
+"Repo-relative path of the source file when this page is git-synced. Identity"
+" for cross-sync matching is (wiki_space, source_path)."
+msgstr ""
+"このページがgit同期されている場合の、ソースファイルのレポジトリ相対パス。クロス同期マッチングの識別子は（wiki_space, "
+"source_path）です。"
+
+#. Label of the repository (Data) field in DocType 'Wiki GitHub Webhook Log'
+#. Label of the repo_full_name (Data) field in DocType 'Wiki Space'
+#: frontend/src/components/NewSpaceDialog.vue:140
+#: frontend/src/components/SpaceSettings/GitSyncPanel.vue:9
+#: wiki/wiki/doctype/wiki_github_webhook_log/wiki_github_webhook_log.json:53
+#: wiki/wiki/doctype/wiki_space/wiki_space.json:298
+#, fuzzy
+msgid "Repository"
+msgstr "リポジトリ"
+
+#. Label of the repository_owner (Data) field in DocType 'Wiki GitHub Webhook
+#. Log'
+#: wiki/wiki/doctype/wiki_github_webhook_log/wiki_github_webhook_log.json:60
+#, fuzzy
+msgid "Repository Owner"
+msgstr "リポジトリ所有者"
+
+#: wiki/wiki/git_sync.py:1104
+#, fuzzy
+msgid "Repository and branch are required for git sync."
+msgstr "git同期にはリポジトリとブランチが必要です。"
+
+#: frontend/src/lib/versionHistory.js:16
+#, fuzzy
+msgid "Repository sync"
+msgstr "リポジトリ同期"
+
+#: wiki/wiki/git_sync.py:175
+#, python-brace-format, fuzzy
+msgid ""
+"Repository tree for {0} is too large (>100,000 entries) and was truncated by"
+" GitHub. Narrow the sync to a sub-directory via the 'Docs Subdirectory' "
+"field."
+msgstr ""
+"{0}のリポジトリツリーが大きすぎ（100,000エントリ超）、GitHubによって切り捨てられました。「ドキュメントサブディレクトリ」フィールドを使用して、同期をサブディレクトリに絞り込んでください。"
+
+#: frontend/src/pages/ContributionReview.vue:244
+#: frontend/src/pages/ContributionReview.vue:269
+#, fuzzy
+msgid "Request Changes"
+msgstr "変更をリクエスト"
+
+#: frontend/src/pages/ContributionReview.vue:577
+#, fuzzy
+msgid "Request changes"
+msgstr "変更をリクエスト"
+
+#: frontend/src/pages/ContributionReview.vue:743
+#, fuzzy
+msgid "Requested changes"
+msgstr "要求された変更"
+
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.py:1565
+#, python-brace-format, fuzzy
+msgid "Requested changes: {0}"
+msgstr "要求された変更: {0}"
+
+#. Label of the resolution (Select) field in DocType 'Wiki Merge Conflict'
+#: wiki/frappe_wiki/doctype/wiki_merge_conflict/wiki_merge_conflict.json:78
+msgid "Resolution"
+msgstr "決議"
+
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.py:1685
+#, fuzzy
+msgid "Resolution must be 'ours' or 'theirs'."
+msgstr "解決方法は「ours」または「theirs」である必要があります。"
+
+#: frontend/src/pages/ContributionReview.vue:25
+#, fuzzy
+msgid "Resolve & Merge"
+msgstr "解決してマージ"
+
+#: frontend/src/components/MergeChangeRequestButton.vue:49
+#, fuzzy
+msgid "Resolve failed changes before merging"
+msgstr "マージする前に失敗した変更を解決"
+
+#: frontend/src/components/SubmitForReviewButton.vue:117
+#, fuzzy
+msgid "Resolve failed changes before submitting"
+msgstr "提出する前に失敗した変更を解決"
+
+#: frontend/src/composables/useChangeRequestActions.js:28
+#, python-brace-format, fuzzy
+msgid "Resolve failed changes before {0}"
+msgstr "{0} の前に失敗した変更を解決してください"
+
+#. Option for the 'Status' (Select) field in DocType 'Wiki Merge Conflict'
+#: wiki/frappe_wiki/doctype/wiki_merge_conflict/wiki_merge_conflict.json:49
+msgid "Resolved"
+msgstr "解決済"
+
+#. Label of the resolved_at (Datetime) field in DocType 'Wiki Merge Conflict'
+#: wiki/frappe_wiki/doctype/wiki_merge_conflict/wiki_merge_conflict.json:95
+#, fuzzy
+msgid "Resolved At"
+msgstr "解決日時"
+
+#. Label of the resolved_by (Link) field in DocType 'Wiki Merge Conflict'
+#: wiki/frappe_wiki/doctype/wiki_merge_conflict/wiki_merge_conflict.json:89
+#, fuzzy
+msgid "Resolved By"
+msgstr "解決者"
+
+#. Label of the resolved_payload (JSON) field in DocType 'Wiki Merge Conflict'
+#: wiki/frappe_wiki/doctype/wiki_merge_conflict/wiki_merge_conflict.json:84
+#, fuzzy
+msgid "Resolved Payload"
+msgstr "解決済ペイロード"
+
+#: frontend/src/components/WikiTree.vue:371
+msgid "Restore"
+msgstr "復元"
+
+#: frontend/src/components/LibrarySidebar.vue:69
+#: frontend/src/pages/AllSpaces.vue:183
+#, fuzzy
+msgid "Restricted access"
+msgstr "アクセス制限あり"
+
+#. Label of the result_section (Section Break) field in DocType 'Wiki GitHub
+#. Webhook Log'
+#: wiki/wiki/doctype/wiki_github_webhook_log/wiki_github_webhook_log.json:91
+msgid "Result"
+msgstr "結果"
+
+#. Label of the section_break_review (Section Break) field in DocType 'Wiki
+#. Change Request'
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.json:132
+msgid "Review"
+msgstr "レビュー"
+
+#. Label of the review_comment (Small Text) field in DocType 'Wiki Change
+#. Request'
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.json:160
+#, fuzzy
+msgid "Review Comment"
+msgstr "レビューコメント"
+
+#: frontend/src/pages/ContributionReview.vue:596
+#, fuzzy
+msgid "Review decision"
+msgstr "レビュー決定"
+
+#. Label of the reviewed_at (Datetime) field in DocType 'Wiki Change Request'
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.json:144
+#, fuzzy
+msgid "Reviewed At"
+msgstr "レビュー日時"
+
+#. Label of the reviewed_by (Link) field in DocType 'Wiki Change Request'
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.json:137
+#, fuzzy
+msgid "Reviewed By"
+msgstr "レビュー担当者"
+
+#: frontend/src/components/AssignDialog.vue:87
+#, fuzzy
+msgid "Reviewer assigned"
+msgstr "レビュー担当者が割り当てられました"
+
+#: frontend/src/pages/ContributionReview.vue:598
+#, fuzzy
+msgid "Reviewers"
+msgstr "レビュー担当者"
+
+#. Label of the revision (Link) field in DocType 'Wiki Revision Item'
+#: wiki/frappe_wiki/doctype/wiki_revision_item/wiki_revision_item.json:30
+#, fuzzy
+msgid "Revision"
+msgstr "改訂"
+
+#. Label of the section_break_revisions (Section Break) field in DocType 'Wiki
+#. Change Request'
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.json:67
+#, fuzzy
+msgid "Revisions"
+msgstr "改訂履歴"
+
+#. Label of the rgt (Int) field in DocType 'Wiki Document'
+#: wiki/frappe_wiki/doctype/wiki_document/wiki_document.json:55
+msgid "Right"
+msgstr "右"
+
+#: frontend/src/pages/Overview.vue:41
+#, fuzzy
+msgid "Right now"
+msgstr "たった今"
+
+#. Label of the role (Link) field in DocType 'Wiki Space Role'
+#: frontend/src/components/SpaceSettings/AccessPanel.vue:31
+#: wiki/wiki/doctype/wiki_space_role/wiki_space_role.json:15
+msgid "Role"
+msgstr "ロール"
+
+#. Label of the roles (Table) field in DocType 'Wiki Space'
+#: wiki/wiki/doctype/wiki_space/wiki_space.json:179
+msgid "Roles"
+msgstr "ロール"
+
+#. Label of the root_group (Link) field in DocType 'Wiki Space'
+#: wiki/wiki/doctype/wiki_space/wiki_space.json:202
+#, fuzzy
+msgid "Root Group"
+msgstr "ルートグループ"
+
+#. Label of the route (Data) field in DocType 'Wiki Document'
+#. Label of the route (Data) field in DocType 'Wiki Revision Item'
+#. Label of the route (Data) field in DocType 'Wiki Page'
+#. Label of the route (Data) field in DocType 'Wiki Space'
+#: frontend/src/components/DraftContributionPanel.vue:119
+#: frontend/src/components/NewSpaceDialog.vue:40
+#: frontend/src/components/PageSettingsPanel.vue:47
+#: frontend/src/components/WikiDocumentList.vue:115
+#: wiki/frappe_wiki/doctype/wiki_document/wiki_document.json:107
+#: wiki/frappe_wiki/doctype/wiki_revision_item/wiki_revision_item.json:54
+#: wiki/wiki/doctype/wiki_page/wiki_page.json:49
+#: wiki/wiki/doctype/wiki_space/wiki_space.json:65
+msgid "Route"
+msgstr "ルート"
+
+#: wiki/wiki/doctype/wiki_space/wiki_space.py:302
+#: wiki/wiki/doctype/wiki_space/wiki_space.py:376
+#, python-brace-format, fuzzy
+msgid "Route '{0}' is already used by another Wiki Space"
+msgstr "ルート '{0}' はすでに別のWikiスペースで使用されています"
+
+#: frontend/src/components/SpaceSettings/GeneralPanel.vue:19
+#, fuzzy
+msgid "Route Prefix"
+msgstr "ルートプレフィックス"
+
+#: wiki/wiki/doctype/wiki_space/wiki_space.py:290
+#: wiki/wiki/doctype/wiki_space/wiki_space.py:369
+#: wiki/wiki/doctype/wiki_space/wiki_space.py:403
+#, fuzzy
+msgid "Route cannot be empty"
+msgstr "ルートを空にすることはできません"
+
+#: frontend/src/components/NewSpaceDialog.vue:554
+#, fuzzy
+msgid "Route is required."
+msgstr "ルートは必須です。"
+
+#: wiki/wiki/doctype/wiki_space/wiki_space.js:68
+#, fuzzy
+msgid "Routes Updated"
+msgstr "ルートが更新されました"
+
+#. Option for the 'Status' (Select) field in DocType 'Wiki Git Sync Log'
+#. Option for the 'Last Sync Status' (Select) field in DocType 'Wiki Space'
+#: wiki/wiki/doctype/wiki_git_sync_log/wiki_git_sync_log.json:41
+#: wiki/wiki/doctype/wiki_space/wiki_space.json:329
+#, fuzzy
+msgid "Running"
+msgstr "実行中"
+
+#: frontend/src/components/FinishEditingButton.vue:10
+#: frontend/src/components/PageSettingsPanel.vue:248
+#: frontend/src/components/SpaceModeStrip.vue:169
+#: frontend/src/components/SpaceSettings/AccessPanel.vue:138
+#: frontend/src/components/WikiDocumentList.vue:126
+#: frontend/src/components/WikiDocumentList.vue:191
+#: frontend/src/components/WikiDocumentList.vue:215
+#: frontend/src/components/WikiDocumentList.vue:239
+#: frontend/src/components/WikiSettings/CodePanel.vue:22
+#: frontend/src/components/WikiSettings/GitHubAppPanel.vue:43
+msgid "Save"
+msgstr "保存"
+
+#: frontend/src/components/WikiSettings/GitHubAppPanel.vue:116
+#, fuzzy
+msgid "Save Secrets"
+msgstr "シークレットの保存"
+
+#: frontend/src/composables/useChangeRequestActions.js:40
+#, python-brace-format, fuzzy
+msgid "Save your changes before {0}"
+msgstr "{0} の前に変更を保存してください"
+
+#: frontend/src/composables/useSyncState.js:43
+#, fuzzy
+msgid "Saving…"
+msgstr "保存中…"
+
+#. Option for the 'Trigger' (Select) field in DocType 'Wiki Git Sync Log'
+#: wiki/wiki/doctype/wiki_git_sync_log/wiki_git_sync_log.json:51
+msgid "Scheduled"
+msgstr "スケジュール済"
+
+#: frontend/src/components/CommandPalette.vue:9
+#: frontend/src/components/CommandPalette.vue:25
+#: frontend/src/components/CommandPalette.vue:175
+#: frontend/src/components/LibrarySidebar.vue:27
+#: wiki/templates/wiki/includes/mobile_header.html:171
+msgid "Search"
+msgstr "検索"
+
+#: wiki/templates/wiki/includes/header.html:71
+#: wiki/templates/wiki/includes/search_modal.html:52
+#, fuzzy
+msgid "Search documentation"
+msgstr "ドキュメントを検索"
+
+#: wiki/templates/wiki/includes/mobile_header.html:172
+#, fuzzy
+msgid "Search navigation"
+msgstr "ナビゲーションを検索"
+
+#: frontend/src/components/WikiDocumentList.vue:10
+#, fuzzy
+msgid "Search pages..."
+msgstr "ページを検索..."
+
+#: frontend/src/components/AssignDialog.vue:14
+#, fuzzy
+msgid "Search people..."
+msgstr "ユーザーを検索..."
+
+#: frontend/src/components/NewSpaceDialog.vue:146
+#, fuzzy
+msgid "Search repositories…"
+msgstr "リポジトリを検索…"
+
+#: frontend/src/components/CommandPalette.vue:36
+#, fuzzy
+msgid "Search results"
+msgstr "検索結果"
+
+#: frontend/src/components/SpaceSettings/AccessPanel.vue:15
+#, fuzzy
+msgid "Search role to add"
+msgstr "追加するロールを検索"
+
+#: frontend/src/pages/AllSpaces.vue:57
+#, fuzzy
+msgid "Search spaces..."
+msgstr "スペースを検索..."
+
+#: frontend/src/components/CommandPalette.vue:96
+#, fuzzy
+msgid "Searching…"
+msgstr "検索中…"
+
+#. Label of the github_app_secrets_section (Section Break) field in DocType
+#. 'Wiki Settings'
+#: frontend/src/components/WikiSettings/GitHubAppPanel.vue:52
+#: wiki/wiki/doctype/wiki_settings/wiki_settings.json:159
+#, fuzzy
+msgid "Secrets"
+msgstr "シークレット"
+
+#: frontend/src/components/WikiSettings/GitHubAppPanel.vue:244
+#, fuzzy
+msgid "Secrets updated"
+msgstr "シークレットが更新されました"
+
+#: wiki/wiki/doctype/wiki_settings/wiki_settings.js:6
+#: wiki/wiki/doctype/wiki_space/wiki_space.js:6
+#, fuzzy
+msgid "See on website"
+msgstr "ウェブサイトで表示"
+
+#: frontend/src/components/NewSpaceDialog.vue:113
+#, fuzzy
+msgid "Select an account or organization"
+msgstr "アカウントまたは組織を選択"
+
+#: frontend/src/pages/ContributionReview.vue:578
+#, fuzzy
+msgid "Send feedback to the author"
+msgstr "作者にフィードバックを送信"
+
+#: frontend/src/components/CommandPalette.vue:337
+#: frontend/src/components/LibrarySidebar.vue:233
+#: frontend/src/components/MobileAppMenu.vue:28
+msgid "Settings"
+msgstr "設定"
+
+#. Description of the 'Webhook Secret' (Password) field in DocType 'Wiki
+#. Settings'
+#: wiki/wiki/doctype/wiki_settings/wiki_settings.json:173
+#, fuzzy
+msgid "Shared secret used to verify incoming webhook deliveries (TB6)."
+msgstr "着信Webhook配信の検証に使用される共有シークレット (TB6)。"
+
+#. Description of the 'Keywords' (Small Text) field in DocType 'Wiki Page'
+#: wiki/wiki/doctype/wiki_page/wiki_page.json:95
+#, fuzzy
+msgid "Should be a comma separated list"
+msgstr "カンマ区切りのリストにしてください"
+
+#: frontend/src/components/WikiSettings/FeedbackPanel.vue:8
+#, fuzzy
+msgid ""
+"Show a feedback widget on every wiki page to collect ratings and comments"
+msgstr "評価とコメントを収集するために、すべてのwikiページにフィードバックウィジェットを表示する"
+
+#: frontend/src/components/SpaceSettings/AccessPanel.vue:107
+#, fuzzy
+msgid "Show a feedback widget on wiki pages to collect user reactions"
+msgstr "ユーザーのリアクションを収集するために、wikiページにフィードバックウィジェットを表示する"
+
+#: frontend/src/components/WikiSettings/GeneralPanel.vue:7
+#, fuzzy
+msgid "Show an auto-generated table of contents on wiki pages"
+msgstr "wikiページに自動生成された目次を表示する"
+
+#: frontend/src/components/VersionDiff.vue:50
+#: frontend/src/pages/ContributionReview.vue:191
+#, fuzzy
+msgid "Show changes only"
+msgstr "変更のみを表示"
+
+#: frontend/src/components/SpaceSettings/NavigationPanel.vue:4
+#, fuzzy
+msgid "Show in Space Switcher"
+msgstr "スペーススイッチャーに表示"
+
+#. Label of the show_in_switcher (Check) field in DocType 'Wiki Space'
+#: wiki/wiki/doctype/wiki_space/wiki_space.json:264
+#, fuzzy
+msgid "Show in switcher?"
+msgstr "スイッチャーに表示しますか？"
+
+#: frontend/src/components/HistoryPanel.vue:105
+#, fuzzy
+msgid "Show more"
+msgstr "さらに表示"
+
+#. Description of the 'Allow PDF Download?' (Check) field in DocType 'Wiki
+#. Space'
+#: wiki/wiki/doctype/wiki_space/wiki_space.json:254
+#, fuzzy
+msgid "Show the Download action that saves a page as PDF"
+msgstr "ページをPDFとして保存する「ダウンロード」アクションを表示する"
+
+#: frontend/src/components/Analytics/AnalyticsDashboard.vue:21
+#, fuzzy
+msgid "Show the whole space"
+msgstr "スペース全体を表示"
+
+#: frontend/src/components/SpaceSettings/GeneralPanel.vue:41
+#, fuzzy
+msgid "Shown in the reader header and on generated social preview images"
+msgstr "リーダーヘッダーおよび生成されたソーシャルプレビュー画像に表示されます"
+
+#: frontend/src/components/SpaceSettings/GeneralPanel.vue:5
+#, fuzzy
+msgid "Shown in the sidebar, the switcher and the reader header"
+msgstr "サイドバー、スイッチャー、リーダーヘッダーに表示されます"
+
+#: frontend/src/composables/useDiffView.js:21
+#, fuzzy
+msgid "Side by side"
+msgstr "並べて表示"
+
+#: frontend/src/components/SpaceSettings/GitSyncPanel.vue:167
+#, fuzzy
+msgid "Sidebar configuration"
+msgstr "サイドバー設定"
+
+#. Label of the signature (Data) field in DocType 'Wiki GitHub Webhook Log'
+#: wiki/wiki/doctype/wiki_github_webhook_log/wiki_github_webhook_log.json:40
+msgid "Signature"
+msgstr "署名"
+
+#. Label of the size (Int) field in DocType 'Wiki Content Blob'
+#: wiki/frappe_wiki/doctype/wiki_content_blob/wiki_content_blob.json:38
+msgid "Size"
+msgstr "サイズ"
+
+#. Label of the slug (Data) field in DocType 'Wiki Document'
+#. Label of the slug (Data) field in DocType 'Wiki Revision Item'
+#: wiki/frappe_wiki/doctype/wiki_document/wiki_document.json:114
+#: wiki/frappe_wiki/doctype/wiki_revision_item/wiki_revision_item.json:49
+#, fuzzy
+msgid "Slug"
+msgstr "スラッグ"
+
+#: frontend/src/components/PageSettingsPanel.vue:82
+#, fuzzy
+msgid "Social preview"
+msgstr "ソーシャルプレビュー"
+
+#. Label of the sort_order (Int) field in DocType 'Wiki Document'
+#: wiki/frappe_wiki/doctype/wiki_document/wiki_document.json:99
+#, fuzzy
+msgid "Sort Order"
+msgstr "ソート順"
+
+#. Label of the source_section (Section Break) field in DocType 'Wiki GitHub
+#. Webhook Log'
+#: wiki/wiki/doctype/wiki_github_webhook_log/wiki_github_webhook_log.json:46
+msgid "Source"
+msgstr "ソース"
+
+#. Label of the source_commit (Data) field in DocType 'Wiki Revision'
+#: wiki/frappe_wiki/doctype/wiki_revision/wiki_revision.json:69
+#, fuzzy
+msgid "Source Commit"
+msgstr "ソースコミット"
+
+#. Label of the source_path (Data) field in DocType 'Wiki Document'
+#: wiki/frappe_wiki/doctype/wiki_document/wiki_document.json:135
+#, fuzzy
+msgid "Source Path"
+msgstr "ソースパス"
+
+#: frontend/src/components/SpaceSettings/SpaceSettings.vue:8
+#: frontend/src/pages/AllSpaces.vue:105
+#, fuzzy
+msgid "Space"
+msgstr "スペース"
+
+#. Label of the space_color (Data) field in DocType 'Wiki Space'
+#: wiki/wiki/doctype/wiki_space/wiki_space.json:131
+#, fuzzy
+msgid "Space Color"
+msgstr "スペースの色"
+
+#. Label of the space_icon (Data) field in DocType 'Wiki Space'
+#: wiki/wiki/doctype/wiki_space/wiki_space.json:125
+#, fuzzy
+msgid "Space Icon"
+msgstr "スペースアイコン"
+
+#: frontend/src/components/SpaceSettings/GeneralPanel.vue:39
+#, fuzzy
+msgid "Space Logo"
+msgstr "スペースロゴ"
+
+#. Label of the space_name (Data) field in DocType 'Wiki Space'
+#: frontend/src/components/NewSpaceDialog.vue:33
+#: frontend/src/components/SpaceSettings/GeneralPanel.vue:4
+#: wiki/wiki/doctype/wiki_space/wiki_space.json:113
+#, fuzzy
+msgid "Space Name"
+msgstr "スペース名"
+
+#: frontend/src/components/SpaceSidebar.vue:44
+#, fuzzy
+msgid "Space actions"
+msgstr "スペースのアクション"
+
+#: frontend/src/components/SpaceSettings/GeneralPanel.vue:12
+#, fuzzy
+msgid "Space name"
+msgstr "スペース名"
+
+#: frontend/src/components/SpaceSettings/GeneralPanel.vue:243
+#, fuzzy
+msgid "Space name copied"
+msgstr "スペース名をコピーしました"
+
+#: frontend/src/components/CommandPalette.vue:348
+#: frontend/src/components/LibrarySidebar.vue:190
+#: frontend/src/components/SpaceSidebar.vue:114
+#: frontend/src/components/SpaceTreePanel.vue:34
+#: frontend/src/components/SpaceTreePanel.vue:38
+#, fuzzy
+msgid "Space settings"
+msgstr "スペース設定"
+
+#: frontend/src/components/CommandPalette.vue:411
+#: frontend/src/components/LibrarySidebar.vue:171
+#: frontend/src/layouts/MainLayout.vue:29
+#, fuzzy
+msgid "Spaces"
+msgstr "スペース"
+
+#. Description of the 'Synced Spaces' (Small Text) field in DocType 'Wiki
+#. GitHub Webhook Log'
+#: wiki/wiki/doctype/wiki_github_webhook_log/wiki_github_webhook_log.json:94
+#, fuzzy
+msgid ""
+"Spaces a push enqueued a sync for (empty for ignored or non-matching "
+"deliveries)."
+msgstr "プッシュによって同期がキューに追加されたスペース (無視された配信や一致しない配信の場合は空)。"
+
+#: frontend/src/pages/SpaceDetails.vue:141
+#: wiki/wiki/doctype/wiki_space/wiki_space.js:32
+#, fuzzy
+msgid "Start Cloning"
+msgstr "クローンを開始"
+
+#: frontend/src/components/StartEditingDialog.vue:36
+#, fuzzy
+msgid "Start editing"
+msgstr "編集を開始"
+
+#. Label of the started_at (Datetime) field in DocType 'Wiki Git Sync Log'
+#: wiki/wiki/doctype/wiki_git_sync_log/wiki_git_sync_log.json:67
+#, fuzzy
+msgid "Started At"
+msgstr "開始日時"
+
+#: wiki/wiki/doctype/wiki_space/wiki_space.js:25
+#, fuzzy
+msgid "Starting clone..."
+msgstr "クローンを開始しています..."
+
+#. Label of the status (Select) field in DocType 'Wiki Change Request'
+#. Label of the status (Select) field in DocType 'Wiki Merge Conflict'
+#. Label of the status (Select) field in DocType 'Wiki Feedback'
+#. Label of the status (Select) field in DocType 'Wiki Git Sync Log'
+#. Label of the status (Select) field in DocType 'Wiki Page Patch'
+#: frontend/src/components/ContributionsPanel.vue:203
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.json:55
+#: wiki/frappe_wiki/doctype/wiki_merge_conflict/wiki_merge_conflict.json:48
+#: wiki/wiki/doctype/wiki_feedback/wiki_feedback.json:45
+#: wiki/wiki/doctype/wiki_git_sync_log/wiki_git_sync_log.json:40
+#: wiki/wiki/doctype/wiki_page_patch/wiki_page_patch.json:52
+msgid "Status"
+msgstr "ステータス"
+
+#: frontend/src/components/ChangeRequestsPanel.vue:28
+#, python-brace-format, fuzzy
+msgid "Status: {0}"
+msgstr "ステータス: {0}"
+
+#: frontend/src/components/WikiSettings/GitHubAppPanel.vue:55
+#, fuzzy
+msgid ""
+"Stored secrets are never shown. Leave a field blank to keep its current "
+"value."
+msgstr "保存されたシークレットは決して表示されません。現在の値を維持するには、フィールドを空白のままにしてください。"
+
+#: frontend/src/components/ContributionsPanel.vue:202
+msgid "Subject"
+msgstr "件名"
+
+#: frontend/src/components/SubmitForReviewButton.vue:148
+#: wiki/templates/wiki/includes/feedback_widget.html:54
+msgid "Submit"
+msgstr "提出"
+
+#: frontend/src/components/SubmitForReviewButton.vue:16
+#: frontend/src/components/SubmitForReviewButton.vue:26
+#, fuzzy
+msgid "Submit for review"
+msgstr "レビュー用に提出"
+
+#: frontend/src/components/ChangeRequestsPanel.vue:52
+#, fuzzy
+msgid "Submitted change requests in this space show up here."
+msgstr "このスペースで提出された変更リクエストがここに表示されます。"
+
+#. Option for the 'Status' (Select) field in DocType 'Wiki Git Sync Log'
+#. Option for the 'Last Sync Status' (Select) field in DocType 'Wiki Space'
+#: wiki/wiki/doctype/wiki_git_sync_log/wiki_git_sync_log.json:41
+#: wiki/wiki/doctype/wiki_space/wiki_space.json:329
+msgid "Success"
+msgstr "成功"
+
+#: wiki/templates/wiki/includes/header.html:25
+#: wiki/templates/wiki/includes/mobile_header.html:129
+#, fuzzy
+msgid "Switch wiki space"
+msgstr "Wikiスペースを切り替え"
+
+#. Label of the switcher_order (Int) field in DocType 'Wiki Space'
+#: wiki/wiki/doctype/wiki_space/wiki_space.json:278
+#, fuzzy
+msgid "Switcher Order"
+msgstr "スイッチャーの順序"
+
+#: frontend/src/components/SpaceSettings/GitSyncPanel.vue:96
+#, fuzzy
+msgid "Sync History"
+msgstr "同期履歴"
+
+#: frontend/src/components/WikiTree.vue:52
+#: frontend/src/composables/useSyncState.js:42
+#, fuzzy
+msgid "Sync failed"
+msgstr "同期に失敗しました"
+
+#: frontend/src/components/WikiTree.vue:51
+#, fuzzy
+msgid "Sync failed — edit again or delete to recover"
+msgstr "同期に失敗しました — 再編集するか削除して復元してください"
+
+#: frontend/src/components/SpaceSettings/GitSyncPanel.vue:285
+#: frontend/src/components/SpaceSettings/GitSyncPanel.vue:289
+#: frontend/src/components/SpaceWelcome.vue:18 frontend/src/stores/space.js:70
+#: frontend/src/stores/space.js:74
+#, fuzzy
+msgid "Sync in progress"
+msgstr "同期中"
+
+#: frontend/src/components/SpaceModeStrip.vue:42
+#: frontend/src/components/SpaceSettings/GitSyncPanel.vue:29
+#: frontend/src/components/SpaceSidebar.vue:128
+#, fuzzy
+msgid "Sync now"
+msgstr "今すぐ同期"
+
+#: frontend/src/components/SpaceSettings/GitSyncPanel.vue:254
+#: frontend/src/stores/space.js:319
+#, fuzzy
+msgid "Sync started — pulling the latest from GitHub"
+msgstr "同期が開始されました — GitHubから最新情報をプルしています"
+
+#. Label of the synced_spaces (Small Text) field in DocType 'Wiki GitHub
+#. Webhook Log'
+#: wiki/wiki/doctype/wiki_github_webhook_log/wiki_github_webhook_log.json:97
+#, fuzzy
+msgid "Synced Spaces"
+msgstr "同期済みスペース"
+
+#: frontend/src/components/LibrarySidebar.vue:66
+#: frontend/src/components/SpaceModeStrip.vue:33
+#: frontend/src/pages/AllSpaces.vue:180
+#, fuzzy
+msgid "Synced from GitHub"
+msgstr "GitHubから同期済み"
+
+#: frontend/src/components/NewSpaceDialog.vue:50
+#, fuzzy
+msgid "Synced from GitHub?"
+msgstr "GitHubから同期済みですか？"
+
+#: frontend/src/components/SpaceSettings/AccessPanel.vue:190
+#, fuzzy
+msgid "Synced spaces are read-only, so contributions are always off."
+msgstr "同期されたスペースは読み取り専用であるため、コントリビューションは常にオフになります。"
+
+#: frontend/src/components/WikiTree.vue:57
+#: frontend/src/components/WikiTree.vue:58
+#, fuzzy
+msgid "Syncing…"
+msgstr "同期中…"
+
+#. Name of a role
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.json:180
+#: wiki/frappe_wiki/doctype/wiki_content_blob/wiki_content_blob.json:71
+#: wiki/frappe_wiki/doctype/wiki_document/wiki_document.json:237
+#: wiki/frappe_wiki/doctype/wiki_merge_conflict/wiki_merge_conflict.json:115
+#: wiki/frappe_wiki/doctype/wiki_revision/wiki_revision.json:151
+#: wiki/frappe_wiki/doctype/wiki_revision_item/wiki_revision_item.json:134
+#: wiki/wiki/doctype/migrate_to_wiki/migrate_to_wiki.json:76
+#: wiki/wiki/doctype/wiki_feedback/wiki_feedback.json:79
+#: wiki/wiki/doctype/wiki_git_sync_log/wiki_git_sync_log.json:147
+#: wiki/wiki/doctype/wiki_github_connection/wiki_github_connection.json:83
+#: wiki/wiki/doctype/wiki_github_webhook_log/wiki_github_webhook_log.json:127
+#: wiki/wiki/doctype/wiki_page/wiki_page.json:131
+#: wiki/wiki/doctype/wiki_page_patch/wiki_page_patch.json:146
+#: wiki/wiki/doctype/wiki_page_revision/wiki_page_revision.json:73
+#: wiki/wiki/doctype/wiki_settings/wiki_settings.json:195
+#: wiki/wiki/doctype/wiki_space/wiki_space.json:376
+msgid "System Manager"
+msgstr "システム管理者"
+
+#. Label of the tab_icon (Data) field in DocType 'Wiki Document'
+#. Label of the tab_icon (Data) field in DocType 'Wiki Revision Item'
+#: frontend/src/components/IconPicker.vue:16
+#: wiki/frappe_wiki/doctype/wiki_document/wiki_document.json:79
+#: wiki/frappe_wiki/doctype/wiki_revision_item/wiki_revision_item.json:76
+#, fuzzy
+msgid "Tab Icon"
+msgstr "タブアイコン"
+
+#: frontend/src/components/IconGrid.vue:7
+#, fuzzy
+msgid "Tab icons"
+msgstr "タブアイコン"
+
+#: wiki/templates/wiki/includes/feedback_widget.html:67
+#, fuzzy
+msgid "Thanks!"
+msgstr "ありがとうございます！"
+
+#: frontend/src/components/NewSpaceDialog.vue:90
+#, fuzzy
+msgid ""
+"The GitHub App is not installed on any account yet. Install it on the "
+"account and repositories you want to sync."
+msgstr "GitHub Appがまだどのアカウントにもインストールされていません。同期するアカウントとリポジトリにインストールしてください。"
+
+#: frontend/src/components/NewSpaceDialog.vue:45
+#, fuzzy
+msgid "The URL path for this wiki space (e.g., /my-wiki-space)"
+msgstr "このWikiスペースのURLパス (例: /my-wiki-space)"
+
+#. Description of the 'Source Commit' (Data) field in DocType 'Wiki Revision'
+#: wiki/frappe_wiki/doctype/wiki_revision/wiki_revision.json:66
+#, fuzzy
+msgid "The commit a git sync applied"
+msgstr "git同期が適用されたコミット"
+
+#: frontend/src/pages/ContributionReview.vue:102
+#, fuzzy
+msgid ""
+"The following documents have conflicting changes. Choose which version to "
+"keep for each conflict."
+msgstr "次のドキュメントには競合する変更があります。各競合について、どちらのバージョンを保持するかを選択してください。"
+
+#. Description of the 'Checkpoint Revision' (Link) field in DocType 'Wiki
+#. Revision'
+#: wiki/frappe_wiki/doctype/wiki_revision/wiki_revision.json:48
+#, fuzzy
+msgid "The full revision an overlay's chain starts from"
+msgstr "オーバーレイチェーンの起点となる完全なリビジョン"
+
+#. Description of the 'Wiki Config' (Code) field in DocType 'Wiki Space'
+#: wiki/wiki/doctype/wiki_space/wiki_space.json:351
+#, fuzzy
+msgid ""
+"The most recently loaded sidebar config (.wiki.yml, .wiki.yaml or "
+".wiki.json) from the repo, shown as JSON. Empty when the structure is "
+"inferred."
+msgstr ""
+"リポジトリから最も最近読み込まれたサイドバー設定 (.wiki.yml、.wiki.yaml、または "
+".wiki.json)。JSONとして表示されます。構造が推測される場合は空になります。"
+
+#: wiki/wiki/git_sync.py:1174
+#, python-brace-format, fuzzy
+msgid ""
+"The space at /{0} is not git-synced, so a preview cannot replace its pages."
+msgstr "/{0} のスペースはgit同期されていないため、プレビューでそのページを置き換えることはできません。"
+
+#: frontend/src/components/SpaceSettings/GeneralPanel.vue:84
+#, fuzzy
+msgid "Their revision history"
+msgstr "相手のリビジョン履歴"
+
+#. Label of the theirs_payload (JSON) field in DocType 'Wiki Merge Conflict'
+#: wiki/frappe_wiki/doctype/wiki_merge_conflict/wiki_merge_conflict.json:69
+#, fuzzy
+msgid "Theirs Payload"
+msgstr "相手のペイロード"
+
+#: frontend/src/components/CommandPalette.vue:364
+#: wiki/templates/wiki/includes/search_modal.html:62
+#, fuzzy
+msgid "Theme: Dark"
+msgstr "テーマ: ダーク"
+
+#: frontend/src/components/CommandPalette.vue:372
+#: wiki/templates/wiki/includes/search_modal.html:62
+#, fuzzy
+msgid "Theme: Light"
+msgstr "テーマ: ライト"
+
+#: frontend/src/pages/Contributions.vue:206
+#, fuzzy
+msgid "There are no change requests waiting for review."
+msgstr "レビュー待ちの変更リクエストはありません。"
+
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.py:1515
+#, fuzzy
+msgid "There are no changes to submit for review."
+msgstr "レビュー用に提出する変更はありません。"
+
+#: wiki/wiki/doctype/wiki_space/wiki_space.py:297
+#: wiki/wiki/doctype/wiki_space/wiki_space.py:379
+#: wiki/wiki/doctype/wiki_space/wiki_space.py:399
+#, fuzzy
+msgid "This Wiki Space has no root group. Migrate to Version 3 first."
+msgstr "このWikiスペースにはルートグループがありません。最初にバージョン3に移行してください。"
+
+#: wiki/wiki/doctype/wiki_space/wiki_space.py:184
+#, fuzzy
+msgid "This Wiki Space is not git-synced."
+msgstr "このWikiスペースはgit同期されていません。"
+
+#: frontend/src/components/SpaceSettings/GeneralPanel.vue:80
+#, fuzzy
+msgid "This cannot be undone. Deleting the space also removes:"
+msgstr "この操作は元に戻せません。スペースを削除すると、以下も削除されます:"
+
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.py:126
+#, python-brace-format, fuzzy
+msgid "This change request is {0} and cannot be changed."
+msgstr "この変更リクエストは {0} であり、変更できません。"
+
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.py:152
+#, python-brace-format, fuzzy
+msgid "This change request is {0} and is locked for editing."
+msgstr "この変更要求は {0} であり、編集がロックされています。"
+
+#: frontend/src/stores/draftWorkspace.js:369
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.py:1178
+#, fuzzy
+msgid "This draft has changed elsewhere. Reload latest."
+msgstr "この下書きは他の場所で変更されました。最新を再読み込みしてください。"
+
+#: frontend/src/composables/useSyncState.js:62
+#, fuzzy
+msgid ""
+"This draft was edited in another tab or window. Reload the latest version to"
+" get those edits. Any unsaved edits to the same pages here will be replaced."
+msgstr ""
+"この下書きは別のタブまたはウィンドウで編集されました。最新バージョンを再読み込みしてその変更内容を取得してください。ここでの同じページに対する未保存の編集内容は上書きされます。"
+
+#: frontend/src/components/WikiDocumentList.vue:154
+#, fuzzy
+msgid "This group contains"
+msgstr "このグループに含まれるもの"
+
+#: frontend/src/components/DraftContributionPanel.vue:77
+#, fuzzy
+msgid "This is a draft group."
+msgstr "これは下書きグループです。"
+
+#: wiki/www/wiki_app.py:35
+#, fuzzy
+msgid "This method is only meant for developer mode"
+msgstr "このメソッドは開発者モード専用です。"
+
+#: frontend/src/components/HistoryPanel.vue:138
+#, fuzzy
+msgid "This page"
+msgstr "このページ"
+
+#: frontend/src/composables/useTreeDialogs.js:94
+#, fuzzy
+msgid "This route is already in use"
+msgstr "このルートは既に使用されています"
+
+#: frontend/src/components/SpaceWelcome.vue:108
+#, fuzzy
+msgid "This space doesn't have any pages yet."
+msgstr "このスペースにはまだページがありません。"
+
+#: frontend/src/components/VersionDiff.vue:64
+#, fuzzy
+msgid "This version changed nothing on this page."
+msgstr "このバージョンはこのページを変更しませんでした。"
+
+#: frontend/src/components/HistoryPanel.vue:191
+#, fuzzy
+msgid "This week"
+msgstr "今週"
+
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.py:112
+#, fuzzy
+msgid "This wiki space is not accepting contributions."
+msgstr "このWikiスペースは投稿を受け付けていません。"
+
+#: wiki/permissions.py:43
+#, fuzzy
+msgid "This wiki space is synced from GitHub and is read-only."
+msgstr "このWikiスペースはGitHubから同期されており、読み取り専用です。"
+
+#: frontend/src/pages/ContributionReview.vue:225
+#, fuzzy
+msgid ""
+"This will approve the change request and immediately merge it into the live "
+"wiki. This cannot be undone. Are you sure?"
+msgstr "これにより変更要求が承認され、ライブWikiに即座にマージされます。この操作は元に戻すことはできません。よろしいですか？"
+
+#: wiki/wiki/doctype/wiki_space/wiki_space.js:86
+#, fuzzy
+msgid "This will sync the sidebar into tree-based Wiki Documents. Continue?"
+msgstr "これによりサイドバーがツリーベースのWikiドキュメントに同期されます。続行しますか？"
+
+#. Description of the 'Space Color' (Data) field in DocType 'Wiki Space'
+#: wiki/wiki/doctype/wiki_space/wiki_space.json:128
+#, fuzzy
+msgid ""
+"Tint behind the space icon: one of gray, blue, green, amber, red, violet."
+msgstr "スペースアイコンの背景色（グレー、青、緑、アンバー、赤、バイオレットのいずれか）。"
+
+#. Label of the title (Data) field in DocType 'Wiki Change Request'
+#. Label of the title (Small Text) field in DocType 'Wiki Document'
+#. Label of the title (Small Text) field in DocType 'Wiki Revision Item'
+#. Label of the title (Data) field in DocType 'Wiki Page'
+#: frontend/src/components/PageSettingsPanel.vue:40
+#: frontend/src/components/SpaceModeStrip.vue:144
+#: frontend/src/components/StartEditingDialog.vue:12
+#: frontend/src/components/SubmitForReviewButton.vue:38
+#: frontend/src/components/WikiDocumentList.vue:112
+#: frontend/src/components/WikiDocumentList.vue:182
+#: frontend/src/components/WikiDocumentList.vue:205
+#: frontend/src/components/WikiDocumentList.vue:229
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.json:35
+#: wiki/frappe_wiki/doctype/wiki_document/wiki_document.json:150
+#: wiki/frappe_wiki/doctype/wiki_revision_item/wiki_revision_item.json:44
+#: wiki/wiki/doctype/wiki_page/wiki_page.json:64
+msgid "Title"
+msgstr "タイトル"
+
+#. Label of the content_section (Section Break) field in DocType 'Wiki Page'
+#: wiki/wiki/doctype/wiki_page/wiki_page.json:70
+#, fuzzy
+msgid "Title & Content"
+msgstr "タイトルとコンテンツ"
+
+#: frontend/src/composables/useTreeDialogs.js:150
+#: frontend/src/composables/useTreeDialogs.js:249
+#: frontend/src/composables/useTreeDialogs.js:295
+msgid "Title is required"
+msgstr "タイトルは必須です"
+
+#: frontend/src/components/HistoryPanel.vue:189
+msgid "Today"
+msgstr "今日"
+
+#: frontend/src/components/LibrarySidebar.vue:239
+#: frontend/src/components/MobileAppMenu.vue:34
+#, fuzzy
+msgid "Toggle Theme"
+msgstr "テーマを切り替える"
+
+#: frontend/src/components/CommandPalette.vue:357
+#: wiki/templates/wiki/includes/header.html:103
+#, fuzzy
+msgid "Toggle theme"
+msgstr "テーマの切り替え"
+
+#. Label of the secrets_section (Section Break) field in DocType 'Wiki GitHub
+#. Connection'
+#: wiki/wiki/doctype/wiki_github_connection/wiki_github_connection.json:54
+#, fuzzy
+msgid "Tokens"
+msgstr "トークン"
+
+#: frontend/src/components/Analytics/AnalyticsDashboard.vue:71
+#: frontend/src/pages/Overview.vue:107
+#, fuzzy
+msgid "Top pages"
+msgstr "トップページ"
+
+#: frontend/src/components/Analytics/AnalyticsDashboard.vue:79
+#: frontend/src/pages/Overview.vue:139
+#, fuzzy
+msgid "Top referrers"
+msgstr "トップリファラー"
+
+#: frontend/src/components/Analytics/TrackingNotice.vue:8
+#, fuzzy
+msgid ""
+"Tracking counts visits to published pages and stores a device fingerprint "
+"for each visitor. It applies to the whole site."
+msgstr "トラッキングは公開ページの訪問数を集計し、訪問者ごとにデバイスフィンガープリントを保存します。サイト全体に適用されます。"
+
+#. Label of the tree_hash (Data) field in DocType 'Wiki Revision'
+#: wiki/frappe_wiki/doctype/wiki_revision/wiki_revision.json:119
+#, fuzzy
+msgid "Tree Hash"
+msgstr "ツリーハッシュ"
+
+#. Label of the section_break_j5x7 (Section Break) field in DocType 'Wiki
+#. Document'
+#: wiki/frappe_wiki/doctype/wiki_document/wiki_document.json:40
+#, fuzzy
+msgid "Tree Related Fields"
+msgstr "ツリー関連フィールド"
+
+#. Label of the trigger (Select) field in DocType 'Wiki Git Sync Log'
+#: wiki/wiki/doctype/wiki_git_sync_log/wiki_git_sync_log.json:50
+#, fuzzy
+msgid "Trigger"
+msgstr "トリガー"
+
+#: frontend/src/components/Analytics/TrackingNotice.vue:14
+#, fuzzy
+msgid "Turn on tracking"
+msgstr "トラッキングを有効にする"
+
+#. Label of the type (Select) field in DocType 'Wiki Feedback'
+#: wiki/wiki/doctype/wiki_feedback/wiki_feedback.json:52
+msgid "Type"
+msgstr "種類"
+
+#: wiki/templates/wiki/includes/search_modal.html:92
+#, fuzzy
+msgid "Type to search documentation"
+msgstr "入力してドキュメントを検索"
+
+#: frontend/src/components/SpaceSettings/GeneralPanel.vue:168
+#, python-brace-format, fuzzy
+msgid "Type {0} to confirm"
+msgstr "{0} と入力して確認"
+
+#: frontend/src/components/WikiDocumentList.vue:207
+#: frontend/src/components/WikiDocumentList.vue:231
+#, fuzzy
+msgid "URL"
+msgstr "URL"
+
+#: frontend/src/composables/useTreeDialogs.js:253
+#: frontend/src/composables/useTreeDialogs.js:299
+#, fuzzy
+msgid "URL is required"
+msgstr "URLは必須です"
+
+#: wiki/templates/wiki/document.html:222
+#, fuzzy
+msgid "Unable to download this page right now."
+msgstr "現在、このページをダウンロードできません。"
+
+#. Option for the 'Status' (Select) field in DocType 'Wiki Page Patch'
+#: wiki/wiki/doctype/wiki_page_patch/wiki_page_patch.json:53
+#, fuzzy
+msgid "Under Review"
+msgstr "レビュー中"
+
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.py:1136
+#, python-brace-format, fuzzy
+msgid "Unknown operation type: {0}"
+msgstr "不明な操作の種類: {0}"
+
+#: frontend/src/components/LibrarySidebar.vue:185
+#, fuzzy
+msgid "Unpin from top"
+msgstr "トップからピン留めを解除"
+
+#: frontend/src/components/WikiTree.vue:412
+#, fuzzy
+msgid "Unpublish"
+msgstr "非公開"
+
+#: frontend/src/components/CommandPalette.vue:83
+#: frontend/src/components/LibrarySidebar.vue:172
+#: frontend/src/components/WikiTree.vue:83
+#: frontend/src/components/WikiTree.vue:84
+#: frontend/src/pages/AllSpaces.vue:186 frontend/src/pages/AllSpaces.vue:351
+#, fuzzy
+msgid "Unpublished"
+msgstr "未公開"
+
+#: frontend/src/components/DraftContributionPanel.vue:43
+#: frontend/src/components/DraftContributionPanel.vue:44
+#: frontend/src/components/SpaceSettings/SpaceSettings.vue:52
+#: frontend/src/components/WikiDocumentPanel.vue:136
+#: frontend/src/components/WikiDocumentPanel.vue:137
+#: frontend/src/components/WikiSettings/CodePanel.vue:14
+#: frontend/src/components/WikiSettings/GitHubAppPanel.vue:35
+#: frontend/src/composables/useSyncState.js:44
+#, fuzzy
+msgid "Unsaved changes"
+msgstr "未保存の変更"
+
+#: frontend/src/components/DraftContributionPanel.vue:217
+#: frontend/src/components/PageDiff.vue:154
+#: frontend/src/components/PageSettingsPanel.vue:41
+#: frontend/src/components/WikiDocumentPanel.vue:610
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.py:1253
+#, fuzzy
+msgid "Untitled"
+msgstr "無題"
+
+#: frontend/src/components/SpaceModeStrip.vue:279
+#, fuzzy
+msgid "Untitled change request"
+msgstr "無題の変更要求"
+
+#: frontend/src/components/DraftContributionPanel.vue:128
+#: frontend/src/components/SpaceSettings/GeneralPanel.vue:23
+msgid "Update"
+msgstr "更新"
+
+#: frontend/src/pages/SpaceDetails.vue:111
+#: wiki/wiki/doctype/wiki_space/wiki_space.js:56
+#, fuzzy
+msgid "Update Routes"
+msgstr "ルートの更新"
+
+#: frontend/src/pages/SpaceDetails.vue:84
+#: wiki/wiki/doctype/wiki_space/wiki_space.js:39
+#, fuzzy
+msgid "Update Wiki Space Routes"
+msgstr "Wikiスペースのルートを更新"
+
+#. Label of the updated_count (Int) field in DocType 'Wiki Git Sync Log'
+#: wiki/wiki/doctype/wiki_git_sync_log/wiki_git_sync_log.json:92
+msgid "Updated"
+msgstr "更新済"
+
+#: wiki/wiki/doctype/wiki_space/wiki_space.js:64
+#, fuzzy
+msgid "Updating routes..."
+msgstr "ルートを更新中..."
+
+#: frontend/src/components/SpaceIdentityPicker.vue:88
+#: frontend/src/components/SpaceIdentityPicker.vue:168
+msgid "Upload"
+msgstr "アップロード"
+
+#: frontend/src/components/PageSettingsPanel.vue:139
+#, fuzzy
+msgid "Upload image"
+msgstr "画像をアップロード"
+
+#: frontend/src/components/PageSettingsPanel.vue:139
+#, fuzzy
+msgid "Uploading..."
+msgstr "アップロード中..."
+
+#: frontend/src/components/SpaceIdentityPicker.vue:101
+#, fuzzy
+msgid "Use this image"
+msgstr "この画像を使用"
+
+#. Label of the user (Link) field in DocType 'Wiki GitHub Connection'
+#: wiki/wiki/doctype/wiki_github_connection/wiki_github_connection.json:22
+msgid "User"
+msgstr "ユーザー"
+
+#. Label of the version_3_tab (Tab Break) field in DocType 'Wiki Space'
+#: wiki/wiki/doctype/wiki_space/wiki_space.json:197
+#, fuzzy
+msgid "Version 3"
+msgstr "バージョン 3"
+
+#: frontend/src/components/HistoryPanel.vue:10
+#: frontend/src/components/WikiDocumentPanel.vue:69
+#: frontend/src/components/WikiDocumentPanel.vue:72
+#, fuzzy
+msgid "Version history"
+msgstr "バージョン履歴"
+
+#: wiki/api/history.py:75
+#, python-brace-format, fuzzy
+msgid "Version {0} not found"
+msgstr "バージョン {0} が見つかりません"
+
+#: frontend/src/components/HistoryPanel.vue:62
+#, fuzzy
+msgid "Versions appear here once a change request is merged."
+msgstr "変更要求がマージされると、バージョンがここに表示されます。"
+
+#: frontend/src/components/SpaceModeStrip.vue:321
+#, python-brace-format, fuzzy
+msgid "View changes ({0})"
+msgstr "変更を表示 ({0})"
+
+#: frontend/src/components/VersionDiff.vue:39
+#: frontend/src/components/VersionDiff.vue:45
+#, fuzzy
+msgid "View commit"
+msgstr "コミットを表示"
+
+#: frontend/src/components/SpaceSettings/GitSyncPanel.vue:59
+#: frontend/src/components/SpaceSettings/GitSyncPanel.vue:149
+#, fuzzy
+msgid "View commit on GitHub"
+msgstr "GitHubでコミットを表示"
+
+#: frontend/src/components/PageSettingsPanel.vue:234
+#, fuzzy
+msgid "View in Desk"
+msgstr "Deskで表示"
+
+#: frontend/src/components/SpaceSidebar.vue:121
+#, fuzzy
+msgid "View live site"
+msgstr "ライブサイトを表示"
+
+#: frontend/src/components/SpaceTreePanel.vue:25
+#: frontend/src/components/SpaceTreePanel.vue:30
+#, fuzzy
+msgid "View space"
+msgstr "スペースを表示"
+
+#: frontend/src/components/Analytics/AnalyticsDashboard.vue:38
+#: frontend/src/components/Analytics/AnalyticsDashboard.vue:135
+#: frontend/src/pages/Overview.vue:226
+#, fuzzy
+msgid "Views"
+msgstr "ビュー"
+
+#: frontend/src/pages/Overview.vue:78
+#, fuzzy
+msgid "Views by space"
+msgstr "スペース別の閲覧数"
+
+#: frontend/src/components/Analytics/AnalyticsDashboard.vue:54
+#, fuzzy
+msgid "Views over time"
+msgstr "時間の経過による閲覧数"
+
+#: frontend/src/components/PageSettingsPanel.vue:57
+#, fuzzy
+msgid "Visible on the public site"
+msgstr "公開サイトに表示されます"
+
+#: frontend/src/components/MergeChangeRequestButton.vue:58
+#, fuzzy
+msgid "Wait for pending changes to sync before merging"
+msgstr "マージする前に保留中の変更の同期を待機する"
+
+#: frontend/src/components/SubmitForReviewButton.vue:126
+#, fuzzy
+msgid "Wait for pending changes to sync before submitting"
+msgstr "提出する前に保留中の変更の同期を待機する"
+
+#: frontend/src/composables/useChangeRequestActions.js:37
+#, python-brace-format, fuzzy
+msgid "Wait for pending changes to sync before {0}"
+msgstr "{0} する前に保留中の変更の同期を待機する"
+
+#: frontend/src/components/MergeChangeRequestButton.vue:52
+#, fuzzy
+msgid "Wait for uploads to finish before merging"
+msgstr "マージする前にアップロードの完了を待機する"
+
+#: frontend/src/components/SubmitForReviewButton.vue:120
+#, fuzzy
+msgid "Wait for uploads to finish before submitting"
+msgstr "提出する前にアップロードの完了を待機する"
+
+#: frontend/src/composables/useChangeRequestActions.js:31
+#, python-brace-format, fuzzy
+msgid "Wait for uploads to finish before {0}"
+msgstr "{0} する前にアップロードの完了を待機する"
+
+#: frontend/src/components/WikiDocumentList.vue:152
+msgid "Warning"
+msgstr "警告"
+
+#: wiki/templates/wiki/includes/feedback_widget.html:4
+#, fuzzy
+msgid "Was this helpful?"
+msgstr "役に立ちましたか？"
+
+#. Option for the 'Trigger' (Select) field in DocType 'Wiki Git Sync Log'
+#: frontend/src/components/SpaceSettings/GitSyncPanel.vue:123
+#: wiki/wiki/doctype/wiki_git_sync_log/wiki_git_sync_log.json:51
+#, fuzzy
+msgid "Webhook"
+msgstr "ウェブフック"
+
+#. Label of the github_webhook_secret (Password) field in DocType 'Wiki
+#. Settings'
+#: frontend/src/components/WikiSettings/GitHubAppPanel.vue:81
+#: wiki/wiki/doctype/wiki_settings/wiki_settings.json:176
+#, fuzzy
+msgid "Webhook Secret"
+msgstr "ウェブフックシークレット"
+
+#: frontend/src/components/SpaceSettings/GitSyncPanel.vue:219
+#, fuzzy
+msgid "Webhook URL copied"
+msgstr "Webhook URLがコピーされました"
+
+#: frontend/src/components/StartEditingDialog.vue:14
+#, fuzzy
+msgid "What are you changing?"
+msgstr "何を変更していますか？"
+
+#: frontend/src/components/SubmitForReviewButton.vue:40
+#, fuzzy
+msgid "What did you change?"
+msgstr "何を変更しましたか？"
+
+#. Description of the 'Git Synced?' (Check) field in DocType 'Wiki Space'
+#: wiki/wiki/doctype/wiki_space/wiki_space.json:288
+#, fuzzy
+msgid ""
+"When enabled, this space is synced one-way from a GitHub repository and is "
+"read-only in the wiki. Immutable after creation."
+msgstr "有効にすると、このスペースはGitHubリポジトリから一方向で同期され、Wiki内では読み取り専用になります。作成後は変更できません。"
+
+#. Description of the 'Access Token Expires At' (Datetime) field in DocType
+#. 'Wiki GitHub Connection'
+#: wiki/wiki/doctype/wiki_github_connection/wiki_github_connection.json:39
+#, fuzzy
+msgid "When the access token expires (blank = non-expiring)."
+msgstr "アクセストークンの有効期限（空欄＝無期限）。"
+
+#. Label of a Desktop Icon
+#. Name of a Workspace
+#: wiki/config/desktop.py:11 wiki/desktop_icon/wiki.json:9
+#: wiki/templates/wiki/includes/header.html:27
+#: wiki/templates/wiki/includes/header.html:56
+#: wiki/templates/wiki/includes/mobile_header.html:9
+#: wiki/templates/wiki/includes/mobile_header.html:125
+#: wiki/wiki/workspace/wiki/wiki.json:14
+#, fuzzy
+msgid "Wiki"
+msgstr "Wiki"
+
+#. Name of a DocType
+#: wiki/wiki/doctype/wiki_app_switcher_list_table/wiki_app_switcher_list_table.json:36
+#, fuzzy
+msgid "Wiki App Switcher List Table"
+msgstr "Wikiアプリスイッチャーリストテーブル"
+
+#. Name of a role
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.json:204
+#: wiki/wiki/doctype/wiki_feedback/wiki_feedback.json:91
+#: wiki/wiki/doctype/wiki_git_sync_log/wiki_git_sync_log.json:155
+#: wiki/wiki/doctype/wiki_github_webhook_log/wiki_github_webhook_log.json:133
+#: wiki/wiki/doctype/wiki_page/wiki_page.json:143
+#: wiki/wiki/doctype/wiki_page_patch/wiki_page_patch.json:175
+#: wiki/wiki/doctype/wiki_page_revision/wiki_page_revision.json:85
+#: wiki/wiki/doctype/wiki_settings/wiki_settings.json:205
+#: wiki/wiki/doctype/wiki_space/wiki_space.json:388
+#, fuzzy
+msgid "Wiki Approver"
+msgstr "Wiki承認者"
+
+#. Name of a report
+#: wiki/wiki/report/wiki_broken_links/wiki_broken_links.json:19
+#, fuzzy
+msgid "Wiki Broken Links"
+msgstr "Wikiリンク切れ"
+
+#. Name of a DocType
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.json:168
+#, fuzzy
+msgid "Wiki Change Request"
+msgstr "Wiki変更要求"
+
+#. Label of the wiki_config (Code) field in DocType 'Wiki Space'
+#: wiki/wiki/doctype/wiki_space/wiki_space.json:354
+#, fuzzy
+msgid "Wiki Config"
+msgstr "Wiki設定"
+
+#. Name of a DocType
+#: wiki/frappe_wiki/doctype/wiki_content_blob/wiki_content_blob.json:59
+#, fuzzy
+msgid "Wiki Content Blob"
+msgstr "WikiコンテンツBlob"
+
+#. Name of a DocType
+#. Label of the wiki_document (Link) field in DocType 'Wiki Feedback'
+#: wiki/frappe_wiki/doctype/wiki_document/wiki_document.json:225
+#: wiki/wiki/doctype/wiki_feedback/wiki_feedback.json:58
+#: wiki/wiki/report/wiki_broken_links/wiki_broken_links.py:30
+#, fuzzy
+msgid "Wiki Document"
+msgstr "Wikiドキュメント"
+
+#. Name of a DocType
+#. Label of a shortcut in the Wiki Workspace
+#: wiki/wiki/doctype/wiki_feedback/wiki_feedback.json:68
+#: wiki/wiki/workspace/wiki/wiki.json:47
+#, fuzzy
+msgid "Wiki Feedback"
+msgstr "Wikiフィードバック"
+
+#. Name of a DocType
+#: wiki/wiki/doctype/wiki_git_sync_log/wiki_git_sync_log.json:136
+#, fuzzy
+msgid "Wiki Git Sync Log"
+msgstr "Wiki Git同期ログ"
+
+#. Name of a DocType
+#: wiki/wiki/doctype/wiki_github_connection/wiki_github_connection.json:72
+#, fuzzy
+msgid "Wiki GitHub Connection"
+msgstr "Wiki GitHub接続"
+
+#. Name of a DocType
+#: wiki/wiki/doctype/wiki_github_webhook_log/wiki_github_webhook_log.json:116
+#, fuzzy
+msgid "Wiki GitHub Webhook Log"
+msgstr "Wiki GitHub Webhookログ"
+
+#. Name of a DocType
+#: wiki/wiki/doctype/wiki_group_item/wiki_group_item.json:43
+#, fuzzy
+msgid "Wiki Group Item"
+msgstr "Wikiグループアイテム"
+
+#. Name of a role
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.json:192
+#: wiki/frappe_wiki/doctype/wiki_content_blob/wiki_content_blob.json:83
+#: wiki/frappe_wiki/doctype/wiki_document/wiki_document.json:249
+#: wiki/frappe_wiki/doctype/wiki_merge_conflict/wiki_merge_conflict.json:127
+#: wiki/frappe_wiki/doctype/wiki_revision/wiki_revision.json:163
+#: wiki/frappe_wiki/doctype/wiki_revision_item/wiki_revision_item.json:146
+#: wiki/wiki/doctype/wiki_settings/wiki_settings.json:213
+#: wiki/wiki/doctype/wiki_space/wiki_space.json:400
+#, fuzzy
+msgid "Wiki Manager"
+msgstr "Wikiマネージャー"
+
+#. Name of a DocType
+#: wiki/frappe_wiki/doctype/wiki_merge_conflict/wiki_merge_conflict.json:103
+#, fuzzy
+msgid "Wiki Merge Conflict"
+msgstr "Wikiマージ競合"
+
+#. Label of the wiki_page (Link) field in DocType 'Wiki Feedback'
+#. Label of the wiki_page (Link) field in DocType 'Wiki Group Item'
+#. Name of a DocType
+#. Label of the wiki_page (Link) field in DocType 'Wiki Page Patch'
+#. Label of the wiki_page (Link) field in DocType 'Wiki Page Revision Item'
+#. Label of the wiki_page (Link) field in DocType 'Wiki Sidebar'
+#: wiki/wiki/doctype/wiki_feedback/wiki_feedback.json:21
+#: wiki/wiki/doctype/wiki_group_item/wiki_group_item.json:26
+#: wiki/wiki/doctype/wiki_page/wiki_page.json:119
+#: wiki/wiki/doctype/wiki_page_patch/wiki_page_patch.json:29
+#: wiki/wiki/doctype/wiki_page_revision_item/wiki_page_revision_item.json:16
+#: wiki/wiki/doctype/wiki_sidebar/wiki_sidebar.json:26
+#, fuzzy
+msgid "Wiki Page"
+msgstr "Wikiページ"
+
+#. Label of the table_of_contents_section (Section Break) field in DocType
+#. 'Wiki Settings'
+#: wiki/wiki/doctype/wiki_settings/wiki_settings.json:64
+#, fuzzy
+msgid "Wiki Page Configurations"
+msgstr "Wikiページ設定"
+
+#. Name of a DocType
+#: wiki/wiki/doctype/wiki_page_patch/wiki_page_patch.json:133
+#, fuzzy
+msgid "Wiki Page Patch"
+msgstr "Wikiページパッチ"
+
+#. Label of a shortcut in the Wiki Workspace
+#: wiki/wiki/workspace/wiki/wiki.json:63
+#, fuzzy
+msgid "Wiki Page Patches"
+msgstr "Wikiページパッチ"
+
+#. Name of a DocType
+#: wiki/wiki/doctype/wiki_page_revision/wiki_page_revision.json:62
+#, fuzzy
+msgid "Wiki Page Revision"
+msgstr "Wikiページリビジョン"
+
+#. Name of a DocType
+#: wiki/wiki/doctype/wiki_page_revision_item/wiki_page_revision_item.json:26
+#, fuzzy
+msgid "Wiki Page Revision Item"
+msgstr "Wikiページリビジョンアイテム"
+
+#. Label of a shortcut in the Wiki Workspace
+#: wiki/wiki/workspace/wiki/wiki.json:78
+#, fuzzy
+msgid "Wiki Page Revisions"
+msgstr "Wikiページリビジョン"
+
+#: wiki/wiki/doctype/wiki_page/wiki_page.py:11
+#, fuzzy
+msgid ""
+"Wiki Page doctype is deprecated and will be deleted in a future release. "
+"Please migrate to Wiki Document (Version 3 structure)."
+msgstr ""
+"Wiki Page doctypeは非推奨であり、将来のリリースで削除されます。Wikiドキュメント（バージョン3構造）に移行してください。"
+
+#. Label of the wiki_pages (Table) field in DocType 'Wiki Page Revision'
+#. Label of a shortcut in the Wiki Workspace
+#: wiki/wiki/doctype/wiki_page_revision/wiki_page_revision.json:49
+#: wiki/wiki/workspace/wiki/wiki.json:32
+#, fuzzy
+msgid "Wiki Pages"
+msgstr "Wikiページ"
+
+#. Name of a DocType
+#: wiki/frappe_wiki/doctype/wiki_revision/wiki_revision.json:139
+#, fuzzy
+msgid "Wiki Revision"
+msgstr "Wikiリビジョン"
+
+#. Name of a DocType
+#: wiki/frappe_wiki/doctype/wiki_revision_item/wiki_revision_item.json:122
+#, fuzzy
+msgid "Wiki Revision Item"
+msgstr "Wikiリビジョンアイテム"
+
+#. Name of a DocType
+#. Label of a shortcut in the Wiki Workspace
+#: frontend/src/components/WikiSettings/WikiSettings.vue:6
+#: wiki/wiki/doctype/wiki_settings/wiki_settings.json:186
+#: wiki/wiki/workspace/wiki/wiki.json:71
+#, fuzzy
+msgid "Wiki Settings"
+msgstr "Wiki設定"
+
+#. Name of a DocType
+#: wiki/wiki/doctype/wiki_sidebar/wiki_sidebar.json:37
+#, fuzzy
+msgid "Wiki Sidebar"
+msgstr "Wikiサイドバー"
+
+#. Label of the wiki_sidebars (Table) field in DocType 'Wiki Space'
+#: wiki/wiki/doctype/wiki_space/wiki_space.json:72
+#, fuzzy
+msgid "Wiki Sidebars"
+msgstr "Wikiサイドバー"
+
+#. Label of the wiki_space (Link) field in DocType 'Wiki Change Request'
+#. Label of the wiki_space (Link) field in DocType 'Wiki Document'
+#. Label of the wiki_space (Link) field in DocType 'Wiki Revision'
+#. Label of the wiki_space (Link) field in DocType 'Wiki App Switcher List
+#. Table'
+#. Label of the wiki_space (Link) field in DocType 'Wiki Git Sync Log'
+#. Label of the section_break_vefv (Section Break) field in DocType 'Wiki
+#. Settings'
+#. Name of a DocType
+#. Label of a shortcut in the Wiki Workspace
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.json:42
+#: wiki/frappe_wiki/doctype/wiki_document/wiki_document.json:164
+#: wiki/frappe_wiki/doctype/wiki_revision/wiki_revision.json:31
+#: wiki/wiki/doctype/wiki_app_switcher_list_table/wiki_app_switcher_list_table.json:26
+#: wiki/wiki/doctype/wiki_git_sync_log/wiki_git_sync_log.json:30
+#: wiki/wiki/doctype/wiki_settings/wiki_settings.json:59
+#: wiki/wiki/doctype/wiki_space/wiki_space.json:364
+#: wiki/wiki/report/wiki_broken_links/wiki_broken_links.js:8
+#: wiki/wiki/workspace/wiki/wiki.json:55
+#, fuzzy
+msgid "Wiki Space"
+msgstr "Wikiスペース"
+
+#: frontend/src/components/NewSpaceDialog.vue:505
+#, python-brace-format, fuzzy
+msgid "Wiki Space \"{0}\" created successfully."
+msgstr "Wikiスペース \"{0}\" が正常に作成されました。"
+
+#. Name of a DocType
+#: wiki/wiki/doctype/wiki_space_role/wiki_space_role.json:34
+#, fuzzy
+msgid "Wiki Space Role"
+msgstr "Wikiスペースロール"
+
+#. Name of a role
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.json:217
+#: wiki/frappe_wiki/doctype/wiki_document/wiki_document.json:260
+#: wiki/wiki/doctype/wiki_space/wiki_space.json:411
+#, fuzzy
+msgid "Wiki User"
+msgstr "Wikiユーザー"
+
+#: frontend/src/composables/useChangeTypeDisplay.js:85
+#, fuzzy
+msgid "Will be deleted"
+msgstr "削除されます"
+
+#. Description of the '&lt;head&gt; HTML' (Code) field in DocType 'Wiki
+#. Settings'
+#: wiki/wiki/doctype/wiki_settings/wiki_settings.json:124
+#, fuzzy
+msgid "Will be included in all public Wiki pages"
+msgstr "すべての公開Wikiページに含まれます"
+
+#: frontend/src/pages/ContributionReview.vue:57
+#: frontend/src/pages/ContributionReview.vue:618
+#, fuzzy
+msgid "Withdraw"
+msgstr "取り下げ"
+
+#: frontend/src/components/PageSettingsPanel.vue:204
+#, fuzzy
+msgid "Words"
+msgstr "単語"
+
+#. Option for the 'Permission Level' (Select) field in DocType 'Wiki Space
+#. Role'
+#: wiki/wiki/doctype/wiki_space_role/wiki_space_role.json:25
+msgid "Write"
+msgstr "書き込み"
+
+#: frontend/src/components/HistoryPanel.vue:190
+msgid "Yesterday"
+msgstr "昨日"
+
+#: wiki/www/github/manifest_redirect.py:24 wiki/www/github/new_app.py:26
+#, fuzzy
+msgid "You are not permitted to configure the GitHub App."
+msgstr "GitHub Appを設定する権限がありません。"
+
+#: wiki/api/history.py:88
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.py:540
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.py:665
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.py:867
+#, fuzzy
+msgid "You do not have access to this wiki space."
+msgstr "このWikiスペースへのアクセス権がありません。"
+
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.py:1625
+#, fuzzy
+msgid "You do not have permission to merge change requests in this space."
+msgstr "このスペースで変更リクエストをマージする権限がありません。"
+
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.py:1721
+#, fuzzy
+msgid "You do not have permission to merge in this space."
+msgstr "このスペースでマージする権限がありません。"
+
+#: wiki/api/wiki_space.py:302
+#, fuzzy
+msgid "You do not have permission to reorder this document"
+msgstr "このドキュメントを並べ替える権限がありません。"
+
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.py:1694
+#, fuzzy
+msgid "You do not have permission to resolve conflicts in this space."
+msgstr "このスペースで競合を解決する権限がありません。"
+
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.py:1527
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.py:1554
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.py:1584
+#, fuzzy
+msgid "You do not have permission to review change requests in this space."
+msgstr "このスペースで変更リクエストをレビューする権限がありません。"
+
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.py:1648
+#, fuzzy
+msgid "You do not have permission to view merge conflicts in this space."
+msgstr "このスペースのマージ競合を表示する権限がありません。"
+
+#: frontend/src/layouts/MainLayout.vue:91
+#, fuzzy
+msgid "You don't have permission to access the Wiki."
+msgstr "Wikiにアクセスする権限がありません。"
+
+#: wiki/frappe_wiki/doctype/wiki_document/wiki_document.py:834
+#, python-brace-format, fuzzy
+msgid "You don't have permission to delete child document: {0}"
+msgstr "子ドキュメントを削除する権限がありません: {0}"
+
+#: wiki/frappe_wiki/doctype/wiki_document/wiki_document.py:824
+#, fuzzy
+msgid "You don't have permission to delete this document"
+msgstr "このドキュメントを削除する権限がありません。"
+
+#: wiki/frappe_wiki/doctype/wiki_document/wiki_document.py:795
+#, fuzzy
+msgid "You don't have permission to edit this page"
+msgstr "このページを編集する権限がありません。"
+
+#: frontend/src/pages/Contributions.vue:171
+#, fuzzy
+msgid ""
+"You have not created any change requests yet. Edit a wiki page to get "
+"started."
+msgstr "変更リクエストがまだ作成されていません。Wikiページを編集して開始してください。"
+
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.py:1537
+#, python-brace-format, fuzzy
+msgid "Your change request “{0}” was approved."
+msgstr "変更リクエスト「{0}」が承認されました。"
+
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.py:2288
+#, python-brace-format, fuzzy
+msgid "Your change request “{0}” was merged."
+msgstr "変更リクエスト「{0}」がマージされました。"
+
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.py:1596
+#, python-brace-format, fuzzy
+msgid "Your change request “{0}” was rejected."
+msgstr "変更リクエスト「{0}」が却下されました。"
+
+#: frontend/src/components/HistoryPanel.vue:196
+#, fuzzy
+msgid "added"
+msgstr "追加済"
+
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.py:1169
+#, fuzzy
+msgid "base_version must be an integer"
+msgstr "base_versionは整数である必要があります"
+
+#. Option for the 'Git Reference Type' (Select) field in DocType 'Wiki GitHub
+#. Webhook Log'
+#: wiki/wiki/doctype/wiki_github_webhook_log/wiki_github_webhook_log.json:71
+#, fuzzy
+msgid "branch"
+msgstr "ブランチ"
+
+#: frontend/src/components/SubmitForReviewButton.vue:137
+#, fuzzy
+msgid "change"
+msgstr "変更"
+
+#: frontend/src/components/SubmitForReviewButton.vue:137
+#, fuzzy
+msgid "changes"
+msgstr "変更内容"
+
+#: frontend/src/components/WikiDocumentList.vue:155
+#, fuzzy
+msgid "child document"
+msgstr "子ドキュメント"
+
+#: frontend/src/components/WikiDocumentList.vue:155
+#, fuzzy
+msgid "child documents"
+msgstr "子ドキュメント"
+
+#. Option for the 'Conflict Type' (Select) field in DocType 'Wiki Merge
+#. Conflict'
+#: wiki/frappe_wiki/doctype/wiki_merge_conflict/wiki_merge_conflict.json:41
+#, fuzzy
+msgid "content"
+msgstr "コンテンツ"
+
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.py:1056
+#, fuzzy
+msgid "create_node operation requires temp_key"
+msgstr "create_node操作にはtemp_keyが必要です"
+
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.py:1059
+#, fuzzy
+msgid "create_node operation requires title"
+msgstr "create_node操作にはタイトルが必要です"
+
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.py:1107
+#, fuzzy
+msgid "delete_node operation requires doc_key"
+msgstr "delete_node操作にはdoc_keyが必要です"
+
+#: frontend/src/components/HistoryPanel.vue:197
+#, fuzzy
+msgid "deleted"
+msgstr "削除済"
+
+#: frontend/src/components/NewSpaceDialog.vue:166
+#, fuzzy
+msgid "docs"
+msgstr "ドキュメント"
+
+#: frontend/src/components/HistoryPanel.vue:200
+msgid "edited"
+msgstr "編集済み"
+
+#: frontend/src/lib/versionHistory.js:11
+#, fuzzy
+msgid "edited in Desk"
+msgstr "Deskで編集済"
+
+#: frontend/src/composables/useChangeRequestActions.js:164
+#, fuzzy
+msgid "finishing"
+msgstr "完了中"
+
+#: frontend/src/components/WikiDocumentList.vue:142
+#, fuzzy
+msgid "group"
+msgstr "グループ"
+
+#: frontend/src/components/WikiDocumentList.vue:208
+#: frontend/src/components/WikiDocumentList.vue:232
+#, fuzzy
+msgid "https://example.com"
+msgstr "https://example.com"
+
+#: frontend/src/components/NewSpaceDialog.vue:158
+#, fuzzy
+msgid "main"
+msgstr "メイン"
+
+#. Option for the 'Resolution' (Select) field in DocType 'Wiki Merge Conflict'
+#: wiki/frappe_wiki/doctype/wiki_merge_conflict/wiki_merge_conflict.json:79
+#, fuzzy
+msgid "manual"
+msgstr "手動"
+
+#: frontend/src/lib/versionHistory.js:4
+#, fuzzy
+msgid "merged"
+msgstr "マージ済"
+
+#: frontend/src/composables/useChangeRequestActions.js:114
+#, fuzzy
+msgid "merging"
+msgstr "マージ中"
+
+#. Option for the 'Conflict Type' (Select) field in DocType 'Wiki Merge
+#. Conflict'
+#: wiki/frappe_wiki/doctype/wiki_merge_conflict/wiki_merge_conflict.json:41
+#, fuzzy
+msgid "meta"
+msgstr "メタ"
+
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.py:1122
+#, fuzzy
+msgid "move_node operation requires doc_key"
+msgstr "move_node操作にはdoc_keyが必要です"
+
+#: frontend/src/components/HistoryPanel.vue:199
+#, fuzzy
+msgid "moved"
+msgstr "移動済"
+
+#: frontend/src/components/NewSpaceDialog.vue:44
+#, fuzzy
+msgid "my-wiki-space"
+msgstr "my-wiki-space"
+
+#: wiki/templates/wiki/includes/search_modal.html:161
+#, fuzzy
+msgid "new tab"
+msgstr "新しいタブ"
+
+#: frontend/src/pages/ContributionReview.vue:77
+#, python-brace-format, fuzzy
+msgid "opened {0}"
+msgstr "{0}を開きました"
+
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.py:1154
+#, fuzzy
+msgid "operations must be a non-empty list"
+msgstr "操作は空でないリストである必要があります"
+
+#. Option for the 'Resolution' (Select) field in DocType 'Wiki Merge Conflict'
+#: wiki/frappe_wiki/doctype/wiki_merge_conflict/wiki_merge_conflict.json:79
+#, fuzzy
+msgid "ours"
+msgstr "ローカル"
+
+#: frontend/src/components/WikiDocumentList.vue:142
+#: frontend/src/pages/AllSpaces.vue:375
+#, fuzzy
+msgid "page"
+msgstr "ページ"
+
+#: frontend/src/components/DraftContributionPanel.vue:121
+#, fuzzy
+msgid "page-route"
+msgstr "ページルート"
+
+#: frontend/src/components/SpaceModeStrip.vue:364
+#: frontend/src/pages/AllSpaces.vue:375
+#, fuzzy
+msgid "pages"
+msgstr "ページ"
+
+#: frontend/src/components/HistoryPanel.vue:201
+#, fuzzy
+msgid "published"
+msgstr "公開済"
+
+#: frontend/src/components/HistoryPanel.vue:198
+#, python-brace-format, fuzzy
+msgid "renamed from {0}"
+msgstr "{0}から名前変更"
+
+#: frontend/src/pages/ContributionReview.vue:105
+#, fuzzy
+msgid "resolved"
+msgstr "解決済"
+
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.py:1115
+#, fuzzy
+msgid "restore_node operation requires doc_key"
+msgstr "restore_node操作にはdoc_keyが必要です"
+
+#: frontend/src/lib/versionHistory.js:10
+#, fuzzy
+msgid "saved the first version"
+msgstr "最初のバージョンを保存しました"
+
+#: frontend/src/components/WikiDocumentList.vue:116
+#, fuzzy
+msgid "space/page-url"
+msgstr "space/page-url"
+
+#: frontend/src/components/PageSettingsPanel.vue:48
+#, fuzzy
+msgid "space/section/page"
+msgstr "space/section/page"
+
+#: frontend/src/composables/useChangeRequestActions.js:71
+#, fuzzy
+msgid "submitting"
+msgstr "提出中"
+
+#: frontend/src/lib/versionHistory.js:8
+#, fuzzy
+msgid "synced from Git"
+msgstr "Gitから同期済"
+
+#: frontend/src/lib/versionHistory.js:7
+#, python-brace-format, fuzzy
+msgid "synced from {0}"
+msgstr "{0}から同期済"
+
+#. Option for the 'Git Reference Type' (Select) field in DocType 'Wiki GitHub
+#. Webhook Log'
+#: wiki/wiki/doctype/wiki_github_webhook_log/wiki_github_webhook_log.json:71
+#, fuzzy
+msgid "tag"
+msgstr "タグ"
+
+#: frontend/src/components/WikiDocumentList.vue:156
+#, fuzzy
+msgid "that will also be deleted."
+msgstr "も削除されます。"
+
+#. Option for the 'Resolution' (Select) field in DocType 'Wiki Merge Conflict'
+#: wiki/frappe_wiki/doctype/wiki_merge_conflict/wiki_merge_conflict.json:79
+#, fuzzy
+msgid "theirs"
+msgstr "リモート"
+
+#: frontend/src/components/CommandPalette.vue:115
+#: wiki/templates/wiki/includes/search_modal.html:167
+#, fuzzy
+msgid "to close"
+msgstr "閉じる"
+
+#: frontend/src/components/CommandPalette.vue:107
+#: wiki/templates/wiki/includes/search_modal.html:144
+#, fuzzy
+msgid "to navigate"
+msgstr "移動する"
+
+#: frontend/src/components/CommandPalette.vue:120
+#: wiki/templates/wiki/includes/search_modal.html:176
+msgid "to open"
+msgstr "で開く"
+
+#: frontend/src/components/CommandPalette.vue:111
+#: wiki/templates/wiki/includes/search_modal.html:150
+#, fuzzy
+msgid "to select"
+msgstr "選択する"
+
+#. Option for the 'Conflict Type' (Select) field in DocType 'Wiki Merge
+#. Conflict'
+#: wiki/frappe_wiki/doctype/wiki_merge_conflict/wiki_merge_conflict.json:41
+#, fuzzy
+msgid "tree"
+msgstr "ツリー"
+
+#: frontend/src/components/HistoryPanel.vue:202
+#, fuzzy
+msgid "unpublished"
+msgstr "未公開"
+
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.py:1095
+#, fuzzy
+msgid "update_content operation requires content"
+msgstr "update_content操作にはコンテンツが必要です"
+
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.py:1093
+#, fuzzy
+msgid "update_content operation requires doc_key"
+msgstr "update_content操作にはdoc_keyが必要です"
+
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.py:1084
+#, fuzzy
+msgid "update_node operation requires doc_key"
+msgstr "update_node操作にはdoc_keyが必要です"
+
+#. Description of the 'Assets Prepend' (Data) field in DocType 'Migrate To
+#. Wiki'
+#: wiki/wiki/doctype/migrate_to_wiki/migrate_to_wiki.json:39
+#, fuzzy
+msgid "with docs base url"
+msgstr "ドキュメントベースURL付き"
+
+#: frontend/src/components/PageDiff.vue:188
+#, python-brace-format, fuzzy
+msgid "{0} added"
+msgstr "{0} が追加されました"
+
+#: frontend/src/pages/Contributions.vue:281
+#, python-brace-format, fuzzy
+msgid "{0} change requests"
+msgstr "{0}件の変更リクエスト"
+
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.py:1734
+#, python-brace-format, fuzzy
+msgid "{0} conflict(s) still unresolved."
+msgstr "{0}件の競合がまだ未解決です。"
+
+#: wiki/wiki/doctype/wiki_space/wiki_space.js:69
+#, python-brace-format, fuzzy
+msgid "{0} documents updated successfully"
+msgstr "{0}件のドキュメントが正常に更新されました"
+
+#: frontend/src/components/PageDiff.vue:189
+#, python-brace-format, fuzzy
+msgid "{0} edited"
+msgstr "{0}編集済"
+
+#: wiki/wiki/git_sync.py:109
+#, python-brace-format, fuzzy
+msgid "{0} is not a folder."
+msgstr "{0}はフォルダではありません。"
+
+#: frontend/src/components/PageSettingsPanel.vue:210
+#, python-brace-format, fuzzy
+msgid "{0} min"
+msgstr "{0}分"
+
+#: frontend/src/components/PageMetaLine.vue:80
+#, python-brace-format, fuzzy
+msgid "{0} min read"
+msgstr "読取時間: {0}分"
+
+#: wiki/wiki/git_sync.py:666
+#, python-brace-format, fuzzy
+msgid "{0} must contain a mapping with a sidebar key."
+msgstr "{0}にはサイドバーキーを含むマッピングが含まれている必要があります。"
+
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.py:1836
+#, python-brace-format, fuzzy
+msgid "{0} new conflict(s) detected during merge retry."
+msgstr "マージ再試行中に{0}件の新しい競合が検出されました。"
+
+#: frontend/src/components/ChangeRequestsPanel.vue:141
+#: frontend/src/components/HistoryPanel.vue:219
+#: frontend/src/components/SpaceSettings/GeneralPanel.vue:177
+#: frontend/src/pages/ContributionReview.vue:414
+#, python-brace-format, fuzzy
+msgid "{0} pages"
+msgstr "{0}ページ"
+
+#: frontend/src/components/LibrarySidebar.vue:206
+#, python-brace-format, fuzzy
+msgid "{0} pinned"
+msgstr "{0}件ピン留め済"
+
+#: frontend/src/components/PageDiff.vue:190
+#, python-brace-format, fuzzy
+msgid "{0} removed"
+msgstr "{0}件削除済"
+
+#: frontend/src/components/PageDiff.vue:218
+#, python-brace-format, fuzzy
+msgid "{0} unchanged blocks"
+msgstr "{0}件の変更なしブロック"
+
+#: frontend/src/components/LibrarySidebar.vue:206
+#, python-brace-format, fuzzy
+msgid "{0} unpinned"
+msgstr "{0}件ピン留め解除済"
+
+#: frontend/src/components/PageMetaLine.vue:87
+#, python-brace-format, fuzzy
+msgid "{0} views in last 30 days"
+msgstr "過去30日間の表示数: {0}"
+
+#: frontend/src/components/SpaceModeStrip.vue:364
+#, python-brace-format, fuzzy
+msgid "{0} {1} changed"
+msgstr "{0} {1}変更済"
+
+#. Count format of shortcut in the Wiki Workspace
+#: wiki/wiki/workspace/wiki/wiki.json:31
+#, python-brace-format, fuzzy
+msgid "{} Published"
+msgstr "{} 公開済"
+
+#. Count format of shortcut in the Wiki Workspace
+#: wiki/wiki/workspace/wiki/wiki.json:62
+#, python-brace-format, fuzzy
+msgid "{} Under Review"
+msgstr "{} レビュー中"

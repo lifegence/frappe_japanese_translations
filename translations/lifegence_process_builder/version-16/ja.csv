@@ -1,0 +1,53 @@
+"A change notified by the site is not in the catalog yet (a version is in review, or the last attempt failed). Retried every hour.",サイトから通知された変更が、まだカタログに入っていません（版がレビュー中か、前回の取り込みが失敗）。1時間ごとに再試行します。
+AI Draft,AI の下書き
+AI Drafting (LLM),AI による下書き（LLM）
+AI Unreviewed,AI 作成・未レビュー
+App Modules,アプリのモジュール
+App Skills Bundle,アプリスキルのバンドル
+App Skills Generated On,アプリスキルの生成日時
+App Skills Hash,アプリスキルのハッシュ
+App Skills Pending,アプリスキルの未反映
+App Skills Snapshot,アプリスキルのスナップショット
+App Skills Status,アプリスキルの状態
+App Skills Version,アプリスキルの版
+Apps Published to the AI,AI に公開するアプリ
+Captured On,取得日時
+Checkpoint,チェックポイント
+Checkpoints,チェックポイント
+Configuration File (JSON),設定ファイル（JSON）
+Done Outside Frappe,Frappe の外で行う
+"Each DocType listed here gets skills that operate it (read; write and finalize when allowed). Read the configuration again after a change, then generate the app skills.",ここに挙げた DocType ごとに、それを操作するスキル（読み取り、許可されていれば書き込みと確定）を作ります。変更したら設定を読み直してから、アプリスキルを生成してください。
+Enable AI Drafting,AI による下書きを使う
+Fit/Gap Result,フィット＆ギャップの結果
+Frappe DocType,Frappe の DocType
+Frappe Role,Frappe のロール
+Generated On,生成日時
+Hierarchy ID,階層 ID
+Inputs,インプット
+Japanese Name Status,日本語名の状態
+Level to Detail,詳細化するレベル
+LiteLLM Proxy URL,LiteLLM プロキシの URL
+LiteLLM Virtual Key,LiteLLM の仮想キー
+"Modules (one per line) whose DocTypes are business apps although they are not custom DocTypes, e.g. the modules of a customer's or partner's app. Custom DocTypes are apps without this.",カスタム DocType ではないが、その DocType を業務アプリとして扱うモジュール（1行に1つ。例：お客様やパートナーのアプリのモジュール）。カスタム DocType は、ここに書かなくてもアプリとして扱います。
+Names the app skills (e.g. ACME). Empty: the Tenant Code of a project whose Target Site is this site,アプリスキルの名前（例：ACME）。空欄なら、このサイトを対象サイトとするプロジェクトのテナントコード
+Or Import a File,またはファイルを取り込む
+Outputs,アウトプット
+Press: listed here by an operator. Site: published from the tenant's DocType form.,Press：運用担当がここに登録したもの。サイト：テナントの DocType の画面から公開したもの。
+Process,プロセス
+Published DocTypes,公開する DocType
+Read Through the REST API,REST API で読み取る
+Rejected References,却下した参照
+Reviewed,レビュー済み
+Reviewed On,レビュー日時
+Site URL,サイトの URL
+The DocType name on the target site,対象サイトでの DocType 名
+Unreviewed,未レビュー
+deprecated,非推奨
+draft,下書き
+equals,等しい
+finance,財務
+listed,登録済み
+manufacturing,製造
+not_equals,等しくない
+retired,廃止
+sme,中小企業

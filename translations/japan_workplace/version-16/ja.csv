@@ -1,0 +1,9 @@
+"Approval route of ringis by type, company and amount range (the ringi authority rules).",稟議の種類・会社・金額の範囲ごとの承認ルート（稟議の決裁権限規程）。
+Approve / Send Back / Reject: the approver. Apply / Withdraw: the applicant. Confirm Read: a circulation recipient. Facility bookings: Approve and Reject only,承認・差し戻し・却下：承認者。申請・取り下げ：申請者。既読確認：回覧の受信者。施設予約は承認と却下のみ
+Departments,部署
+Document types that need a decided ringi before they can be submitted.,決裁済みの稟議がないと提出できない文書の種類。
+Facility Manager,施設管理者
+Facility Quantity,施設の数量
+Repeat Of,繰り返し元
+"Ringi and facility-booking actions as a document: approve, send back or reject (approvers), apply or withdraw (the applicant of a ringi), confirm read (circulation). Create it as a draft, then submit it: submitting performs the action as you, exactly like the button on the form.",稟議と施設予約の操作を文書として行います：承認・差し戻し・却下（承認者）、申請・取り下げ（稟議の申請者）、既読確認（回覧）。下書きで作成して提出すると、画面のボタンを押したときと同じ操作があなたとして実行されます。
+Who may approve ringis for a user during a period (delegation).,期間中、あるユーザーに代わって稟議を承認できる人（代理承認）。

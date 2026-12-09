@@ -1,0 +1,870 @@
+# Translations template for Telephony.
+# Copyright (C) 2026 Frappe Technologies Pvt. Ltd.
+# This file is distributed under the same license as the Telephony project.
+# Automatically generated, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Telephony VERSION\n"
+"Report-Msgid-Bugs-To: pratik@frappe.io\n"
+"POT-Creation-Date: 2026-12-09 05:33+0000\n"
+"PO-Revision-Date: 2026-12-09 05:33+0000\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: none\n"
+"Language: ja\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.18.0\n"
+
+#. Label of the app_name (Data) field in DocType 'TP Twilio Settings'
+#: telephony/ftelephony/doctype/tp_twilio_settings/tp_twilio_settings.json:111
+#, fuzzy
+msgid " App Name"
+msgstr " アプリ名"
+
+#. Label of the api_key (Data) field in DocType 'TP Exotel Settings'
+#. Label of the api_key (Data) field in DocType 'TP Twilio Settings'
+#: telephony/ftelephony/doctype/tp_exotel_settings/tp_exotel_settings.json:80
+#: telephony/ftelephony/doctype/tp_twilio_settings/tp_twilio_settings.json:83
+#, fuzzy
+msgid "API Key"
+msgstr "APIキー"
+
+#. Label of the api_secret (Password) field in DocType 'TP Twilio Settings'
+#: telephony/ftelephony/doctype/tp_twilio_settings/tp_twilio_settings.json:103
+#, fuzzy
+msgid "API Secret"
+msgstr "APIシークレット"
+
+#. Label of the api_token (Password) field in DocType 'TP Exotel Settings'
+#: telephony/ftelephony/doctype/tp_exotel_settings/tp_exotel_settings.json:92
+#, fuzzy
+msgid "API Token"
+msgstr "APIトークン"
+
+#. Label of the account_sid (Data) field in DocType 'TP Exotel Settings'
+#. Label of the account_sid (Data) field in DocType 'TP Twilio Settings'
+#: telephony/ftelephony/doctype/tp_exotel_settings/tp_exotel_settings.json:48
+#: telephony/ftelephony/doctype/tp_twilio_settings/tp_twilio_settings.json:59
+#, fuzzy
+msgid "Account SID"
+msgstr "アカウントSID"
+
+#: telephony/twilio/twilio_handler.py:152
+#, fuzzy
+msgid "Agent is unavailable to take the call, please call after some time."
+msgstr "担当者が離席中のため電話に出られません。しばらくしてからおかけ直しください。"
+
+#. Name of a role
+#: telephony/ftelephony/doctype/tp_exotel_settings/tp_exotel_settings.json:129
+#: telephony/ftelephony/doctype/tp_twilio_settings/tp_twilio_settings.json:157
+#, fuzzy
+msgid "All"
+msgstr "すべて"
+
+#. Label of the attempts (Int) field in DocType 'TP OTP'
+#: telephony/ftelephony/doctype/tp_otp/tp_otp.json:77
+#, fuzzy
+msgid "Attempts"
+msgstr "試行回数"
+
+#. Label of the auth_token (Password) field in DocType 'TP Twilio Settings'
+#: telephony/ftelephony/doctype/tp_twilio_settings/tp_twilio_settings.json:71
+#, fuzzy
+msgid "Auth Token"
+msgstr "認証トークン"
+
+#. Option for the 'Status' (Select) field in DocType 'TP Call Log'
+#: telephony/ftelephony/doctype/tp_call_log/tp_call_log.json:62
+#, fuzzy
+msgid "Busy"
+msgstr "ビジー"
+
+#. Label of the receiver (Link) field in DocType 'TP Call Log'
+#: telephony/ftelephony/doctype/tp_call_log/tp_call_log.json:106
+msgid "Call Received By"
+msgstr "通話受領済"
+
+#. Description of the 'Duration' (Duration) field in DocType 'TP Call Log'
+#: telephony/ftelephony/doctype/tp_call_log/tp_call_log.json:66
+#, fuzzy
+msgid "Call duration in seconds"
+msgstr "通話時間 (秒)"
+
+#. Label of the caller (Link) field in DocType 'TP Call Log'
+#: telephony/ftelephony/doctype/tp_call_log/tp_call_log.json:113
+#, fuzzy
+msgid "Caller"
+msgstr "発信者"
+
+#. Option for the 'Status' (Select) field in DocType 'TP Call Log'
+#: telephony/ftelephony/doctype/tp_call_log/tp_call_log.json:62
+#, fuzzy
+msgid "Canceled"
+msgstr "キャンセル済"
+
+#: telephony/twilio/sms.py:97
+#, fuzzy
+msgid "Cannot send an empty SMS."
+msgstr "空のSMSは送信できません。"
+
+#. Label of the channel (Select) field in DocType 'TP OTP'
+#: telephony/ftelephony/doctype/tp_otp/tp_otp.json:29
+msgid "Channel"
+msgstr "チャンネル"
+
+#. Option for the 'Status' (Select) field in DocType 'TP Call Log'
+#: telephony/ftelephony/doctype/tp_call_log/tp_call_log.json:62
+msgid "Completed"
+msgstr "完了"
+
+#. Option for the 'Device' (Select) field in DocType 'TP Telephony Agent'
+#: telephony/ftelephony/doctype/tp_telephony_agent/tp_telephony_agent.json:80
+#, fuzzy
+msgid "Computer"
+msgstr "コンピュータ"
+
+#: telephony/ftelephony/doctype/tp_otp_settings/tp_otp_settings.py:109
+#, python-brace-format, fuzzy
+msgid ""
+"Could not reach Twilio to confirm {0}. Check the Twilio credentials and "
+"connectivity, or disable SMS to save."
+msgstr "{0}の確認のためにTwilioに接続できませんでした。Twilioの認証情報と接続を確認するか、保存のためにSMSを無効にしてください。"
+
+#: telephony/twilio/sms.py:126
+#, fuzzy
+msgid "Could not send the SMS. Please try again later."
+msgstr "SMSを送信できませんでした。後ほどもう一度お試しください。"
+
+#. Label of the default_medium (Select) field in DocType 'TP Telephony Agent'
+#: telephony/ftelephony/doctype/tp_telephony_agent/tp_telephony_agent.json:55
+#, fuzzy
+msgid "Default Medium"
+msgstr "デフォルトの媒体"
+
+#. Option for the 'Status' (Select) field in DocType 'TP SMS Log'
+#: telephony/ftelephony/doctype/tp_sms_log/tp_sms_log.json:41
+#, fuzzy
+msgid "Delivered"
+msgstr "納品済"
+
+#. Label of the call_receiving_device (Select) field in DocType 'TP Telephony
+#. Agent'
+#: telephony/ftelephony/doctype/tp_telephony_agent/tp_telephony_agent.json:79
+#, fuzzy
+msgid "Device"
+msgstr "デバイス"
+
+#. Label of the duration (Duration) field in DocType 'TP Call Log'
+#: telephony/ftelephony/doctype/tp_call_log/tp_call_log.json:70
+msgid "Duration"
+msgstr "期間"
+
+#. Option for the 'Channel' (Select) field in DocType 'TP OTP'
+#: telephony/ftelephony/doctype/tp_otp/tp_otp.json:30
+msgid "Email"
+msgstr "メール"
+
+#. Label of the email_otp_subject (Data) field in DocType 'TP OTP Settings'
+#: telephony/ftelephony/doctype/tp_otp_settings/tp_otp_settings.json:107
+#, fuzzy
+msgid "Email OTP Subject"
+msgstr "メールOTP件名"
+
+#. Label of the enable_email_otp (Check) field in DocType 'TP OTP Settings'
+#: telephony/ftelephony/doctype/tp_otp_settings/tp_otp_settings.json:39
+#, fuzzy
+msgid "Enable Email OTP"
+msgstr "メールOTPを有効化"
+
+#. Label of the enabled (Check) field in DocType 'TP OTP Settings'
+#: telephony/ftelephony/doctype/tp_otp_settings/tp_otp_settings.json:32
+#, fuzzy
+msgid "Enable SMS (Twilio)"
+msgstr "SMS (Twilio) を有効化"
+
+#. Label of the enabled (Check) field in DocType 'TP Exotel Settings'
+#. Label of the enabled (Check) field in DocType 'TP Twilio Settings'
+#: telephony/ftelephony/doctype/tp_exotel_settings/tp_exotel_settings.json:26
+#: telephony/ftelephony/doctype/tp_twilio_settings/tp_twilio_settings.json:36
+msgid "Enabled"
+msgstr "有効"
+
+#. Label of the end_time (Datetime) field in DocType 'TP Call Log'
+#: telephony/ftelephony/doctype/tp_call_log/tp_call_log.json:124
+msgid "End Time"
+msgstr "終了時刻"
+
+#. Label of the error (Small Text) field in DocType 'TP SMS Log'
+#: telephony/ftelephony/doctype/tp_sms_log/tp_sms_log.json:96
+msgid "Error"
+msgstr "エラー"
+
+#. Option for the 'Telephony Medium' (Select) field in DocType 'TP Call Log'
+#. Option for the 'Default Medium' (Select) field in DocType 'TP Telephony
+#. Agent'
+#. Label of the exotel (Check) field in DocType 'TP Telephony Agent'
+#: telephony/ftelephony/doctype/tp_call_log/tp_call_log.json:37
+#: telephony/ftelephony/doctype/tp_telephony_agent/tp_telephony_agent.json:56
+#: telephony/ftelephony/doctype/tp_telephony_agent/tp_telephony_agent.json:90
+#, fuzzy
+msgid "Exotel"
+msgstr "Exotel"
+
+#: telephony/exotel/handler.py:128
+#, fuzzy
+msgid "Exotel Exception"
+msgstr "Exotel例外"
+
+#. Label of the exotel_number (Data) field in DocType 'TP Telephony Agent'
+#: telephony/ftelephony/doctype/tp_telephony_agent/tp_telephony_agent.json:96
+#, fuzzy
+msgid "Exotel Number"
+msgstr "Exotel番号"
+
+#: telephony/exotel/handler.py:94
+#, fuzzy
+msgid "Exotel Number Missing"
+msgstr "Exotel番号が見つかりません"
+
+#: telephony/exotel/handler.py:99
+#, python-brace-format, fuzzy
+msgid "Exotel Number {0} is not valid"
+msgstr "Exotel番号 {0} は無効です"
+
+#. Label of the expires_at (Datetime) field in DocType 'TP OTP'
+#: telephony/ftelephony/doctype/tp_otp/tp_otp.json:88
+#, fuzzy
+msgid "Expires At"
+msgstr "期限切れ日時"
+
+#. Option for the 'Status' (Select) field in DocType 'TP Call Log'
+#. Option for the 'Status' (Select) field in DocType 'TP SMS Log'
+#: telephony/ftelephony/doctype/tp_call_log/tp_call_log.json:62
+#: telephony/ftelephony/doctype/tp_sms_log/tp_sms_log.json:41
+#, fuzzy
+msgid "Failed"
+msgstr "失敗"
+
+#: telephony/twilio/api.py:180
+#, fuzzy
+msgid "Failed to capture Twilio recording"
+msgstr "Twilioの録音の取得に失敗しました"
+
+#: telephony/twilio/api.py:205
+#, fuzzy
+msgid "Failed to update Twilio call status"
+msgstr "Twilio通話ステータスの更新に失敗しました"
+
+#. Label of the from (Data) field in DocType 'TP Call Log'
+#. Label of the from (Data) field in DocType 'TP SMS Log'
+#: telephony/ftelephony/doctype/tp_call_log/tp_call_log.json:55
+#: telephony/ftelephony/doctype/tp_sms_log/tp_sms_log.json:60
+msgid "From"
+msgstr "から"
+
+#. Option for the 'Purpose' (Select) field in DocType 'TP SMS Log'
+#: telephony/ftelephony/doctype/tp_sms_log/tp_sms_log.json:31
+msgid "General"
+msgstr "一般"
+
+#. Label of the id (Data) field in DocType 'TP Call Log'
+#: telephony/ftelephony/doctype/tp_call_log/tp_call_log.json:47
+#, fuzzy
+msgid "ID"
+msgstr "ID"
+
+#. Option for the 'Status' (Select) field in DocType 'TP Call Log'
+#: telephony/ftelephony/doctype/tp_call_log/tp_call_log.json:62
+#, fuzzy
+msgid "In Progress"
+msgstr "進行中"
+
+#. Option for the 'Type' (Select) field in DocType 'TP Call Log'
+#: telephony/ftelephony/doctype/tp_call_log/tp_call_log.json:99
+msgid "Incoming"
+msgstr "受信"
+
+#. Option for the 'Status' (Select) field in DocType 'TP Call Log'
+#: telephony/ftelephony/doctype/tp_call_log/tp_call_log.json:62
+msgid "Initiated"
+msgstr "開始済み"
+
+#: telephony/exotel/handler.py:76
+#, fuzzy
+msgid "Integration Not Enabled"
+msgstr "連携が有効化されていません"
+
+#: telephony/ftelephony/doctype/tp_twilio_settings/tp_twilio_settings.py:42
+#, fuzzy
+msgid "Invalid Account SID or Auth Token."
+msgstr "無効なアカウントSIDまたは認証トークンです。"
+
+#: telephony/exotel/handler.py:100
+#, fuzzy
+msgid "Invalid Exotel Number"
+msgstr "無効なExotel番号"
+
+#: telephony/twilio/api.py:31
+#, fuzzy
+msgid "Invalid Twilio request signature"
+msgstr "無効なTwilioリクエスト署名"
+
+#: telephony/ftelephony/doctype/tp_exotel_settings/tp_exotel_settings.py:27
+#, fuzzy
+msgid "Invalid credentials"
+msgstr "無効な認証情報"
+
+#. Label of the is_primary (Check) field in DocType 'TP Telephony Phone'
+#: telephony/ftelephony/doctype/tp_telephony_phone/tp_telephony_phone.json:25
+#, fuzzy
+msgid "Is Primary"
+msgstr "プライマリである"
+
+#. Label of the is_verified (Check) field in DocType 'TP OTP'
+#: telephony/ftelephony/doctype/tp_otp/tp_otp.json:58
+#, fuzzy
+msgid "Is Verified"
+msgstr "検証済"
+
+#. Label of the links (Table) field in DocType 'TP Call Log'
+#: telephony/ftelephony/doctype/tp_call_log/tp_call_log.json:133
+msgid "Links"
+msgstr "リンク"
+
+#. Option for the 'Telephony Medium' (Select) field in DocType 'TP Call Log'
+#: telephony/ftelephony/doctype/tp_call_log/tp_call_log.json:37
+#, fuzzy
+msgid "Manual"
+msgstr "手動"
+
+#. Description of the 'Send SMS Rate Limit (per hour)' (Int) field in DocType
+#. 'TP OTP Settings'
+#: telephony/ftelephony/doctype/tp_otp_settings/tp_otp_settings.json
+#, fuzzy
+msgid ""
+"Maximum plain SMS one client may send per hour via send_sms. Set to 0 for no"
+" limit — do that only when a trusted backend does the sending. OTP endpoints"
+" are limited separately, per recipient."
+msgstr ""
+"send_sms経由で1クライアントが1時間あたりに送信できる通常のSMSの最大数です。制限なしにするには0に設定します。これは信頼できるバックエンドが送信を行う場合のみ行ってください。OTPのエンドポイントは受信者ごとに個別に制限されます。"
+
+#. Label of the medium (Data) field in DocType 'TP Call Log'
+#: telephony/ftelephony/doctype/tp_call_log/tp_call_log.json:75
+msgid "Medium"
+msgstr "中"
+
+#. Label of the message (Small Text) field in DocType 'TP SMS Log'
+#: telephony/ftelephony/doctype/tp_sms_log/tp_sms_log.json:66
+msgid "Message"
+msgstr "メッセージ"
+
+#. Label of the mobile_no (Data) field in DocType 'TP Telephony Agent'
+#: telephony/ftelephony/doctype/tp_telephony_agent/tp_telephony_agent.json:50
+#, fuzzy
+msgid "Mobile No."
+msgstr "携帯電話番号"
+
+#: telephony/exotel/handler.py:106
+#, fuzzy
+msgid "Mobile Number Missing"
+msgstr "携帯電話番号が見つかりません"
+
+#. Option for the 'Status' (Select) field in DocType 'TP Call Log'
+#: telephony/ftelephony/doctype/tp_call_log/tp_call_log.json:62
+#, fuzzy
+msgid "No Answer"
+msgstr "回答なし"
+
+#. Label of the notification_log (Link) field in DocType 'TP OTP'
+#: telephony/ftelephony/doctype/tp_otp/tp_otp.json:101
+#, fuzzy
+msgid "Notification Log"
+msgstr "通知ログ"
+
+#. Label of the number (Data) field in DocType 'TP Telephony Phone'
+#: telephony/ftelephony/doctype/tp_telephony_phone/tp_telephony_phone.json:17
+msgid "Number"
+msgstr "番号"
+
+#. Description of the 'OTP Max Attempts' (Int) field in DocType 'TP OTP
+#. Settings'
+#: telephony/ftelephony/doctype/tp_otp_settings/tp_otp_settings.json:89
+#, fuzzy
+msgid "Number of incorrect attempts allowed before an OTP is invalidated."
+msgstr "OTPが無効化されるまでに許可される誤った試行回数。"
+
+#. Label of the section_break_otp (Section Break) field in DocType 'TP OTP
+#. Settings'
+#. Option for the 'Purpose' (Select) field in DocType 'TP SMS Log'
+#: telephony/ftelephony/doctype/tp_otp_settings/tp_otp_settings.json:66
+#: telephony/ftelephony/doctype/tp_sms_log/tp_sms_log.json:31
+#, fuzzy
+msgid "OTP"
+msgstr "OTP"
+
+#. Label of the otp_expiry_in_seconds (Int) field in DocType 'TP OTP Settings'
+#: telephony/ftelephony/doctype/tp_otp_settings/tp_otp_settings.json:80
+#, fuzzy
+msgid "OTP Expiry (In Seconds)"
+msgstr "OTP有効期限（秒）"
+
+#: telephony/ftelephony/doctype/tp_otp_settings/tp_otp_settings.py:49
+#, fuzzy
+msgid "OTP Expiry (in seconds) must be at least 1."
+msgstr "OTP有効期限（秒）は1以上である必要があります。"
+
+#. Label of the otp_hash (Data) field in DocType 'TP OTP'
+#: telephony/ftelephony/doctype/tp_otp/tp_otp.json:69
+#, fuzzy
+msgid "OTP Hash"
+msgstr "OTPハッシュ"
+
+#. Label of the otp_length (Int) field in DocType 'TP OTP Settings'
+#: telephony/ftelephony/doctype/tp_otp_settings/tp_otp_settings.json:72
+#, fuzzy
+msgid "OTP Length"
+msgstr "OTPの長さ"
+
+#: telephony/ftelephony/doctype/tp_otp_settings/tp_otp_settings.py:43
+#, python-brace-format, fuzzy
+msgid "OTP Length must be at least {0}."
+msgstr "OTPの長さは{0}以上である必要があります。"
+
+#. Label of the otp_max_attempts (Int) field in DocType 'TP OTP Settings'
+#: telephony/ftelephony/doctype/tp_otp_settings/tp_otp_settings.json:92
+#, fuzzy
+msgid "OTP Max Attempts"
+msgstr "OTP最大試行回数"
+
+#: telephony/ftelephony/doctype/tp_otp_settings/tp_otp_settings.py:55
+#, fuzzy
+msgid "OTP Max Attempts must be at least 1."
+msgstr "OTP最大試行回数は1以上である必要があります。"
+
+#. Label of the otp_message_template (Small Text) field in DocType 'TP OTP
+#. Settings'
+#: telephony/ftelephony/doctype/tp_otp_settings/tp_otp_settings.json:100
+#, fuzzy
+msgid "OTP Message Template"
+msgstr "OTPメッセージテンプレート"
+
+#: telephony/ftelephony/doctype/tp_otp_settings/tp_otp_settings.py:71
+#, python-brace-format, fuzzy
+msgid "OTP Message Template has an unknown placeholder: {0}."
+msgstr "OTPメッセージテンプレートに不明なプレースホルダーが含まれています: {0}。"
+
+#: telephony/ftelephony/doctype/tp_otp_settings/tp_otp_settings.py:78
+#, python-brace-format, fuzzy
+msgid "OTP Message Template is malformed: {0}."
+msgstr "OTPメッセージテンプレートの形式が不正です: {0}。"
+
+#: telephony/ftelephony/doctype/tp_otp_settings/tp_otp_settings.py:60
+#, python-brace-format, fuzzy
+msgid "OTP Message Template must contain the {otp} placeholder."
+msgstr "OTPメッセージテンプレートには{otp}プレースホルダーが含まれている必要があります。"
+
+#. Option for the 'Type' (Select) field in DocType 'TP Call Log'
+#: telephony/ftelephony/doctype/tp_call_log/tp_call_log.json:99
+msgid "Outgoing"
+msgstr "送信"
+
+#. Option for the 'Device' (Select) field in DocType 'TP Telephony Agent'
+#: telephony/ftelephony/doctype/tp_telephony_agent/tp_telephony_agent.json:80
+msgid "Phone"
+msgstr "電話番号"
+
+#: telephony/email_otp.py:47
+#, fuzzy
+msgid "Please enable Email OTP in TP OTP Settings."
+msgstr "TP OTP設定でメールOTPを有効にしてください。"
+
+#: telephony/twilio/sms.py:57
+#, fuzzy
+msgid "Please enable SMS in TP OTP Settings to send SMS."
+msgstr "SMSを送信するには、TP OTP設定でSMSを有効にしてください。"
+
+#: telephony/ftelephony/doctype/tp_otp_settings/tp_otp_settings.py:27
+#, fuzzy
+msgid "Please enable and configure TP Twilio Settings first."
+msgstr "最初にTP Twilio設定を有効にして構成してください。"
+
+#: telephony/twilio/sms.py:102
+#, fuzzy
+msgid "Please enable and configure TP Twilio Settings to send SMS."
+msgstr "SMSを送信するには、TP Twilio設定を有効にして構成してください。"
+
+#: telephony/twilio/twilio_handler.py:124
+#, fuzzy
+msgid "Please enable twilio to proceed."
+msgstr "続行するにはTwilioを有効にしてください。"
+
+#: telephony/email_otp.py:39
+#, fuzzy
+msgid "Please provide a single email address."
+msgstr "単一のメールアドレスを入力してください。"
+
+#: telephony/email_otp.py:35
+#, fuzzy
+msgid "Please provide a valid email address."
+msgstr "有効なメールアドレスを入力してください。"
+
+#: telephony/twilio/sms.py:95 telephony/twilio/sms.py:181
+#: telephony/twilio/sms.py:219
+#, fuzzy
+msgid "Please provide a valid phone number."
+msgstr "有効な電話番号を入力してください。"
+
+#: telephony/exotel/handler.py:76
+#, fuzzy
+msgid "Please setup Exotel intergration"
+msgstr "Exotel連携を設定してください"
+
+#. Label of the purpose (Data) field in DocType 'TP OTP'
+#. Label of the purpose (Select) field in DocType 'TP SMS Log'
+#: telephony/ftelephony/doctype/tp_otp/tp_otp.json:49
+#: telephony/ftelephony/doctype/tp_sms_log/tp_sms_log.json:30
+msgid "Purpose"
+msgstr "目的"
+
+#: telephony/otp.py:62
+#, python-brace-format, fuzzy
+msgid "Purpose cannot be longer than {0} characters."
+msgstr "目的は{0}文字以内である必要があります。"
+
+#. Option for the 'Status' (Select) field in DocType 'TP Call Log'
+#. Option for the 'Status' (Select) field in DocType 'TP SMS Log'
+#: telephony/ftelephony/doctype/tp_call_log/tp_call_log.json:62
+#: telephony/ftelephony/doctype/tp_sms_log/tp_sms_log.json:41
+msgid "Queued"
+msgstr "キュー待ち"
+
+#. Label of the recipient (Data) field in DocType 'TP OTP'
+#: telephony/ftelephony/doctype/tp_otp/tp_otp.json:38
+#, fuzzy
+msgid "Recipient"
+msgstr "受信者"
+
+#. Label of the record_calls (Check) field in DocType 'TP Twilio Settings'
+#: telephony/ftelephony/doctype/tp_twilio_settings/tp_twilio_settings.json:47
+#, fuzzy
+msgid "Record Calls"
+msgstr "通話の録音"
+
+#. Label of the record_call (Check) field in DocType 'TP Exotel Settings'
+#: telephony/ftelephony/doctype/tp_exotel_settings/tp_exotel_settings.json:37
+#, fuzzy
+msgid "Record Outgoing Calls"
+msgstr "発信通話の録音"
+
+#. Label of the recording_url (Data) field in DocType 'TP Call Log'
+#: telephony/ftelephony/doctype/tp_call_log/tp_call_log.json:119
+#, fuzzy
+msgid "Recording URL"
+msgstr "記録URL"
+
+#. Option for the 'Status' (Select) field in DocType 'TP Call Log'
+#: telephony/ftelephony/doctype/tp_call_log/tp_call_log.json:62
+#, fuzzy
+msgid "Ringing"
+msgstr "鳴動"
+
+#. Option for the 'Channel' (Select) field in DocType 'TP OTP'
+#: telephony/ftelephony/doctype/tp_otp/tp_otp.json:30
+#, fuzzy
+msgid "SMS"
+msgstr "SMS"
+
+#. Label of the sms_from_number (Data) field in DocType 'TP OTP Settings'
+#: telephony/ftelephony/doctype/tp_otp_settings/tp_otp_settings.json:50
+#, fuzzy
+msgid "SMS From Number"
+msgstr "SMS送信元番号"
+
+#. Label of the send_sms_rate_limit_per_hour (Int) field in DocType 'TP OTP
+#. Settings'
+#: telephony/ftelephony/doctype/tp_otp_settings/tp_otp_settings.json:59
+#, fuzzy
+msgid "Send SMS Rate Limit (per hour)"
+msgstr "SMS送信レート制限（1時間あたり）"
+
+#. Description of the 'Enable Email OTP' (Check) field in DocType 'TP OTP
+#. Settings'
+#: telephony/ftelephony/doctype/tp_otp_settings/tp_otp_settings.json:36
+#, fuzzy
+msgid ""
+"Sends OTPs over email using Frappe's configured outgoing Email Account, "
+"independent of Twilio."
+msgstr "Twilioとは独立して、Frappeの構成済みの送信メールアカウントを使用してメールでOTPを送信します。"
+
+#. Option for the 'Status' (Select) field in DocType 'TP SMS Log'
+#: telephony/ftelephony/doctype/tp_sms_log/tp_sms_log.json:41
+msgid "Sent"
+msgstr "送信済"
+
+#. Label of the sent_at (Datetime) field in DocType 'TP SMS Log'
+#: telephony/ftelephony/doctype/tp_sms_log/tp_sms_log.json:90
+#, fuzzy
+msgid "Sent At"
+msgstr "送信日時"
+
+#. Label of the sent_by (Link) field in DocType 'TP SMS Log'
+#: telephony/ftelephony/doctype/tp_sms_log/tp_sms_log.json:83
+#, fuzzy
+msgid "Sent By"
+msgstr "送信者"
+
+#. Label of the start_time (Datetime) field in DocType 'TP Call Log'
+#: telephony/ftelephony/doctype/tp_call_log/tp_call_log.json:80
+#, fuzzy
+msgid "Start Time"
+msgstr "開始時刻"
+
+#. Label of the status (Select) field in DocType 'TP Call Log'
+#. Label of the status (Select) field in DocType 'TP SMS Log'
+#: telephony/ftelephony/doctype/tp_call_log/tp_call_log.json:61
+#: telephony/ftelephony/doctype/tp_sms_log/tp_sms_log.json:40
+msgid "Status"
+msgstr "ステータス"
+
+#. Label of the subdomain (Data) field in DocType 'TP Exotel Settings'
+#: telephony/ftelephony/doctype/tp_exotel_settings/tp_exotel_settings.json:55
+#, fuzzy
+msgid "Subdomain"
+msgstr "サブドメイン"
+
+#. Name of a role
+#: telephony/ftelephony/doctype/tp_call_log/tp_call_log.json:154
+#: telephony/ftelephony/doctype/tp_exotel_settings/tp_exotel_settings.json:111
+#: telephony/ftelephony/doctype/tp_otp/tp_otp.json:124
+#: telephony/ftelephony/doctype/tp_otp_settings/tp_otp_settings.json:125
+#: telephony/ftelephony/doctype/tp_sms_log/tp_sms_log.json:118
+#: telephony/ftelephony/doctype/tp_telephony_agent/tp_telephony_agent.json:117
+#: telephony/ftelephony/doctype/tp_twilio_settings/tp_twilio_settings.json:139
+msgid "System Manager"
+msgstr "システム管理者"
+
+#. Name of a role
+#: telephony/ftelephony/doctype/tp_call_log/tp_call_log.json:166
+#: telephony/ftelephony/doctype/tp_sms_log/tp_sms_log.json:126
+#: telephony/ftelephony/doctype/tp_telephony_agent/tp_telephony_agent.json:129
+#, fuzzy
+msgid "TP Agent"
+msgstr "TPエージェント"
+
+#. Name of a DocType
+#: telephony/ftelephony/doctype/tp_call_log/tp_call_log.json:142
+#, fuzzy
+msgid "TP Call Log"
+msgstr "TP通話ログ"
+
+#. Name of a DocType
+#: telephony/ftelephony/doctype/tp_exotel_settings/tp_exotel_settings.json:102
+#, fuzzy
+msgid "TP Exotel Settings"
+msgstr "TP Exotel設定"
+
+#. Name of a role
+#: telephony/ftelephony/doctype/tp_call_log/tp_call_log.json:178
+#: telephony/ftelephony/doctype/tp_exotel_settings/tp_exotel_settings.json:121
+#: telephony/ftelephony/doctype/tp_otp/tp_otp.json:136
+#: telephony/ftelephony/doctype/tp_otp_settings/tp_otp_settings.json:135
+#: telephony/ftelephony/doctype/tp_sms_log/tp_sms_log.json:136
+#: telephony/ftelephony/doctype/tp_telephony_agent/tp_telephony_agent.json:141
+#: telephony/ftelephony/doctype/tp_twilio_settings/tp_twilio_settings.json:149
+#, fuzzy
+msgid "TP Manager"
+msgstr "TPマネージャー"
+
+#. Name of a DocType
+#: telephony/ftelephony/doctype/tp_otp/tp_otp.json:112
+#, fuzzy
+msgid "TP OTP"
+msgstr "TP OTP"
+
+#. Name of a DocType
+#: telephony/ftelephony/doctype/tp_otp_settings/tp_otp_settings.json:116
+#, fuzzy
+msgid "TP OTP Settings"
+msgstr "TP OTP設定"
+
+#. Name of a DocType
+#: telephony/ftelephony/doctype/tp_sms_log/tp_sms_log.json:106
+#, fuzzy
+msgid "TP SMS Log"
+msgstr "TP SMSログ"
+
+#. Name of a DocType
+#: telephony/ftelephony/doctype/tp_telephony_agent/tp_telephony_agent.json:105
+#, fuzzy
+msgid "TP Telephony Agent"
+msgstr "TPテレフォニーエージェント"
+
+#. Name of a DocType
+#: telephony/ftelephony/doctype/tp_telephony_phone/tp_telephony_phone.json:34
+#, fuzzy
+msgid "TP Telephony Phone"
+msgstr "TPテレフォニー電話"
+
+#. Name of a DocType
+#: telephony/ftelephony/doctype/tp_twilio_settings/tp_twilio_settings.json:130
+#, fuzzy
+msgid "TP Twilio Settings"
+msgstr "TP Twilio設定"
+
+#. Label of the telephony_medium (Select) field in DocType 'TP Call Log'
+#: telephony/ftelephony/doctype/tp_call_log/tp_call_log.json:36
+#, fuzzy
+msgid "Telephony Medium"
+msgstr "テレフォニーメディア"
+
+#. Description of the 'OTP Expiry (In Seconds)' (Int) field in DocType 'TP OTP
+#. Settings'
+#: telephony/ftelephony/doctype/tp_otp_settings/tp_otp_settings.json:77
+#, fuzzy
+msgid "Time in seconds before a generated OTP expires."
+msgstr "生成されたOTPの有効期限が切れるまでの時間（秒）。"
+
+#. Label of the to (Data) field in DocType 'TP Call Log'
+#. Label of the to (Data) field in DocType 'TP SMS Log'
+#: telephony/ftelephony/doctype/tp_call_log/tp_call_log.json:91
+#: telephony/ftelephony/doctype/tp_sms_log/tp_sms_log.json:52
+msgid "To"
+msgstr "宛先"
+
+#: telephony/otp.py:139
+#, fuzzy
+msgid "Too many incorrect attempts. Please try again later."
+msgstr "誤った試行回数が多すぎます。後で再度お試しください。"
+
+#. Label of the twiml_sid (Data) field in DocType 'TP Twilio Settings'
+#: telephony/ftelephony/doctype/tp_twilio_settings/tp_twilio_settings.json:91
+#, fuzzy
+msgid "TwiML SID"
+msgstr "TwiML SID"
+
+#. Option for the 'Telephony Medium' (Select) field in DocType 'TP Call Log'
+#. Option for the 'Default Medium' (Select) field in DocType 'TP Telephony
+#. Agent'
+#. Label of the twilio (Check) field in DocType 'TP Telephony Agent'
+#: telephony/ftelephony/doctype/tp_call_log/tp_call_log.json:37
+#: telephony/ftelephony/doctype/tp_telephony_agent/tp_telephony_agent.json:56
+#: telephony/ftelephony/doctype/tp_telephony_agent/tp_telephony_agent.json:66
+#, fuzzy
+msgid "Twilio"
+msgstr "Twilio"
+
+#: telephony/ftelephony/doctype/tp_twilio_settings/tp_twilio_settings.py:73
+#: telephony/ftelephony/doctype/tp_twilio_settings/tp_twilio_settings.py:74
+#, fuzzy
+msgid "Twilio API credential creation error."
+msgstr "Twilio API資格情報の作成エラー。"
+
+#. Label of the twilio_apps (Data) field in DocType 'TP Twilio Settings'
+#: telephony/ftelephony/doctype/tp_twilio_settings/tp_twilio_settings.json:121
+#, fuzzy
+msgid "Twilio Apps"
+msgstr "Twilioアプリ"
+
+#. Label of the twilio_number (Data) field in DocType 'TP Telephony Agent'
+#: telephony/ftelephony/doctype/tp_telephony_agent/tp_telephony_agent.json:72
+#, fuzzy
+msgid "Twilio Number"
+msgstr "Twilio番号"
+
+#. Label of the sid (Data) field in DocType 'TP SMS Log'
+#: telephony/ftelephony/doctype/tp_sms_log/tp_sms_log.json:77
+#, fuzzy
+msgid "Twilio SID"
+msgstr "Twilio SID"
+
+#: telephony/twilio/api.py:26
+#, fuzzy
+msgid "Twilio is not configured"
+msgstr "Twilioが設定されていません"
+
+#. Description of the 'SMS From Number' (Data) field in DocType 'TP OTP
+#. Settings'
+#: telephony/ftelephony/doctype/tp_otp_settings/tp_otp_settings.json:47
+#, fuzzy
+msgid ""
+"Twilio phone number (with country code) that SMS messages are sent from. "
+"Must be an SMS-capable number on the connected Twilio account."
+msgstr ""
+"SMSメッセージの送信元となるTwilioの電話番号（国番号付き）。接続されたTwilioアカウント上でSMS対応の番号である必要があります。"
+
+#. Label of the type (Select) field in DocType 'TP Call Log'
+#: telephony/ftelephony/doctype/tp_call_log/tp_call_log.json:98
+msgid "Type"
+msgstr "種類"
+
+#: telephony/exotel/handler.py:195
+#, fuzzy
+msgid "Unauthorized request"
+msgstr "不正なリクエスト"
+
+#. Option for the 'Status' (Select) field in DocType 'TP SMS Log'
+#: telephony/ftelephony/doctype/tp_sms_log/tp_sms_log.json:41
+#, fuzzy
+msgid "Undelivered"
+msgstr "未配達"
+
+#. Description of the 'OTP Message Template' (Small Text) field in DocType 'TP
+#. OTP Settings'
+#: telephony/ftelephony/doctype/tp_otp_settings/tp_otp_settings.json:97
+#, python-brace-format, fuzzy
+msgid ""
+"Use {otp} and {expiry_minutes} as placeholders. Used for both SMS and Email."
+msgstr "プレースホルダーとして{otp}および{expiry_minutes}を使用します。SMSとメールの両方で使用されます。"
+
+#. Label of the user (Link) field in DocType 'TP Telephony Agent'
+#: telephony/ftelephony/doctype/tp_telephony_agent/tp_telephony_agent.json:28
+msgid "User"
+msgstr "ユーザー"
+
+#. Label of the user_name (Data) field in DocType 'TP Telephony Agent'
+#: telephony/ftelephony/doctype/tp_telephony_agent/tp_telephony_agent.json:39
+msgid "User Name"
+msgstr "ユーザー名"
+
+#. Label of the verified_at (Datetime) field in DocType 'TP OTP'
+#: telephony/ftelephony/doctype/tp_otp/tp_otp.json:95
+#, fuzzy
+msgid "Verified At"
+msgstr "検証日時"
+
+#. Label of the webhook_verify_token (Data) field in DocType 'TP Exotel
+#. Settings'
+#: telephony/ftelephony/doctype/tp_exotel_settings/tp_exotel_settings.json:66
+#, fuzzy
+msgid "Webhook Verify Token"
+msgstr "Webhook検証トークン"
+
+#: telephony/exotel/handler.py:93
+#, fuzzy
+msgid "You do not have Exotel Number set in your Telephony Agent"
+msgstr "テレフォニーエージェントにExotel番号が設定されていません"
+
+#: telephony/exotel/handler.py:105
+#, fuzzy
+msgid "You do not have mobile number set in your Telephony Agent"
+msgstr "テレフォニーエージェントに携帯電話番号が設定されていません"
+
+#: telephony/otp.py:80
+#, fuzzy
+msgid ""
+"You hit the rate limit because of too many requests. Please try after "
+"sometime."
+msgstr "リクエストが多すぎるため、レート制限に達しました。しばらくしてから再試行してください。"
+
+#: telephony/ftelephony/doctype/tp_otp_settings/tp_otp_settings.py:116
+#, python-brace-format, fuzzy
+msgid "{0} is not a phone number on the connected Twilio account."
+msgstr "{0}は接続されたTwilioアカウント上の電話番号ではありません。"
+
+#: telephony/otp.py:235
+#, python-brace-format, fuzzy
+msgid "{0} is not a supported OTP channel. Use one of: {1}."
+msgstr "{0}はサポートされているOTPチャネルではありません。次のいずれかを使用してください: {1}。"

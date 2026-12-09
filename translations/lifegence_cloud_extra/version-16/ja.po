@@ -1,0 +1,6335 @@
+#
+msgid ""
+msgstr ""
+"Language: ja\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: japan_compliance
+#, fuzzy
+msgid "OLD3"
+msgstr "OLD3"
+
+#: japan_compliance
+#, fuzzy
+msgid "OLD5"
+msgstr "OLD5"
+
+#: japan_compliance
+#, fuzzy
+msgid "OLD8"
+msgstr "OLD8"
+
+#: japan_compliance
+#, fuzzy
+msgid "Phase 1"
+msgstr "フェーズ 1"
+
+#: japan_compliance
+#, fuzzy
+msgid "RED8"
+msgstr "RED8"
+
+#: japan_compliance
+#, fuzzy
+msgid "STD10"
+msgstr "STD10"
+
+#: lifegence_drive
+#, fuzzy
+msgid "0 for Guest, 1 for User, 2 for Manager"
+msgstr "ゲストは0、ユーザーは1、マネージャーは2"
+
+#: lifegence_drive
+#, fuzzy
+msgid "A file can have at most {0} named versions."
+msgstr "1つのファイルには最大 {0} 個のネームドバージョンを設定できます。"
+
+#: lifegence_drive
+#, fuzzy
+msgid "AWS Key"
+msgstr "AWSキー"
+
+#: lifegence_drive
+#, fuzzy
+msgid "AWS Secret"
+msgstr "AWSシークレット"
+
+#: lifegence_drive
+#, fuzzy
+msgid "Accepted On"
+msgstr "承認日"
+
+#: lifegence_drive
+#, fuzzy
+msgid "Access Level"
+msgstr "アクセスレベル"
+
+#: lifegence_drive
+#, fuzzy
+msgid "Account Request"
+msgstr "アカウントリクエスト"
+
+#: lifegence_drive
+#, fuzzy
+msgid "As Guest"
+msgstr "ゲストとして"
+
+#: lifegence_drive
+#, fuzzy
+msgid "Auto Detect Links"
+msgstr "リンクを自動検出"
+
+#: lifegence_drive
+#, fuzzy
+msgid ""
+"Can contain whatever meta value needed for the access log. Ex: Used to store"
+" access level 1,2,3 etc on a DriveDocShare"
+msgstr "アクセスログに必要なメタ値を格納できます。例: DriveDocShareでのアクセスレベル1、2、3などの保存に使用"
+
+#: lifegence_drive
+#, fuzzy
+msgid "Collabora is not configured on this site."
+msgstr "Collaboraはこのサイトで設定されていません。"
+
+#: lifegence_drive
+#, fuzzy
+msgid "Defaults to \"s3v4\". Some providers only support \"s3\"."
+msgstr "デフォルトは「s3v4」です。一部のプロバイダーは「s3」のみをサポートしています。"
+
+#: lifegence_drive
+#, fuzzy
+msgid "Disk"
+msgstr "ディスク"
+
+#: lifegence_drive
+#, fuzzy
+msgid "Do not mimic folder/file structure"
+msgstr "フォルダ/ファイル構造を模倣しない"
+
+#: lifegence_drive
+#, fuzzy
+msgid "DocType Name"
+msgstr "DocType名"
+
+#: lifegence_drive
+#, fuzzy
+msgid "Drive"
+msgstr "ドライブ"
+
+#: lifegence_drive
+#, fuzzy
+msgid "Drive Disk Settings"
+msgstr "ドライブ ディスク設定"
+
+#: lifegence_drive
+#, fuzzy
+msgid "Drive Entity Activity Log"
+msgstr "ドライブ エンティティ アクティビティログ"
+
+#: lifegence_drive
+#, fuzzy
+msgid "Drive Entity Log"
+msgstr "ドライブ エンティティログ"
+
+#: lifegence_drive
+#, fuzzy
+msgid "Drive Favourite"
+msgstr "ドライブ お気に入り"
+
+#: lifegence_drive
+#, fuzzy
+msgid "Drive Folder"
+msgstr "ドライブ フォルダ"
+
+#: lifegence_drive
+#, fuzzy
+msgid "Drive Notification"
+msgstr "ドライブ通知"
+
+#: lifegence_drive
+#, fuzzy
+msgid "Drive Permission"
+msgstr "ドライブ権限"
+
+#: lifegence_drive
+#, fuzzy
+msgid "Drive Settings"
+msgstr "ドライブ設定"
+
+#: lifegence_drive
+#, fuzzy
+msgid "Drive Team"
+msgstr "ドライブチーム"
+
+#: lifegence_drive
+#, fuzzy
+msgid "Drive Team Member"
+msgstr "ドライブ チームメンバー"
+
+#: lifegence_drive
+#, fuzzy
+msgid "Drive User Invitation"
+msgstr "ドライブ ユーザー招待"
+
+#: lifegence_drive
+#, fuzzy
+msgid "Endpoint URL"
+msgstr "エンドポイントURL"
+
+#: lifegence_drive
+#, fuzzy
+msgid "Example format: https://s3.ap-south-1.amazonaws.com"
+msgstr "設定例: https://s3.ap-south-1.amazonaws.com"
+
+#: lifegence_drive
+#, fuzzy
+msgid "Geo Location"
+msgstr "ジオロケーション"
+
+#: lifegence_drive
+#, fuzzy
+msgid "In MB"
+msgstr "MB単位"
+
+#: lifegence_drive
+#, fuzzy
+msgid "Last Interaction"
+msgstr "最後のインタラクション"
+
+#: lifegence_drive
+#, fuzzy
+msgid ""
+"Legacy option.\n"
+"<br>\n"
+"<br>\n"
+"By default, Drive stores files the way you see it. If this option is checked, the files are store flatly, with randomized names.\n"
+msgstr ""
+"レガシーオプション。\n"
+"<br>\n"
+"<br>\n"
+"デフォルトでは、ドライブはファイルの階層構造を保持して保存します。このオプションをオンにすると、ファイルは階層なしでランダムな名前で保存されます。\n"
+
+#: lifegence_drive
+#, fuzzy
+msgid "Login Count"
+msgstr "ログイン回数"
+
+#: lifegence_drive
+#, fuzzy
+msgid "MIME Type"
+msgstr "MIMEタイプ"
+
+#: lifegence_drive
+#, fuzzy
+msgid "Meta Value"
+msgstr "メタ値"
+
+#: lifegence_drive
+#, fuzzy
+msgid "OAuth Signup"
+msgstr "OAuthサインアップ"
+
+#: lifegence_drive
+#, fuzzy
+msgid "OTP Generated at"
+msgstr "OTP生成日時"
+
+#: lifegence_drive
+#, fuzzy
+msgid "Only applies if S3 is turned on."
+msgstr "S3が有効な場合にのみ適用されます。"
+
+#: lifegence_drive
+#, fuzzy
+msgid "Only people who can edit this file can see its versions."
+msgstr "このファイルを編集できるユーザーのみがバージョンを表示できます。"
+
+#: lifegence_drive
+#, fuzzy
+msgid "Open in Drive"
+msgstr "ドライブで開く"
+
+#: lifegence_drive
+#, fuzzy
+msgid "Preview size"
+msgstr "プレビューサイズ"
+
+#: lifegence_drive
+#, fuzzy
+msgid "Proposed"
+msgstr "提案済"
+
+#: lifegence_drive
+#, fuzzy
+msgid "Quota"
+msgstr "クォータ"
+
+#: lifegence_drive
+#, fuzzy
+msgid "Referral Source"
+msgstr "リファラルソース"
+
+#: lifegence_drive
+#, fuzzy
+msgid "Referrer Data"
+msgstr "リファラーデータ"
+
+#: lifegence_drive
+#, fuzzy
+msgid "Referrer ID"
+msgstr "リファラーID"
+
+#: lifegence_drive
+#, fuzzy
+msgid "Request Key"
+msgstr "リクエストキー"
+
+#: lifegence_drive
+#, fuzzy
+msgid "S3 Bucket"
+msgstr "S3バケット"
+
+#: lifegence_drive
+#, fuzzy
+msgid "Signature Version"
+msgstr "署名バージョン"
+
+#: lifegence_drive
+#, fuzzy
+msgid "Signed Up"
+msgstr "サインアップ済"
+
+#: lifegence_drive
+#, fuzzy
+msgid "Someone is editing this file. Try again when they have finished."
+msgstr "他のユーザーがこのファイルを編集中です。完了してからもう一度お試しください。"
+
+#: lifegence_drive
+#, fuzzy
+msgid "Storage"
+msgstr "ストレージ"
+
+#: lifegence_drive
+#, fuzzy
+msgid "Tag cannot be empty"
+msgstr "タグを空にすることはできません"
+
+#: lifegence_drive
+#, fuzzy
+msgid "Tags can be at most {0} characters"
+msgstr "タグは最大 {0} 文字までです"
+
+#: lifegence_drive
+#, fuzzy
+msgid "Tags cannot contain commas"
+msgstr "タグにカンマを含めることはできません"
+
+#: lifegence_drive
+#, fuzzy
+msgid "Team Domain"
+msgstr "チームドメイン"
+
+#: lifegence_drive
+#, fuzzy
+msgid "Team Prefix"
+msgstr "チームプレフィックス"
+
+#: lifegence_drive
+#, fuzzy
+msgid "This file type can't be opened in Collabora."
+msgstr "このファイルタイプはCollaboraで開くことができません。"
+
+#: lifegence_drive
+#, fuzzy
+msgid "Thumbnail prefix"
+msgstr "サムネイルプレフィックス"
+
+#: lifegence_drive
+#, fuzzy
+msgid "URL Args"
+msgstr "URL引数"
+
+#: lifegence_drive
+#, fuzzy
+msgid ""
+"Used to configure maximum file sizes of in-browser previews (in megabytes)."
+msgstr "ブラウザ内プレビューの最大ファイルサイズ（メガバイト）の設定に使用されます。"
+
+#: lifegence_drive
+#, fuzzy
+msgid "Writer"
+msgstr "ライター"
+
+#: lifegence_drive
+#, fuzzy
+msgid "Writer Settings"
+msgstr "ライター設定"
+
+#: lifegence_drive
+#, fuzzy
+msgid "You don't have access to this file."
+msgstr "このファイルへのアクセス権がありません。"
+
+#: insights
+#, fuzzy
+msgid "A SQL column expression cannot read another table"
+msgstr "SQL列式は別のテーブルを読み取ることができません"
+
+#: insights
+#, fuzzy
+msgid "A SQL column expression must be a single expression"
+msgstr "SQL列式は単一の式である必要があります"
+
+#: insights
+#, fuzzy
+msgid "A SQL column needs both a name and an expression"
+msgstr "SQL列には名前と式の両方が必要です"
+
+#: insights
+#, fuzzy
+msgid "A SQL column needs the data source its expression is written for"
+msgstr "SQL列には、式が記述されているデータソースが必要です"
+
+#: insights
+#, fuzzy
+msgid "A dashboard name must be a non-empty string"
+msgstr "ダッシュボード名は空でない文字列である必要があります"
+
+#: insights
+#, fuzzy
+msgid "A migration of this dashboard is already running"
+msgstr "このダッシュボードの移行はすでに実行中です"
+
+#: insights
+#, fuzzy
+msgid "A prebuilt {0} dashboard is available in Insights"
+msgstr "事前構築済みの {0} ダッシュボードをInsightsで利用できます"
+
+#: insights
+#, fuzzy
+msgid "Already migrated into workbook {0}"
+msgstr "すでにワークブック {0} に移行されています"
+
+#: insights
+#, fuzzy
+msgid "An email alert needs at least one recipient"
+msgstr "メールアラートには少なくとも1人の受信者が必要です"
+
+#: insights
+#, fuzzy
+msgid "BigQuery"
+msgstr "BigQuery"
+
+#: insights
+#, fuzzy
+msgid "Both tables must have at least one common column to perform union"
+msgstr "UNIONを実行するには、両方のテーブルに少なくとも1つの共通列が必要です"
+
+#: insights
+#, fuzzy
+msgid "CA Certificate"
+msgstr "CA証明書"
+
+#: insights
+#, fuzzy
+msgid "Cannot Perform Union"
+msgstr "UNIONを実行できません"
+
+#: insights
+#, fuzzy
+msgid "Cannot share with {0} - they are not an Insights user"
+msgstr "{0} と共有できません - Insightsユーザーではありません"
+
+#: insights
+#, fuzzy
+msgid "Catalog estimate, written by the daily telemetry scan"
+msgstr "日次遠隔測定スキャンによって書き込まれたカタログ見積もり"
+
+#: insights
+#, fuzzy
+msgid "Circular query reference detected in {0}"
+msgstr "{0} で循環クエリ参照が検出されました"
+
+#: insights
+#, fuzzy
+msgid "ClickHouse"
+msgstr "ClickHouse"
+
+#: insights
+#, fuzzy
+msgid "Cron"
+msgstr "Cron"
+
+#: insights
+#, fuzzy
+msgid ""
+"Custom headers for API requests. Sent with every request, so a key belongs "
+"here rather than in the URL."
+msgstr "APIリクエスト用のカスタムヘッダー。すべてのリクエストと共に送信されるため、URLではなくここにキーを指定します。"
+
+#: insights
+#, fuzzy
+msgid "Dashboard {0} not found"
+msgstr "ダッシュボード {0} が見つかりません"
+
+#: insights
+#, fuzzy
+msgid "Dialog"
+msgstr "ダイアログ"
+
+#: insights
+#, fuzzy
+msgid "Disable User Lookup"
+msgstr "ユーザー検索を無効化"
+
+#: insights
+#, fuzzy
+msgid "Dropdown"
+msgstr "ドロップダウン"
+
+#: insights
+#, fuzzy
+msgid "DuckDB"
+msgstr "DuckDB"
+
+#: insights
+#, fuzzy
+msgid "Encrypt Connection (SSL)"
+msgstr "接続を暗号化 (SSL)"
+
+#: insights
+#, fuzzy
+msgid ""
+"Encrypts the connection. Add a CA certificate below to also verify the "
+"server."
+msgstr "接続を暗号化します。サーバーも検証するには、以下にCA証明書を追加してください。"
+
+#: insights
+#, fuzzy
+msgid "Estimated On"
+msgstr "見積日"
+
+#: insights
+#, fuzzy
+msgid "Estimated Row Count"
+msgstr "推定行数"
+
+#: insights
+#, fuzzy
+msgid "Failed to build query"
+msgstr "クエリの構築に失敗しました"
+
+#: insights
+#, fuzzy
+msgid "Failed to parse the SQL column expression: {0}"
+msgstr "SQL列式の解析に失敗しました: {0}"
+
+#: insights
+#, fuzzy
+msgid "Failed to translate SQL query for Data Store execution"
+msgstr "データストア実行用のSQLクエリの翻訳に失敗しました"
+
+#: insights
+#, fuzzy
+msgid "Failed to translate SQL query for Data Store execution: {0}"
+msgstr "データストア実行用のSQLクエリの翻訳に失敗しました: {0}"
+
+#: insights
+#, fuzzy
+msgid "FeatherIcon"
+msgstr "FeatherIcon"
+
+#: insights
+#, fuzzy
+msgid "Frappe Insights"
+msgstr "Frappe Insights"
+
+#: insights
+#, fuzzy
+msgid ""
+"Granularity {0} is not supported for Time columns. Supported granularities: "
+"{1}"
+msgstr "時間列に対して粒度 {0} はサポートされていません。サポートされている粒度: {1}"
+
+#: insights
+#, fuzzy
+msgid ""
+"Granularity {0} is not supported for {1} columns. Supported granularities: "
+"{2}"
+msgstr "{1} 列に対して粒度 {0} はサポートされていません。サポートされている粒度: {2}"
+
+#: insights
+#, fuzzy
+msgid "Imported Checksum"
+msgstr "インポート済みのチェックサム"
+
+#: insights
+#, fuzzy
+msgid "Imported Version"
+msgstr "インポート済みのバージョン"
+
+#: insights
+#, fuzzy
+msgid "Insights Folder {0} not found"
+msgstr "Insightsフォルダ {0} が見つかりません"
+
+#: insights
+#, fuzzy
+msgid ""
+"Interactive queries are cancelled after this many seconds. Applies to new "
+"connections and to live (non-data-store) queries; background imports are "
+"exempt."
+msgstr ""
+"インタラクティブなクエリは、指定された秒数経過後にキャンセルされます。新規接続およびライブ（非データストア）クエリに適用されます。バックグラウンドインポートは対象外です。"
+
+#: insights
+#, fuzzy
+msgid "Invalid SQL Query"
+msgstr "無効なSQLクエリ"
+
+#: insights
+#, fuzzy
+msgid "JSON"
+msgstr "JSON"
+
+#: insights
+#, fuzzy
+msgid "Join condition is not valid"
+msgstr "結合条件が無効です"
+
+#: insights
+#, fuzzy
+msgid "Join type {0} is not supported"
+msgstr "結合タイプ {0} はサポートされていません"
+
+#: insights
+#, fuzzy
+msgid "Key Hash"
+msgstr "キーハッシュ"
+
+#: insights
+#, fuzzy
+msgid "LoadingIndicator"
+msgstr "LoadingIndicator"
+
+#: insights
+#, fuzzy
+msgid "MariaDB"
+msgstr "MariaDB"
+
+#: insights
+#, fuzzy
+msgid "Migrate at most {0} dashboards at a time, not {1}"
+msgstr "一度に移行できるダッシュボードは最大 {0} 件です（{1} 件ではありません）"
+
+#: insights
+#, fuzzy
+msgid "Multiple SQL statements are not supported for native queries"
+msgstr "ネイティブクエリでは複数のSQL文はサポートされていません"
+
+#: insights
+#, fuzzy
+msgid "Name at least one dashboard"
+msgstr "ダッシュボードの名前を少なくとも1つ入力してください"
+
+#: insights
+#, fuzzy
+msgid "No v2 dashboard answers to this name"
+msgstr "この名前に一致するv2ダッシュボードの回答はありません"
+
+#: insights
+#, fuzzy
+msgid "Not an Insights user"
+msgstr "Insightsユーザーではありません"
+
+#: insights
+#, fuzzy
+msgid ""
+"Optional. PEM certificate of the authority that signed the database server's"
+" certificate. With one, Insights checks that the server is who it says it "
+"is. Without one, the connection is encrypted but the server is not checked."
+msgstr ""
+"オプション。データベースサーバーの証明書を発行した認証局のPEM証明書です。指定すると、Insightsはサーバーが正当なものか確認します。指定しない場合、接続は暗号化されますがサーバーの確認は行われません。"
+
+#: insights
+#, fuzzy
+msgid "Popover"
+msgstr "ポップオーバー"
+
+#: insights
+#, fuzzy
+msgid "PostgreSQL"
+msgstr "PostgreSQL"
+
+#: insights
+#, fuzzy
+msgid "REST API"
+msgstr "REST API"
+
+#: insights
+#, fuzzy
+msgid "Rename the alias {0}: it is the full name of a table the query reads"
+msgstr "エイリアス {0} の名前を変更してください: クエリが読み取るテーブルのフルネームです"
+
+#: insights
+#, fuzzy
+msgid ""
+"SHA-256 of the key mailed to the invitee. The key itself is not stored."
+msgstr "招待者にメール送信されたキーのSHA-256。キー自体は保存されません。"
+
+#: insights
+#, fuzzy
+msgid "SQL"
+msgstr "SQL"
+
+#: insights
+#, fuzzy
+msgid "SQL query must start with a SELECT or WITH statement"
+msgstr "SQLクエリはSELECTまたはWITH文で始まる必要があります"
+
+#: insights
+#, fuzzy
+msgid "SQLite"
+msgstr "SQLite"
+
+#: insights
+#, fuzzy
+msgid ""
+"Stops members from finding each other by name or email when sharing. Turn "
+"this on for a site where anyone can sign up."
+msgstr "共有時にメンバーが名前やメールアドレスで相互に見つけられないようにします。誰でもサインアップできるサイトではこれを有効にしてください。"
+
+#: insights
+#, fuzzy
+msgid "Stored procedures are not supported with Data Store for native queries"
+msgstr "ネイティブクエリのデータストアではストアドプロシージャはサポートされていません"
+
+#: insights
+#, fuzzy
+msgid "Table names with a dot are not supported for native queries: {0}"
+msgstr "ドットを含むテーブル名はネイティブクエリではサポートされていません: {0}"
+
+#: insights
+#, fuzzy
+msgid "Table or Query not found"
+msgstr "テーブルまたはクエリが見つかりません"
+
+#: insights
+#, fuzzy
+msgid "Table {0} is not {1}.{2}"
+msgstr "テーブル {0} は {1}.{2} ではありません"
+
+#: insights
+#, fuzzy
+msgid "Telegram"
+msgstr "Telegram"
+
+#: insights
+#, fuzzy
+msgid "The migration finished without creating a dashboard"
+msgstr "ダッシュボードを作成せずに移行が完了しました"
+
+#: insights
+#, fuzzy
+msgid "The scan could not be built. Check the error log."
+msgstr "スキャンを構築できませんでした。エラーログを確認してください。"
+
+#: insights
+#, fuzzy
+msgid "This content does not name a user to run as."
+msgstr "このコンテンツには、実行するユーザー名が指定されていません。"
+
+#: insights
+#, fuzzy
+msgid "Too many duplicate columns"
+msgstr "重複する列が多すぎます"
+
+#: insights
+#, fuzzy
+msgid "Unsupported Granularity"
+msgstr "サポートされていない粒度"
+
+#: insights
+#, fuzzy
+msgid "Unsupported SQL Query"
+msgstr "サポートされていないSQLクエリ"
+
+#: insights
+#, fuzzy
+msgid "You do not have access to a query this one references"
+msgstr "このクエリが参照しているクエリに対するアクセス権がありません"
+
+#: insights
+#, fuzzy
+msgid "You do not have access to one of the charts on this dashboard"
+msgstr "このダッシュボード上のいずれかのチャートに対するアクセス権がありません"
+
+#: insights
+#, fuzzy
+msgid "You do not have access to the query this chart is built on"
+msgstr "このチャートの元となっているクエリに対するアクセス権がありません"
+
+#: insights
+#, fuzzy
+msgid "You do not have permission to share this chart"
+msgstr "このチャートを共有する権限がありません"
+
+#: insights
+#, fuzzy
+msgid "update:modelValue"
+msgstr "update:modelValue"
+
+#: builder
+#, fuzzy
+msgid "A README may hold {0} bytes at most."
+msgstr "READMEのサイズは最大 {0} バイトです。"
+
+#: builder
+#, fuzzy
+msgid ""
+"A hash of the installed package. Builder uses it as the name of the release "
+"folder, so each release has different file URLs."
+msgstr ""
+"インストールされたパッケージのハッシュ。Builderはこれをリリースフォルダの名前として使用するため、リリースごとに異なるファイルURLになります。"
+
+#: builder
+#, fuzzy
+msgid ""
+"A hidden flag. Builder sets it after it shows the persona survey. Builder "
+"Settings is a Single, so the flag applies to the whole site. On a trial site"
+" with one user, this is the same as one flag for each user."
+msgstr ""
+"非表示のフラグ。Builderはペルソナアンケートを表示した後にこれを設定します。「Builder設定」はシングルであるため、このフラグはサイト全体に適用されます。ユーザーが1人の試用サイトでは、各ユーザーのフラグが1つあるのと同じになります。"
+
+#: builder
+#, fuzzy
+msgid "A package path holds a null byte."
+msgstr "パッケージパスにnullバイトが含まれています。"
+
+#: builder
+#, fuzzy
+msgid "A plugin name holds lowercase letters, digits and hyphens."
+msgstr "プラグイン名には小文字、数字、ハイフンを使用できます。"
+
+#: builder
+#, fuzzy
+msgid "A plugin name reads as publisher/name, in lowercase."
+msgstr "プラグイン名はpublisher/name形式で、すべて小文字です。"
+
+#: builder
+#, fuzzy
+msgid ""
+"A plugin that is installed on this site. The editor runs it with the "
+"permissions of the user who uses the editor."
+msgstr "このサイトにインストールされているプラグイン。エディタを使用しているユーザーの権限で実行されます。"
+
+#: builder
+#, fuzzy
+msgid "A short summary. The Plugins panel shows it below the label."
+msgstr "簡単なサマリー。プラグインパネルのラベルの下に表示されます。"
+
+#: builder
+#, fuzzy
+msgid "Bob"
+msgstr "Bob"
+
+#: builder
+#, fuzzy
+msgid "Body HTML"
+msgstr "本文HTML"
+
+#: builder
+#, fuzzy
+msgid "Builder Plugin"
+msgstr "Builderプラグイン"
+
+#: builder
+#, fuzzy
+msgid "Builder Plugin State"
+msgstr "Builderプラグイン状態"
+
+#: builder
+#, fuzzy
+msgid "Builder sends plugin requests only to HTTPS URLs."
+msgstr "BuilderはHTTPS URLにのみプラグインリクエストを送信します。"
+
+#: builder
+#, fuzzy
+msgid "Checksum"
+msgstr "チェックサム"
+
+#: builder
+#, fuzzy
+msgid "Checksum must be 12 lowercase hex digits."
+msgstr "チェックサムは12文字の小文字の16進数である必要があります。"
+
+#: builder
+#, fuzzy
+msgid "Cloning a website is available on Frappe Cloud sites."
+msgstr "ウェブサイトのクローン作成はFrappe Cloudサイトで利用できます。"
+
+#: builder
+#, fuzzy
+msgid "Could not download the plugin package."
+msgstr "プラグインパッケージをダウンロードできませんでした。"
+
+#: builder
+#, fuzzy
+msgid "Could not reach the Builder Hub at {0}."
+msgstr "{0} のBuilder Hubに接続できませんでした。"
+
+#: builder
+#, fuzzy
+msgid "Default AI Model"
+msgstr "デフォルトAIモデル"
+
+#: builder
+#, fuzzy
+msgid "Development"
+msgstr "開発"
+
+#: builder
+#, fuzzy
+msgid "Development plugins are unavailable outside developer mode."
+msgstr "開発用プラグインは開発者モード以外では利用できません。"
+
+#: builder
+#, fuzzy
+msgid "Discovered"
+msgstr "検知済"
+
+#: builder
+#, fuzzy
+msgid ""
+"Found and managed by Builder: switched on while the model is on the "
+"frontier, off once newer ones replace it. Switching it on or off by hand "
+"makes it yours."
+msgstr ""
+"Builderによって検出および管理されます: "
+"モデルが最先端の間はオンになり、新しいモデルに置き換えられるとオフになります。手動でオンまたはオフにすると、ユーザーの設定になります。"
+
+#: builder
+#, fuzzy
+msgid ""
+"Frappe Cloud sets this provider's API base and key in site config (ai_keys)."
+" The key is never stored here."
+msgstr "Frappe Cloudは、サイト設定（ai_keys）でこのプロバイダーのAPIベースとキーを設定します。キーはここには保存されません。"
+
+#: builder
+#, fuzzy
+msgid "From Site Config"
+msgstr "サイト設定から"
+
+#: builder
+#, fuzzy
+msgid "Frontier Rank"
+msgstr "フロンティアランク"
+
+#: builder
+#, fuzzy
+msgid "Hub"
+msgstr "ハブ"
+
+#: builder
+#, fuzzy
+msgid "Hub URL"
+msgstr "ハブURL"
+
+#: builder
+#, fuzzy
+msgid "Icon must name one SVG file in the install root, such as icon.svg."
+msgstr "アイコンには、icon.svgなどのインストールルート内のSVGファイルを1つ指定する必要があります。"
+
+#: builder
+#, fuzzy
+msgid "Install Error"
+msgstr "インストールエラー"
+
+#: builder
+#, fuzzy
+msgid "Install State"
+msgstr "インストール状態"
+
+#: builder
+#, fuzzy
+msgid "Installation"
+msgstr "インストール"
+
+#: builder
+#, fuzzy
+msgid "Installed On"
+msgstr "インストール日時"
+
+#: builder
+#, fuzzy
+msgid "Installing"
+msgstr "インストール中"
+
+#: builder
+#, fuzzy
+msgid ""
+"Leave empty for a gateway that needs no key. An OpenRouter provider without "
+"a key uses the one in Builder Settings."
+msgstr ""
+"キーを必要としないゲートウェイの場合は空のままにします。キーのないOpenRouterプロバイダーは、Builder設定のものを使用します。"
+
+#: builder
+#, fuzzy
+msgid "Only a System Manager or a Website Manager can change plugins."
+msgstr "システムマネージャーまたはウェブサイトマネージャーのみがプラグインを変更できます。"
+
+#: builder
+#, fuzzy
+msgid "Package file is larger than allowed: {0}."
+msgstr "パッケージファイルが許可されたサイズを超えています: {0}。"
+
+#: builder
+#, fuzzy
+msgid "Paste a key first"
+msgstr "最初にキーを貼り付けてください"
+
+#: builder
+#, fuzzy
+msgid "Pick how the copy should look."
+msgstr "コピーの外観を選択します。"
+
+#: builder
+#, fuzzy
+msgid "Plugin"
+msgstr "プラグイン"
+
+#: builder
+#, fuzzy
+msgid "Plugin must read as publisher/name, in lowercase."
+msgstr "プラグイン名はpublisher/name形式で、小文字である必要があります。"
+
+#: builder
+#, fuzzy
+msgid ""
+"Route variables can only use letters, numbers and underscores, like :slug or"
+" <slug>"
+msgstr "ルート変数には、:slugや<slug>のように文字、数字、アンダースコアのみを使用できます"
+
+#: builder
+#, fuzzy
+msgid "Sign in to install plugins."
+msgstr "プラグインをインストールするにはサインインしてください。"
+
+#: builder
+#, fuzzy
+msgid "Sign in to use plugins."
+msgstr "プラグインを使用するにはサインインしてください。"
+
+#: builder
+#, fuzzy
+msgid "The Builder Hub returned an error ({0})."
+msgstr "Builder Hubからエラーが返されました（{0}）。"
+
+#: builder
+#, fuzzy
+msgid "The Hub release is missing {0}."
+msgstr "Hubのリリースに {0} がありません。"
+
+#: builder
+#, fuzzy
+msgid "The Hub response was not in the form Builder expects."
+msgstr "HubのレスポンスがBuilderの想定する形式ではありませんでした。"
+
+#: builder
+#, fuzzy
+msgid "The Hub returned no release for \"{0}\"."
+msgstr "Hubは「{0}」のリリースを返しませんでした。"
+
+#: builder
+#, fuzzy
+msgid "The Hub sent more than a release listing should need."
+msgstr "Hubがリリースリストに必要な量を超えるデータを送信しました。"
+
+#: builder
+#, fuzzy
+msgid ""
+"The README of the plugin, in Markdown. The Builder Hub supplies it. For a "
+"development server, Builder reads it from the plugin folder of the author."
+msgstr ""
+"Markdown形式のプラグインのREADME。Builder "
+"Hubから提供されます。開発サーバーの場合、Builderは作者のプラグインフォルダから読み取ります。"
+
+#: builder
+#, fuzzy
+msgid ""
+"The URL of the Builder Hub that supplied the files. The Plugins panel shows "
+"it. Builder does not use it to identify the plugin."
+msgstr "ファイルを提供したBuilder HubのURL。プラグインパネルに表示されます。Builderはプラグインの特定にこれを使用しません。"
+
+#: builder
+#, fuzzy
+msgid "The clone service couldn't do that right now."
+msgstr "クローンサービスは現在その処理を行えませんでした。"
+
+#: builder
+#, fuzzy
+msgid "The downloaded package does not match the release checksum."
+msgstr "ダウンロードしたパッケージがリリースチェックサムと一致しません。"
+
+#: builder
+#, fuzzy
+msgid "The install failed."
+msgstr "インストールに失敗しました。"
+
+#: builder
+#, fuzzy
+msgid "The load report is not valid."
+msgstr "ロードレポートが無効です。"
+
+#: builder
+#, fuzzy
+msgid "The manifest entry must be {0}."
+msgstr "マニフェストエントリは {0} である必要があります。"
+
+#: builder
+#, fuzzy
+msgid "The manifest icon must name one root SVG file."
+msgstr "マニフェストアイコンは1つのルートSVGファイルを指定する必要があります。"
+
+#: builder
+#, fuzzy
+msgid "The manifest name must read as publisher/name, in lowercase."
+msgstr "マニフェスト名は、小文字で publisher/name の形式である必要があります。"
+
+#: builder
+#, fuzzy
+msgid "The manifest names {0}, which the package does not hold."
+msgstr "マニフェストには {0} が指定されていますが、パッケージには含まれていません。"
+
+#: builder
+#, fuzzy
+msgid "The manifest needs protocol {0}."
+msgstr "マニフェストにはプロトコル {0} が必要です。"
+
+#: builder
+#, fuzzy
+msgid "The manifest version holds a character it may not."
+msgstr "マニフェストバージョンに使用できない文字が含まれています。"
+
+#: builder
+#, fuzzy
+msgid "The manifest {0} must be 1 to {1} characters."
+msgstr "マニフェストの {0} は 1 から {1} 文字である必要があります。"
+
+#: builder
+#, fuzzy
+msgid "The manifest {0} must be plain text."
+msgstr "マニフェストの {0} はプレーンテキストである必要があります。"
+
+#: builder
+#, fuzzy
+msgid ""
+"The model Bob uses until a user picks another one, for example "
+"frappe/openai/gpt-5.6-terra. When this model is not available, Bob uses the "
+"first available model."
+msgstr ""
+"ユーザーが別のモデルを選択するまでBobが使用するモデル（例：frappe/openai/gpt-5.6-terra）。このモデルが利用できない場合、Bobは利用可能な最初のモデルを使用します。"
+
+#: builder
+#, fuzzy
+msgid ""
+"The name of an SVG file in the root folder of the package, such as icon.svg."
+" The editor shows this icon next to the plugin."
+msgstr "icon.svgなど、パッケージのルートフォルダ内にあるSVGファイルの名前。エディタはプラグインの横にこのアイコンを表示します。"
+
+#: builder
+#, fuzzy
+msgid "The package download failed ({0})."
+msgstr "パッケージのダウンロードに失敗しました（{0}）。"
+
+#: builder
+#, fuzzy
+msgid "The package holds a symbolic link: {0}."
+msgstr "パッケージにシンボリックリンクが含まれています：{0}。"
+
+#: builder
+#, fuzzy
+msgid "The package holds an encrypted file: {0}."
+msgstr "パッケージに暗号化されたファイルが含まれています：{0}。"
+
+#: builder
+#, fuzzy
+msgid "The package holds an unexpected file: {0}."
+msgstr "パッケージに予期しないファイルが含まれています：{0}。"
+
+#: builder
+#, fuzzy
+msgid "The package holds an unsupported file: {0}."
+msgstr "パッケージにサポートされていないファイルが含まれています：{0}。"
+
+#: builder
+#, fuzzy
+msgid "The package holds more than {0} files."
+msgstr "パッケージに含まれるファイルが {0} を超えています。"
+
+#: builder
+#, fuzzy
+msgid "The package is missing {0}."
+msgstr "パッケージに {0} が不足しています。"
+
+#: builder
+#, fuzzy
+msgid "The package is version {0}, not {1}."
+msgstr "パッケージのバージョンは {1} ではなく {0} です。"
+
+#: builder
+#, fuzzy
+msgid "The package is {0}, not {1}."
+msgstr "パッケージは {1} ではなく {0} です。"
+
+#: builder
+#, fuzzy
+msgid "The package names {0} twice."
+msgstr "パッケージ名 {0} が重複して指定されています。"
+
+#: builder
+#, fuzzy
+msgid "The package unpacks to more than Builder allows."
+msgstr "パッケージの解凍サイズがBuilderの許容量を超えています。"
+
+#: builder
+#, fuzzy
+msgid "The plugin installation that owns this state."
+msgstr "このステートを所有するプラグインのインストール。"
+
+#: builder
+#, fuzzy
+msgid "The plugin package is larger than its release says."
+msgstr "プラグインパッケージがリリースの記載サイズより大きいです。"
+
+#: builder
+#, fuzzy
+msgid "The plugin package is not a valid ZIP file."
+msgstr "プラグインパッケージが有効なZIPファイルではありません。"
+
+#: builder
+#, fuzzy
+msgid ""
+"The reason that the last Hub install failed. The Plugins panel shows it with"
+" a Retry button."
+msgstr "最後のHubインストールが失敗した理由。Pluginsパネルに「再試行」ボタンとともに表示されます。"
+
+#: builder
+#, fuzzy
+msgid "The state that a plugin keeps for one user."
+msgstr "プラグインが1人のユーザーに対して保持するステート。"
+
+#: builder
+#, fuzzy
+msgid ""
+"The status of a Hub install. It is Installing while a background job "
+"downloads the package. Then it changes to Ready or Failed."
+msgstr ""
+"Hubインストールのステータス。バックグラウンドジョブがパッケージをダウンロードしている間は「インストール中」になり、その後「準備完了」または「失敗」に変わります。"
+
+#: builder
+#, fuzzy
+msgid "The unique name of the plugin, in the form \"publisher/name\"."
+msgstr "「publisher/name」形式のプラグインのユニーク名。"
+
+#: builder
+#, fuzzy
+msgid "The update failed."
+msgstr "更新に失敗しました。"
+
+#: builder
+#, fuzzy
+msgid ""
+"The user that owns this state. The server sets this value from the session. "
+"It does not accept a value from the request."
+msgstr "このステートを所有するユーザー。サーバーはセッションからこの値を設定します。リクエストからの値は受け付けません。"
+
+#: builder
+#, fuzzy
+msgid "The version of the plugin that this site uses."
+msgstr "このサイトで使用されているプラグインのバージョン。"
+
+#: builder
+#, fuzzy
+msgid ""
+"This package is built for sandboxed plugins, so this Builder cannot run it."
+msgstr "このパッケージはサンドボックス化されたプラグイン用に構築されているため、このBuilderでは実行できません。"
+
+#: builder
+#, fuzzy
+msgid "This release is larger than Builder installs."
+msgstr "このリリースはBuilderがインストールできるサイズを超えています。"
+
+#: builder
+#, fuzzy
+msgid "This release is {0}, so it cannot be installed."
+msgstr "このリリースは {0} であるため、インストールできません。"
+
+#: builder
+#, fuzzy
+msgid "Unsafe package path: {0}."
+msgstr "安全ではないパッケージパス：{0}。"
+
+#: builder
+#, fuzzy
+msgid "Version must hold only letters, digits, dots, plus signs and hyphens."
+msgstr "バージョンには、文字、数字、ドット、プラス記号、ハイフンのみを使用できます。"
+
+#: builder
+#, fuzzy
+msgid "When this is off, the plugin does not run for any user."
+msgstr "これがオフの場合、どのユーザーに対してもプラグインは実行されません。"
+
+#: builder
+#, fuzzy
+msgid "Where discovery placed it among its provider's models, best first."
+msgstr "検出機能がプロバイダーのモデルの中で配置した場所（最適なものが最初）。"
+
+#: builder
+#, fuzzy
+msgid ""
+"Where the plugin files come from: a Builder Hub, a Frappe app, a development"
+" server or Bob."
+msgstr "プラグインファイルの取得元：Builder Hub、Frappeアプリ、開発サーバー、またはBob。"
+
+#: builder
+#, fuzzy
+msgid "You are not permitted to view AI providers"
+msgstr "AIプロバイダーを表示する権限がありません"
+
+#: builder
+#, fuzzy
+msgid "You are not permitted to {0}"
+msgstr "{0} する権限がありません"
+
+#: builder
+#, fuzzy
+msgid "a dev server"
+msgstr "開発サーバー"
+
+#: lms
+#, fuzzy
+msgid "1 student"
+msgstr "1人の受講者"
+
+#: lms
+#, fuzzy
+msgid "1 student could not be enrolled"
+msgstr "1人の受講者を登録できませんでした"
+
+#: lms
+#, fuzzy
+msgid "1 student enrolled"
+msgstr "1人の受講者が登録されました"
+
+#: lms
+#, fuzzy
+msgid "1 student selected"
+msgstr "1人の受講者が選択されました"
+
+#: lms
+#, fuzzy
+msgid "1 student upgraded to certificate"
+msgstr "1人の受講者が修了証にアップグレードされました"
+
+#: lms
+#, fuzzy
+msgid "A new batch has been published on "
+msgstr "次の新しいバッチが公開されました: "
+
+#: lms
+#, fuzzy
+msgid "A new course has been published on "
+msgstr "次の新しいコースが公開されました: "
+
+#: lms
+#, fuzzy
+msgid ""
+"A program puts courses in order, like a path for new hires or a full "
+"certification track."
+msgstr "プログラムは、新入社員向けのパスや完全な資格トラックのように、コースを順番に並べます。"
+
+#: lms
+#, fuzzy
+msgid "Accept Payment"
+msgstr "支払いを受け入れる"
+
+#: lms
+#, fuzzy
+msgid "Ada Lovelace"
+msgstr "エイダ・ラブレース"
+
+#: lms
+#, fuzzy
+msgid "Add a billing address for {0}"
+msgstr "{0} の請求先住所を追加"
+
+#: lms
+#, fuzzy
+msgid "Add at least one course or batch this coupon applies to"
+msgstr "このクーポンが適用されるコースまたはバッチを少なくとも1つ追加してください"
+
+#: lms
+#, fuzzy
+msgid "Add at least one course or batch."
+msgstr "コースまたはバッチを少なくとも1つ追加してください。"
+
+#: lms
+#, fuzzy
+msgid "Add at least one {0} before saving."
+msgstr "保存する前に {0} を少なくとも1つ追加してください。"
+
+#: lms
+#, fuzzy
+msgid "Add learners"
+msgstr "学習者を追加"
+
+#: lms
+#, fuzzy
+msgid "Add new address"
+msgstr "新しい住所を追加"
+
+#: lms
+#, fuzzy
+msgid ""
+"Add quizzes, assignments or programming exercises for students to complete "
+"during this batch."
+msgstr "このバッチの期間中に学生が完了するためのクイズ、課題、またはプログラミング演習を追加します。"
+
+#: lms
+#, fuzzy
+msgid "Add students to enroll"
+msgstr "登録する学生を追加"
+
+#: lms
+#, fuzzy
+msgid ""
+"Add the courses learners take in this program, in the order they should take"
+" them."
+msgstr "学習者がこのプログラムで受講するコースを、受講すべき順序で追加します。"
+
+#: lms
+#, fuzzy
+msgid ""
+"Add the courses this batch works through. Students get access to each one "
+"when they enroll."
+msgstr "このバッチで進めるコースを追加します。学生は登録時に各コースへのアクセス権を取得します。"
+
+#: lms
+#, fuzzy
+msgid "Add the first lesson to {0}"
+msgstr "{0} に最初のレッスンを追加"
+
+#: lms
+#, fuzzy
+msgid ""
+"Add the people who should take this program. They get every course in it."
+msgstr "このプログラムを受講すべきユーザーを追加します。プログラム内のすべてのコースを受講できます。"
+
+#: lms
+#, fuzzy
+msgid "Address line 1"
+msgstr "住所1"
+
+#: lms
+#, fuzzy
+msgid "Address line 2"
+msgstr "住所2"
+
+#: lms
+#, fuzzy
+msgid ""
+"Address must be an Address name or an object with only these keys: {0}."
+msgstr "住所は、Address名、または次のキーのみを持つオブジェクトである必要があります：{0}。"
+
+#: lms
+#, fuzzy
+msgid ""
+"Address of the LiveCode server that runs the code learners write in "
+"programming exercises. Leave it blank to use Frappe's hosted server, or see "
+"https://docs.frappe.io/learning/falcon-self-hosting-guide to host your own."
+msgstr ""
+"プログラミング演習で学習者が作成したコードを実行するLiveCodeサーバーのアドレス。Frappeのホストサーバーを使用する場合は空欄にするか、独自のホスト方法については"
+" https://docs.frappe.io/learning/falcon-self-hosting-guide を参照してください。"
+
+#: lms
+#, fuzzy
+msgid ""
+"Allows users to pick a profile cover image from Unsplash. "
+"https://unsplash.com/documentation#getting-started."
+msgstr ""
+"ユーザーがUnsplashからプロフィールカバー画像を選択できるようにします。https://unsplash.com/documentation#getting-"
+"started"
+
+#: lms
+#, fuzzy
+msgid "Amount Based On Field"
+msgstr "項目に基づく金額"
+
+#: lms
+#, fuzzy
+msgid "Amount must be a positive number for {0}."
+msgstr "{0} の金額は正の数である必要があります。"
+
+#: lms
+#, fuzzy
+msgid ""
+"Ask a question or share something useful. Everyone in this batch can read "
+"and reply here."
+msgstr "質問をするか、役立つ情報を共有してください。このバッチの全員がここで読み書きできます。"
+
+#: lms
+#, fuzzy
+msgid ""
+"Ask learners to upload a file, write an answer or share a link, then grade "
+"their work."
+msgstr "学習者にファイルのアップロード、回答の記述、またはリンクの共有を求め、その成果物を評価します。"
+
+#: lms
+#, fuzzy
+msgid ""
+"Ask your site administrator to set up Google in Google Settings. Until then,"
+" evaluations are booked without a calendar event or meeting link."
+msgstr ""
+"サイト管理者にお願いしてGoogle設定でGoogleをセットアップしてもらってください。それまで、評価はカレンダーイベントやミーティングリンクなしで予約されます。"
+
+#: lms
+#, fuzzy
+msgid "Assign Condition JSON"
+msgstr "条件JSONの割り当て"
+
+#: lms
+#, fuzzy
+msgid "Assign For is required"
+msgstr "割当先は必須です"
+
+#: lms
+#, fuzzy
+msgid "Assign To is required"
+msgstr "担当者は必須です"
+
+#: lms
+#, fuzzy
+msgid "Autogenerated field by Helpdesk App"
+msgstr "Helpdesk Appによる自動生成フィールド"
+
+#: lms
+#, fuzzy
+msgid ""
+"Automatically create a lead when an incoming email is received from an "
+"unknown contact"
+msgstr "未知の連絡先から受信メールを受信したときにリードを自動的に作成する"
+
+#: lms
+#, fuzzy
+msgid "Badge Assignment"
+msgstr "バッジの割り当て"
+
+#: lms
+#, fuzzy
+msgid "Badge Image is required"
+msgstr "バッジ画像は必須です"
+
+#: lms
+#, fuzzy
+msgid "Badge is required"
+msgstr "バッジは必須です"
+
+#: lms
+#, fuzzy
+msgid ""
+"Bars show up here as students finish the courses and assessments in this "
+"batch."
+msgstr "学生がこのバッチのコースと評価を完了すると、ここにバーが表示されます。"
+
+#: lms
+#, fuzzy
+msgid "Batches move here once they start, so you can look back at each group."
+msgstr "開始したバッチがここに移動するため、各グループを振り返ることができます。"
+
+#: lms
+#, fuzzy
+msgid "Billing address"
+msgstr "請求先住所"
+
+#: lms
+#, fuzzy
+msgid "Billing name"
+msgstr "請求先氏名"
+
+#: lms
+#, fuzzy
+msgid "Booked evaluations aren't added to this calendar while it's disabled."
+msgstr "無効化されている間、予約された評価はこのカレンダーに追加されません。"
+
+#: lms
+#, fuzzy
+msgid ""
+"Booked evaluations aren't added to this calendar. Contact a Moderator to "
+"turn them on."
+msgstr "予約された評価はこのカレンダーに追加されません。有効にするにはモデレータにお問い合わせください。"
+
+#: lms
+#, fuzzy
+msgid "Build your question bank"
+msgstr "問題バンクの構築"
+
+#: lms
+#, fuzzy
+msgid "Button Help"
+msgstr "ボタンヘルプ"
+
+#: lms
+#, fuzzy
+msgid "Button Label"
+msgstr "ボタンラベル"
+
+#: lms
+#, fuzzy
+msgid "CGPA/4"
+msgstr "CGPA/4"
+
+#: lms
+#, fuzzy
+msgid "CRM Availability"
+msgstr "CRMの可用性"
+
+#: lms
+#, fuzzy
+msgid "CRM Availability Changed By"
+msgstr "CRMの可用性を変更したユーザー"
+
+#: lms
+#, fuzzy
+msgid "CRM Availability Changed On"
+msgstr "CRMの可用性が変更された日時"
+
+#: lms
+#, fuzzy
+msgid "CRM Hidden Field Defaults"
+msgstr "CRM非表示フィールドのデフォルト値"
+
+#: lms
+#, fuzzy
+msgid "CRM Published"
+msgstr "CRMが公開されました"
+
+#: lms
+#, fuzzy
+msgid "Calendar renamed"
+msgstr "カレンダーの名前が変更されました"
+
+#: lms
+#, fuzzy
+msgid "Certificate already purchased by {0}."
+msgstr "証明書はすでに{0}によって購入されています。"
+
+#: lms
+#, fuzzy
+msgid "Certificates your learners earn show up here, day by day."
+msgstr "受講者が獲得した証明書がここに日々表示されます。"
+
+#: lms
+#, fuzzy
+msgid "Certifications per day"
+msgstr "日別証明書発行数"
+
+#: lms
+#, fuzzy
+msgid "Channel mapping deleted"
+msgstr "チャネルマッピングが削除されました"
+
+#: lms
+#, fuzzy
+msgid ""
+"Check what learners understood with multiple choice, short answer or open "
+"ended questions."
+msgstr "多肢選択式、短答式、または記述式の質問で、受講者の理解度を確認します。"
+
+#: lms
+#, fuzzy
+msgid "Checking the selected students"
+msgstr "選択した受講者を確認中"
+
+#: lms
+#, fuzzy
+msgid "Choose a payment to link for {0}"
+msgstr "{0}にリンクする支払いを選択してください"
+
+#: lms
+#, fuzzy
+msgid "Choose a provider to configure its credentials."
+msgstr "プロバイダを選択して資格情報を設定してください。"
+
+#: lms
+#, fuzzy
+msgid "Choose your provider"
+msgstr "プロバイダを選択"
+
+#: lms
+#, fuzzy
+msgid "Classplus"
+msgstr "Classplus"
+
+#: lms
+#, fuzzy
+msgid "Clear filters"
+msgstr "フィルターをクリア"
+
+#: lms
+#, fuzzy
+msgid "Client ID and Client Secret are required to enable Google API"
+msgstr "Google APIを有効化するにはクライアントIDとクライアントシークレットが必要です"
+
+#: lms
+#, fuzzy
+msgid "Client ID is required to enable Google API"
+msgstr "Google APIを有効化するにはクライアントIDが必要です"
+
+#: lms
+#, fuzzy
+msgid "Client Secret is required to enable Google API"
+msgstr "Google APIを有効化するにはクライアントシークレットが必要です"
+
+#: lms
+#, fuzzy
+msgid "Close details"
+msgstr "詳細を閉じる"
+
+#: lms
+#, fuzzy
+msgid ""
+"Code that learners submit for your programming exercises shows up here, with"
+" test results."
+msgstr "プログラミング課題に対して受講者が提出したコードが、テスト結果とともにここに表示されます。"
+
+#: lms
+#, fuzzy
+msgid "Completions"
+msgstr "完了数"
+
+#: lms
+#, fuzzy
+msgid "Connect your Google Calendar"
+msgstr "Googleカレンダーを接続"
+
+#: lms
+#, fuzzy
+msgid "Could not change the visibility"
+msgstr "表示を変更できませんでした"
+
+#: lms
+#, fuzzy
+msgid "Could not create the workspace"
+msgstr "ワークスペースを作成できませんでした"
+
+#: lms
+#, fuzzy
+msgid "Could not enroll students"
+msgstr "受講者を登録できませんでした"
+
+#: lms
+#, fuzzy
+msgid "Could not link channel"
+msgstr "チャネルをリンクできませんでした"
+
+#: lms
+#, fuzzy
+msgid "Could not link workspace"
+msgstr "ワークスペースをリンクできませんでした"
+
+#: lms
+#, fuzzy
+msgid "Could not load evaluations"
+msgstr "評価を読み込めませんでした"
+
+#: lms
+#, fuzzy
+msgid "Could not load students"
+msgstr "受講者を読み込めませんでした"
+
+#: lms
+#, fuzzy
+msgid "Could not recreate the Raven channel"
+msgstr "Ravenチャネルを再作成できませんでした"
+
+#: lms
+#, fuzzy
+msgid "Could not recreate the Raven workspace"
+msgstr "Ravenワークスペースを再作成できませんでした"
+
+#: lms
+#, fuzzy
+msgid "Could not rename the workspace"
+msgstr "ワークスペースの名前を変更できませんでした"
+
+#: lms
+#, fuzzy
+msgid "Could not set the default"
+msgstr "デフォルトを設定できませんでした"
+
+#: lms
+#, fuzzy
+msgid "Could not update channel"
+msgstr "チャネルを更新できませんでした"
+
+#: lms
+#, fuzzy
+msgid "Could not update workspace"
+msgstr "ワークスペースを更新できませんでした"
+
+#: lms
+#, fuzzy
+msgid "Coupon Code is required"
+msgstr "クーポンコードは必須です"
+
+#: lms
+#, fuzzy
+msgid "Course Completion"
+msgstr "コース修了"
+
+#: lms
+#, fuzzy
+msgid "Courses for this batch show up here once your instructors add them."
+msgstr "このバッチのコースは、講師が追加するとここに表示されます。"
+
+#: lms
+#, fuzzy
+msgid ""
+"Courses marked as upcoming show up here, so learners can see what is coming "
+"next."
+msgstr "今後開催予定としてマークされたコースがここに表示され、受講者が次に何が行われるかを確認できるようになります。"
+
+#: lms
+#, fuzzy
+msgid ""
+"Courses you create or teach show up here, for your team, students or "
+"customers."
+msgstr "作成または担当しているコースが、チーム、受講者、または顧客向けにここに表示されます。"
+
+#: lms
+#, fuzzy
+msgid "Create your course"
+msgstr "コースを作成"
+
+#: lms
+#, fuzzy
+msgid "Create your first assignment"
+msgstr "最初の課題を作成"
+
+#: lms
+#, fuzzy
+msgid "Create your first programming exercise"
+msgstr "最初のプログラミング演習を作成"
+
+#: lms
+#, fuzzy
+msgid "Currency is required for {0}."
+msgstr "{0}には通貨が必要です。"
+
+#: lms
+#, fuzzy
+msgid "Custom Server"
+msgstr "カスタムサーバー"
+
+#: lms
+#, fuzzy
+msgid "Dear "
+msgstr "宛先 "
+
+#: lms
+#, fuzzy
+msgid "Default Incoming account"
+msgstr "デフォルトの受信アカウント"
+
+#: lms
+#, fuzzy
+msgid "Default Outgoing account"
+msgstr "デフォルトの送信アカウント"
+
+#: lms
+#, fuzzy
+msgid "Default Settings"
+msgstr "デフォルト設定"
+
+#: lms
+#, fuzzy
+msgid "Delete this transaction?"
+msgstr "このトランザクションを削除しますか？"
+
+#: lms
+#, fuzzy
+msgid "Details for all {0} students"
+msgstr "すべての{0}人の受講者の詳細"
+
+#: lms
+#, fuzzy
+msgid "Details for {0} students"
+msgstr "{0}人の受講者の詳細"
+
+#: lms
+#, fuzzy
+msgid "Different addresses for these {0} students"
+msgstr "これら{0}人の受講者の異なる住所"
+
+#: lms
+#, fuzzy
+msgid "Disconnect"
+msgstr "切断"
+
+#: lms
+#, fuzzy
+msgid "Disconnect Google Calendar?"
+msgstr "Googleカレンダーの接続を解除しますか？"
+
+#: lms
+#, fuzzy
+msgid "Discount Amount is required"
+msgstr "割引額は必須です"
+
+#: lms
+#, fuzzy
+msgid "Discount Percentage is required"
+msgstr "割引率は必須です"
+
+#: lms
+#, fuzzy
+msgid "Discount Type is required"
+msgstr "割引タイプは必須です"
+
+#: lms
+#, fuzzy
+msgid "Document name"
+msgstr "ドキュメント名"
+
+#: lms
+#, fuzzy
+msgid "Document type"
+msgstr "ドキュメントタイプ"
+
+#: lms
+#, fuzzy
+msgid ""
+"Each booked evaluation is added to it with a Google Meet link. Without it, "
+"evaluations are still booked, with no meeting link."
+msgstr "予約された各評価は、Google Meetリンク付きでここに追加されます。これがない場合でも、評価はミーティングリンクなしで予約されます。"
+
+#: lms
+#, fuzzy
+msgid ""
+"Each booked evaluation is added to this calendar with a Google Meet link."
+msgstr "予約された各評価は、Google Meetリンク付きでこのカレンダーに追加されます。"
+
+#: lms
+#, fuzzy
+msgid "Each student's name"
+msgstr "各受講者の名前"
+
+#: lms
+#, fuzzy
+msgid "Each time a learner joins one of your courses, it shows up here."
+msgstr "受講者がいずれかのコースに参加するたびに、ここに表示されます。"
+
+#: lms
+#, fuzzy
+msgid ""
+"Each time a learner takes a quiz, their answers and score show up here."
+msgstr "受講者がクイズを受けるたびに、その回答とスコアがここに表示されます。"
+
+#: lms
+#, fuzzy
+msgid "Edit Category"
+msgstr "カテゴリを編集"
+
+#: lms
+#, fuzzy
+msgid "Email Account {0} does not exist"
+msgstr "メールアカウント{0}は存在しません"
+
+#: lms
+#, fuzzy
+msgid "Email accounts cannot be updated through {0}"
+msgstr "メールアカウントは{0}を通じて更新できません"
+
+#: lms
+#, fuzzy
+msgid "Empty fields use the details for all."
+msgstr "空のフィールドにはすべての詳細が使用されます。"
+
+#: lms
+#, fuzzy
+msgid "Enable Google API"
+msgstr "Google APIを有効化"
+
+#: lms
+#, fuzzy
+msgid ""
+"Enable Google API in Services and set up a Google Calendar to use this."
+msgstr "サービスでGoogle APIを有効化し、これを使用するようにGoogleカレンダーを設定してください。"
+
+#: lms
+#, fuzzy
+msgid "Enable Google API in Services to use this."
+msgstr "これを使用するにはサービスでGoogle APIを有効化してください。"
+
+#: lms
+#, fuzzy
+msgid "Enable {0} on {1} before making it the default."
+msgstr "{1}でデフォルトにする前に、{0}を有効化してください。"
+
+#: lms
+#, fuzzy
+msgid "Enforce Assignment Passing"
+msgstr "課題の合格を強制"
+
+#: lms
+#, fuzzy
+msgid "Enforce Open-ended Quiz Passing"
+msgstr "記述式クイズの合格を強制"
+
+#: lms
+#, fuzzy
+msgid "Enforce Programming Exercise Completion"
+msgstr "プログラミング演習の完了を強制"
+
+#: lms
+#, fuzzy
+msgid "Enforce Programming Exercise Passing"
+msgstr "プログラミング演習の合格を強制"
+
+#: lms
+#, fuzzy
+msgid "Enforce Quiz Passing"
+msgstr "クイズの合格を強制"
+
+#: lms
+#, fuzzy
+msgid "Enroll 1 student"
+msgstr "1人の受講者を登録"
+
+#: lms
+#, fuzzy
+msgid "Enroll Students"
+msgstr "受講者を登録"
+
+#: lms
+#, fuzzy
+msgid ""
+"Enroll students to follow how each one moves through the courses and "
+"assessments in this batch."
+msgstr "受講者を登録して、このバッチ内のコースや評価を各受講者がどのように進めているかを追跡します。"
+
+#: lms
+#, fuzzy
+msgid "Enroll {0} students"
+msgstr "{0}人の受講者を登録"
+
+#: lms
+#, fuzzy
+msgid "Enrollments per day"
+msgstr "日別登録数"
+
+#: lms
+#, fuzzy
+msgid "Enter details for all"
+msgstr "すべての詳細を入力"
+
+#: lms
+#, fuzzy
+msgid "Enter details for {0}"
+msgstr "{0}の詳細を入力"
+
+#: lms
+#, fuzzy
+msgid "Enter details for {0} students"
+msgstr "{0}人の受講者の詳細を入力"
+
+#: lms
+#, fuzzy
+msgid "Error deleting channel mapping"
+msgstr "チャネルマッピングの削除中にエラーが発生しました"
+
+#: lms
+#, fuzzy
+msgid "Error deleting workspace mapping"
+msgstr "ワークスペースマッピングの削除中にエラーが発生しました"
+
+#: lms
+#, fuzzy
+msgid "Error loading payment gateway"
+msgstr "決済ゲートウェイの読み込み中にエラーが発生しました"
+
+#: lms
+#, fuzzy
+msgid "Error loading payment providers"
+msgstr "決済プロバイダの読み込み中にエラーが発生しました"
+
+#: lms
+#, fuzzy
+msgid "Error loading provider fields"
+msgstr "プロバイダフィールドの読み込み中にエラーが発生しました"
+
+#: lms
+#, fuzzy
+msgid "Error saving coupon"
+msgstr "クーポンの保存中にエラーが発生しました"
+
+#: lms
+#, fuzzy
+msgid "Error saving payment gateway"
+msgstr "決済ゲートウェイの保存中にエラーが発生しました"
+
+#: lms
+#, fuzzy
+msgid "Error saving transaction"
+msgstr "トランザクションの保存中にエラーが発生しました"
+
+#: lms
+#, fuzzy
+msgid "Evaluation invites are off on this site"
+msgstr "このサイトでは評価の招待が無効になっています"
+
+#: lms
+#, fuzzy
+msgid ""
+"Evaluation invites are off on this site. Booked evaluations won't be added "
+"to your calendar until a Moderator turns them on."
+msgstr "このサイトでは評価の招待が無効になっています。モデレーターが有効にするまで、予約された評価はカレンダーに追加されません。"
+
+#: lms
+#, fuzzy
+msgid ""
+"Evaluation invites are off, so booked evaluations aren't added to this "
+"calendar. Turn on Send calendar invite for evaluations in Settings > "
+"General."
+msgstr ""
+"評価の招待が無効になっているため、予約された評価はこのカレンダーに追加されません。「設定」>「一般」で「評価のカレンダー招待を送信」を有効にしてください。"
+
+#: lms
+#, fuzzy
+msgid ""
+"Evaluation invites are off, so booked evaluations won't be added to your "
+"calendar. Turn on Send calendar invite for evaluations in Settings > "
+"General."
+msgstr ""
+"評価の招待が無効になっているため、予約された評価はカレンダーに追加されません。「設定」>「一般」で「評価のカレンダー招待を送信」を有効にしてください。"
+
+#: lms
+#, fuzzy
+msgid "Evaluations students book with this evaluator will show up here."
+msgstr "受講者がこの評価担当者と予約した評価がここに表示されます。"
+
+#: lms
+#, fuzzy
+msgid "Evaluations students book with you will show up here."
+msgstr "受講者があなたと予約した評価がここに表示されます。"
+
+#: lms
+#, fuzzy
+msgid "Event is required"
+msgstr "イベントは必須です"
+
+#: lms
+#, fuzzy
+msgid "Every address value must be text."
+msgstr "住所の値はすべてテキストである必要があります。"
+
+#: lms
+#, fuzzy
+msgid "Existing address"
+msgstr "既存の住所"
+
+#: lms
+#, fuzzy
+msgid "Export failed"
+msgstr "エクスポートに失敗しました"
+
+#: lms
+#, fuzzy
+msgid "Failed to load email account"
+msgstr "メールアカウントの読み込みに失敗しました"
+
+#: lms
+#, fuzzy
+msgid "Fill in every required field"
+msgstr "すべての必須項目を入力してください"
+
+#: lms
+#, fuzzy
+msgid "Fill in the missing details for {0}"
+msgstr "{0}の不足している詳細を入力してください"
+
+#: lms
+#, fuzzy
+msgid "Fill in {0} for {1}"
+msgstr "{1}の{0}を入力してください"
+
+#: lms
+#, fuzzy
+msgid "Fill in {0} in the details for all"
+msgstr "すべての詳細に{0}を入力してください"
+
+#: lms
+#, fuzzy
+msgid "Filter by payment status"
+msgstr "支払いステータスでフィルター"
+
+#: lms
+#, fuzzy
+msgid "From "
+msgstr "送信元 "
+
+#: lms
+#, fuzzy
+msgid "GSTIN"
+msgstr "GSTIN"
+
+#: lms
+#, fuzzy
+msgid "GitHub"
+msgstr "GitHub"
+
+#: lms
+#, fuzzy
+msgid "GitHub ID"
+msgstr "GitHub ID"
+
+#: lms
+#, fuzzy
+msgid "Github ID"
+msgstr "Github ID"
+
+#: lms
+#, fuzzy
+msgid "Go to Profile"
+msgstr "プロフィールへ移動"
+
+#: lms
+#, fuzzy
+msgid "Google API"
+msgstr "Google API"
+
+#: lms
+#, fuzzy
+msgid "Google Calendar authorized"
+msgstr "Googleカレンダーが承認されました"
+
+#: lms
+#, fuzzy
+msgid "Google Calendar created successfully"
+msgstr "Googleカレンダーが正常に作成されました"
+
+#: lms
+#, fuzzy
+msgid "Google Calendar disabled"
+msgstr "Googleカレンダーが無効化されました"
+
+#: lms
+#, fuzzy
+msgid "Google Calendar disconnected"
+msgstr "Googleカレンダーの接続が解除されました"
+
+#: lms
+#, fuzzy
+msgid "Google Calendar enabled"
+msgstr "Googleカレンダーが有効化されました"
+
+#: lms
+#, fuzzy
+msgid "Google Calendar isn't set up on this site"
+msgstr "このサイトにはGoogleカレンダーが設定されていません"
+
+#: lms
+#, fuzzy
+msgid "Google Calendar updated successfully"
+msgstr "Googleカレンダーが正常に更新されました"
+
+#: lms
+#, fuzzy
+msgid "Google Classroom"
+msgstr "Google Classroom"
+
+#: lms
+#, fuzzy
+msgid "Google Meet"
+msgstr "Google Meet"
+
+#: lms
+#, fuzzy
+msgid "Google Meet account created successfully"
+msgstr "Google Meetアカウントが正常に作成されました"
+
+#: lms
+#, fuzzy
+msgid "Google Meet account updated successfully"
+msgstr "Google Meetアカウントが正常に更新されました"
+
+#: lms
+#, fuzzy
+msgid "Group courses into a program"
+msgstr "コースをプログラムにグループ化する"
+
+#: lms
+#, fuzzy
+msgid "How many times this code has been used so far"
+msgstr "このコードがこれまでに使用された回数"
+
+#: lms
+#, fuzzy
+msgid ""
+"I noticed you set up Frappe Learning yesterday. The next step is your first "
+"course: give it a name and add a lesson, and it starts taking shape."
+msgstr ""
+"昨日Frappe Learningを設定されたことにお気づきですか。次のステップは最初のコースです。名前を付けてレッスンを追加すると、形になり始めます。"
+
+#: lms
+#, fuzzy
+msgid ""
+"I noticed you started {0}. The next step is its first lesson: add a video, a"
+" document or a quiz."
+msgstr "{0}を開始されたことにお気づきですか。次のステップは最初のレッスンです。動画、ドキュメント、またはクイズを追加してください。"
+
+#: lms
+#, fuzzy
+msgid ""
+"I noticed {0} has lessons now. Publish it so learners can find it and start."
+msgstr "{0}にレッスンが追加されました。学習者が見つけて開始できるように公開してください。"
+
+#: lms
+#, fuzzy
+msgid ""
+"I noticed {0} is live. The next step is your first learners, so you can "
+"follow their progress as they go."
+msgstr "{0}が公開されました。次のステップは最初の学習者です。学習者の進捗を追跡できます。"
+
+#: lms
+#, fuzzy
+msgid "If you get stuck, just reply to this email and I will help you."
+msgstr "行き詰まった場合は、このメールに返信していただければお手伝いいたします。"
+
+#: lms
+#, fuzzy
+msgid "Include enrolled must be true or false."
+msgstr "Include enrolledはtrueまたはfalseである必要があります。"
+
+#: lms
+#, fuzzy
+msgid "Include paid certificate"
+msgstr "有料修了証を含む"
+
+#: lms
+#, fuzzy
+msgid "Incoming & Outgoing"
+msgstr "受信 & 送信"
+
+#: lms
+#, fuzzy
+msgid "Invalid course or batch."
+msgstr "無効なコースまたはバッチです。"
+
+#: lms
+#, fuzzy
+msgid "Invalid course."
+msgstr "無効なコースです。"
+
+#: lms
+#, fuzzy
+msgid "Invite your first learners to {0}"
+msgstr "最初の学習者を{0}に招待する"
+
+#: lms
+#, fuzzy
+msgid "Is Pinned"
+msgstr "ピン留め済み"
+
+#: lms
+#, fuzzy
+msgid "Issued On is required"
+msgstr "発行日は必須です"
+
+#: lms
+#, fuzzy
+msgid "JavaScript"
+msgstr "JavaScript"
+
+#: lms
+#, fuzzy
+msgid "Jobs you close move here, so you keep a record of past openings."
+msgstr "クローズした求人はここに移動するため、過去の求人の記録を保持できます。"
+
+#: lms
+#, fuzzy
+msgid "Kajabi"
+msgstr "Kajabi"
+
+#: lms
+#, fuzzy
+msgid "Keep the schedule under {0} time ranges."
+msgstr "スケジュールを{0}の時間範囲内に収めてください。"
+
+#: lms
+#, fuzzy
+msgid "LMS"
+msgstr "LMS"
+
+#: lms
+#, fuzzy
+msgid "Learn courses and track progress"
+msgstr "コースの学習と進捗の追跡"
+
+#: lms
+#, fuzzy
+msgid "LearnDash"
+msgstr "LearnDash"
+
+#: lms
+#, fuzzy
+msgid ""
+"Learners who finish a course with a certificate show up here. Add one to a "
+"course to begin."
+msgstr "修了証付きでコースを完了した学習者がここに表示されます。開始するにはコースに修了証を追加してください。"
+
+#: lms
+#, fuzzy
+msgid ""
+"Learners write and run code in the browser, and test cases check their "
+"answers."
+msgstr "学習者はブラウザでコードを記述・実行し、テストケースで回答をチェックします。"
+
+#: lms
+#, fuzzy
+msgid "Link existing"
+msgstr "既存をリンク"
+
+#: lms
+#, fuzzy
+msgid "Linked payments"
+msgstr "リンクされた支払い"
+
+#: lms
+#, fuzzy
+msgid "Linked payments must map each user email to an LMS Payment name."
+msgstr "リンクされた支払いは、各ユーザーのメールをLMS支払いの名前にマップする必要があります。"
+
+#: lms
+#, fuzzy
+msgid "LinkedIn"
+msgstr "LinkedIn"
+
+#: lms
+#, fuzzy
+msgid "LinkedIn ID"
+msgstr "LinkedIn ID"
+
+#: lms
+#, fuzzy
+msgid "LiveCode URL"
+msgstr "LiveCode URL"
+
+#: lms
+#, fuzzy
+msgid "Livecode URL"
+msgstr "Livecode URL"
+
+#: lms
+#, fuzzy
+msgid ""
+"Manual Assignment takes JSON filters, e.g. {\"published\": 1}. Every other "
+"event takes an expression over `doc`, e.g. doc.progress == 100."
+msgstr ""
+"手動割り当てにはJSONフィルター（例: {\"published\": 1}）を受け付けます。その他のイベントは、`doc`に対する式（例: "
+"doc.progress == 100）を受け付けます。"
+
+#: lms
+#, fuzzy
+msgid "Member is required"
+msgstr "メンバーは必須です"
+
+#: lms
+#, fuzzy
+msgid "Member payment details"
+msgstr "メンバーの支払い詳細"
+
+#: lms
+#, fuzzy
+msgid "Member payment details can cover at most {0} students."
+msgstr "メンバーの支払い詳細でカバーできる受講者は最大{0}名です。"
+
+#: lms
+#, fuzzy
+msgid "Member payment details must map each user email to an object."
+msgstr "メンバーの支払い詳細は、各ユーザーのメールをオブジェクトにマップする必要があります。"
+
+#: lms
+#, fuzzy
+msgid "Member payment details name {0} more than once."
+msgstr "メンバーの支払い詳細名{0}が複数回使用されています。"
+
+#: lms
+#, fuzzy
+msgid "Member payment details name {0}, who is not in the members list."
+msgstr "メンバーの支払い詳細名{0}はメンバーリストに含まれていません。"
+
+#: lms
+#, fuzzy
+msgid ""
+"Members must be a list of user emails. Remove empty entries and try again."
+msgstr "メンバーはユーザーメールのリストである必要があります。空のエントリを削除してもう一度お試しください。"
+
+#: lms
+#, fuzzy
+msgid "Missing: {0}"
+msgstr "不足: {0}"
+
+#: lms
+#, fuzzy
+msgid "Moodle"
+msgstr "Moodle"
+
+#: lms
+#, fuzzy
+msgid "Names must be a list of users."
+msgstr "名前はユーザーのリストである必要があります。"
+
+#: lms
+#, fuzzy
+msgid "New Category"
+msgstr "新規カテゴリ"
+
+#: lms
+#, fuzzy
+msgid "New Google Calendar"
+msgstr "新規Googleカレンダー"
+
+#: lms
+#, fuzzy
+msgid "New Transaction"
+msgstr "新規トランザクション"
+
+#: lms
+#, fuzzy
+msgid "New accounts on your site show up here, day by day, as people join."
+msgstr "サイトの新規アカウントは、ユーザーの参加に伴い、日ごとにここに表示されます。"
+
+#: lms
+#, fuzzy
+msgid ""
+"New batches wait here until you publish them, so learners never see a half-"
+"ready batch."
+msgstr "新規バッチは公開されるまでここで待機するため、学習者が未完成のバッチを見ることはありません。"
+
+#: lms
+#, fuzzy
+msgid ""
+"New courses wait here while you build them. Publish one when it is ready."
+msgstr "新規コースは作成中にここで待機します。準備ができたら公開してください。"
+
+#: lms
+#, fuzzy
+msgid ""
+"New evaluations will be booked without a calendar event or Google Meet link."
+" Events already on your calendar stay there."
+msgstr "新規評価はカレンダーイベントやGoogle Meetリンクなしで予約されます。すでにカレンダーにあるイベントはそのまま残ります。"
+
+#: lms
+#, fuzzy
+msgid "New payment"
+msgstr "新規支払い"
+
+#: lms
+#, fuzzy
+msgid ""
+"New programs wait here until you publish them, so learners only see finished"
+" paths."
+msgstr "新規プログラムは公開されるまでここで待機するため、学習者には完了したパスのみが表示されます。"
+
+#: lms
+#, fuzzy
+msgid "No applications yet"
+msgstr "応募はまだありません"
+
+#: lms
+#, fuzzy
+msgid "No archived batches"
+msgstr "アーカイブされたバッチはありません"
+
+#: lms
+#, fuzzy
+msgid "No assignment submissions yet"
+msgstr "課題の提出はまだありません"
+
+#: lms
+#, fuzzy
+msgid "No closed jobs"
+msgstr "クローズされた求人はありません"
+
+#: lms
+#, fuzzy
+msgid "No courses created by you"
+msgstr "作成されたコースはありません"
+
+#: lms
+#, fuzzy
+msgid "No default set"
+msgstr "デフォルトが設定されていません"
+
+#: lms
+#, fuzzy
+msgid "No evaluations yet"
+msgstr "評価はまだありません"
+
+#: lms
+#, fuzzy
+msgid "No one is certified yet"
+msgstr "認定された人はまだいません"
+
+#: lms
+#, fuzzy
+msgid "No payment was given for {0}. Add a payment for this student."
+msgstr "{0}の支払いが提供されていません。この受講者の支払いを追加してください。"
+
+#: lms
+#, fuzzy
+msgid "No quiz attempts yet"
+msgstr "クイズの挑戦はまだありません"
+
+#: lms
+#, fuzzy
+msgid "No students added"
+msgstr "受講者が追加されていません"
+
+#: lms
+#, fuzzy
+msgid "No students in this batch yet"
+msgstr "このバッチにはまだ受講者がいません"
+
+#: lms
+#, fuzzy
+msgid "No submissions yet"
+msgstr "提出物はまだありません"
+
+#: lms
+#, fuzzy
+msgid "No unpublished batches"
+msgstr "未公開のバッチはありません"
+
+#: lms
+#, fuzzy
+msgid "No unpublished courses"
+msgstr "未公開のコースはありません"
+
+#: lms
+#, fuzzy
+msgid "No unpublished programs"
+msgstr "未公開のプログラムはありません"
+
+#: lms
+#, fuzzy
+msgid "No upcoming batches"
+msgstr "今後のバッチはありません"
+
+#: lms
+#, fuzzy
+msgid "No upcoming courses"
+msgstr "今後のコースはありません"
+
+#: lms
+#, fuzzy
+msgid "No user found with the email {0}."
+msgstr "メールアドレス{0}のユーザーが見つかりません。"
+
+#: lms
+#, fuzzy
+msgid "Not an Audio File"
+msgstr "音声ファイルではありません"
+
+#: lms
+#, fuzzy
+msgid "Not an evaluator"
+msgstr "評価者ではありません"
+
+#: lms
+#, fuzzy
+msgid "Not connected"
+msgstr "未接続"
+
+#: lms
+#, fuzzy
+msgid "Not selected"
+msgstr "未選択"
+
+#: lms
+#, fuzzy
+msgid "Nothing matches \"{0}\". Try another search or clear the filters."
+msgstr "「{0}」に一致するものはありません。別の検索を行うか、フィルターをクリアしてください。"
+
+#: lms
+#, fuzzy
+msgid "Nothing matches the filters applied. Try changing or clearing them."
+msgstr "適用されたフィルターに一致するものはありません。変更するかクリアしてください。"
+
+#: lms
+#, fuzzy
+msgid "Notion"
+msgstr "Notion"
+
+#: lms
+#, fuzzy
+msgid "Open Google Settings"
+msgstr "Google設定を開く"
+
+#: lms
+#, fuzzy
+msgid "Open Settings"
+msgstr "設定を開く"
+
+#: lms
+#, fuzzy
+msgid "Open in Raven"
+msgstr "Ravenで開く"
+
+#: lms
+#, fuzzy
+msgid "Open the Batch"
+msgstr "バッチを開く"
+
+#: lms
+#, fuzzy
+msgid "Open the Course"
+msgstr "コースを開く"
+
+#: lms
+#, fuzzy
+msgid "Outgoing mail is sent from this account."
+msgstr "送信メールはこのアカウントから送信されます。"
+
+#: lms
+#, fuzzy
+msgid "PAN"
+msgstr "PAN"
+
+#: lms
+#, fuzzy
+msgid "PDF"
+msgstr "PDF"
+
+#: lms
+#, fuzzy
+msgid "Page length must be a number."
+msgstr "ページ長は数値である必要があります。"
+
+#: lms
+#, fuzzy
+msgid "Paid For"
+msgstr "支払対象"
+
+#: lms
+#, fuzzy
+msgid "Payment amount must be a number that is zero or more."
+msgstr "支払い金額は0以上の数値である必要があります。"
+
+#: lms
+#, fuzzy
+msgid "Payment arguments must be JSON objects."
+msgstr "支払い引数はJSONオブジェクトである必要があります。"
+
+#: lms
+#, fuzzy
+msgid "Payment details"
+msgstr "支払い詳細"
+
+#: lms
+#, fuzzy
+msgid "Payment details for {0} must be an object with only these keys: {1}."
+msgstr "{0}の支払い詳細は、次のキーのみを持つオブジェクトである必要があります: {1}。"
+
+#: lms
+#, fuzzy
+msgid ""
+"Payment details must have amount and currency, and may add source and "
+"address."
+msgstr "支払い詳細には金額と通貨が必要であり、ソースと住所を追加できます。"
+
+#: lms
+#, fuzzy
+msgid "Payment for "
+msgstr "の支払い "
+
+#: lms
+#, fuzzy
+msgid "Payment for {0}"
+msgstr "{0}の支払い"
+
+#: lms
+#, fuzzy
+msgid "Payment gateway created successfully"
+msgstr "決済ゲートウェイが正常に作成されました"
+
+#: lms
+#, fuzzy
+msgid "Payment gateway updated successfully"
+msgstr "決済ゲートウェイが正常に更新されました"
+
+#: lms
+#, fuzzy
+msgid "Payment mode for {0}"
+msgstr "{0}の支払方法"
+
+#: lms
+#, fuzzy
+msgid ""
+"Payment {0} cannot be linked to {1} for {2}. Link a received payment made by"
+" this user for this {3}."
+msgstr ""
+"支払い {0} を {2} の {1} にリンクできません。このユーザーがこの {3} に対して行った受け取り済みの支払いをリンクしてください。"
+
+#: lms
+#, fuzzy
+msgid ""
+"Payment {0} is already used by an enrollment. Link a payment that is not yet"
+" used."
+msgstr "支払い {0} はすでに登録に使用されています。まだ使用されていない支払いをリンクしてください。"
+
+#: lms
+#, fuzzy
+msgid "Payments can only be recorded for a paid batch."
+msgstr "支払いは有料バッチに対してのみ記録できます。"
+
+#: lms
+#, fuzzy
+msgid ""
+"Payments can only be recorded for a paid course or a purchased certificate."
+msgstr "支払いは、有料コースまたは購入済み証明書に対してのみ記録できます。"
+
+#: lms
+#, fuzzy
+msgid ""
+"People who apply to this job show up here. Share the job link to reach more "
+"applicants."
+msgstr "この求人に応募した人がここに表示されます。求人リンクを共有して、より多くの応募者にアプローチしましょう。"
+
+#: lms
+#, fuzzy
+msgid "Per-student payment details need the common payment details too."
+msgstr "生徒ごとの支払い詳細には、一般的な支払い詳細も必要です。"
+
+#: lms
+#, fuzzy
+msgid "Playback speed {0}x"
+msgstr "再生速度 {0}x"
+
+#: lms
+#, fuzzy
+msgid "Post a job"
+msgstr "求人を投稿する"
+
+#: lms
+#, fuzzy
+msgid "Postal code"
+msgstr "郵便番号"
+
+#: lms
+#, fuzzy
+msgid "Price must be a positive number for {0}."
+msgstr "{0}の価格は正の数である必要があります。"
+
+#: lms
+#, fuzzy
+msgid "Product Engineer, Frappe"
+msgstr "プロダクトエンジニア、Frappe"
+
+#: lms
+#, fuzzy
+msgid "Publish your course"
+msgstr "コースを公開する"
+
+#: lms
+#, fuzzy
+msgid "Publish your first course"
+msgstr "最初のコースを公開する"
+
+#: lms
+#, fuzzy
+msgid ""
+"Published batches that start later show up here, so you can open sign-ups "
+"early."
+msgstr "後から開始される公開済みのバッチがここに表示されるため、早期に登録を受け付けることができます。"
+
+#: lms
+#, fuzzy
+msgid "Purchased certificate must be true or false."
+msgstr "購入済み証明書はtrueまたはfalseである必要があります。"
+
+#: lms
+#, fuzzy
+msgid "Python"
+msgstr "Python"
+
+#: lms
+#, fuzzy
+msgid "Raven channel recreated"
+msgstr "Ravenチャンネルが再作成されました"
+
+#: lms
+#, fuzzy
+msgid "Raven workspace recreated"
+msgstr "Ravenワークスペースが再作成されました"
+
+#: lms
+#, fuzzy
+msgid "Read from the coupon above every time this is saved."
+msgstr "これが保存されるたびに、上記のクーポンから読み取ります。"
+
+#: lms
+#, fuzzy
+msgid "Record payments"
+msgstr "支払いを記録する"
+
+#: lms
+#, fuzzy
+msgid "Recreate channel"
+msgstr "チャンネルを再作成"
+
+#: lms
+#, fuzzy
+msgid "Recreate workspace"
+msgstr "ワークスペースを再作成"
+
+#: lms
+#, fuzzy
+msgid ""
+"Reload to try again. If it still does not load, ask your site administrator "
+"to check the error log."
+msgstr "再読み込みしてもう一度お試しください。それでも読み込まれない場合は、サイト管理者にエラーログを確認するよう依頼してください。"
+
+#: lms
+#, fuzzy
+msgid "Remove selected students"
+msgstr "選択した生徒を削除"
+
+#: lms
+#, fuzzy
+msgid "Rename calendar"
+msgstr "カレンダー名を変更"
+
+#: lms
+#, fuzzy
+msgid "Replies to your organisation arrive at this account."
+msgstr "組織への返信はこのアカウントに届きます。"
+
+#: lms
+#, fuzzy
+msgid "Requires address"
+msgstr "住所が必要です"
+
+#: lms
+#, fuzzy
+msgid "Reset details for selected students"
+msgstr "選択した生徒の詳細をリセット"
+
+#: lms
+#, fuzzy
+msgid "Row {0} of the schedule is not a time range."
+msgstr "スケジュールの行 {0} は時間範囲ではありません。"
+
+#: lms
+#, fuzzy
+msgid "Row {0}: {1} is not a valid day."
+msgstr "行 {0}: {1} は有効な曜日ではありません。"
+
+#: lms
+#, fuzzy
+msgid "Rust"
+msgstr "Rust"
+
+#: lms
+#, fuzzy
+msgid "SCORM"
+msgstr "SCORM"
+
+#: lms
+#, fuzzy
+msgid "SEO"
+msgstr "SEO"
+
+#: lms
+#, fuzzy
+msgid "Save the calendar before authorizing it."
+msgstr "承認する前にカレンダーを保存してください。"
+
+#: lms
+#, fuzzy
+msgid "Save your changes first"
+msgstr "まず変更を保存してください"
+
+#: lms
+#, fuzzy
+msgid ""
+"Save your code from the exercise page, which runs it and records the result."
+msgstr "演習ページからコードを保存します。これによりコードが実行され、結果が記録されます。"
+
+#: lms
+#, fuzzy
+msgid "Saved, leave blank to keep it"
+msgstr "保存済み、保持する場合は空白のままにします"
+
+#: lms
+#, fuzzy
+msgid "Schedule must be a list of time ranges."
+msgstr "スケジュールは時間範囲のリストである必要があります。"
+
+#: lms
+#, fuzzy
+msgid "Search by name or email, or paste emails"
+msgstr "名前またはメールアドレスで検索するか、メールアドレスを貼り付けます"
+
+#: lms
+#, fuzzy
+msgid "Search text must be text."
+msgstr "検索テキストはテキストである必要があります。"
+
+#: lms
+#, fuzzy
+msgid "Select a provider"
+msgstr "プロバイダーを選択"
+
+#: lms
+#, fuzzy
+msgid "Select payment"
+msgstr "支払いを選択"
+
+#: lms
+#, fuzzy
+msgid "Selected students"
+msgstr "選択した生徒"
+
+#: lms
+#, fuzzy
+msgid "Services settings saved"
+msgstr "サービス設定が保存されました"
+
+#: lms
+#, fuzzy
+msgid "Set both a start and an end time."
+msgstr "開始時刻と終了時刻の両方を設定してください。"
+
+#: lms
+#, fuzzy
+msgid "Set both dates of the time off, or clear it."
+msgstr "休暇の両方の日付を設定するか、クリアしてください。"
+
+#: lms
+#, fuzzy
+msgid "Set up a Google Calendar to use this."
+msgstr "これを使用するにはGoogleカレンダーを設定してください。"
+
+#: lms
+#, fuzzy
+msgid ""
+"Share openings with the people who learn on your site, from internships to "
+"full-time roles."
+msgstr "インターンシップからフルタイムの役割まで、サイトで学習している人々と求人を共有します。"
+
+#: lms
+#, fuzzy
+msgid "Signups per day"
+msgstr "日別登録数"
+
+#: lms
+#, fuzzy
+msgid "Something went wrong. Please try again."
+msgstr "エラーが発生しました。もう一度お試しください。"
+
+#: lms
+#, fuzzy
+msgid "Source is required."
+msgstr "ソースは必須です。"
+
+#: lms
+#, fuzzy
+msgid "Start the conversation"
+msgstr "会話を開始"
+
+#: lms
+#, fuzzy
+msgid ""
+"Students can rate this batch and leave a note. Their average ratings show up"
+" here."
+msgstr "生徒はこのバッチを評価し、メモを残すことができます。平均評価がここに表示されます。"
+
+#: lms
+#, fuzzy
+msgid "Students get the certificate and a payment is recorded for each."
+msgstr "生徒は証明書を受け取り、それぞれに対して支払いが記録されます。"
+
+#: lms
+#, fuzzy
+msgid "Students you add will be listed here."
+msgstr "追加した生徒がここに一覧表示されます。"
+
+#: lms
+#, fuzzy
+msgid "Submission not saved"
+msgstr "提出物は保存されませんでした"
+
+#: lms
+#, fuzzy
+msgid ""
+"Take a group through your courses on a schedule, with live classes and a "
+"certificate at the end."
+msgstr "ライブクラスと最後に授与される証明書付きのスケジュールに沿って、グループをコースに案内します。"
+
+#: lms
+#, fuzzy
+msgid "TalentLMS"
+msgstr "TalentLMS"
+
+#: lms
+#, fuzzy
+msgid "Teach people together in a batch"
+msgstr "バッチで一緒に教える"
+
+#: lms
+#, fuzzy
+msgid "Teachable"
+msgstr "Teachable"
+
+#: lms
+#, fuzzy
+msgid "Teachmint"
+msgstr "Teachmint"
+
+#: lms
+#, fuzzy
+msgid "The address for {0}"
+msgstr "{0}の住所"
+
+#: lms
+#, fuzzy
+msgid "The address this payment is billed to."
+msgstr "この支払いが請求される住所。"
+
+#: lms
+#, fuzzy
+msgid ""
+"The certificate cannot be bought separately on a paid course. Turn off the "
+"certificate switch and try again."
+msgstr "有料コースでは証明書を個別に購入することはできません。証明書のスイッチをオフにしてからもう一度お試しください。"
+
+#: lms
+#, fuzzy
+msgid ""
+"The code runner did not answer within 20 seconds. It may be unreachable."
+msgstr "コードランナーが20秒以内に応答しませんでした。到達不能である可能性があります。"
+
+#: lms
+#, fuzzy
+msgid "The common address"
+msgstr "共通の住所"
+
+#: lms
+#, fuzzy
+msgid "The coupon this payment was discounted by."
+msgstr "この支払いが割引されたクーポン。"
+
+#: lms
+#, fuzzy
+msgid "The courses and batches this coupon can be redeemed on"
+msgstr "このクーポンを引き換えることができるコースとバッチ"
+
+#: lms
+#, fuzzy
+msgid "The currency the amount above is in."
+msgstr "上記の金額の通貨。"
+
+#: lms
+#, fuzzy
+msgid "The last day to schedule your evaluations is "
+msgstr "評価をスケジュールする最終日は次のとおりです: "
+
+#: lms
+#, fuzzy
+msgid "The request did not get through. Try again."
+msgstr "リクエストを処理できませんでした。もう一度お試しください。"
+
+#: lms
+#, fuzzy
+msgid "The user this payment is recorded against."
+msgstr "この支払いが記録されているユーザー。"
+
+#: lms
+#, fuzzy
+msgid "Thinkific"
+msgstr "Thinkific"
+
+#: lms
+#, fuzzy
+msgid "This content is not available"
+msgstr "このコンテンツは利用できません"
+
+#: lms
+#, fuzzy
+msgid "This discussion did not load"
+msgstr "このディスカッションは読み込まれませんでした"
+
+#: lms
+#, fuzzy
+msgid "This form has unsaved changes. Leaving now discards them."
+msgstr "このフォームには未保存の変更があります。今離れると破棄されます。"
+
+#: lms
+#, fuzzy
+msgid ""
+"This stops {0} being offered at checkout. Its credentials remain in {1}."
+msgstr "これにより、チェックアウト時に{0}が提供されなくなります。その資格情報は{1}に残ります。"
+
+#: lms
+#, fuzzy
+msgid ""
+"This will permanently delete this payment record, including its billing "
+"details. This cannot be undone."
+msgstr "これにより、請求詳細を含むこの支払い記録が完全に削除されます。この操作は元に戻せません。"
+
+#: lms
+#, fuzzy
+msgid "Time off incomplete"
+msgstr "時間外労働が未完了です"
+
+#: lms
+#, fuzzy
+msgid "Time: "
+msgstr "時刻: "
+
+#: lms
+#, fuzzy
+msgid "Title must be {0} characters or fewer."
+msgstr "タイトルは{0}文字以下である必要があります。"
+
+#: lms
+#, fuzzy
+msgid "Transaction deleted successfully"
+msgstr "トランザクションが正常に削除されました"
+
+#: lms
+#, fuzzy
+msgid "Turn off to enroll without a payment record."
+msgstr "支払い記録なしで登録するにはオフにします。"
+
+#: lms
+#, fuzzy
+msgid ""
+"Turn on Google in Google Settings and add a client ID and secret. Until "
+"then, evaluations are booked without a calendar event or meeting link."
+msgstr ""
+"Google設定でGoogleを有効にし、クライアントIDとシークレットを追加してください。それまで、評価はカレンダーイベントやミーティングリンクなしで予約されます。"
+
+#: lms
+#, fuzzy
+msgid ""
+"Turn what you know into lessons, quizzes and a certificate people can take "
+"at their own pace."
+msgstr "ご自身の知識をレッスン、クイズ、修了証に変えて、受講者が自分のペースで学習できるようにします。"
+
+#: lms
+#, fuzzy
+msgid "Turns on Google API access for this site."
+msgstr "このサイトのGoogle APIアクセスを有効にします。"
+
+#: lms
+#, fuzzy
+msgid "Twitter"
+msgstr "Twitter"
+
+#: lms
+#, fuzzy
+msgid "Twitter ID"
+msgstr "Twitter ID"
+
+#: lms
+#, fuzzy
+msgid "UUID"
+msgstr "UUID"
+
+#: lms
+#, fuzzy
+msgid "Unable to add category"
+msgstr "カテゴリを追加できません"
+
+#: lms
+#, fuzzy
+msgid "Unable to delete category"
+msgstr "カテゴリを削除できません"
+
+#: lms
+#, fuzzy
+msgid "Unable to delete transaction"
+msgstr "トランザクションを削除できません"
+
+#: lms
+#, fuzzy
+msgid "Unable to delete user"
+msgstr "ユーザーを削除できません"
+
+#: lms
+#, fuzzy
+msgid "Unable to update category"
+msgstr "カテゴリを更新できません"
+
+#: lms
+#, fuzzy
+msgid "Unassign Condition JSON"
+msgstr "割り当て解除条件JSON"
+
+#: lms
+#, fuzzy
+msgid "Unsplash"
+msgstr "Unsplash"
+
+#: lms
+#, fuzzy
+msgid "Upgrade"
+msgstr "アップグレード"
+
+#: lms
+#, fuzzy
+msgid "Upload an audio file: {0}."
+msgstr "音声ファイルをアップロードしてください: {0}。"
+
+#: lms
+#, fuzzy
+msgid "Use existing address"
+msgstr "既存の住所を使用"
+
+#: lms
+#, fuzzy
+msgid "User {0} is disabled."
+msgstr "ユーザー {0} は無効です。"
+
+#: lms
+#, fuzzy
+msgid "Varies"
+msgstr "変動"
+
+#: lms
+#, fuzzy
+msgid "Visit the following link to view your "
+msgstr "次のリンクにアクセスして表示してください: "
+
+#: lms
+#, fuzzy
+msgid "What this payment paid for."
+msgstr "この支払いの対象。"
+
+#: lms
+#, fuzzy
+msgid ""
+"What you enter applies to these {0}. Empty fields use the details for all."
+msgstr "入力した内容はこれらの {0} に適用されます。空のフィールドにはすべての詳細が使用されます。"
+
+#: lms
+#, fuzzy
+msgid ""
+"When learners finish a course, you will see how many completed out of "
+"everyone enrolled."
+msgstr "学習者がコースを完了すると、登録者全体の何名が完了したかを確認できます。"
+
+#: lms
+#, fuzzy
+msgid "Where the learner came from."
+msgstr "学習者の流入元。"
+
+#: lms
+#, fuzzy
+msgid ""
+"Work that learners hand in for your assignments shows up here, ready for you"
+" to grade."
+msgstr "課題として提出された学習者の成果物がここに表示され、採点できるようになります。"
+
+#: lms
+#, fuzzy
+msgid "Workspace mapping deleted"
+msgstr "ワークスペースマッピングが削除されました"
+
+#: lms
+#, fuzzy
+msgid "Write a question once and reuse it in any quiz you build."
+msgstr "質問を1度作成すれば、作成するどのクイズでも再利用できます。"
+
+#: lms
+#, fuzzy
+msgid ""
+"You can enroll at most {0} students at a time. Remove {1} and try again."
+msgstr "一度に登録できる学生は最大 {0} 名です。{1} 名を削除して再度お試しください。"
+
+#: lms
+#, fuzzy
+msgid "You can enroll up to {0} students at a time."
+msgstr "一度に最大 {0} 名の学生を登録できます。"
+
+#: lms
+#, fuzzy
+msgid "You can only change your own availability."
+msgstr "自分の空き時間のみ変更できます。"
+
+#: lms
+#, fuzzy
+msgid "You cannot enroll students in this course."
+msgstr "このコースに学生を登録することはできません。"
+
+#: lms
+#, fuzzy
+msgid "You cannot enroll students in this {0}."
+msgstr "この {0} に学生を登録することはできません。"
+
+#: lms
+#, fuzzy
+msgid "You cannot record payments for this batch."
+msgstr "このバッチの支払いを記録することはできません。"
+
+#: lms
+#, fuzzy
+msgid "You cannot record payments for this course."
+msgstr "このコースの支払いを記録することはできません。"
+
+#: lms
+#, fuzzy
+msgid "You have no Google Calendar to disconnect."
+msgstr "連携を解除するGoogleカレンダーはありません。"
+
+#: lms
+#, fuzzy
+msgid "Your first course is one step away"
+msgstr "最初のコースまであと1ステップです"
+
+#: lms
+#, fuzzy
+msgid "Zoom account created successfully"
+msgstr "Zoomアカウントが正常に作成されました"
+
+#: lms
+#, fuzzy
+msgid "Zoom account updated successfully"
+msgstr "Zoomアカウントが正常に更新されました"
+
+#: lms
+#, fuzzy
+msgid "email_account and kind must be strings"
+msgstr "email_account と kind は文字列である必要があります"
+
+#: lms
+#, fuzzy
+msgid "jane@example.com"
+msgstr "jane@example.com"
+
+#: lms
+#, fuzzy
+msgid "kind must be 'incoming' or 'outgoing'"
+msgstr "kind は 'incoming' または 'outgoing' である必要があります"
+
+#: lms
+#, fuzzy
+msgid "paid batches"
+msgstr "有料バッチ"
+
+#: lms
+#, fuzzy
+msgid "paid certificates"
+msgstr "有料修了証"
+
+#: lms
+#, fuzzy
+msgid "paid courses"
+msgstr "有料コース"
+
+#: lms
+#, fuzzy
+msgid "pass at {0}%"
+msgstr "{0}%で合格"
+
+#: lms
+#, fuzzy
+msgid "search must be a string"
+msgstr "search は文字列である必要があります"
+
+#: lms
+#, fuzzy
+msgid "start must be a number"
+msgstr "start は数値である必要があります"
+
+#: raven
+#, fuzzy
+msgid "A direct message can only be between two users."
+msgstr "ダイレクトメッセージは2人のユーザー間でのみ送信できます。"
+
+#: raven
+#, fuzzy
+msgid "Apple Music"
+msgstr "Apple Music"
+
+#: raven
+#, fuzzy
+msgid "Apple Podcasts"
+msgstr "Apple Podcasts"
+
+#: raven
+#, fuzzy
+msgid "Blurhash"
+msgstr "Blurhash"
+
+#: raven
+#, fuzzy
+msgid "Channel or Person"
+msgstr "チャネルまたは担当者"
+
+#: raven
+#, fuzzy
+msgid ""
+"Checking this will remove channels without any activity in the last 30 days "
+"from the sidebar. "
+msgstr "これをオンにすると、過去30日間にアクティビティがないチャンネルがサイドバーから削除されます。 "
+
+#: raven
+#, fuzzy
+msgid "DocField"
+msgstr "DocField"
+
+#: raven
+#, fuzzy
+msgid "Figma"
+msgstr "Figma"
+
+#: raven
+#, fuzzy
+msgid "Frappe"
+msgstr "Frappe"
+
+#: raven
+#, fuzzy
+msgid "Frappe Cloud"
+msgstr "Frappe Cloud"
+
+#: raven
+#, fuzzy
+msgid "Frappe HR"
+msgstr "Frappe HR"
+
+#: raven
+#, fuzzy
+msgid "Frappe Meet"
+msgstr "Frappe Meet"
+
+#: raven
+#, fuzzy
+msgid "Hacker News"
+msgstr "Hacker News"
+
+#: raven
+#, fuzzy
+msgid ""
+"If enabled, stack traces of errors will be sent as messages by the bot "
+msgstr "有効にすると、エラーのスタックトレースがボットによってメッセージとして送信されます "
+
+#: raven
+#, fuzzy
+msgid "Invalid search filter: {0}"
+msgstr "無効な検索フィルター: {0}"
+
+#: raven
+#, fuzzy
+msgid "Jinja"
+msgstr "Jinja"
+
+#: raven
+#, fuzzy
+msgid "LM Studio"
+msgstr "LM Studio"
+
+#: raven
+#, fuzzy
+msgid "LocalAI"
+msgstr "LocalAI"
+
+#: raven
+#, fuzzy
+msgid "Loom"
+msgstr "Loom"
+
+#: raven
+#, fuzzy
+msgid "Ollama"
+msgstr "Ollama"
+
+#: raven
+#, fuzzy
+msgid "Onboarded"
+msgstr "オンボーディング済"
+
+#: raven
+#, fuzzy
+msgid "OpenAI"
+msgstr "OpenAI"
+
+#: raven
+#, fuzzy
+msgid "OpenAI Assistant ID"
+msgstr "OpenAIアシスタントID"
+
+#: raven
+#, fuzzy
+msgid "Raven"
+msgstr "Raven"
+
+#: raven
+#, fuzzy
+msgid "Raven AI"
+msgstr "Raven AI"
+
+#: raven
+#, fuzzy
+msgid "Raven Admin"
+msgstr "Raven管理者"
+
+#: raven
+#, fuzzy
+msgid "Raven Channel Management"
+msgstr "Ravenチャネル管理"
+
+#: raven
+#, fuzzy
+msgid "Raven Integrations"
+msgstr "Raven連携"
+
+#: raven
+#, fuzzy
+msgid "Raven Messaging"
+msgstr "Ravenメッセージ"
+
+#: raven
+#, fuzzy
+msgid "Raven User"
+msgstr "Ravenユーザー"
+
+#: raven
+#, fuzzy
+msgid "Raven Webhook"
+msgstr "Raven Webhook"
+
+#: raven
+#, fuzzy
+msgid "Reddit"
+msgstr "Reddit"
+
+#: raven
+#, fuzzy
+msgid "Set once the user finishes the profile step in the web app"
+msgstr "ユーザーがウェブアプリでプロファイルステップを完了すると設定されます"
+
+#: raven
+#, fuzzy
+msgid "SoundCloud"
+msgstr "SoundCloud"
+
+#: raven
+#, fuzzy
+msgid "Spotify"
+msgstr "Spotify"
+
+#: raven
+#, fuzzy
+msgid "This channel is not in the workspace."
+msgstr "このチャネルはワークスペースにありません。"
+
+#: raven
+#, fuzzy
+msgid "Top P"
+msgstr "Top P"
+
+#: raven
+#, fuzzy
+msgid "Unknown setup event: {0}"
+msgstr "不明なセットアップイベント: {0}"
+
+#: raven
+#, fuzzy
+msgid "Vimeo"
+msgstr "Vimeo"
+
+#: raven
+#, fuzzy
+msgid "Web"
+msgstr "Web"
+
+#: raven
+#, fuzzy
+msgid "Wikipedia"
+msgstr "Wikipedia"
+
+#: raven
+#, fuzzy
+msgid "You can only send files that you uploaded."
+msgstr "アップロードしたファイルのみ送信できます。"
+
+#: raven
+#, fuzzy
+msgid "YouTube"
+msgstr "YouTube"
+
+#: raven
+#, fuzzy
+msgid "YouTube Music"
+msgstr "YouTube Music"
+
+#: crm
+#, fuzzy
+msgid "Are you sure you want to clear assignment for {0} item(s)?"
+msgstr "{0} 件のアイテムの割り当てをクリアしてもよろしいですか？"
+
+#: crm
+#, fuzzy
+msgid "Are you sure you want to convert {0} lead(s) to deal(s)?"
+msgstr "{0} 件の見込み客をディールに変換してもよろしいですか？"
+
+#: crm
+#, fuzzy
+msgid "Are you sure you want to delete \"{0}\" view?"
+msgstr "「{0}」ビューを削除してもよろしいですか？"
+
+#: crm
+#, fuzzy
+msgid "Are you sure you want to delete {0} - {1}?"
+msgstr "{0} - {1} を削除してもよろしいですか？"
+
+#: crm
+#, fuzzy
+msgid "Are you sure you want to delete {0} items?"
+msgstr "{0} 件の品目を削除してもよろしいですか？"
+
+#: crm
+#, fuzzy
+msgid "Are you sure you want to delete {0} linked doc(s)?"
+msgstr "リンクされている {0} 件のドキュメントを削除してもよろしいですか？"
+
+#: crm
+#, fuzzy
+msgid "Are you sure you want to unlink {0} linked doc(s)?"
+msgstr "リンクされている {0} 件のドキュメントのリンクを解除してもよろしいですか？"
+
+#: crm
+#, fuzzy
+msgid ""
+"Auto-generated from the portal view — do not edit directly unless you know "
+"what you're doing! "
+msgstr "ポータルビューから自動生成されます。内容を十分に理解している場合を除き、直接編集しないでください。 "
+
+#: crm
+#, fuzzy
+msgid "CRM"
+msgstr "CRM"
+
+#: crm
+#, fuzzy
+msgid "Connect account"
+msgstr "アカウントを接続"
+
+#: crm
+#, fuzzy
+msgid "Could not connect: check your credentials"
+msgstr "接続できませんでした: 資格情報を確認してください"
+
+#: crm
+#, fuzzy
+msgid "Could not update your status"
+msgstr "ステータスを更新できませんでした"
+
+#: crm
+#, fuzzy
+msgid "DocType"
+msgstr "DocType"
+
+#: crm
+#, fuzzy
+msgid "DoesNotExistError"
+msgstr "DoesNotExistError"
+
+#: crm
+#, fuzzy
+msgid "Edit deal's mandatory fields layout"
+msgstr "ディールの必須項目レイアウトを編集"
+
+#: crm
+#, fuzzy
+msgid "Email account connected"
+msgstr "メールアカウントが接続されました"
+
+#: crm
+#, fuzzy
+msgid "Email address added"
+msgstr "メールアドレスが追加されました"
+
+#: crm
+#, fuzzy
+msgid "Email address removed"
+msgstr "メールアドレスが削除されました"
+
+#: crm
+#, fuzzy
+msgid "Email address updated"
+msgstr "メールアドレスが更新されました"
+
+#: crm
+#, fuzzy
+msgid ""
+"Emails won't show on leads and deals, you can't reply from the CRM, and "
+"incoming mail won't create leads. Connect it later from Settings."
+msgstr ""
+"メールがリードやディールに表示されず、CRMから返信できず、受信メールからリードが作成されなくなります。後で [設定] から接続してください。"
+
+#: crm
+#, fuzzy
+msgid "Enrichment undone. Kept your edits to: {0}"
+msgstr "エンリッチメントが取り消されました。次の編集内容が保持されました: {0}"
+
+#: crm
+#, fuzzy
+msgid "Excel"
+msgstr "Excel"
+
+#: crm
+#, fuzzy
+msgid "Exotel"
+msgstr "Exotel"
+
+#: crm
+#, fuzzy
+msgid "FCRM"
+msgstr "FCRM"
+
+#: crm
+#, fuzzy
+msgid "Facebook"
+msgstr "Facebook"
+
+#: crm
+#, fuzzy
+msgid "Failed to update {0} record(s): {1}"
+msgstr "{0} 件のレコードの更新に失敗しました: {1}"
+
+#: crm
+#, fuzzy
+msgid "Group By: "
+msgstr "グループ化: "
+
+#: crm
+#, fuzzy
+msgid "HTML"
+msgstr "HTML"
+
+#: crm
+#, fuzzy
+msgid "I'll add leads later"
+msgstr "後でリードを追加します"
+
+#: crm
+#, fuzzy
+msgid "Instagram"
+msgstr "Instagram"
+
+#: crm
+#, fuzzy
+msgid "John Doe"
+msgstr "John Doe"
+
+#: crm
+#, fuzzy
+msgid "John, Jane, Doe"
+msgstr "John, Jane, Doe"
+
+#: crm
+#, fuzzy
+msgid "Mobile number added"
+msgstr "携帯電話番号が追加されました"
+
+#: crm
+#, fuzzy
+msgid "Mobile number removed"
+msgstr "携帯電話番号が削除されました"
+
+#: crm
+#, fuzzy
+msgid "Mobile number updated"
+msgstr "携帯電話番号が更新されました"
+
+#: crm
+#, fuzzy
+msgid "Please provide a reason for marking this {0} as lost"
+msgstr "この {0} を失注としてマークする理由を入力してください"
+
+#: crm
+#, fuzzy
+msgid "Primary email address updated"
+msgstr "プライマリメールアドレスが更新されました"
+
+#: crm
+#, fuzzy
+msgid "Primary mobile number updated"
+msgstr "プライマリ携帯電話番号が更新されました"
+
+#: crm
+#, fuzzy
+msgid "Pull replies into lead and deal timelines"
+msgstr "リードおよびディールのタイムラインに返信を取り込む"
+
+#: crm
+#, fuzzy
+msgid "Receive email"
+msgstr "メールを受信"
+
+#: crm
+#, fuzzy
+msgid "Remove and move columns to {0} section"
+msgstr "列を削除して {0} セクションに移動"
+
+#: crm
+#, fuzzy
+msgid "Reply and send from the CRM"
+msgstr "CRMから返信および送信"
+
+#: crm
+#, fuzzy
+msgid "Required fields not mapped: {0}. Rows without them may fail."
+msgstr "マッピングされていない必須フィールドがあります: {0}。これらがない行は失敗する可能性があります。"
+
+#: crm
+#, fuzzy
+msgid "SLA"
+msgstr "SLA"
+
+#: crm
+#, fuzzy
+msgid "Send email"
+msgstr "メールを送信"
+
+#: crm
+#, fuzzy
+msgid "Sync options"
+msgstr "同期オプション"
+
+#: crm
+#, fuzzy
+msgid "TwiML SID"
+msgstr "TwiML SID"
+
+#: crm
+#, fuzzy
+msgid "Twilio"
+msgstr "Twilio"
+
+#: crm
+#, fuzzy
+msgid "WhatsApp"
+msgstr "WhatsApp"
+
+#: crm
+#, fuzzy
+msgid "X (Twitter)"
+msgstr "X (Twitter)"
+
+#: crm
+#, fuzzy
+msgid "You are not allowed to invite Sales Managers"
+msgstr "営業マネージャーを招待する権限がありません"
+
+#: crm
+#, fuzzy
+msgid "You are not allowed to invite System Managers"
+msgstr "システムマネージャーを招待する権限がありません"
+
+#: crm
+#, fuzzy
+msgid "Your status was changed to {0}"
+msgstr "ステータスが {0} に変更されました"
+
+#: crm
+#, fuzzy
+msgid "exchangerate-api"
+msgstr "exchangerate-api"
+
+#: crm
+#, fuzzy
+msgid "exchangerate.host"
+msgstr "exchangerate.host"
+
+#: crm
+#, fuzzy
+msgid "fawazahmed-exchange-api"
+msgstr "fawazahmed-exchange-api"
+
+#: crm
+#, fuzzy
+msgid "frankfurter.app"
+msgstr "frankfurter.app"
+
+#: crm
+#, fuzzy
+msgid "john@doe.com"
+msgstr "john@doe.com"
+
+#: helpdesk
+#, fuzzy
+msgid "Access denied"
+msgstr "アクセスが拒否されました"
+
+#: helpdesk
+#, fuzzy
+msgid "Category must have atleast one article"
+msgstr "カテゴリには少なくとも1つの記事が必要です"
+
+#: helpdesk
+#, fuzzy
+msgid "Email account name"
+msgstr "メールアカウント名"
+
+#: helpdesk
+#, fuzzy
+msgid "Error moving article to category"
+msgstr "記事をカテゴリに移動する際にエラーが発生しました"
+
+#: helpdesk
+#, fuzzy
+msgid "Feedback "
+msgstr "フィードバック "
+
+#: helpdesk
+#, fuzzy
+msgid "Guide users to articles before tickets."
+msgstr "チケット作成前にナレッジベースの記事を参照するようにユーザーを誘導します。"
+
+#: helpdesk
+#, fuzzy
+msgid "HelpDesk"
+msgstr "HelpDesk"
+
+#: helpdesk
+#, fuzzy
+msgid "Helpdesk"
+msgstr "Helpdesk"
+
+#: helpdesk
+#, fuzzy
+msgid ""
+"If enabled, anyone will be able to create tickets (without any permission). "
+msgstr "有効にすると、誰でも（権限なしで）チケットを作成できるようになります。 "
+
+#: helpdesk
+#, fuzzy
+msgid ""
+"If enabled, feedback email will be sent to the customer when you mark a "
+"ticket as the status selected below.\n"
+msgstr "有効にすると、チケットを以下で選択したステータスに変更した際に、顧客にフィードバックメールが送信されます。\n"
+
+#: helpdesk
+#, fuzzy
+msgid ""
+"If enabled, the feedback dialog will be shown, when a user tries to close a "
+"ticket. \n"
+msgstr "有効にすると、ユーザーがチケットを閉じようとしたときにフィードバックダイアログが表示されます。 \n"
+
+#: helpdesk
+#, fuzzy
+msgid "My Filter"
+msgstr "マイルフィルター"
+
+#: helpdesk
+#, fuzzy
+msgid "No categories available"
+msgstr "利用可能なカテゴリはありません"
+
+#: helpdesk
+#, fuzzy
+msgid "No email account found"
+msgstr "メールアカウントが見つかりません"
+
+#: helpdesk
+#, fuzzy
+msgid "Prefer knowledge base"
+msgstr "ナレッジベースを優先"
+
+#: helpdesk
+#, fuzzy
+msgid ""
+"SLAs align your team and customers with defined timelines for a reliable "
+"experience. Learn more about SLA "
+msgstr ""
+"SLAにより、チームと顧客の間で明確な期限が共有され、信頼性の高いエクスペリエンスが実現します。SLAの詳細についてはこちらをご覧ください "
+
+#: helpdesk
+#, fuzzy
+msgid "Service not supported"
+msgstr "サポートされていないサービス"
+
+#: helpdesk
+#, fuzzy
+msgid "Status "
+msgstr "ステータス "
+
+#: helpdesk
+#, fuzzy
+msgid "There are no categories published at the moment."
+msgstr "現在公開されているカテゴリはありません。"
+
+#: helpdesk
+#, fuzzy
+msgid ""
+"This date is calculated based on configured SLAs, working hours, and "
+"holidays."
+msgstr "この日付は、設定されたSLA、稼働時間、および休日に基づいて計算されます。"
+
+#: helpdesk
+#, fuzzy
+msgid "Twilio error: {0}"
+msgstr "Twilioエラー: {0}"
+
+#: helpdesk
+#, fuzzy
+msgid "Website Ticket Intake"
+msgstr "ウェブサイトチケット受付"
+
+#: helpdesk
+#, fuzzy
+msgid ""
+"When enabled, the ticket status will automatically change to the status "
+"selected below whenever the agent responds to a ticket.\n"
+msgstr "有効にすると、担当者がチケットに応答するたびに、チケットのステータスが以下で選択したステータスに自動的に変更されます。\n"
+
+#: helpdesk
+#, fuzzy
+msgid "Word"
+msgstr "Word"
+
+#: helpdesk
+#, fuzzy
+msgid "Workflow & Knowledge Base Settings"
+msgstr "ワークフローとナレッジベースの設定"
+
+#: helpdesk
+#, fuzzy
+msgid "back to email event list"
+msgstr "メールイベントリストに戻る"
+
+#: helpdesk
+#, fuzzy
+msgid "dragOver"
+msgstr "dragOver"
+
+#: helpdesk
+#, fuzzy
+msgid "dragOverAnimationCapture"
+msgstr "dragOverAnimationCapture"
+
+#: helpdesk
+#, fuzzy
+msgid "dragOverAnimationComplete"
+msgstr "dragOverAnimationComplete"
+
+#: helpdesk
+#, fuzzy
+msgid "dragOverCompleted"
+msgstr "dragOverCompleted"
+
+#: helpdesk
+#, fuzzy
+msgid "dragOverValid"
+msgstr "dragOverValid"
+
+#: helpdesk
+#, fuzzy
+msgid "isConcatSpreadable"
+msgstr "isConcatSpreadable"
+
+#: hrms
+#, fuzzy
+msgid "Add Checkin for Another Employee"
+msgstr "別の従業員のチェックインを追加"
+
+#: hrms
+#, fuzzy
+msgid "Additional Information "
+msgstr "追加情報 "
+
+#: hrms
+#, fuzzy
+msgid "Additional Salary "
+msgstr "追加給与 "
+
+#: hrms
+#, fuzzy
+msgid "Advance Amount must be greater than zero."
+msgstr "前払金額はゼロより大きくなければなりません。"
+
+#: hrms
+#, fuzzy
+msgid ""
+"Allow expense claims to be raised in a currency other than the company "
+"currency"
+msgstr "会社通貨以外の通貨での経費精算の申請を許可する"
+
+#: hrms
+#, fuzzy
+msgid "Amount Exceeds Available Balance"
+msgstr "金額が利用可能残高を超えています"
+
+#: hrms
+#, fuzzy
+msgid ""
+"An error occurred during marking attendance. Refer the full error log {0}"
+msgstr "勤怠の記録中にエラーが発生しました。完全なエラーログを参照してください {0}"
+
+#: hrms
+#, fuzzy
+msgid "An unknown error occurred while fetching your geolocation"
+msgstr "位置情報の取得中に不明なエラーが発生しました"
+
+#: hrms
+#, fuzzy
+msgid "Annual Gross Earning"
+msgstr "年間総収入"
+
+#: hrms
+#, fuzzy
+msgid "Are you sure you want to expire this allocation?"
+msgstr "この割り当てを失効させてもよろしいですか？"
+
+#: hrms
+#, fuzzy
+msgid "Assignment Date: "
+msgstr "割り当て日: "
+
+#: hrms
+#, fuzzy
+msgid "Assignment Failed"
+msgstr "割り当てに失敗しました"
+
+#: hrms
+#, fuzzy
+msgid "Assignment must start between {0} and {1}"
+msgstr "割り当ては {0} から {1} の間で開始する必要があります"
+
+#: hrms
+#, fuzzy
+msgid "Attendance has been marked as per employee check-ins."
+msgstr "従業員のチェックインに従って勤怠が記録されました。"
+
+#: hrms
+#, fuzzy
+msgid ""
+"Attendance marking has been queued. It may take a few minutes. You can "
+"monitor the job status {0}"
+msgstr "勤怠の記録がキューに追加されました。数分かかる場合があります。ジョブのステータスは {0} で確認できます"
+
+#: hrms
+#, fuzzy
+msgid "Bank/Cash Account Not Set"
+msgstr "銀行/現金勘定が設定されていません"
+
+#: hrms
+#, fuzzy
+msgid "Bank/Cash Account Required"
+msgstr "銀行/現金勘定が必要です"
+
+#: hrms
+#, fuzzy
+msgid ""
+"Bookkeeping for once-per-site activation telemetry. The document name is the"
+" event name, so the primary key makes claiming a milestone atomic across "
+"concurrent transactions."
+msgstr ""
+"サイトごとの初回のアクティベーションテレメトリーのためのブックキーピング。ドキュメント名はイベント名であるため、プライマリキーにより、並行トランザクション間でマイルストーンの取得がアトミックになります。"
+
+#: hrms
+#, fuzzy
+msgid "Bulk Assignment"
+msgstr "一括割り当て"
+
+#: hrms
+#, fuzzy
+msgid "CTC"
+msgstr "CTC"
+
+#: hrms
+#, fuzzy
+msgid ""
+"Cancel the Payment Entry made against it, correct the advance account to be "
+"of type Receivable, and create a new Payment Entry."
+msgstr "対象に対して行われた入出金伝票をキャンセルし、前払い勘定を売掛金タイプに修正して、新しい入出金伝票を作成してください。"
+
+#: hrms
+#, fuzzy
+msgid ""
+"Cancelling Vehicle Log {0} will delete draft Expense Claim {1} because it "
+"only contains Vehicle Expenses.<br><br>Do you want to continue?"
+msgstr ""
+"車両ログ {0} をキャンセルすると、車両経費のみが含まれているため、下書きの経費精算 {1} が削除されます。<br><br>続行しますか？"
+
+#: hrms
+#, fuzzy
+msgid ""
+"Cancelling Vehicle Log {0} will update draft Expense Claim "
+"{1}.<br><br>Vehicle Expenses rows will be removed. Other expenses will "
+"remain.<br><br>Do you want to continue?"
+msgstr ""
+"車両ログ {0} をキャンセルすると、下書きの経費精算 {1} "
+"が更新されます。<br><br>車両経費の行が削除されます。その他の経費は残ります。<br><br>続行しますか？"
+
+#: hrms
+#, fuzzy
+msgid ""
+"Cannot calculate payroll correction for salary component {0} because salary "
+"slip {1} has zero {2}."
+msgstr "給与明細 {1} の {2} がゼロであるため、給与コンポーネント {0} の給与補正を計算できません。"
+
+#: hrms
+#, fuzzy
+msgid ""
+"Cannot create Salary Slip: no active Salary Structure is assigned to "
+"employee {0}."
+msgstr "給与明細を作成できません: 有効な給与体系が従業員 {0} に割り当てられていません。"
+
+#: hrms
+#, fuzzy
+msgid "Check in to create your first log."
+msgstr "チェックインして最初のログを作成します。"
+
+#: hrms
+#, fuzzy
+msgid "Checking In..."
+msgstr "チェックイン中..."
+
+#: hrms
+#, fuzzy
+msgid "Checking Out..."
+msgstr "チェックアウト中..."
+
+#: hrms
+#, fuzzy
+msgid "Claim History"
+msgstr "請求履歴"
+
+#: hrms
+#, fuzzy
+msgid "Close Job Opening"
+msgstr "求人募集を閉じる"
+
+#: hrms
+#, fuzzy
+msgid ""
+"Closing this Job Opening for {1} may not be according to the Staffing Plan "
+"{0}.<br><br>Do you want to close this Job Opening?"
+msgstr "{1} のこの求人募集を閉じると、人員計画 {0} に従っていない可能性があります。<br><br>この求人募集を閉じますか？"
+
+#: hrms
+#, fuzzy
+msgid "Compensatory Leave Requests"
+msgstr "代休申請"
+
+#: hrms
+#, fuzzy
+msgid "Component properties and references "
+msgstr "コンポーネントのプロパティと参照 "
+
+#: hrms
+#, fuzzy
+msgid "Confirm change in Frequency"
+msgstr "頻度の変更を確認"
+
+#: hrms
+#, fuzzy
+msgid "Costing Details"
+msgstr "原価詳細"
+
+#: hrms
+#, fuzzy
+msgid ""
+"Couldn't automatically pick a Bank/Cash Account for this return. Please set "
+"one in the Accounting Entries below, or set a Default Cash Account in the "
+"{0} to avoid this next time."
+msgstr ""
+"この返品の銀行/現金勘定を自動的に取得できませんでした。次回これを回避するために、以下の会計入力で設定するか、{0} "
+"でデフォルトの現金勘定を設定してください。"
+
+#: hrms
+#, fuzzy
+msgid "Create Assignments"
+msgstr "割り当てを作成"
+
+#: hrms
+#, fuzzy
+msgid "Currency "
+msgstr "通貨 "
+
+#: hrms
+#, fuzzy
+msgid "Current Employer "
+msgstr "現在の勤務先 "
+
+#: hrms
+#, fuzzy
+msgid "Current Odometer value "
+msgstr "現在のオドメーター値 "
+
+#: hrms
+#, fuzzy
+msgid ""
+"Daily Work Summary is deprecated and will be removed in an upcoming release."
+msgstr "日報サマリーは非推奨であり、今後のリリースで削除されます。"
+
+#: hrms
+#, fuzzy
+msgid "Date "
+msgstr "日付 "
+
+#: hrms
+#, fuzzy
+msgid "Duplicate Application"
+msgstr "重複する申請"
+
+#: hrms
+#, fuzzy
+msgid ""
+"Employee Advance return is scheduled via Additional Salary: {0} | <a "
+"href='{1}'> {2} </a>"
+msgstr "従業員前払いの返金が追加給与を介してスケジュールされています: {0} | <a href='{1}'> {2} </a>"
+
+#: hrms
+#, fuzzy
+msgid ""
+"Employee Advance {0} has {1} available for return. {2} has already been "
+"scheduled for deduction in {3}."
+msgstr "従業員前払い {0} には、返金可能な金額が {1} あります。{2} はすでに {3} での控除としてスケジュールされています。"
+
+#: hrms
+#, fuzzy
+msgid ""
+"Employee Advance {0} is in currency {1} and can only be claimed in an "
+"Expense Claim of the same currency. This Expense Claim is in {2}."
+msgstr "従業員前払い {0} は通貨 {1} であり、同じ通貨の経費精算でのみ請求できます。この経費精算は {2} です。"
+
+#: hrms
+#, fuzzy
+msgid ""
+"Employee Advance {0} is linked to account {1}, which is not of type "
+"Receivable. Please correct the account type before making a payment against "
+"it."
+msgstr ""
+"従業員前払い {0} は勘定科目 {1} "
+"にリンクされていますが、これは売掛金タイプではありません。対象に対する支払いを行う前に、勘定科目タイプを修正してください。"
+
+#: hrms
+#, fuzzy
+msgid ""
+"Employee Advance {0} is linked to account {1}, which is not of type "
+"Receivable. {2}"
+msgstr "従業員前払い {0} は勘定科目 {1} にリンクされていますが、これは売掛金タイプではありません。{2}"
+
+#: hrms
+#, fuzzy
+msgid ""
+"Employee Advance {0}'s payment does not match its Receivable account. This "
+"can happen if the account's type was changed after the payment was made. {1}"
+msgstr ""
+"従業員前払い {0} の支払いが売掛金勘定と一致しません。これは、支払い後に勘定科目のタイプが変更された場合に発生する可能性があります。{1}"
+
+#: hrms
+#, fuzzy
+msgid "Employee Onboarding: {0} already exists for Job Offer: {1}"
+msgstr "入社手続き: 求人オファー {1} に対して {0} はすでに存在します"
+
+#: hrms
+#, fuzzy
+msgid "Employee Responsible "
+msgstr "担当従業員 "
+
+#: hrms
+#, fuzzy
+msgid "Employee must be a non-empty string."
+msgstr "従業員は空でない文字列である必要があります。"
+
+#: hrms
+#, fuzzy
+msgid "Employee {0} does not belong to Company {1}"
+msgstr "従業員 {0} は会社 {1} に属していません"
+
+#: hrms
+#, fuzzy
+msgid "Employee {0} does not belong to company: {1}"
+msgstr "従業員 {0} は会社に属していません: {1}"
+
+#: hrms
+#, fuzzy
+msgid ""
+"Employees will miss holiday reminders from {0} until {1}. <br> Do you want "
+"to proceed with this change?"
+msgstr "従業員は {0} から {1} まで休日リマインダーを受け取れません。 <br> この変更を続行しますか？"
+
+#: hrms
+#, fuzzy
+msgid "Employer Contribution"
+msgstr "使用者負担分"
+
+#: hrms
+#, fuzzy
+msgid "Employer Contributions"
+msgstr "使用者負担分"
+
+#: hrms
+#, fuzzy
+msgid "Employer contribution accrual for salaries from {0} to {1}"
+msgstr "{0} から {1} までの給与に対する使用者負担の発生"
+
+#: hrms
+#, fuzzy
+msgid "EmptyState"
+msgstr "空の状態"
+
+#: hrms
+#, fuzzy
+msgid "Enable Multi-Currency Expense Claims"
+msgstr "マルチ通貨の経費精算を有効にする"
+
+#: hrms
+#, fuzzy
+msgid "Error in calculating project profitability"
+msgstr "プロジェクトの収益性の計算に失敗しました"
+
+#: hrms
+#, fuzzy
+msgid "Failed to download PDF"
+msgstr "PDFのダウンロードに失敗しました"
+
+#: hrms
+#, fuzzy
+msgid "Failed to personalize your setup"
+msgstr "セットアップのパーソナライズに失敗しました"
+
+#: hrms
+#, fuzzy
+msgid "First Name "
+msgstr "名 "
+
+#: hrms
+#, fuzzy
+msgid "For Designation "
+msgstr "役職用 "
+
+#: hrms
+#, fuzzy
+msgid "Fraction of Applicable Earnings "
+msgstr "対象収益の割合 "
+
+#: hrms
+#, fuzzy
+msgid ""
+"Fraction of one day's salary that is paid for each day of this leave. For "
+"example, 0.60 pays 60% of the daily salary for a leave day, and the "
+"remaining 40% is deducted as Leave Without Pay. Enter 1 for fully paid and 0"
+" for fully unpaid."
+msgstr ""
+"この休暇の各日に支払われる1日分の給与の割合。たとえば、0.60の場合は休暇日の日給の60%が支払われ、残りの40%が無給休暇として控除されます。全額支給の場合は1、全額無給の場合は0を入力します。"
+
+#: hrms
+#, fuzzy
+msgid "HR Telemetry Milestone"
+msgstr "人事テレメトリーマイルストーン"
+
+#: hrms
+#, fuzzy
+msgid "HR-EXIT-INT-"
+msgstr "HR-EXIT-INT-"
+
+#: hrms
+#, fuzzy
+msgid "HR-HIREQ-"
+msgstr "HR-HIREQ-"
+
+#: hrms
+#, fuzzy
+msgid "HRMS"
+msgstr "HRMS"
+
+#: hrms
+#, fuzzy
+msgid "How many employees do you have?"
+msgstr "従業員は何人ですか？"
+
+#: hrms
+#, fuzzy
+msgid "IFSC"
+msgstr "IFSC"
+
+#: hrms
+#, fuzzy
+msgid ""
+"If enabled, candidates who have already applied with the same email address "
+"will not be allowed to apply again"
+msgstr "有効にすると、同じメールアドレスで既に応募している候補者の再応募が許可されなくなります"
+
+#: hrms
+#, fuzzy
+msgid ""
+"If enabled, the value specified or calculated in this component will not "
+"contribute to the earnings or deductions. However, it's value can be "
+"referenced by other components that can be added or deducted. "
+msgstr ""
+"有効にすると、このコンポーネントで指定または計算された値は、支給または控除に加算されません。ただし、その値は、追加または控除できる他のコンポーネントから参照できます。"
+" "
+
+#: hrms
+#, fuzzy
+msgid ""
+"If selected, the value specified or calculated in this component will not "
+"contribute to the earnings or deductions. However, it's value can be "
+"referenced by other components that can be added or deducted. "
+msgstr ""
+"選択した場合、このコンポーネントで指定または計算された値は、支給または控除に加算されません。ただし、その値は、追加または控除できる他のコンポーネントから参照できます。"
+" "
+
+#: hrms
+#, fuzzy
+msgid "Income Tax Slab: "
+msgstr "所得税区分: "
+
+#: hrms
+#, fuzzy
+msgid "Interview Type {0} is only applicable for Designation {1}"
+msgstr "面接タイプ {0} は役職 {1} に対してのみ適用されます"
+
+#: hrms
+#, fuzzy
+msgid "Interview scheduled successfully"
+msgstr "面接のスケジュールが正常に作成されました"
+
+#: hrms
+#, fuzzy
+msgid "Job Offer Status Not Updated"
+msgstr "求人オファーのステータスが更新されていません"
+
+#: hrms
+#, fuzzy
+msgid "Job Offer {0} already exists for {1}"
+msgstr "求人オファー {0} は {1} に対してすでに存在します"
+
+#: hrms
+#, fuzzy
+msgid "KRA"
+msgstr "KRA"
+
+#: hrms
+#, fuzzy
+msgid "Last Odometer Value "
+msgstr "前回のオドメーター値 "
+
+#: hrms
+#, fuzzy
+msgid "Leave & Attendance"
+msgstr "休暇・勤怠"
+
+#: hrms
+#, fuzzy
+msgid "Leave Approver is mandatory"
+msgstr "休暇承認者は必須です"
+
+#: hrms
+#, fuzzy
+msgid "Leave Policy Name"
+msgstr "休暇ポリシー名"
+
+#: hrms
+#, fuzzy
+msgid "Leave for optional holiday"
+msgstr "オプショナル休日の休暇"
+
+#: hrms
+#, fuzzy
+msgid "Leave policy could not be assigned to the following employees:"
+msgstr "次の従業員に休暇ポリシーを割り当てることができませんでした:"
+
+#: hrms
+#, fuzzy
+msgid "Leave(s) Allocated"
+msgstr "割当済休暇"
+
+#: hrms
+#, fuzzy
+msgid "Liability Account"
+msgstr "負債勘定"
+
+#: hrms
+#, fuzzy
+msgid ""
+"Liability account credited for employer contributions. Applicable only for "
+"Employer Contribution components, where Account is debited as the expense."
+msgstr "使用者負担分の貸方となる負債勘定。勘定科目が経費として借方記入される使用者負担コンポーネントでのみ適用されます。"
+
+#: hrms
+#, fuzzy
+msgid ""
+"Linked Job Offer {0} was {1}. Please update the Job Offer status if this "
+"hire was intended."
+msgstr "リンクされた求人オファー {0} は {1} でした。今回の採用が意図したものである場合は、求人オファーのステータスを更新してください。"
+
+#: hrms
+#, fuzzy
+msgid "Log Type: {0}"
+msgstr "ログタイプ: {0}"
+
+#: hrms
+#, fuzzy
+msgid "MICR"
+msgstr "MICR"
+
+#: hrms
+#, fuzzy
+msgid ""
+"Multipliers that adjust the hourly overtime amount for specific scenarios\n"
+"\n"
+msgstr ""
+"特定のシナリオに応じて時間外手当の金額を調整する乗数\n"
+"\n"
+
+#: hrms
+#, fuzzy
+msgid "No check-ins yet"
+msgstr "チェックインはまだありません"
+
+#: hrms
+#, fuzzy
+msgid ""
+"Optional. Leave blank to use the Mode of Payment set on this Advance, or the"
+" Company's Default Cash Account."
+msgstr "オプション。この前払いに設定された支払方法、または会社のデフォルトの現金勘定を使用する場合は空のままにします。"
+
+#: hrms
+#, fuzzy
+msgid "Pay via Payment Entry"
+msgstr "入出金伝票で支払う"
+
+#: hrms
+#, fuzzy
+msgid "Performance Management"
+msgstr "パフォーマンス管理"
+
+#: hrms
+#, fuzzy
+msgid "Please set a Default Bank/Cash Account in the Company {0}"
+msgstr "会社 {0} でデフォルトの銀行/現金勘定を設定してください"
+
+#: hrms
+#, fuzzy
+msgid ""
+"Please set a {0} on this document, or a Default Bank/Cash Account in the "
+"Company {1}"
+msgstr "このドキュメントで {0} を設定するか、会社 {1} でデフォルトの銀行/現金勘定を設定してください"
+
+#: hrms
+#, fuzzy
+msgid "Please set expense and liability accounts in Salary Component {0}"
+msgstr "給与コンポーネント {0} で経費および負債勘定を設定してください"
+
+#: hrms
+#, fuzzy
+msgid "Prevent Duplicate Applications"
+msgstr "重複する応募を防ぐ"
+
+#: hrms
+#, fuzzy
+msgid "Relieving Date "
+msgstr "退職日 "
+
+#: hrms
+#, fuzzy
+msgid "Reopen Job Opening"
+msgstr "求人募集を再開する"
+
+#: hrms
+#, fuzzy
+msgid "Return Advance"
+msgstr "前払いの返金"
+
+#: hrms
+#, fuzzy
+msgid "Row {0}: {1}, {2} and {3} are required against advance {4}."
+msgstr "行 {0}: 前払い {1} に対して、{2}、{3} および {4} が必要です。"
+
+#: hrms
+#, fuzzy
+msgid "Salary Component "
+msgstr "給与コンポーネント "
+
+#: hrms
+#, fuzzy
+msgid "Salary Structure: "
+msgstr "給与体系: "
+
+#: hrms
+#, fuzzy
+msgid "Schedule Interview"
+msgstr "面接のスケジュール設定"
+
+#: hrms
+#, fuzzy
+msgid "Show Employer Contributions"
+msgstr "使用者負担分を表示"
+
+#: hrms
+#, fuzzy
+msgid "Thank you"
+msgstr "ありがとうございます"
+
+#: hrms
+#, fuzzy
+msgid ""
+"The Assigned Salary Structure {0} for the employee {1} does not have a "
+"Salary Component configured for Salary Slip based on Timesheet."
+msgstr "従業員 {1} に割り当てられた給与体系 {0} には、タイムシートに基づく給与明細用に構成された給与コンポーネントがありません。"
+
+#: hrms
+#, fuzzy
+msgid ""
+"The Assigned Salary Structure {0} for the employee {1} is not configured for"
+" Salary Slip based on Timesheet."
+msgstr "従業員 {1} に割り当てられた給与体系 {0} は、タイムシートに基づく給与明細用に構成されていません。"
+
+#: hrms
+#, fuzzy
+msgid ""
+"The amount exceeds the available balance for Employee Advance {0}. Available"
+" amount for return: {1}."
+msgstr "金額が従業員前払い {0} の利用可能残高を超えています。返金可能な金額: {1}"
+
+#: hrms
+#, fuzzy
+msgid ""
+"The date on which Salary Component with Amount will contribute for "
+"Earnings/Deduction in Salary Slip. "
+msgstr "金額付きの給与コンポーネントが給与明細の支給/控除に適用される日付。 "
+
+#: hrms
+#, fuzzy
+msgid "Timeline data is only available for Employee"
+msgstr "タイムラインデータは従業員でのみ利用可能です"
+
+#: hrms
+#, fuzzy
+msgid "Total Employer Contribution"
+msgstr "使用者負担金合計"
+
+#: hrms
+#, fuzzy
+msgid ""
+"Total Working Days must be greater than zero. Please review Salary Slip {0}."
+msgstr "総出勤日数は0より大きくなければなりません。給与明細 {0} を確認してください。"
+
+#: hrms
+#, fuzzy
+msgid "Training Result {0} already exists for Training Event {1}"
+msgstr "トレーニング結果 {0} はトレーニングイベント {1} に対して既に存在します"
+
+#: hrms
+#, fuzzy
+msgid "Unmarked days must be a list of dates."
+msgstr "未マークの日付は日付のリストである必要があります。"
+
+#: hrms
+#, fuzzy
+msgid "Updated the status of Job Offer {0} for {1} to {2}"
+msgstr "{1} の内定通知書 {0} のステータスを {2} に更新しました"
+
+#: hrms
+#, fuzzy
+msgid ""
+"User denied location prompt. Please allow access to your location in your "
+"browser settings and try again."
+msgstr "ユーザーが位置情報のプロンプトを拒否しました。ブラウザの設定で位置情報へのアクセスを許可して、再度お試しください。"
+
+#: hrms
+#, fuzzy
+msgid "View Additional Salary entries"
+msgstr "追加給与エントリを表示"
+
+#: hrms
+#, fuzzy
+msgid "View Leave Balance"
+msgstr "休暇残高を表示"
+
+#: hrms
+#, fuzzy
+msgid "What do you use for HR today?"
+msgstr "本日の人事管理に何を使用しますか？"
+
+#: hrms
+#, fuzzy
+msgid "Work Anniversaries "
+msgstr "勤続記念日 "
+
+#: hrms
+#, fuzzy
+msgid ""
+"You are not allowed to create or modify an Expense Claim for Employee {0}"
+msgstr "従業員 {0} の経費精算を作成または修正する権限がありません"
+
+#: hrms
+#, fuzzy
+msgid "You are not permitted to access the CTC report of another employee."
+msgstr "他の従業員のCTCレポートにアクセスする権限がありません。"
+
+#: hrms
+#, fuzzy
+msgid "You are not permitted to update another employee's goal."
+msgstr "他の従業員の目標を更新する権限がありません。"
+
+#: hrms
+#, fuzzy
+msgid "You do not have access to Employee {0}"
+msgstr "従業員 {0} へのアクセス権がありません"
+
+#: hrms
+#, fuzzy
+msgid "You have already applied for this position."
+msgstr "このポジションには既に応募しています。"
+
+#: hrms
+#, fuzzy
+msgid "You haven't created a {0} for {1} yet."
+msgstr "{1} の {0} はまだ作成されていません。"
+
+#: hrms
+#, fuzzy
+msgid "and then \"Add to Home Screen\""
+msgstr "そして「ホーム画面に追加」を選択します"
+
+#: hrms
+#, fuzzy
+msgid "payment days"
+msgstr "支払日数"
+
+#: hrms
+#, fuzzy
+msgid "router-link"
+msgstr "router-link"
+
+#: hrms
+#, fuzzy
+msgid "the selected company"
+msgstr "選択された会社"
+
+#: hrms
+#, fuzzy
+msgid "working days"
+msgstr "稼働日"
+
+#: frappe
+#, fuzzy
+msgid "Active Directory"
+msgstr "Active Directory"
+
+#: frappe
+#, fuzzy
+msgid "Add a Filter"
+msgstr "フィルターを追加"
+
+#: frappe
+#, fuzzy
+msgid "Add assignee"
+msgstr "担当者を追加"
+
+#: frappe
+#, fuzzy
+msgid ""
+"Adds a clear (×) button to Link fields, allowing users to quickly remove the"
+" selected value."
+msgstr "Linkフィールドにクリア（×）ボタンを追加し、選択された値を素早く削除できるようにします。"
+
+#: frappe
+#, fuzzy
+msgid "Administration"
+msgstr "管理"
+
+#: frappe
+#, fuzzy
+msgid "After Submission"
+msgstr "提出後"
+
+#: frappe
+#, fuzzy
+msgid "Animate the first bar above"
+msgstr "上の最初のバーをアニメーション化"
+
+#: frappe
+#, fuzzy
+msgid "Arial"
+msgstr "Arial"
+
+#: frappe
+#, fuzzy
+msgid "At least one field is required in Web Form Fields Table"
+msgstr "Webフォームフィールドテーブルには少なくとも1つのフィールドが必要です"
+
+#: frappe
+#, fuzzy
+msgid "BCC"
+msgstr "BCC"
+
+#: frappe
+#, fuzzy
+msgid "Background Tasks"
+msgstr "バックグラウンドタスク"
+
+#: frappe
+#, fuzzy
+msgid "Backing up"
+msgstr "バックアップ中"
+
+#: frappe
+#, fuzzy
+msgid "Bulk Edit {0}"
+msgstr "{0} の一括編集"
+
+#: frappe
+#, fuzzy
+msgid "CMD"
+msgstr "CMD"
+
+#: frappe
+#, fuzzy
+msgid "CSS"
+msgstr "CSS"
+
+#: frappe
+#, fuzzy
+msgid "Cannot import table with more than 5000 rows."
+msgstr "5000行を超えるテーブルはインポートできません。"
+
+#: frappe
+#, fuzzy
+msgid "Chromium"
+msgstr "Chromium"
+
+#: frappe
+#, fuzzy
+msgid "Comm10E"
+msgstr "Comm10E"
+
+#: frappe
+#, fuzzy
+msgid "Component Explorer"
+msgstr "コンポーネントエクスプローラー"
+
+#: frappe
+#, fuzzy
+msgid "Could not open Settings. Please refresh the page."
+msgstr "設定を開けませんでした。ページを更新してください。"
+
+#: frappe
+#, fuzzy
+msgid "Create your first invoice to get started."
+msgstr "最初の請求書を作成して始めましょう。"
+
+#: frappe
+#, fuzzy
+msgid "Currently Viewing"
+msgstr "現在表示中"
+
+#: frappe
+#, fuzzy
+msgid "DLE"
+msgstr "DLE"
+
+#: frappe
+#, fuzzy
+msgid "Delete the version {0}? This cannot be undone."
+msgstr "バージョン {0} を削除しますか？この操作は元に戻せません。"
+
+#: frappe
+#, fuzzy
+msgid "Do not edit headers which are preset in the template"
+msgstr "テンプレートにあらかじめ設定されているヘッダーを編集しないでください"
+
+#: frappe
+#, fuzzy
+msgid "DocPerm"
+msgstr "DocPerm"
+
+#: frappe
+#, fuzzy
+msgid "DocShare"
+msgstr "DocShare"
+
+#: frappe
+#, fuzzy
+msgid ""
+"DocStatus of the following states have changed:<br><strong>{0}</strong><br>\n"
+"\t\t\t\tDo you want to update the docstatus of existing documents in those states?<br>\n"
+"\t\t\t\tThis does not undo any effect bought in by the document's existing docstatus.\n"
+"\t\t\t\t"
+msgstr ""
+"次の状態のDocStatusが変更されました:<br><strong>{0}</strong><br>\n"
+"\t\t\t\tこれらの状態にある既存のドキュメントのdocstatusを更新しますか？<br>\n"
+"\t\t\t\tこれにより、ドキュメントの既存のdocstatusによって生じた影響が取り消されることはありません。\n"
+"\t\t\t\t"
+
+#: frappe
+#, fuzzy
+msgid "DocType Settings"
+msgstr "DocType設定"
+
+#: frappe
+#, fuzzy
+msgid "ESC"
+msgstr "ESC"
+
+#: frappe
+#, fuzzy
+msgid "Field \\u201C{0}\\u201D no longer exists on {1}"
+msgstr "フィールド \\u201C{0}\\u201D は {1} に存在しなくなりました"
+
+#: frappe
+#, fuzzy
+msgid "File \"{0}\" was skipped because size exceeds {1} MB"
+msgstr "ファイル \\u201C{0}\\u201D はサイズが {1} MBを超えているためスキップされました"
+
+#: frappe
+#, fuzzy
+msgid "Filters {0}"
+msgstr "フィルター {0}"
+
+#: frappe
+msgid ""
+"For comparison, use >5, <10 or =324.\\nFor ranges, use 5:10 (for values "
+"between 5 & 10)."
+msgstr ""
+
+#: frappe
+#, fuzzy
+msgid "Frappe Mail"
+msgstr "Frappe Mail"
+
+#: frappe
+#, fuzzy
+msgid "Fw: {0}"
+msgstr "Fw: {0}"
+
+#: frappe
+#, fuzzy
+msgid "GET"
+msgstr "GET"
+
+#: frappe
+#, fuzzy
+msgid "GMail"
+msgstr "GMail"
+
+#: frappe
+#, fuzzy
+msgid "GNU Affero General Public License"
+msgstr "GNU Affero General Public License"
+
+#: frappe
+#, fuzzy
+msgid "GNU General Public License"
+msgstr "GNU General Public License"
+
+#: frappe
+#, fuzzy
+msgid "Geoapify"
+msgstr "Geoapify"
+
+#: frappe
+#, fuzzy
+msgid "Go to Access Control section"
+msgstr "アクセス制御セクションに移動"
+
+#: frappe
+#, fuzzy
+msgid "Google"
+msgstr "Google"
+
+#: frappe
+#, fuzzy
+msgid "Google Analytics ID"
+msgstr "GoogleアナリティクスID"
+
+#: frappe
+#, fuzzy
+msgid "HEAD"
+msgstr "HEAD"
+
+#: frappe
+#, fuzzy
+msgid "HH:mm"
+msgstr "HH:mm"
+
+#: frappe
+#, fuzzy
+msgid "HH:mm:ss"
+msgstr "HH:mm:ss"
+
+#: frappe
+#, fuzzy
+msgid "HTML message with inline link"
+msgstr "インラインリンク付きのHTMLメッセージ"
+
+#: frappe
+#, fuzzy
+msgid "Helvetica"
+msgstr "Helvetica"
+
+#: frappe
+#, fuzzy
+msgid "Helvetica Neue"
+msgstr "Helvetica Neue"
+
+#: frappe
+#, fuzzy
+msgid ""
+"If enabled, the web form can only be used with a <i>Key</i> from a "
+"corresponding <b>Web Form Request</b>."
+msgstr ""
+"有効にすると、Webフォームは対応する <b>Web Form Request</b> からの <i>Key</i> を使用してのみ使用できます。"
+
+#: frappe
+#, fuzzy
+msgid "InnoDB"
+msgstr "InnoDB"
+
+#: frappe
+#, fuzzy
+msgid "JP Audit Trail"
+msgstr "JP監査証跡"
+
+#: frappe
+#, fuzzy
+msgid "Javascript"
+msgstr "Javascript"
+
+#: frappe
+#, fuzzy
+msgid "Key Required"
+msgstr "キーが必要です"
+
+#: frappe
+#, fuzzy
+msgid "Keycloak"
+msgstr "Keycloak"
+
+#: frappe
+#, fuzzy
+msgid "List setting message"
+msgstr "リスト設定メッセージ"
+
+#: frappe
+#, fuzzy
+msgid "Login Required"
+msgstr "ログインが必要です"
+
+#: frappe
+#, fuzzy
+msgid ""
+"Login or a request key is required to see web form list view. Enable {0} to "
+"see list settings"
+msgstr "Webフォームのリストビューを表示するにはログインまたはリクエストキーが必要です。リスト設定を表示するには {0} を有効にしてください"
+
+#: frappe
+#, fuzzy
+msgid "Manage your preferences"
+msgstr "環境設定の管理"
+
+#: frappe
+#, fuzzy
+msgid "Message (default, no icon)"
+msgstr "メッセージ（デフォルト、アイコンなし）"
+
+#: frappe
+#, fuzzy
+msgid "Move to"
+msgstr "移動先"
+
+#: frappe
+#, fuzzy
+msgid "My Action"
+msgstr "マイドキュメント"
+
+#: frappe
+#, fuzzy
+msgid "My Bulk"
+msgstr "マイ一括"
+
+#: frappe
+#, fuzzy
+msgid "MyISAM"
+msgstr "MyISAM"
+
+#: frappe
+#, fuzzy
+msgid "No invoices yet"
+msgstr "請求書はまだありません"
+
+#: frappe
+#, fuzzy
+msgid "Nomatim"
+msgstr "Nomatim"
+
+#: frappe
+#, fuzzy
+msgid "OAuth"
+msgstr "OAuth"
+
+#: frappe
+#, fuzzy
+msgid "OTP placeholder should be defined as <code>{{ otp }}</code> "
+msgstr "OTPプレースホルダーは <code>{{ otp }}</code> として定義する必要があります "
+
+#: frappe
+#, fuzzy
+msgid "Office 365"
+msgstr "Office 365"
+
+#: frappe
+#, fuzzy
+msgid "OpenLDAP"
+msgstr "OpenLDAP"
+
+#: frappe
+#, fuzzy
+msgid "Outlook.com"
+msgstr "Outlook.com"
+
+#: frappe
+#, fuzzy
+msgid "PATCH"
+msgstr "PATCH"
+
+#: frappe
+#, fuzzy
+msgid "PID"
+msgstr "PID"
+
+#: frappe
+#, fuzzy
+msgid "POST"
+msgstr "POST"
+
+#: frappe
+#, fuzzy
+msgid "PUT"
+msgstr "PUT"
+
+#: frappe
+#, fuzzy
+msgid "Page to show on the website\n"
+msgstr "ウェブサイトに表示するページ\n"
+
+#: frappe
+#, fuzzy
+msgid "Permissions for this doctype have been customized."
+msgstr "このドクトタイプの権限がカスタマイズされています。"
+
+#: frappe
+#, fuzzy
+msgid "Places"
+msgstr "場所"
+
+#: frappe
+#, fuzzy
+msgid "PlutoPrint"
+msgstr "PlutoPrint"
+
+#: frappe
+#, fuzzy
+msgid "Print Format not found"
+msgstr "印刷フォーマットが見つかりません"
+
+#: frappe
+#, fuzzy
+msgid "QZ Tray Connection Active!"
+msgstr "QZ Tray接続がアクティブです！"
+
+#: frappe
+#, fuzzy
+msgid "Quarter Day"
+msgstr "四半期の日"
+
+#: frappe
+#, fuzzy
+msgid "Remove Filter"
+msgstr "フィルターを削除"
+
+#: frappe
+#, fuzzy
+msgid "Report with more than 10 columns looks better in Landscape mode."
+msgstr "10列を超えるレポートは、横向きモードの方が視認性が向上します。"
+
+#: frappe
+#, fuzzy
+msgid "Restore Workspace Edits"
+msgstr "ワークスペースの編集内容を復元"
+
+#: frappe
+#, fuzzy
+msgid "Robots.txt"
+msgstr "Robots.txt"
+
+#: frappe
+#, fuzzy
+msgid "Run 3-step progress"
+msgstr "3ステップの進捗を実行"
+
+#: frappe
+#, fuzzy
+msgid "Salesforce"
+msgstr "Salesforce"
+
+#: frappe
+#, fuzzy
+msgid "Security.txt"
+msgstr "Security.txt"
+
+#: frappe
+#, fuzzy
+msgid "Sendgrid"
+msgstr "Sendgrid"
+
+#: frappe
+#, fuzzy
+msgid "Set <strong>{0}</strong> = <em>?</em> to auto complete"
+msgstr "自動補完するには <strong>{0}</strong> = <em>?</em> を設定してください"
+
+#: frappe
+#, fuzzy
+msgid "Setup Wizard"
+msgstr "セットアップウィザード"
+
+#: frappe
+#, fuzzy
+msgid "Sidebar Settings"
+msgstr "サイドバー設定"
+
+#: frappe
+#, fuzzy
+msgid "Skype"
+msgstr "Skype"
+
+#: frappe
+#, fuzzy
+msgid "Slack"
+msgstr "Slack"
+
+#: frappe
+#, fuzzy
+msgid "Slack Webhook URL"
+msgstr "Slack Webhook URL"
+
+#: frappe
+#, fuzzy
+msgid "SparkPost"
+msgstr "SparkPost"
+
+#: frappe
+#, fuzzy
+msgid "StartTLS"
+msgstr "StartTLS"
+
+#: frappe
+#, fuzzy
+msgid "Table updated"
+msgstr "テーブルが更新されました"
+
+#: frappe
+#, fuzzy
+msgid "Test_Folder"
+msgstr "Test_Folder"
+
+#: frappe
+#, fuzzy
+msgid "The CSV format is case sensitive"
+msgstr "CSVフォーマットは大文字と小文字を区別します"
+
+#: frappe
+#, fuzzy
+msgid "There can be only 9 Page Break fields in a Web Form"
+msgstr "Webフォームにはページ区切りフィールドを最大9つまでしか配置できません"
+
+#: frappe
+#, fuzzy
+msgid "This document is locked"
+msgstr "このドキュメントはロックされています"
+
+#: frappe
+#, fuzzy
+msgid "Toggle error details"
+msgstr "エラー詳細の切り替え"
+
+#: frappe
+#, fuzzy
+msgid "Trashed"
+msgstr "ゴミ箱"
+
+#: frappe
+#, fuzzy
+msgid "Typst"
+msgstr "Typst"
+
+#: frappe
+#, fuzzy
+msgid "UID"
+msgstr "UID"
+
+#: frappe
+#, fuzzy
+msgid "UIDNEXT"
+msgstr "UIDNEXT"
+
+#: frappe
+#, fuzzy
+msgid "UIDVALIDITY"
+msgstr "UIDVALIDITY"
+
+#: frappe
+#, fuzzy
+msgid "Unassign"
+msgstr "割り当て解除"
+
+#: frappe
+#, fuzzy
+msgid "Unassign {0} from {1}?"
+msgstr "{1} から {0} の割り当てを解除しますか？"
+
+#: frappe
+#, fuzzy
+msgid "Unassigned {0}"
+msgstr "{0} の割り当てを解除しました"
+
+#: frappe
+#, fuzzy
+msgid "Unsafe html gets stripped"
+msgstr "安全ではないHTMLは削除されます"
+
+#: frappe
+#, fuzzy
+msgid "Updated To A New Version \\u{1F389}"
+msgstr "新しいバージョンに更新されました \\u{1F389}"
+
+#: frappe
+#, fuzzy
+msgid "Verdana"
+msgstr "Verdana"
+
+#: frappe
+#, fuzzy
+msgid "Viewing {0} ({1}). Editing is off."
+msgstr "{0} ({1}) を表示中です。編集は無効になっています。"
+
+#: frappe
+#, fuzzy
+msgid "WeasyPrint"
+msgstr "WeasyPrint"
+
+#: frappe
+#, fuzzy
+msgid "Working draft \\xB7 not applied yet"
+msgstr "作業中の下書き \\xB7 まだ適用されていません"
+
+#: frappe
+#, fuzzy
+msgid "XLSX"
+msgstr "XLSX"
+
+#: frappe
+#, fuzzy
+msgid "Yahoo Mail"
+msgstr "Yahoo Mail"
+
+#: frappe
+#, fuzzy
+msgid "Yandex.Mail"
+msgstr "Yandex.Mail"
+
+#: frappe
+#, fuzzy
+msgid "You cannot read {0} documents, so there is nothing to preview"
+msgstr "{0} ドキュメントを読み取る権限がないため、プレビューはありません"
+
+#: frappe
+#, fuzzy
+msgid "dd-mm-yyyy"
+msgstr "dd-mm-yyyy"
+
+#: frappe
+#, fuzzy
+msgid "dd.mm.yyyy"
+msgstr "dd.mm.yyyy"
+
+#: frappe
+#, fuzzy
+msgid "dd/mm/yyyy"
+msgstr "dd/mm/yyyy"
+
+#: frappe
+#, fuzzy
+msgid "e.g. doc.status == 'Paid'"
+msgstr "例: doc.status == 'Paid'"
+
+#: frappe
+#, fuzzy
+msgid "mm-dd-yyyy"
+msgstr "mm-dd-yyyy"
+
+#: frappe
+#, fuzzy
+msgid "mm/dd/yyyy"
+msgstr "mm/dd/yyyy"
+
+#: frappe
+#, fuzzy
+msgid "use % as wildcard"
+msgstr "%をワイルドカードとして使用"
+
+#: frappe
+#, fuzzy
+msgid "values separated by commas"
+msgstr "カンマ区切りの値"
+
+#: frappe
+#, fuzzy
+msgid "yyyy-mm-dd"
+msgstr "yyyy-mm-dd"
+
+#: erpnext
+#, fuzzy
+msgid "AB+"
+msgstr "AB+"
+
+#: erpnext
+#, fuzzy
+msgid "AB-"
+msgstr "AB-"
+
+#: erpnext
+#, fuzzy
+msgid "Accounting Dimensions "
+msgstr "会計ディメンション "
+
+#: erpnext
+#, fuzzy
+msgid "Allow multi-currency invoices against single party account "
+msgstr "単一の取引先勘定に対する複数通貨の請求書を許可する "
+
+#: erpnext
+#, fuzzy
+msgid "BFS"
+msgstr "BFS"
+
+#: erpnext
+#, fuzzy
+msgid "Bulk Transaction"
+msgstr "一括トランザクション"
+
+#: erpnext
+#, fuzzy
+msgid "CODE-39"
+msgstr "CODE-39"
+
+#: erpnext
+#, fuzzy
+msgid "Callback"
+msgstr "コールバック"
+
+#: erpnext
+#, fuzzy
+msgid "Chart of Accounts"
+msgstr "勘定科目表"
+
+#: erpnext
+#, fuzzy
+msgid "Closing [Opening + Total] "
+msgstr "期末 [期首 + 合計] "
+
+#: erpnext
+#, fuzzy
+msgid "Collect Progress"
+msgstr "進捗を収集"
+
+#: erpnext
+#, fuzzy
+msgid "Conditions will be applied on all the selected items combined. "
+msgstr "条件は、選択されたすべての品目を組み合わせて適用されます。 "
+
+#: erpnext
+#, fuzzy
+msgid "Consider for Tax Withholding "
+msgstr "源泉徴収税の対象とする "
+
+#: erpnext
+#, fuzzy
+msgid "Could not find path for "
+msgstr "パスが見つかりませんでした: "
+
+#: erpnext
+#, fuzzy
+msgid "Customer "
+msgstr "顧客 "
+
+#: erpnext
+#, fuzzy
+msgid "Customer Name: "
+msgstr "顧客名: "
+
+#: erpnext
+#, fuzzy
+msgid "Customer: "
+msgstr "顧客: "
+
+#: erpnext
+#, fuzzy
+msgid "DFS"
+msgstr "DFS"
+
+#: erpnext
+#, fuzzy
+msgid "DT-"
+msgstr "DT-"
+
+#: erpnext
+#, fuzzy
+msgid "Daily Time to send"
+msgstr "送信する毎日の時刻"
+
+#: erpnext
+#, fuzzy
+msgid "Distribute Additional Costs Based On "
+msgstr "追加コストの配分基準 "
+
+#: erpnext
+#, fuzzy
+msgid "Document Type "
+msgstr "ドキュメントタイプ "
+
+#: erpnext
+#, fuzzy
+msgid "Driver"
+msgstr "ドライバー"
+
+#: erpnext
+#, fuzzy
+msgid "EAN"
+msgstr "EAN"
+
+#: erpnext
+#, fuzzy
+msgid "EAN-13"
+msgstr "EAN-13"
+
+#: erpnext
+#, fuzzy
+msgid "EAN-8"
+msgstr "EAN-8"
+
+#: erpnext
+#, fuzzy
+msgid "EDI"
+msgstr "EDI"
+
+#: erpnext
+#, fuzzy
+msgid "ERPNext Integrations"
+msgstr "ERPNext統合"
+
+#: erpnext
+#, fuzzy
+msgid "Email Campaign For "
+msgstr "メールキャンペーン対象 "
+
+#: erpnext
+#, fuzzy
+msgid "Employee "
+msgstr "従業員 "
+
+#: erpnext
+msgid ""
+"Enter the Operation, the table will fetch the Operation details like Hourly "
+"Rate, Workstation automatically.\\n\\n After that, set the Operation Time in"
+" minutes and the table will calculate the Operation Costs based on the "
+"Hourly Rate and Operation Time."
+msgstr ""
+
+#: erpnext
+#, fuzzy
+msgid "Existing Company "
+msgstr "既存の会社 "
+
+#: erpnext
+#, fuzzy
+msgid ""
+"Financial reports will be generated using GL Entry doctypes (should be "
+"enabled if Period Closing Voucher is not posted for all years sequentially "
+"or missing) "
+msgstr ""
+"財務レポートはGL "
+"Entryドキュメントタイプを使用して生成されます（期末決算伝票がすべての年度に対して連続して転記されていない場合や不足している場合は、有効にする必要があります）"
+" "
+
+#: erpnext
+#, fuzzy
+msgid "Finished Good Quantity "
+msgstr "完成品数量 "
+
+#: erpnext
+#, fuzzy
+msgid "First Email"
+msgstr "最初のメール"
+
+#: erpnext
+#, fuzzy
+msgid "Frappe CRM"
+msgstr "Frappe CRM"
+
+#: erpnext
+#, fuzzy
+msgid "Frappe School"
+msgstr "Frappe School"
+
+#: erpnext
+#, fuzzy
+msgid "Frequency To Collect Progress"
+msgstr "進捗を収集する頻度"
+
+#: erpnext
+#, fuzzy
+msgid "From Time "
+msgstr "開始時刻 "
+
+#: erpnext
+#, fuzzy
+msgid "GS1"
+msgstr "GS1"
+
+#: erpnext
+#, fuzzy
+msgid "GTIN"
+msgstr "GTIN"
+
+#: erpnext
+#, fuzzy
+msgid "GTIN-14"
+msgstr "GTIN-14"
+
+#: erpnext
+#, fuzzy
+msgid "HR-EMP-"
+msgstr "HR-EMP-"
+
+#: erpnext
+#, fuzzy
+msgid "Has Certificate "
+msgstr "証明書あり "
+
+#: erpnext
+#, fuzzy
+msgid "IBAN"
+msgstr "IBAN"
+
+#: erpnext
+#, fuzzy
+msgid "IRS 1099"
+msgstr "IRS 1099"
+
+#: erpnext
+#, fuzzy
+msgid "ISBN"
+msgstr "ISBN"
+
+#: erpnext
+#, fuzzy
+msgid "ISBN-10"
+msgstr "ISBN-10"
+
+#: erpnext
+#, fuzzy
+msgid "ISBN-13"
+msgstr "ISBN-13"
+
+#: erpnext
+#, fuzzy
+msgid "ISSN"
+msgstr "ISSN"
+
+#: erpnext
+#, fuzzy
+msgid ""
+"If <b>Enabled</b> - Reconciliation happens on the <b>Advance Payment posting date</b><br>\n"
+"If <b>Disabled</b> - Reconciliation happens on oldest of 2 Dates: <b>Invoice Date</b> or the <b>Advance Payment posting date</b><br>\n"
+msgstr ""
+"<b>有効</b>の場合 - 消し込みは<b>前払い計上日</b>に行われます<br>\n"
+"<b>無効</b>の場合 - 消し込みは2つの日付（<b>請求書日付</b>または<b>前払い計上日</b>）のうちの古い方に行われます<br>\n"
+
+#: erpnext
+#, fuzzy
+msgid ""
+"If checked, Rejected Quantity will be included while making Purchase Invoice"
+" from Purchase Receipt."
+msgstr "チェックを入れると、入荷伝票から仕入請求書を作成する際に不合格数量が含まれます。"
+
+#: erpnext
+msgid ""
+"If enabled, do not update serial / batch values in the stock transactions on creation of auto Serial \n"
+" / Batch Bundle. "
+msgstr ""
+
+#: erpnext
+#, fuzzy
+msgid ""
+"If enabled, the system will generate an accounting entry for materials "
+"rejected in the Purchase Receipt."
+msgstr "有効にした場合、システムは入荷伝票で不合格となった資材に対して会計入力を生成します。"
+
+#: erpnext
+#, fuzzy
+msgid "Item {0}: {1} qty produced. "
+msgstr "品目 {0}: {1} 数量が生産されました。 "
+
+#: erpnext
+#, fuzzy
+msgid "JAN"
+msgstr "JAN"
+
+#: erpnext
+#, fuzzy
+msgid "Lft"
+msgstr "Lft"
+
+#: erpnext
+#, fuzzy
+msgid "MPS"
+msgstr "MPS"
+
+#: erpnext
+#, fuzzy
+msgid ""
+"Minimum quantity should be as per Stock UOM\n"
+"\n"
+msgstr ""
+"最小数量は在庫単位（UOM）に従う必要があります\n"
+"\n"
+
+#: erpnext
+#, fuzzy
+msgid "Missing Filters"
+msgstr "フィルターがありません"
+
+#: erpnext
+#, fuzzy
+msgid ""
+"Note: On checking Is Mandatory the accounting dimension will become "
+"mandatory against that specific account for all accounting transactions"
+msgstr "注意: 「必須」にチェックを入れると、すべての会計トランザクションにおいて、その特定の勘定科目に対して会計ディメンションが必須になります"
+
+#: erpnext
+#, fuzzy
+msgid "Notes: "
+msgstr "備考: "
+
+#: erpnext
+#, fuzzy
+msgid "Only Deduct Tax On Excess Amount "
+msgstr "超過額に対してのみ税を控除する "
+
+#: erpnext
+#, fuzzy
+msgid "Only records belonging to {0} will be deleted"
+msgstr "{0}に属するレコードのみが削除されます"
+
+#: erpnext
+#, fuzzy
+msgid ""
+"Only works for Purchase Receipt, Purchase Invoice with Update Stock and "
+"Stock Entry with no row that has both a Source and Target Warehouse"
+msgstr "入荷伝票、在庫更新ありの仕入請求書、およびソース倉庫とターゲット倉庫の両方を持つ行がない在庫伝票に対してのみ機能します"
+
+#: erpnext
+#, fuzzy
+msgid "Open Issues "
+msgstr "未解決の課題 "
+
+#: erpnext
+#, fuzzy
+msgid "Open Projects "
+msgstr "進行中のプロジェクト "
+
+#: erpnext
+#, fuzzy
+msgid "Open To Do "
+msgstr "未完了のToDo "
+
+#: erpnext
+#, fuzzy
+msgid "PCV"
+msgstr "PCV"
+
+#: erpnext
+#, fuzzy
+msgid "PIN"
+msgstr "PIN"
+
+#: erpnext
+#, fuzzy
+msgid "PMO-"
+msgstr "PMO-"
+
+#: erpnext
+#, fuzzy
+msgid "POS-CLO-"
+msgstr "POS-CLO-"
+
+#: erpnext
+#, fuzzy
+msgid "PZN"
+msgstr "PZN"
+
+#: erpnext
+#, fuzzy
+msgid ""
+"Partial stock can be reserved. For example, If you have a Sales Order of 100"
+" units and the Available Stock is 90 units then a Stock Reservation Entry "
+"will be created for 90 units. "
+msgstr "部分的な在庫の予約が可能です。たとえば、受注が100個で利用可能在庫が90個の場合、90個分の在庫予約伝票が作成されます。 "
+
+#: erpnext
+#, fuzzy
+msgid "Point Of Sale"
+msgstr "POS"
+
+#: erpnext
+#, fuzzy
+msgid "Prevdoc DocType"
+msgstr "前伝票ドキュメントタイプ"
+
+#: erpnext
+#, fuzzy
+msgid "Projected Quantity as Source"
+msgstr "予測数量をソースとする"
+
+#: erpnext
+#, fuzzy
+msgid "Qty "
+msgstr "数量 "
+
+#: erpnext
+#, fuzzy
+msgid "Qty to Transfer"
+msgstr "移管数量"
+
+#: erpnext
+#, fuzzy
+msgid "Quotations: "
+msgstr "見積書: "
+
+#: erpnext
+#, fuzzy
+msgid ""
+"Recalculate Valuation Rate is only allowed for a Purchase Receipt, a "
+"Purchase Invoice with Update Stock or a Stock Entry with no row that has "
+"both a Source and Target Warehouse"
+msgstr "評価単価の再計算は、入荷伝票、在庫更新ありの仕入請求書、またはソース倉庫とターゲット倉庫の両方を持つ行がない在庫伝票でのみ許可されます"
+
+#: erpnext
+#, fuzzy
+msgid "Receive"
+msgstr "受領"
+
+#: erpnext
+#, fuzzy
+msgid "Regional"
+msgstr "地域"
+
+#: erpnext
+#, fuzzy
+msgid "Rejected "
+msgstr "却下 "
+
+#: erpnext
+#, fuzzy
+msgid "Returned Qty "
+msgstr "返品数量 "
+
+#: erpnext
+#, fuzzy
+msgid "Role Allowed to over bill "
+msgstr "過剰請求が許可されるロール "
+
+#: erpnext
+#, fuzzy
+msgid "Sales Partner "
+msgstr "販売パートナー "
+
+#: erpnext
+#, fuzzy
+msgid ""
+"Scorecard variables can be used, as well as:\n"
+"{total_score} (the total score from that period),\n"
+"{period_number} (the number of periods to present day)\n"
+msgstr ""
+"スコアカード変数のほか、以下を使用できます:\n"
+"{total_score} (その期間の合計スコア)、\n"
+"{period_number} (現在までの期間数)\n"
+
+#: erpnext
+#, fuzzy
+msgid "Second Email"
+msgstr "予備メールアドレス"
+
+#: erpnext
+#, fuzzy
+msgid "Select Dispatch Address "
+msgstr "出荷先住所を選択 "
+
+#: erpnext
+#, fuzzy
+msgid ""
+"Select whether to get items from a Sales Order or a Material Request. For "
+"now select <b>Sales Order</b>.\\n A Production Plan can also be created "
+"manually where you can select the Items to manufacture."
+msgstr ""
+"受注または資材要求から品目を取得するかどうかを選択します。ここでは<b>受注</b>を選択してください。\\n製造する品目を選択して、手動で生産計画を作成することもできます。"
+
+#: erpnext
+#, fuzzy
+msgid "Skype ID"
+msgstr "Skype ID"
+
+#: erpnext
+#, fuzzy
+msgid "System will notify to increase or decrease quantity or amount "
+msgstr "数量または金額の増減をシステムが通知します "
+
+#: erpnext
+#, fuzzy
+msgid "Task Name"
+msgstr "タスク名"
+
+#: erpnext
+#, fuzzy
+msgid "Task Progress"
+msgstr "タスク進捗"
+
+#: erpnext
+#, fuzzy
+msgid ""
+"The percentage you are allowed to bill more against the amount ordered. For "
+"example, if the order value is $100 for an item and tolerance is set as 10%,"
+" then you are allowed to bill up to $110 "
+msgstr ""
+"注文金額に対して過剰請求できる割合。たとえば、品目の注文価格が100ドルで許容差が10%に設定されている場合、最大110ドルまで請求できます "
+
+#: erpnext
+#, fuzzy
+msgid "To Produce"
+msgstr "生産予定"
+
+#: erpnext
+#, fuzzy
+msgid "Total Billed Amount (via Sales Invoice)"
+msgstr "請求総額 (売上請求書経由)"
+
+#: erpnext
+#, fuzzy
+msgid "Total Number of Booked Depreciations "
+msgstr "計上された減価償却の総回数 "
+
+#: erpnext
+#, fuzzy
+msgid "Total Sales Amount (via Sales Order)"
+msgstr "売上合計額 (受注経由)"
+
+#: erpnext
+#, fuzzy
+msgid "UAE VAT 201"
+msgstr "UAE VAT 201"
+
+#: erpnext
+#, fuzzy
+msgid "UPC"
+msgstr "UPC"
+
+#: erpnext
+#, fuzzy
+msgid "UPC-A"
+msgstr "UPC-A"
+
+#: erpnext
+#, fuzzy
+msgid "Upcoming Calendar Events "
+msgstr "今後のカレンダーイベント "
+
+#: erpnext
+#, fuzzy
+msgid "Utilities"
+msgstr "ユーティリティ"
+
+#: erpnext
+#, fuzzy
+msgid "Weekly Time to send"
+msgstr "送信する曜日/時間"
+
+#: erpnext
+#, fuzzy
+msgid ""
+"You are about to permanently delete data for {0} entries for company {1}."
+msgstr "会社 {1} の {0} 件のエントリのデータを完全に削除しようとしています。"
+
+#: erpnext
+#, fuzzy
+msgid "frankfurter.dev"
+msgstr "frankfurter.dev"
+
+#: erpnext
+#, fuzzy
+msgid "frankfurter.dev - v2"
+msgstr "frankfurter.dev - v2"
+
+#: wiki
+#, fuzzy
+msgid "Branch \"{0}\" does not exist in {1}."
+msgstr "ブランチ \"{0}\" は {1} に存在しません。"
+
+#: wiki
+#, fuzzy
+msgid "Create New Assets "
+msgstr "新規資産の作成 "
+
+#: wiki
+#, fuzzy
+msgid "Frappe Wiki"
+msgstr "Frappe Wiki"
+
+#: wiki
+#, fuzzy
+msgid "GitHub App"
+msgstr "GitHub アプリ"
+
+#: wiki
+#, fuzzy
+msgid "GitHub App ID"
+msgstr "GitHub アプリ ID"
+
+#: wiki
+#, fuzzy
+msgid "Recommended: 150-160 characters ({0} so far)"
+msgstr "推奨: 150〜160文字（現在 {0}）"
+
+#: wiki
+#, fuzzy
+msgid "Wiki"
+msgstr "Wiki"
+
+#: wiki
+#, fuzzy
+msgid "dialog-stack"
+msgstr "dialog-stack"
+
+#: wiki
+#, fuzzy
+msgid "dimension name must not be null/undefined."
+msgstr "ディメンション名をnull/undefinedにすることはできません。"
+
+#: wiki
+#, fuzzy
+msgid "https://example.com"
+msgstr "https://example.com"
+
+#: wiki
+#, fuzzy
+msgid "keyval-store"
+msgstr "keyval-store"
+
+#: wiki
+#, fuzzy
+msgid "my-wiki-space"
+msgstr "my-wiki-space"
+
+#: wiki
+#, fuzzy
+msgid "m|qr"
+msgstr "m|qr"
+
+#: wiki
+#, fuzzy
+msgid "series.data or dataset.source must be an array."
+msgstr "series.dataまたはdataset.sourceは配列である必要があります。"
+
+#: wiki
+#, fuzzy
+msgid "space/page-url"
+msgstr "space/page-url"
+
+#: wiki
+#, fuzzy
+msgid "space/section/page"
+msgstr "space/section/page"
+
+#: wiki
+#, fuzzy
+msgid "wiki-drafts"
+msgstr "wiki-drafts"
+
+#: telephony
+#, fuzzy
+msgid "FTelephony"
+msgstr "FTelephony"
+
+#: telephony
+#, fuzzy
+msgid "TP OTP"
+msgstr "TP OTP"
+
+#: telephony
+#, fuzzy
+msgid "Twilio SID"
+msgstr "Twilio SID"
+
+#: payments
+#, fuzzy
+msgid "Iframe"
+msgstr "Iframe"
+
+#: payments
+#, fuzzy
+msgid ""
+"Mention transaction completion page URL\n"
+"\n"
+msgstr ""
+"トランザクション完了ページのURLを指定してください\n"
+"\n"
+
+#: payments
+#, fuzzy
+msgid "Payment Gateways"
+msgstr "決済ゲートウェイ"
+
+#: lifegence_scanner
+#, fuzzy
+msgid "status={0} is not deletable"
+msgstr "status={0} は削除できません"
+
+#: lifegence_marketing
+#, fuzzy
+msgid "utf-8"
+msgstr "utf-8"
+
+#: lifegence_marketing
+#, fuzzy
+msgid "utf-8-sig"
+msgstr "utf-8-sig"
+
+#: eventmeet
+#, fuzzy
+msgid "Stripe"
+msgstr "Stripe"

@@ -9,7 +9,7 @@
 set -euo pipefail
 
 REPO_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
-APPS=(frappe erpnext hrms healthcare lending)
+APPS=(frappe erpnext hrms healthcare lending raven crm helpdesk telephony wiki lms insights builder payments)
 
 INCLUDE_EMPTY=()
 ONLY=""

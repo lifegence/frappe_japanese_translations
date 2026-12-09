@@ -1,0 +1,4238 @@
+# Translations template for Insights.
+# Copyright (C) 2026 Frappe Technologies Pvt. Ltd.
+# This file is distributed under the same license as the Insights project.
+# Automatically generated, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Insights VERSION\n"
+"Report-Msgid-Bugs-To: hello@frappe.io\n"
+"POT-Creation-Date: 2026-07-12 10:52+0000\n"
+"PO-Revision-Date: 2026-07-12 10:52+0000\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: none\n"
+"Language: ja\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.16.0\n"
+
+#. Option for the 'Cardinality' (Select) field in DocType 'Insights Table
+#. Link'
+#: insights/insights/doctype/insights_table_link/insights_table_link.json
+#, fuzzy
+msgid "1:1"
+msgstr "1:1"
+
+#. Option for the 'Cardinality' (Select) field in DocType 'Insights Table
+#. Link'
+#: insights/insights/doctype/insights_table_link/insights_table_link.json
+#, fuzzy
+msgid "1:N"
+msgstr "1:N"
+
+#. Label of the api_configuration_section (Section Break) field in DocType
+#. 'Insights Data Source v3'
+#: insights/insights/doctype/insights_data_source_v3/insights_data_source_v3.json
+#, fuzzy
+msgid "API Configuration"
+msgstr "API設定"
+
+#. Option for the 'Authentication Type' (Select) field in DocType 'Insights
+#. Data Source v3'
+#: insights/insights/doctype/insights_data_source_v3/insights_data_source_v3.json
+#, fuzzy
+msgid "API Key / Bearer Token"
+msgstr "APIキー / ベアラーミドルウェアトークン"
+
+#. Label of the api_password (Password) field in DocType 'Insights Data Source
+#. v3'
+#: insights/insights/doctype/insights_data_source_v3/insights_data_source_v3.json
+#, fuzzy
+msgid "API Password"
+msgstr "APIパスワード"
+
+#. Label of the api_token (Password) field in DocType 'Insights Data Source
+#. v3'
+#: insights/insights/doctype/insights_data_source_v3/insights_data_source_v3.json
+#, fuzzy
+msgid "API Token"
+msgstr "APIトークン"
+
+#. Label of the api_username (Data) field in DocType 'Insights Data Source v3'
+#: insights/insights/doctype/insights_data_source_v3/insights_data_source_v3.json
+#, fuzzy
+msgid "API Username"
+msgstr "APIユーザー名"
+
+#: frontend/src2/query/components/FormatRule.vue:203
+#, fuzzy
+msgid "Above average"
+msgstr "平均以上"
+
+#. Option for the 'Status' (Select) field in DocType 'Insights User
+#. Invitation'
+#: insights/insights/doctype/insights_user_invitation/insights_user_invitation.json
+msgid "Accepted"
+msgstr "承認済"
+
+#. Label of the accepted_at (Datetime) field in DocType 'Insights User
+#. Invitation'
+#: insights/insights/doctype/insights_user_invitation/insights_user_invitation.json
+#, fuzzy
+msgid "Accepted At"
+msgstr "承諾日時"
+
+#: frontend/src2/settings/Settings.vue:10
+msgid "Account"
+msgstr "勘定科目"
+
+#. Label of the if_exists (Select) field in DocType 'Insights Table Import'
+#: insights/insights/doctype/insights_table_import/insights_table_import.json
+#, fuzzy
+msgid "Action if table exists"
+msgstr "テーブルが存在する場合のアクション"
+
+#. Option for the 'Status' (Select) field in DocType 'Insights Data Source'
+#. Option for the 'Status' (Select) field in DocType 'Insights Data Source v3'
+#: insights/insights/doctype/insights_data_source/insights_data_source.json
+#: insights/insights/doctype/insights_data_source_v3/insights_data_source_v3.json
+#, fuzzy
+msgid "Active"
+msgstr "有効"
+
+#: frontend/src2/dashboard/DashboardChartSelectorDialog.vue:67
+msgid "Add"
+msgstr "追加"
+
+#: frontend/src2/data_source/ConnectClickhouseDialog.vue:106
+#: frontend/src2/data_source/ConnectDuckDBDialog.vue:77
+#: frontend/src2/data_source/ConnectMariaDBDialog.vue:106
+#: frontend/src2/data_source/ConnectPostgreSQLDialog.vue:114
+#, fuzzy
+msgid "Add Data Source"
+msgstr "データソースの追加"
+
+#: frontend/src2/query/components/FiltersSelector.vue:137
+#, fuzzy
+msgid "Add Filter"
+msgstr "フィルターを追加"
+
+#: frontend/src2/query/components/AddOperationPopover.vue:62
+#, fuzzy
+msgid "Add New Column"
+msgstr "新しい列の追加"
+
+#: frontend/src2/query/components/AddOperationPopover.vue:132
+#, fuzzy
+msgid "Add Operation"
+msgstr "作業を追加"
+
+#: frontend/src2/query/components/AddOperationPopover.vue:63
+#, fuzzy
+msgid "Add a new column based on existing columns"
+msgstr "既存の列に基づいて新しい列を追加する"
+
+#: frontend/src2/query/components/ColumnsSelectorDialog.vue:83
+#: frontend/src2/query/components/ColumnsSelectorDialog.vue:92
+#, fuzzy
+msgid "Add column"
+msgstr "列を追加"
+
+#. Name of a role
+#: insights/insights/doctype/insights_query_reference/insights_query_reference.json
+#, fuzzy
+msgid "Administrator"
+msgstr "管理者"
+
+#. Label of the aggregation (Data) field in DocType 'Insights Query Column'
+#: insights/insights/doctype/insights_query_column/insights_query_column.json
+#, fuzzy
+msgid "Aggregation"
+msgstr "集計"
+
+#. Label of the aggregation_condition (Code) field in DocType 'Insights Query
+#. Column'
+#: insights/insights/doctype/insights_query_column/insights_query_column.json
+#, fuzzy
+msgid "Aggregation Condition"
+msgstr "集計条件"
+
+#: frontend/src2/query/components/AlertSetupDialog.vue:70
+#, fuzzy
+msgid "Alert Created"
+msgstr "アラート作成済"
+
+#: frontend/src2/query/components/AlertSetupDialog.vue:98
+#, fuzzy
+msgid "Alert Disabled"
+msgstr "アラート無効"
+
+#: frontend/src2/query/components/AlertSetupDialog.vue:98
+#, fuzzy
+msgid "Alert Enabled"
+msgstr "アラート有効"
+
+#: frontend/src2/query/components/AlertSetupDialog.vue:144
+#, fuzzy
+msgid "Alert Name"
+msgstr "アラート名"
+
+#: frontend/src2/query/components/AlertSetupDialog.vue:87
+#, fuzzy
+msgid "Alert Sent"
+msgstr "アラート送信済"
+
+#: frontend/src2/query/components/AlertSetupDialog.vue:70
+#, fuzzy
+msgid "Alert Updated"
+msgstr "アラート更新済"
+
+#: insights/insights/doctype/insights_alert/insights_alert.js:12
+#, fuzzy
+msgid "Alert sent"
+msgstr "アラート送信済"
+
+#: frontend/src2/query/components/QueryAlertsDialog.vue:95
+#, fuzzy
+msgid "Alerts"
+msgstr "アラート"
+
+#: frontend/src2/dashboard/DashboardList.vue:20
+#: frontend/src2/workbook/WorkbookList.vue:31
+#, fuzzy
+msgid "All"
+msgstr "すべて"
+
+#. Label of the allow_download (Check) field in DocType 'Insights Settings'
+#: insights/insights/doctype/insights_settings/insights_settings.json
+#, fuzzy
+msgid "Allow Data Download"
+msgstr "データダウンロードを許可"
+
+#. Label of the allow_subquery (Check) field in DocType 'Insights Settings'
+#: insights/insights/doctype/insights_settings/insights_settings.json
+#, fuzzy
+msgid "Allow Subquery"
+msgstr "サブクエリを許可"
+
+#. Label of the allow_imports (Check) field in DocType 'Insights Data Source'
+#: insights/insights/doctype/insights_data_source/insights_data_source.json
+#, fuzzy
+msgid "Allow Table Import"
+msgstr "テーブルインポートを許可"
+
+#. Label of the allowed_origins (Data) field in DocType 'Insights Settings'
+#: insights/insights/doctype/insights_settings/insights_settings.json
+#, fuzzy
+msgid "Allowed Origins"
+msgstr "許可されたオリジン"
+
+#: frontend/src2/query/components/FormatRule.vue:161
+#, fuzzy
+msgid "Amber"
+msgstr "アンバー"
+
+#. Label of the amended_from (Link) field in DocType 'Insights Table Import'
+#: insights/insights/doctype/insights_table_import/insights_table_import.json
+#, fuzzy
+msgid "Amended From"
+msgstr "修正元"
+
+#: frontend/src2/dashboard/DashboardShareDialog.vue:110
+#, fuzzy
+msgid "Anyone in the organization can view"
+msgstr "組織内の全員が閲覧可能"
+
+#: frontend/src2/dashboard/DashboardShareDialog.vue:106
+#, fuzzy
+msgid "Anyone with the link can view"
+msgstr "リンクを知っている全員が閲覧可能"
+
+#. Option for the 'Action if table exists' (Select) field in DocType 'Insights
+#. Table Import'
+#: insights/insights/doctype/insights_table_import/insights_table_import.json
+#, fuzzy
+msgid "Append"
+msgstr "追加"
+
+#. Option for the 'Sync Strategy' (Select) field in DocType 'Insights Table
+#. v3'
+#: insights/insights/doctype/insights_table_v3/insights_table_v3.json
+#, fuzzy
+msgid "Append Only"
+msgstr "追加のみ"
+
+#: frontend/src2/query/components/UnionSelectorDialog.vue:116
+#, fuzzy
+msgid "Append Rows"
+msgstr "行の追加"
+
+#: frontend/src2/query/components/AddOperationPopover.vue:56
+#, fuzzy
+msgid "Append Table"
+msgstr "テーブルの追加"
+
+#: frontend/src2/query/components/AddOperationPopover.vue:57
+#, fuzzy
+msgid "Append this table with another table or query"
+msgstr "このテーブルに別のテーブルまたはクエリを追加する"
+
+#: frontend/src2/query/components/FiltersSelector.vue:145
+#, fuzzy
+msgid "Apply Filters"
+msgstr "フィルターを適用"
+
+#. Label of the apply_user_permissions (Check) field in DocType 'Insights
+#. Settings'
+#: insights/insights/doctype/insights_settings/insights_settings.json
+msgid "Apply User Permissions"
+msgstr "ユーザー権限を適用"
+
+#: frontend/src2/query/components/AddOperationPopover.vue:81
+#, fuzzy
+msgid "Apply a custom operation using python script"
+msgstr "Pythonスクリプトを使用してカスタム操作を適用する"
+
+#: frontend/src2/components/UserDropdown.vue:131
+#, fuzzy
+msgid "Are you sure you want to log out?"
+msgstr "ログアウトしてもよろしいですか？"
+
+#: frontend/src2/components/UserDropdown.vue:81
+#, fuzzy
+msgid "Are you sure you want to login to your Frappe Cloud dashboard?"
+msgstr "Frappe Cloudダッシュボードにログインしてもよろしいですか？"
+
+#. Label of the api_authentication_type (Select) field in DocType 'Insights
+#. Data Source v3'
+#: insights/insights/doctype/insights_data_source_v3/insights_data_source_v3.json
+#, fuzzy
+msgid "Authentication Type"
+msgstr "認証タイプ"
+
+#. Label of the auto_execute_query (Check) field in DocType 'Insights
+#. Settings'
+#: insights/insights/doctype/insights_settings/insights_settings.json
+#, fuzzy
+msgid "Auto Execute Query"
+msgstr "クエリの自動実行"
+
+#. Description of the 'Vertical Compact Layout' (Check) field in DocType
+#. 'Insights Dashboard v3'
+#: insights/insights/doctype/insights_dashboard_v3/insights_dashboard_v3.json
+#, fuzzy
+msgid "Automatically arrange cards vertically to fill empty spaces"
+msgstr "空きスペースを埋めるためにカードを垂直方向へ自動的に配置する"
+
+#: frontend/src2/charts/components/MeasurePicker.vue:138
+#, fuzzy
+msgid "Average of..."
+msgstr "...の平均"
+
+#. Label of the api_base_url (Data) field in DocType 'Insights Data Source v3'
+#: insights/insights/doctype/insights_data_source_v3/insights_data_source_v3.json
+#, fuzzy
+msgid "Base URL"
+msgstr "ベースURL"
+
+#. Option for the 'Authentication Type' (Select) field in DocType 'Insights
+#. Data Source v3'
+#: insights/insights/doctype/insights_data_source_v3/insights_data_source_v3.json
+#, fuzzy
+msgid "Basic Authentication"
+msgstr "基本認証"
+
+#. Label of the batch_size (Int) field in DocType 'Insights Table Import Log'
+#: insights/insights/doctype/insights_table_import_log/insights_table_import_log.json
+msgid "Batch Size"
+msgstr "バッチサイズ"
+
+#. Label of the before_import_script (Code) field in DocType 'Insights Table
+#. v3'
+#: insights/insights/doctype/insights_table_v3/insights_table_v3.json
+#, fuzzy
+msgid "Before Import Script"
+msgstr "インポート前スクリプト"
+
+#: frontend/src2/query/components/FormatRule.vue:204
+#, fuzzy
+msgid "Below average"
+msgstr "平均未満"
+
+#. Option for the 'Database Type' (Select) field in DocType 'Insights Data
+#. Source v3'
+#: insights/insights/doctype/insights_data_source_v3/insights_data_source_v3.json
+#, fuzzy
+msgid "BigQuery"
+msgstr "BigQuery"
+
+#. Label of the bigquery_configuration_section (Section Break) field in
+#. DocType
+#. 'Insights Data Source v3'
+#: insights/insights/doctype/insights_data_source_v3/insights_data_source_v3.json
+#, fuzzy
+msgid "BigQuery Configuration"
+msgstr "BigQuery設定"
+
+#. Label of the bigquery_dataset_id (Data) field in DocType 'Insights Data
+#. Source v3'
+#: insights/insights/doctype/insights_data_source_v3/insights_data_source_v3.json
+#, fuzzy
+msgid "BigQuery Dataset ID"
+msgstr "BigQueryデータセットID"
+
+#. Label of the bigquery_project_id (Data) field in DocType 'Insights Data
+#. Source v3'
+#: insights/insights/doctype/insights_data_source_v3/insights_data_source_v3.json
+#, fuzzy
+msgid "BigQuery Project ID"
+msgstr "BigQueryプロジェクトID"
+
+#. Label of the bigquery_service_account_key (JSON) field in DocType 'Insights
+#. Data Source v3'
+#: insights/insights/doctype/insights_data_source_v3/insights_data_source_v3.json
+#, fuzzy
+msgid "BigQuery Service Account Key (JSON)"
+msgstr "BigQueryサービスアカウントキー (JSON)"
+
+#: frontend/src2/charts/components/DonutChartConfigForm.vue:58
+msgid "Bottom"
+msgstr "下部"
+
+#: frontend/src2/query/components/FormatRule.vue:202
+#, fuzzy
+msgid "Bottom N percent"
+msgstr "下位Nパーセント"
+
+#: frontend/src2/query/components/FormatRule.vue:200
+#, fuzzy
+msgid "Bottom N values"
+msgstr "下位N件の値"
+
+#: insights/insights/doctype/insights_table_import_job/insights_table_import_job.js:10
+#, fuzzy
+msgid "Bulk Enqueue"
+msgstr "一括エンキュー"
+
+#: insights/insights/doctype/insights_table_import_job/insights_table_import_job.js:49
+#, fuzzy
+msgid "Bulk Enqueue Import Job"
+msgstr "一括インキューインポートジョブ"
+
+#: insights/insights/doctype/insights_table_import_job/insights_table_import_job.js:24
+#: insights/insights/doctype/insights_table_import_job/insights_table_import_job.js:34
+#, fuzzy
+msgid "Bulk Enqueue Progress"
+msgstr "一括エンキュー進捗状況"
+
+#: frontend/src2/components/ExportDialog.vue:46
+#, fuzzy
+msgid "CSV"
+msgstr "CSV"
+
+#. Label of the query_result_expiry (Int) field in DocType 'Insights Settings'
+#: insights/insights/doctype/insights_settings/insights_settings.json
+#, fuzzy
+msgid "Cache Query Results For (Minutes)"
+msgstr "クエリ結果をキャッシュする時間 (分)"
+
+#: frontend/src2/workbook/WorkbookShareDialog.vue:29
+#: frontend/src2/workbook/WorkbookShareDialog.vue:128
+#: frontend/src2/workbook/WorkbookShareDialog.vue:183
+#, fuzzy
+msgid "Can Edit"
+msgstr "編集可能"
+
+#: frontend/src2/workbook/WorkbookShareDialog.vue:34
+#: frontend/src2/workbook/WorkbookShareDialog.vue:124
+#: frontend/src2/workbook/WorkbookShareDialog.vue:183
+#, fuzzy
+msgid "Can View"
+msgstr "閲覧可能"
+
+#: frontend/src2/charts/components/RegionMappingDialog.vue:312
+#: frontend/src2/components/ExportDialog.vue:77
+#: frontend/src2/dashboard/DashboardChartSelectorDialog.vue:73
+#: frontend/src2/dashboard/DashboardFilterEditor.vue:174
+#: frontend/src2/dashboard/DashboardText.vue:37
+#: frontend/src2/query/components/ColumnsSelectorDialog.vue:71
+#: frontend/src2/query/components/JoinSelectorDialog.vue:384
+#: frontend/src2/query/components/UnionSelectorDialog.vue:152
+msgid "Cancel"
+msgstr "キャンセル"
+
+#. Label of the cardinality (Select) field in DocType 'Insights Table Link'
+#: insights/insights/doctype/insights_table_link/insights_table_link.json
+#, fuzzy
+msgid "Cardinality"
+msgstr "カーディナリティ"
+
+#. Label of the channel (Select) field in DocType 'Insights Alert'
+#: frontend/src2/query/components/AlertSetupDialog.vue:171
+#: insights/insights/doctype/insights_alert/insights_alert.json
+msgid "Channel"
+msgstr "チャンネル"
+
+#. Label of the chart (Link) field in DocType 'Insights Dashboard Chart v3'
+#. Label of the chart (Link) field in DocType 'Insights Query'
+#: frontend/src2/workbook/WorkbookLineageDialog.vue:213
+#: insights/insights/doctype/insights_dashboard_chart_v3/insights_dashboard_chart_v3.json
+#: insights/insights/doctype/insights_query/insights_query.json
+#, fuzzy
+msgid "Chart"
+msgstr "チャート"
+
+#. Label of the chart_type (Data) field in DocType 'Insights Chart'
+#. Label of the chart_type (Data) field in DocType 'Insights Chart v3'
+#: insights/insights/doctype/insights_chart/insights_chart.json
+#: insights/insights/doctype/insights_chart_v3/insights_chart_v3.json
+msgid "Chart Type"
+msgstr "Chart種類"
+
+#: frontend/src2/workbook/WorkbookSidebar.vue:57
+msgid "Charts"
+msgstr "チャート"
+
+#: frontend/src2/query/components/AlertSetupDialog.vue:154
+#, fuzzy
+msgid "Check once a day"
+msgstr "1日1回確認"
+
+#: frontend/src2/query/components/AlertSetupDialog.vue:156
+#, fuzzy
+msgid "Check once a month"
+msgstr "月1回確認"
+
+#: frontend/src2/query/components/AlertSetupDialog.vue:155
+#, fuzzy
+msgid "Check once a week"
+msgstr "週1回確認"
+
+#: frontend/src2/query/components/AlertSetupDialog.vue:153
+#, fuzzy
+msgid "Check once an hour"
+msgstr "1時間に1回確認"
+
+#: frontend/src2/query/components/AddOperationPopover.vue:38
+#, fuzzy
+msgid "Choose Columns"
+msgstr "列の選択"
+
+#. Description of the 'Sync Strategy' (Select) field in DocType 'Insights
+#. Table
+#. v3'
+#: insights/insights/doctype/insights_table_v3/insights_table_v3.json
+#, fuzzy
+msgid ""
+"Choose how incremental sync writes rows: <b>Append Only</b> adds new rows, "
+"while <b>Update or Insert</b> updates matching keys and inserts new rows."
+msgstr ""
+"増分同期による行の書き込み方法を選択してください: "
+"<b>追加のみ</b>は新しい行を追加し、<b>更新または挿入</b>は一致するキーを更新して新しい行を挿入します。"
+
+#: insights/insights/doctype/insights_data_source_v3/ibis_utils.py:96
+#, fuzzy
+msgid "Circular query reference detected while building \"{0}\""
+msgstr "\"{0}\"の構築中に循環クエリ参照が検出されました"
+
+#: frontend/src2/dashboard/DashboardFilterEditor.vue:254
+#: frontend/src2/query/components/FiltersSelector.vue:143
+#, fuzzy
+msgid "Clear"
+msgstr "クリア"
+
+#: insights/insights/doctype/insights_table_v3/insights_table_v3.js:13
+#, fuzzy
+msgid "Clear Warehouse Data"
+msgstr "倉庫データをクリア"
+
+#. Option for the 'Database Type' (Select) field in DocType 'Insights Data
+#. Source v3'
+#: frontend/src2/data_source/DataSourceList.vue:58
+#: insights/insights/doctype/insights_data_source_v3/insights_data_source_v3.json
+#, fuzzy
+msgid "ClickHouse"
+msgstr "ClickHouse"
+
+#: frontend/src2/query/components/source_selector/SourceSelectorDialog.vue:130
+#: insights/insights/doctype/insights_table_v3/insights_table_v3.js:95
+#, fuzzy
+msgid "Close"
+msgstr "閉じる"
+
+#: frontend/src2/components/AppSidebar.vue:26
+msgid "Collapse"
+msgstr "折りたたむ"
+
+#: frontend/src2/query/components/FormatRule.vue:502
+msgid "Color"
+msgstr "色"
+
+#: frontend/src2/query/components/FormattingSelector.vue:60
+#, fuzzy
+msgid "Color Scale"
+msgstr "カラー目盛"
+
+#. Label of the label (Data) field in DocType 'Insights Query Column'
+#. Label of the column (Data) field in DocType 'Insights Table Column'
+#: frontend/src2/components/DataTableColumn.vue:42
+#: frontend/src2/query/components/FormatRule.vue:329
+#: frontend/src2/query/components/JoinSelectorDialog.vue:283
+#: frontend/src2/query/components/JoinSelectorDialog.vue:297
+#: insights/insights/doctype/insights_query_column/insights_query_column.json
+#: insights/insights/doctype/insights_table_column/insights_table_column.json
+#, fuzzy
+msgid "Column"
+msgstr "列"
+
+#. Label of the columns (Table) field in DocType 'Insights Query'
+#. Label of the columns (Table) field in DocType 'Insights Table'
+#. Label of the columns (Table) field in DocType 'Insights Table Import'
+#: frontend/src2/query/components/JoinSelectorDialog.vue:366
+#: insights/insights/doctype/insights_query/insights_query.json
+#: insights/insights/doctype/insights_table/insights_table.json
+#: insights/insights/doctype/insights_table_import/insights_table_import.json
+#, fuzzy
+msgid "Columns"
+msgstr "列"
+
+#. Description of the 'Allowed Origins' (Data) field in DocType 'Insights
+#. Settings'
+#: insights/insights/doctype/insights_settings/insights_settings.json
+#, fuzzy
+msgid "Comma seperated URLs to whitelist for embedding charts & dashboards"
+msgstr "チャートやダッシュボードの埋め込みをホワイトリストに登録するカンマ区切りのURL"
+
+#: frontend/src2/dashboard/DashboardBuilder.vue:163
+#, fuzzy
+msgid "Compact Layout"
+msgstr "コンパクトレイアウト"
+
+#. Option for the 'Status' (Select) field in DocType 'Insights Table Import
+#. Log'
+#: insights/insights/doctype/insights_table_import_log/insights_table_import_log.json
+msgid "Completed"
+msgstr "完了"
+
+#. Label of the condition (Code) field in DocType 'Insights Alert'
+#: frontend/src2/query/components/FormatRule.vue:433
+#: frontend/src2/query/components/FormatRule.vue:452
+#: insights/insights/doctype/insights_alert/insights_alert.json
+msgid "Condition"
+msgstr "条件"
+
+#. Label of the config (JSON) field in DocType 'Insights Chart v3'
+#. Label of the config (JSON) field in DocType 'Insights Query Chart'
+#: frontend/src2/dashboard/DashboardFilterEditor.vue:37
+#: insights/insights/doctype/insights_chart_v3/insights_chart_v3.json
+#: insights/insights/doctype/insights_query_chart/insights_query_chart.json
+#, fuzzy
+msgid "Config"
+msgstr "設定"
+
+#: frontend/src2/charts/components/NewMeasureSelectorDialog.vue:132
+#: frontend/src2/components/ConfirmDialog.vue:26
+#: frontend/src2/components/UserDropdown.vue:84
+#: frontend/src2/query/components/ColumnsSelectorDialog.vue:65
+#: frontend/src2/query/components/JoinSelectorDialog.vue:387
+#: frontend/src2/query/components/UnionSelectorDialog.vue:155
+#: frontend/src2/query/components/source_selector/SourceSelectorDialog.vue:132
+msgid "Confirm"
+msgstr "確認"
+
+#: frontend/src2/data_source/ConnectClickhouseDialog.vue:77
+#: frontend/src2/data_source/ConnectDuckDBDialog.vue:47
+#: frontend/src2/data_source/ConnectMariaDBDialog.vue:77
+#: frontend/src2/data_source/ConnectPostgreSQLDialog.vue:85
+#, fuzzy
+msgid "Connect"
+msgstr "接続"
+
+#: frontend/src2/data_source/ConnectClickhouseDialog.vue:120
+#, fuzzy
+msgid "Connect to ClickHouse"
+msgstr "ClickHouseに接続"
+
+#: frontend/src2/data_source/DataSourceList.vue:60
+#, fuzzy
+msgid "Connect to ClickHouse database"
+msgstr "ClickHouseデータベースに接続"
+
+#: frontend/src2/data_source/ConnectDuckDBDialog.vue:95
+#, fuzzy
+msgid "Connect to DuckDB"
+msgstr "DuckDBに接続"
+
+#: frontend/src2/data_source/DataSourceList.vue:69
+#, fuzzy
+msgid "Connect to DuckDB database"
+msgstr "DuckDBデータベースに接続"
+
+#: frontend/src2/data_source/ConnectMariaDBDialog.vue:120
+#, fuzzy
+msgid "Connect to MariaDB"
+msgstr "MariaDBに接続"
+
+#: frontend/src2/data_source/DataSourceList.vue:42
+#, fuzzy
+msgid "Connect to MariaDB database"
+msgstr "MariaDBデータベースに接続"
+
+#: frontend/src2/data_source/ConnectPostgreSQLDialog.vue:128
+#, fuzzy
+msgid "Connect to PostgreSQL"
+msgstr "PostgreSQLに接続"
+
+#: frontend/src2/data_source/DataSourceList.vue:51
+#, fuzzy
+msgid "Connect to PostgreSQL database"
+msgstr "PostgreSQLデータベースに接続"
+
+#. Label of the connection_string (Small Text) field in DocType 'Insights Data
+#. Source'
+#. Label of the connection_string (Text) field in DocType 'Insights Data
+#. Source
+#. v3'
+#: insights/insights/doctype/insights_data_source/insights_data_source.json
+#: insights/insights/doctype/insights_data_source_v3/insights_data_source_v3.json
+#, fuzzy
+msgid "Connection String"
+msgstr "接続文字列"
+
+#. Label of the content (Code) field in DocType 'Insights Notebook Page'
+#: frontend/src2/dashboard/DashboardText.vue:45
+#: insights/insights/doctype/insights_notebook_page/insights_notebook_page.json
+msgid "Content"
+msgstr "コンテンツ"
+
+#: frontend/src2/components/UserDropdown.vue:57
+msgid "Continue"
+msgstr "続行"
+
+#: frontend/src2/query/components/FiltersSelector.vue:113
+#, fuzzy
+msgid "Convert to Expression"
+msgstr "式に変換"
+
+#: frontend/src2/charts/components/ChartBuilderToolbar.vue:60
+#: frontend/src2/workbook/WorkbookNavbarActions.vue:66
+#, fuzzy
+msgid "Copy JSON"
+msgstr "JSONをコピー"
+
+#: frontend/src2/query/components/QueryToolbar.vue:50
+#, fuzzy
+msgid "Copy Query"
+msgstr "クエリをコピー"
+
+#: frontend/src2/charts/components/MeasurePicker.vue:136
+#, fuzzy
+msgid "Count of..."
+msgstr "...の件数"
+
+#: frontend/src2/teams/CreateTeamDialog.vue:18
+msgid "Create"
+msgstr "作成"
+
+#: frontend/src2/query/components/AlertSetupDialog.vue:129
+#, fuzzy
+msgid "Create Alert"
+msgstr "アラート作成"
+
+#: frontend/src2/charts/components/NewMeasureSelectorDialog.vue:97
+#, fuzzy
+msgid "Create Measure"
+msgstr "メジャーの作成"
+
+#: frontend/src2/settings/PermissionsSettings.vue:67
+#: frontend/src2/teams/CreateTeamDialog.vue:15
+#: frontend/src2/teams/TeamList.vue:65
+#, fuzzy
+msgid "Create Team"
+msgstr "チーム作成"
+
+#: frontend/src2/workbook/WorkbookList.vue:199
+#, fuzzy
+msgid "Create a workbook, or start from a prebuilt one."
+msgstr "ワークブックを作成するか、事前構築済みのものから開始します。"
+
+#: frontend/src2/dashboard/DashboardList.vue:23
+#: frontend/src2/data_source/DataSourceList.vue:119
+#: frontend/src2/workbook/WorkbookList.vue:32
+msgid "Created"
+msgstr "作成済"
+
+#: frontend/src2/query/components/QueryAlertsDialog.vue:52
+#, fuzzy
+msgid "Created By"
+msgstr "作成者"
+
+#: frontend/src2/teams/TeamList.vue:48
+#, fuzzy
+msgid "Creation"
+msgstr "作成"
+
+#. Option for the 'Frequency' (Select) field in DocType 'Insights Alert'
+#: frontend/src2/query/components/AlertSetupDialog.vue:157
+#: frontend/src2/query/components/AlertSetupDialog.vue:163
+#: insights/insights/doctype/insights_alert/insights_alert.json
+#, fuzzy
+msgid "Cron"
+msgstr "Cron"
+
+#. Label of the cron_format (Data) field in DocType 'Insights Alert'
+#: insights/insights/doctype/insights_alert/insights_alert.json
+#, fuzzy
+msgid "Cron Format"
+msgstr "Cronフォーマット"
+
+#. Description of the 'Schedule (Cron)' (Data) field in DocType 'Insights
+#. Table
+#. Import Job'
+#: insights/insights/doctype/insights_table_import_job/insights_table_import_job.json
+#, fuzzy
+msgid ""
+"Cron expression to schedule the script. Note: The scheduler checks for jobs "
+"every hour."
+msgstr "スクリプトをスケジュールするCron式。注意: スケジューラーは1時間ごとにジョブを確認します。"
+
+#. Option for the 'Type' (Select) field in DocType 'Insights Query Transform'
+#: insights/insights/doctype/insights_query_transform/insights_query_transform.json
+#, fuzzy
+msgid "CumulativeSum"
+msgstr "累積和"
+
+#. Label of the sync_cursor_column (Data) field in DocType 'Insights Table v3'
+#: insights/insights/doctype/insights_table_v3/insights_table_v3.json
+#, fuzzy
+msgid "Cursor Column"
+msgstr "カーソル列"
+
+#. Label of the custom_condition (Check) field in DocType 'Insights Alert'
+#: insights/insights/doctype/insights_alert/insights_alert.json
+#, fuzzy
+msgid "Custom Condition"
+msgstr "カスタム条件"
+
+#. Label of the api_custom_headers (JSON) field in DocType 'Insights Data
+#. Source v3'
+#: insights/insights/doctype/insights_data_source_v3/insights_data_source_v3.json
+#, fuzzy
+msgid "Custom Headers"
+msgstr "カスタムヘッダー"
+
+#: frontend/src2/query/components/JoinSelectorDialog.vue:316
+#, fuzzy
+msgid "Custom Join Condition"
+msgstr "カスタム結合条件"
+
+#: frontend/src2/query/components/AddOperationPopover.vue:80
+#, fuzzy
+msgid "Custom Operation"
+msgstr "カスタム操作"
+
+#. Description of the 'Custom Headers' (JSON) field in DocType 'Insights Data
+#. Source v3'
+#: insights/insights/doctype/insights_data_source_v3/insights_data_source_v3.json
+#, fuzzy
+msgid "Custom headers for API requests (non-sensitive data only)"
+msgstr "APIリクエスト用のカスタムヘッダー (機密データ以外のみ)"
+
+#. Option for the 'Frequency' (Select) field in DocType 'Insights Alert'
+#: insights/insights/doctype/insights_alert/insights_alert.json
+msgid "Daily"
+msgstr "日次"
+
+#: frontend/src2/dashboard/DashboardShareDialog.vue:48
+#, fuzzy
+msgid "Dashboard Access Updated"
+msgstr "ダッシュボードアクセス更新済"
+
+#: frontend/src2/components/AppSidebar.vue:74
+#: frontend/src2/dashboard/Dashboard.vue:46
+#: frontend/src2/dashboard/DashboardList.vue:139
+#: frontend/src2/workbook/WorkbookSidebar.vue:75
+#, fuzzy
+msgid "Dashboards"
+msgstr "ダッシュボード"
+
+#: frontend/src2/dashboard/DashboardList.vue:80
+#, fuzzy
+msgid "Dashboards shared with you will show up here."
+msgstr "共有されたダッシュボードがここに表示されます。"
+
+#: frontend/src2/dashboard/DashboardList.vue:70
+#, fuzzy
+msgid "Dashboards you open will show up here."
+msgstr "開いたダッシュボードがここに表示されます。"
+
+#. Label of the data_backup (JSON) field in DocType 'Insights Workbook'
+#: insights/insights/doctype/insights_workbook/insights_workbook.json
+#, fuzzy
+msgid "Data Backup"
+msgstr "データバックアップ"
+
+#. Label of the data_query (Link) field in DocType 'Insights Chart v3'
+#: insights/insights/doctype/insights_chart_v3/insights_chart_v3.json
+#, fuzzy
+msgid "Data Query"
+msgstr "データクエリ"
+
+#. Label of the data_source (Link) field in DocType 'Insights Query'
+#. Label of the data_source (Data) field in DocType 'Insights Query Execution
+#. Log'
+#. Label of the data_source (Data) field in DocType 'Insights Query Reference'
+#. Label of the data_source (Link) field in DocType 'Insights Table'
+#. Label of the data_source (Link) field in DocType 'Insights Table Import'
+#. Label of the data_source (Link) field in DocType 'Insights Table Import
+#. Job'
+#. Label of the data_source (Data) field in DocType 'Insights Table Import
+#. Log'
+#. Label of the data_source (Link) field in DocType 'Insights Table Link v3'
+#. Label of the data_source (Link) field in DocType 'Insights Table v3'
+#: frontend/src2/data_store/DataStoreList.vue:40
+#: frontend/src2/query/components/source_selector/DataSourceTableList.vue:34
+#: insights/insights/doctype/insights_query/insights_query.json
+#: insights/insights/doctype/insights_query_execution_log/insights_query_execution_log.json
+#: insights/insights/doctype/insights_query_reference/insights_query_reference.json
+#: insights/insights/doctype/insights_table/insights_table.json
+#: insights/insights/doctype/insights_table_import/insights_table_import.json
+#: insights/insights/doctype/insights_table_import_job/insights_table_import_job.json
+#: insights/insights/doctype/insights_table_import_log/insights_table_import_log.json
+#: insights/insights/doctype/insights_table_link_v3/insights_table_link_v3.json
+#: insights/insights/doctype/insights_table_v3/insights_table_v3.json
+msgid "Data Source"
+msgstr "データソース"
+
+#: frontend/src2/components/AppSidebar.vue:84
+#: frontend/src2/data_source/DataSourceList.vue:146
+#: frontend/src2/data_source/DataSourceTable.vue:25
+#: frontend/src2/data_source/DataSourceTableList.vue:65
+#, fuzzy
+msgid "Data Sources"
+msgstr "データソース"
+
+#: frontend/src2/data_source/DataSourceList.vue:141
+#, fuzzy
+msgid "Data Sources | Insights"
+msgstr "データソース | Insights"
+
+#. Label of the data_store (Check) field in DocType 'Insights Query Execution
+#. Log'
+#: frontend/src2/components/AppSidebar.vue:89
+#: frontend/src2/data_store/DataStoreList.vue:75
+#: frontend/src2/settings/Settings.vue:43
+#: insights/insights/doctype/insights_query_execution_log/insights_query_execution_log.json
+#, fuzzy
+msgid "Data Store"
+msgstr "データストア"
+
+#: frontend/src2/charts/components/NewMeasureSelectorDialog.vue:120
+#, fuzzy
+msgid "Data Type"
+msgstr "データ型"
+
+#. Option for the 'Type' (Select) field in DocType 'Insights Data Source v3'
+#: insights/insights/doctype/insights_data_source_v3/insights_data_source_v3.json
+#, fuzzy
+msgid "Database"
+msgstr "データベース"
+
+#. Label of the database_name (Data) field in DocType 'Insights Data Source'
+#. Label of the database_name (Data) field in DocType 'Insights Data Source
+#. v3'
+#: frontend/src2/data_source/ConnectClickhouseDialog.vue:49
+#: frontend/src2/data_source/ConnectMariaDBDialog.vue:49
+#: frontend/src2/data_source/ConnectPostgreSQLDialog.vue:50
+#: insights/insights/doctype/insights_data_source/insights_data_source.json
+#: insights/insights/doctype/insights_data_source_v3/insights_data_source_v3.json
+#, fuzzy
+msgid "Database Name"
+msgstr "データベース名"
+
+#. Label of the database_type (Select) field in DocType 'Insights Data Source'
+#. Label of the database_type (Select) field in DocType 'Insights Data Source
+#. v3'
+#: insights/insights/doctype/insights_data_source/insights_data_source.json
+#: insights/insights/doctype/insights_data_source_v3/insights_data_source_v3.json
+#, fuzzy
+msgid "Database Type"
+msgstr "データベースタイプ"
+
+#. Option for the 'Type' (Select) field in DocType 'Insights Table Column'
+#: insights/insights/doctype/insights_table_column/insights_table_column.json
+msgid "Date"
+msgstr "日付"
+
+#: frontend/src2/query/components/FormatRule.vue:234
+#, fuzzy
+msgid "Date Rules"
+msgstr "日付ルール"
+
+#. Option for the 'Type' (Select) field in DocType 'Insights Table Column'
+#: insights/insights/doctype/insights_table_column/insights_table_column.json
+#, fuzzy
+msgid "Datetime"
+msgstr "日時"
+
+#. Option for the 'Type' (Select) field in DocType 'Insights Table Column'
+#: insights/insights/doctype/insights_table_column/insights_table_column.json
+#, fuzzy
+msgid "Decimal"
+msgstr "小数"
+
+#: frontend/src2/dashboard/DashboardFilterEditor.vue:247
+#, fuzzy
+msgid "Default Value"
+msgstr "デフォルト値"
+
+#: frontend/src2/dashboard/DashboardItemActions.vue:19
+#: frontend/src2/teams/ManageTeamDialog.vue:80
+#: frontend/src2/workbook/WorkbookNavbarActions.vue:72
+msgid "Delete"
+msgstr "削除"
+
+#: frontend/src2/components/DemoDataBanner.vue:26
+#: frontend/src2/settings/GeneralSettings.vue:22
+#, fuzzy
+msgid "Demo Data Ready"
+msgstr "デモデータの準備完了"
+
+#: frontend/src2/query/components/AlertSetupDialog.vue:123
+#, fuzzy
+msgid "Disable Alert"
+msgstr "アラートを無効化"
+
+#. Label of the disabled (Check) field in DocType 'Insights Alert'
+#: frontend/src2/query/components/QueryAlertsDialog.vue:44
+#: frontend/src2/settings/UsersSettings.vue:46
+#: frontend/src2/users/UserList.vue:46
+#: frontend/src2/workbook/WorkbookShareDialog.vue:120
+#: frontend/src2/workbook/WorkbookShareDialog.vue:136
+#: insights/insights/doctype/insights_alert/insights_alert.json
+msgid "Disabled"
+msgstr "無効"
+
+#: frontend/src2/components/UserDropdown.vue:116
+#, fuzzy
+msgid "Documentation"
+msgstr "ドキュメント"
+
+#: frontend/src2/charts/components/ChartShareDialog.vue:38
+#: frontend/src2/dashboard/DashboardShareDialog.vue:86
+#: frontend/src2/teams/ManageTeamDialog.vue:67
+msgid "Done"
+msgstr "完了"
+
+#. Option for the 'Status' (Select) field in DocType 'Insights Table Import'
+#: insights/insights/doctype/insights_table_import/insights_table_import.json
+msgid "Draft"
+msgstr "下書き"
+
+#: frontend/src2/charts/components/DrillDown.vue:60
+#, fuzzy
+msgid "Drill Down"
+msgstr "ドリルダウン"
+
+#: frontend/src2/query/components/UnionSelectorDialog.vue:139
+#, fuzzy
+msgid "Drop Duplicates"
+msgstr "重複を削除"
+
+#. Option for the 'Database Type' (Select) field in DocType 'Insights Data
+#. Source v3'
+#: frontend/src2/data_source/DataSourceList.vue:67
+#: insights/insights/doctype/insights_data_source_v3/insights_data_source_v3.json
+#, fuzzy
+msgid "DuckDB"
+msgstr "DuckDB"
+
+#: frontend/src2/query/components/FiltersSelector.vue:120
+#: frontend/src2/workbook/WorkbookNavbarActions.vue:60
+msgid "Duplicate"
+msgstr "複製"
+
+#: frontend/src2/charts/components/ChartBuilderToolbar.vue:44
+#, fuzzy
+msgid "Duplicate Chart"
+msgstr "チャートを複製"
+
+#: frontend/src2/query/components/QueryToolbar.vue:45
+#, fuzzy
+msgid "Duplicate Query"
+msgstr "クエリを複製"
+
+#. Label of the time_taken (Int) field in DocType 'Insights Table Import Log'
+#: insights/insights/doctype/insights_table_import_log/insights_table_import_log.json
+#, fuzzy
+msgid "Duration (Seconds)"
+msgstr "期間（秒）"
+
+#: frontend/src2/dashboard/DashboardItemActions.vue:14
+msgid "Edit"
+msgstr "編集"
+
+#: frontend/src2/dashboard/DashboardFilterEditor.vue:165
+#, fuzzy
+msgid "Edit Filter"
+msgstr "フィルターを編集"
+
+#: frontend/src2/dashboard/DashboardText.vue:24
+#, fuzzy
+msgid "Edit Text"
+msgstr "テキストを編集"
+
+#. Option for the 'Channel' (Select) field in DocType 'Insights Alert'
+#. Label of the email (Data) field in DocType 'Insights User Invitation'
+#: frontend/src2/query/components/AlertSetupDialog.vue:174
+#: frontend/src2/settings/UsersSettings.vue:61
+#: frontend/src2/users/UserList.vue:61
+#: insights/insights/doctype/insights_alert/insights_alert.json
+#: insights/insights/doctype/insights_user_invitation/insights_user_invitation.json
+msgid "Email"
+msgstr "メール"
+
+#. Label of the email_sent_at (Datetime) field in DocType 'Insights User
+#. Invitation'
+#: insights/insights/doctype/insights_user_invitation/insights_user_invitation.json
+#, fuzzy
+msgid "Email Sent At"
+msgstr "メール送信日時"
+
+#: frontend/src2/query/components/FiltersSelector.vue:134
+#, fuzzy
+msgid "Empty - Click 'Add Filter' to add a filter"
+msgstr "空 - 「フィルターを追加」をクリックしてフィルターを追加してください"
+
+#: frontend/src2/query/components/AlertSetupDialog.vue:123
+#, fuzzy
+msgid "Enable Alert"
+msgstr "アラートを有効化"
+
+#. Label of the enable_data_store (Check) field in DocType 'Insights Settings'
+#: insights/insights/doctype/insights_settings/insights_settings.json
+#, fuzzy
+msgid "Enable Data Store"
+msgstr "データストアを有効化"
+
+#. Label of the enable_permissions (Check) field in DocType 'Insights
+#. Settings'
+#: insights/insights/doctype/insights_settings/insights_settings.json
+#, fuzzy
+msgid "Enable Permissions"
+msgstr "権限を有効化"
+
+#. Label of the enable_stored_procedure_execution (Check) field in DocType
+#. 'Insights Data Source v3'
+#: insights/insights/doctype/insights_data_source_v3/insights_data_source_v3.json
+#, fuzzy
+msgid "Enable Stored Procedure Execution"
+msgstr "ストアドプロシージャの実行を有効化"
+
+#. Label of the enabled (Check) field in DocType 'Insights Table Import Job'
+#: frontend/src2/query/components/QueryAlertsDialog.vue:44
+#: frontend/src2/settings/UsersSettings.vue:46
+#: frontend/src2/users/UserList.vue:46
+#: insights/insights/doctype/insights_table_import_job/insights_table_import_job.json
+msgid "Enabled"
+msgstr "有効"
+
+#. Label of the ended_at (Datetime) field in DocType 'Insights Table Import
+#. Log'
+#: insights/insights/doctype/insights_table_import_log/insights_table_import_log.json
+#, fuzzy
+msgid "Ended At"
+msgstr "終了日時"
+
+#: insights/insights/doctype/insights_table_import_job/insights_table_import_job.js:6
+#, fuzzy
+msgid "Enqueue"
+msgstr "キューに追加"
+
+#: frontend/src2/components/ExportDialog.vue:60
+#, fuzzy
+msgid "Enter filename"
+msgstr "ファイル名を入力"
+
+#: frontend/src2/dashboard/DashboardFilterEditor.vue:190
+#, fuzzy
+msgid "Enter filter label..."
+msgstr "フィルターラベルを入力..."
+
+#: frontend/src2/query/components/FormatRule.vue:443
+#, fuzzy
+msgid "Enter text"
+msgstr "テキストを入力"
+
+#: frontend/src2/data_source/ConnectDuckDBDialog.vue:33
+#, fuzzy
+msgid "Enter the URL of the DuckDB file"
+msgstr "DuckDBファイルのURLを入力"
+
+#: frontend/src2/dashboard/DashboardText.vue:52
+#, fuzzy
+msgid "Enter your text content here..."
+msgstr "ここにテキストコンテンツを入力..."
+
+#. Label of the error (Text) field in DocType 'Insights Table Import'
+#. Label of the error (Code) field in DocType 'Insights Table Import Log'
+#: insights/insights/doctype/insights_table_import/insights_table_import.json
+#: insights/insights/doctype/insights_table_import_log/insights_table_import_log.json
+msgid "Error"
+msgstr "エラー"
+
+#: frontend/src2/components/ExportDialog.vue:47
+#, fuzzy
+msgid "Excel"
+msgstr "Excel"
+
+#: frontend/src2/query/components/QueryToolbar.vue:69
+msgid "Execute"
+msgstr "実行"
+
+#: frontend/src2/query/components/QueryToolbar.vue:68
+#, fuzzy
+msgid "Execute ({0})"
+msgstr "実行 ({0})"
+
+#: insights/insights/doctype/insights_table_v3/insights_table_v3.js:80
+#, fuzzy
+msgid "Execution Count"
+msgstr "実行回数"
+
+#. Option for the 'Status' (Select) field in DocType 'Insights Query'
+#: insights/insights/doctype/insights_query/insights_query.json
+#, fuzzy
+msgid "Execution Failed"
+msgstr "実行失敗"
+
+#. Option for the 'Status' (Select) field in DocType 'Insights Query'
+#: insights/insights/doctype/insights_query/insights_query.json
+#, fuzzy
+msgid "Execution Successful"
+msgstr "実行成功"
+
+#. Label of the execution_time (Float) field in DocType 'Insights Query'
+#: insights/insights/doctype/insights_query/insights_query.json
+#, fuzzy
+msgid "Execution Time (seconds)"
+msgstr "実行時間（秒）"
+
+#: frontend/src2/components/AppSidebar.vue:26
+msgid "Expand"
+msgstr "展開する"
+
+#. Option for the 'Status' (Select) field in DocType 'Insights User
+#. Invitation'
+#: insights/insights/doctype/insights_user_invitation/insights_user_invitation.json
+msgid "Expired"
+msgstr "期限切れ"
+
+#: frontend/src2/components/ExportDialog.vue:80
+msgid "Export"
+msgstr "エクスポート"
+
+#: frontend/src2/components/ExportDialog.vue:35
+#, fuzzy
+msgid "Export Data"
+msgstr "データをエクスポート"
+
+#: frontend/src2/components/ExportDialog.vue:44
+#, fuzzy
+msgid "Export Format"
+msgstr "エクスポートフォーマット"
+
+#: frontend/src2/charts/components/ChartBuilderToolbar.vue:32
+#: frontend/src2/dashboard/Dashboard.vue:61
+#: frontend/src2/dashboard/DashboardBuilder.vue:156
+#, fuzzy
+msgid "Export as PNG"
+msgstr "PNGとしてエクスポート"
+
+#. Label of the expression (JSON) field in DocType 'Insights Query Column'
+#: insights/insights/doctype/insights_query_column/insights_query_column.json
+#, fuzzy
+msgid "Expression"
+msgstr "式"
+
+#. Option for the 'Action if table exists' (Select) field in DocType 'Insights
+#. Table Import'
+#: insights/insights/doctype/insights_table_import/insights_table_import.json
+#, fuzzy
+msgid "Fail"
+msgstr "失敗"
+
+#. Option for the 'Status' (Select) field in DocType 'Insights Table Import'
+#. Option for the 'Status' (Select) field in DocType 'Insights Table Import
+#. Log'
+#: insights/insights/doctype/insights_table_import/insights_table_import.json
+#: insights/insights/doctype/insights_table_import_log/insights_table_import_log.json
+#, fuzzy
+msgid "Failed"
+msgstr "失敗"
+
+#: insights/insights/doctype/insights_table_v3/insights_table_v3.js:73
+#, fuzzy
+msgid "Failed Syncs"
+msgstr "失敗した同期"
+
+#: frontend/src2/query/components/NativeQueryEditor.vue:55
+#, fuzzy
+msgid "Failed to format SQL"
+msgstr "SQLのフォーマットに失敗しました"
+
+#: frontend/src2/data_source/UploadCSVFileDialog.vue:72
+#, fuzzy
+msgid "Failed to import table"
+msgstr "テーブルのインポートに失敗しました"
+
+#: frontend/src2/workbook/WorkbookTemplates.vue:60
+#, fuzzy
+msgid "Failed to import {0}"
+msgstr "{0} のインポートに失敗しました"
+
+#: frontend/src2/data_source/UploadCSVFileDialog.vue:38
+#, fuzzy
+msgid "Failed to process uploaded file"
+msgstr "アップロードされたファイルの処理に失敗しました"
+
+#: frontend/src2/components/DemoDataBanner.vue:33
+#: frontend/src2/settings/GeneralSettings.vue:29
+#, fuzzy
+msgid "Failed to setup demo data"
+msgstr "デモデータのセットアップに失敗しました"
+
+#: frontend/src2/dashboard/DashboardList.vue:22
+msgid "Favorites"
+msgstr "お気に入り"
+
+#: frontend/src2/query/components/QueryExecutionStatus.vue:18
+#: frontend/src2/query/components/ScriptQueryEditor.vue:128
+#, fuzzy
+msgid "Fetched from cache"
+msgstr "キャッシュから取得しました"
+
+#: frontend/src2/query/components/QueryExecutionStatus.vue:21
+#: frontend/src2/query/components/ScriptQueryEditor.vue:129
+#, fuzzy
+msgid "Fetched in {0}s"
+msgstr "{0}秒で取得しました"
+
+#: frontend/src2/data_source/ConnectDuckDBDialog.vue:28
+#, fuzzy
+msgid "File URL"
+msgstr "ファイルURL"
+
+#: frontend/src2/components/ExportDialog.vue:58
+#, fuzzy
+msgid "Filename"
+msgstr "ファイル名"
+
+#: frontend/src2/query/components/FiltersSelectorDialog.vue:21
+msgid "Filter"
+msgstr "フィルター"
+
+#: frontend/src2/dashboard/DashboardFilterEditor.vue:237
+#, fuzzy
+msgid "Filter Icon"
+msgstr "フィルターアイコン"
+
+#: frontend/src2/query/components/AddOperationPopover.vue:44
+#, fuzzy
+msgid "Filter Rows"
+msgstr "行をフィルター"
+
+#: frontend/src2/query/components/AddOperationPopover.vue:45
+#, fuzzy
+msgid "Filter rows based on columns or expressions"
+msgstr "列または式に基づいて行をフィルター"
+
+#. Label of the filters (JSON) field in DocType 'Insights Query'
+#: insights/insights/doctype/insights_query/insights_query.json
+msgid "Filters"
+msgstr "フィルター"
+
+#. Label of the fiscal_year_start (Date) field in DocType 'Insights Settings'
+#: insights/insights/doctype/insights_settings/insights_settings.json
+#, fuzzy
+msgid "Fiscal Year Start"
+msgstr "会計年度開始"
+
+#: insights/api/workbooks.py:301
+#, fuzzy
+msgid "Folder and item must belong to the same workbook"
+msgstr "フォルダとアイテムは同じワークブックに属している必要があります"
+
+#: frontend/src2/dashboard/DashboardBuilder.vue:151
+#, fuzzy
+msgid "Force Refresh"
+msgstr "強制更新"
+
+#: frontend/src2/query/components/ScriptQueryEditor.vue:103
+#, fuzzy
+msgid "Force Run"
+msgstr "強制実行"
+
+#. Label of the foreign_key (Data) field in DocType 'Insights Table Link'
+#: insights/insights/doctype/insights_table_link/insights_table_link.json
+#, fuzzy
+msgid "Foreign Key"
+msgstr "外部キー"
+
+#. Label of the foreign_table (Data) field in DocType 'Insights Table Link'
+#: insights/insights/doctype/insights_table_link/insights_table_link.json
+#, fuzzy
+msgid "Foreign Table"
+msgstr "外部テーブル"
+
+#. Label of the foreign_table_label (Data) field in DocType 'Insights Table
+#. Link'
+#: insights/insights/doctype/insights_table_link/insights_table_link.json
+#, fuzzy
+msgid "Foreign Table Label"
+msgstr "外部テーブルラベル"
+
+#. Label of the format_option (Code) field in DocType 'Insights Query Column'
+#: insights/insights/doctype/insights_query_column/insights_query_column.json
+#, fuzzy
+msgid "Format Option"
+msgstr "フォーマットオプション"
+
+#: frontend/src2/query/components/NativeQueryEditor.vue:65
+#, fuzzy
+msgid "Format SQL"
+msgstr "SQLをフォーマット"
+
+#: insights/config/desktop.py:11
+#, fuzzy
+msgid "Frappe Insights"
+msgstr "Frappe Insights"
+
+#. Label of the frequency (Select) field in DocType 'Insights Alert'
+#: frontend/src2/query/components/AlertSetupDialog.vue:150
+#: insights/insights/doctype/insights_alert/insights_alert.json
+msgid "Frequency"
+msgstr "頻度"
+
+#. Option for the 'Week Starts On' (Select) field in DocType 'Insights
+#. Settings'
+#: insights/insights/doctype/insights_settings/insights_settings.json
+msgid "Friday"
+msgstr "金曜日"
+
+#. Label of the from_template (Data) field in DocType 'Insights Workbook'
+#: insights/insights/doctype/insights_workbook/insights_workbook.json
+msgid "From Template"
+msgstr "テンプレート"
+
+#. Option for the 'Sync Mode' (Select) field in DocType 'Insights Table v3'
+#: insights/insights/doctype/insights_table_v3/insights_table_v3.json
+#, fuzzy
+msgid "Full"
+msgstr "フル"
+
+#: frontend/src2/settings/Settings.vue:23
+msgid "General"
+msgstr "一般"
+
+#: frontend/src2/query/components/ViewSQLDialog.vue:16
+#, fuzzy
+msgid "Generated SQL"
+msgstr "生成されたSQL"
+
+#: frontend/src2/query/components/FormatRule.vue:160
+msgid "Green"
+msgstr "緑"
+
+#: frontend/src2/query/components/FormatRule.vue:213
+#, fuzzy
+msgid "Green-Red"
+msgstr "グリーン-レッド"
+
+#: frontend/src2/query/components/AddOperationPopover.vue:68
+#, fuzzy
+msgid "Group & Summarize"
+msgstr "グループ化とサマリー"
+
+#: frontend/src2/query/components/AddOperationPopover.vue:69
+#, fuzzy
+msgid "Group rows by columns and summarize the data"
+msgstr "列ごとに行をグループ化してデータをサマリー"
+
+#. Label of the http_headers (JSON) field in DocType 'Insights Data Source v3'
+#: insights/insights/doctype/insights_data_source_v3/insights_data_source_v3.json
+#, fuzzy
+msgid "HTTP Headers"
+msgstr "HTTPヘッダー"
+
+#. Label of the hidden (Check) field in DocType 'Insights Table'
+#: insights/insights/doctype/insights_table/insights_table.json
+msgid "Hidden"
+msgstr "非表示"
+
+#: frontend/src2/query/components/FormattingSelector.vue:59
+#, fuzzy
+msgid "Highlight Cell"
+msgstr "セルをハイライト"
+
+#: frontend/src2/charts/components/SankeyChartConfigForm.vue:60
+#, fuzzy
+msgid "Horizontal"
+msgstr "水平"
+
+#. Label of the host (Data) field in DocType 'Insights Data Source'
+#. Label of the host (Data) field in DocType 'Insights Data Source v3'
+#: frontend/src2/data_source/ConnectClickhouseDialog.vue:33
+#: frontend/src2/data_source/ConnectMariaDBDialog.vue:33
+#: frontend/src2/data_source/ConnectPostgreSQLDialog.vue:34
+#: insights/insights/doctype/insights_data_source/insights_data_source.json
+#: insights/insights/doctype/insights_data_source_v3/insights_data_source_v3.json
+#, fuzzy
+msgid "Host"
+msgstr "ホスト"
+
+#. Option for the 'Frequency' (Select) field in DocType 'Insights Alert'
+#: insights/insights/doctype/insights_alert/insights_alert.json
+msgid "Hourly"
+msgstr "毎時"
+
+#. Label of the item_id (Data) field in DocType 'Insights Dashboard Item'
+#: insights/insights/doctype/insights_dashboard_item/insights_dashboard_item.json
+#, fuzzy
+msgid "ID"
+msgstr "ID"
+
+#: frontend/src2/data_store/ImportTableDialog.vue:93
+#: frontend/src2/workbook/WorkbookTemplates.vue:156
+msgid "Import"
+msgstr "インポート"
+
+#: frontend/src2/data_source/UploadCSVFileDialog.vue:71
+#, fuzzy
+msgid "Import Failed"
+msgstr "インポート失敗"
+
+#. Label of the import_job (Link) field in DocType 'Insights Table Import Log'
+#: insights/insights/doctype/insights_table_import_log/insights_table_import_log.json
+#, fuzzy
+msgid "Import Job"
+msgstr "インポートジョブ"
+
+#. Label of the query (Code) field in DocType 'Insights Table Import Log'
+#: insights/insights/doctype/insights_table_import_log/insights_table_import_log.json
+#, fuzzy
+msgid "Import Query"
+msgstr "クエリをインポート"
+
+#: frontend/src2/data_source/UploadCSVFileDialog.vue:96
+#: frontend/src2/data_store/DataStoreList.vue:61
+#: frontend/src2/data_store/DataStoreList.vue:79
+#: frontend/src2/data_store/ImportTableDialog.vue:59
+#, fuzzy
+msgid "Import Table"
+msgstr "テーブルをインポート"
+
+#: insights/insights/doctype/insights_table_v3/insights_table_v3.js:8
+#, fuzzy
+msgid "Import job has been queued"
+msgstr "インポートジョブがキューに追加されました"
+
+#: insights/insights/doctype/insights_table_v3/insights_table_v3.js:6
+#, fuzzy
+msgid "Import to Warehouse"
+msgstr "倉庫へインポート"
+
+#: frontend/src2/workbook/WorkbookTemplates.vue:143
+#, fuzzy
+msgid "Imported"
+msgstr "インポート済"
+
+#. Option for the 'Status' (Select) field in DocType 'Insights Table Import
+#. Log'
+#: insights/insights/doctype/insights_table_import_log/insights_table_import_log.json
+#, fuzzy
+msgid "In Progress"
+msgstr "進行中"
+
+#. Option for the 'Status' (Select) field in DocType 'Insights Data Source'
+#. Option for the 'Status' (Select) field in DocType 'Insights Data Source v3'
+#: insights/insights/doctype/insights_data_source/insights_data_source.json
+#: insights/insights/doctype/insights_data_source_v3/insights_data_source_v3.json
+#, fuzzy
+msgid "Inactive"
+msgstr "非アクティブ"
+
+#. Option for the 'Sync Mode' (Select) field in DocType 'Insights Table v3'
+#: insights/insights/doctype/insights_table_v3/insights_table_v3.json
+#, fuzzy
+msgid "Incremental"
+msgstr "増分"
+
+#: frontend/src2/charts/components/MapChartConfigForm.vue:55
+#, fuzzy
+msgid "India"
+msgstr "インド"
+
+#. Name of a role
+#: insights/insights/doctype/insights_alert/insights_alert.json
+#: insights/insights/doctype/insights_chart_v3/insights_chart_v3.json
+#: insights/insights/doctype/insights_dashboard_v3/insights_dashboard_v3.json
+#: insights/insights/doctype/insights_data_source_v3/insights_data_source_v3.json
+#: insights/insights/doctype/insights_folder/insights_folder.json
+#: insights/insights/doctype/insights_query_execution_log/insights_query_execution_log.json
+#: insights/insights/doctype/insights_query_result/insights_query_result.json
+#: insights/insights/doctype/insights_query_v3/insights_query_v3.json
+#: insights/insights/doctype/insights_settings/insights_settings.json
+#: insights/insights/doctype/insights_table_import_log/insights_table_import_log.json
+#: insights/insights/doctype/insights_table_link_v3/insights_table_link_v3.json
+#: insights/insights/doctype/insights_table_v3/insights_table_v3.json
+#: insights/insights/doctype/insights_team/insights_team.json
+#: insights/insights/doctype/insights_user_invitation/insights_user_invitation.json
+#: insights/insights/doctype/insights_workbook/insights_workbook.json
+#, fuzzy
+msgid "Insights Admin"
+msgstr "Insights管理者"
+
+#. Name of a DocType
+#: insights/insights/doctype/insights_alert/insights_alert.json
+#, fuzzy
+msgid "Insights Alert"
+msgstr "Insightsアラート"
+
+#. Name of a DocType
+#: insights/insights/doctype/insights_chart/insights_chart.json
+#, fuzzy
+msgid "Insights Chart"
+msgstr "Insightsチャート"
+
+#. Name of a DocType
+#: insights/insights/doctype/insights_chart_v3/insights_chart_v3.json
+#, fuzzy
+msgid "Insights Chart v3"
+msgstr "Insightsチャート v3"
+
+#. Name of a DocType
+#: insights/insights/doctype/insights_dashboard/insights_dashboard.json
+#, fuzzy
+msgid "Insights Dashboard"
+msgstr "Insightsダッシュボード"
+
+#. Name of a DocType
+#: insights/insights/doctype/insights_dashboard_chart_v3/insights_dashboard_chart_v3.json
+#, fuzzy
+msgid "Insights Dashboard Chart v3"
+msgstr "Insightsダッシュボードチャート v3"
+
+#. Name of a DocType
+#: insights/insights/doctype/insights_dashboard_item/insights_dashboard_item.json
+#, fuzzy
+msgid "Insights Dashboard Item"
+msgstr "Insightsダッシュボードアイテム"
+
+#. Name of a DocType
+#: insights/insights/doctype/insights_dashboard_v3/insights_dashboard_v3.json
+#, fuzzy
+msgid "Insights Dashboard v3"
+msgstr "Insightsダッシュボード v3"
+
+#. Name of a DocType
+#: insights/insights/doctype/insights_data_source/insights_data_source.json
+#, fuzzy
+msgid "Insights Data Source"
+msgstr "Insightsデータソース"
+
+#. Name of a DocType
+#: insights/insights/doctype/insights_data_source_v3/insights_data_source_v3.json
+#, fuzzy
+msgid "Insights Data Source v3"
+msgstr "Insightsデータソース v3"
+
+#. Name of a DocType
+#: insights/insights/doctype/insights_folder/insights_folder.json
+#, fuzzy
+msgid "Insights Folder"
+msgstr "Insightsフォルダ"
+
+#. Name of a DocType
+#: insights/insights/doctype/insights_notebook/insights_notebook.json
+#, fuzzy
+msgid "Insights Notebook"
+msgstr "Insightsノートブック"
+
+#. Name of a DocType
+#: insights/insights/doctype/insights_notebook_page/insights_notebook_page.json
+#, fuzzy
+msgid "Insights Notebook Page"
+msgstr "Insightsノートブックページ"
+
+#. Name of a DocType
+#: insights/insights/doctype/insights_query/insights_query.json
+#, fuzzy
+msgid "Insights Query"
+msgstr "Insightsクエリ"
+
+#. Name of a DocType
+#: insights/insights/doctype/insights_query_chart/insights_query_chart.json
+#, fuzzy
+msgid "Insights Query Chart"
+msgstr "Insightsクエリチャート"
+
+#. Name of a DocType
+#: insights/insights/doctype/insights_query_column/insights_query_column.json
+#, fuzzy
+msgid "Insights Query Column"
+msgstr "Insightsクエリ列"
+
+#. Name of a DocType
+#: insights/insights/doctype/insights_query_execution_log/insights_query_execution_log.json
+#, fuzzy
+msgid "Insights Query Execution Log"
+msgstr "Insightsクエリ実行ログ"
+
+#. Name of a DocType
+#: insights/insights/doctype/insights_query_reference/insights_query_reference.json
+#, fuzzy
+msgid "Insights Query Reference"
+msgstr "Insightsクエリ参照"
+
+#. Name of a DocType
+#: insights/insights/doctype/insights_query_result/insights_query_result.json
+#, fuzzy
+msgid "Insights Query Result"
+msgstr "Insightsクエリ結果"
+
+#. Name of a DocType
+#: insights/insights/doctype/insights_query_table/insights_query_table.json
+#, fuzzy
+msgid "Insights Query Table"
+msgstr "Insightsクエリテーブル"
+
+#. Name of a DocType
+#: insights/insights/doctype/insights_query_transform/insights_query_transform.json
+#, fuzzy
+msgid "Insights Query Transform"
+msgstr "Insightsクエリ変換"
+
+#. Name of a DocType
+#: insights/insights/doctype/insights_query_variable/insights_query_variable.json
+#, fuzzy
+msgid "Insights Query Variable"
+msgstr "Insightsクエリ変数"
+
+#. Name of a DocType
+#: insights/insights/doctype/insights_query_v3/insights_query_v3.json
+#, fuzzy
+msgid "Insights Query v3"
+msgstr "Insightsクエリ v3"
+
+#. Name of a DocType
+#: insights/insights/doctype/insights_resource_permission/insights_resource_permission.json
+#, fuzzy
+msgid "Insights Resource Permission"
+msgstr "Insightsリソース権限"
+
+#. Name of a DocType
+#: insights/insights/doctype/insights_secret_key/insights_secret_key.json
+#, fuzzy
+msgid "Insights Secret Key"
+msgstr "Insightsシークレットキー"
+
+#. Name of a DocType
+#: insights/insights/doctype/insights_settings/insights_settings.json
+#, fuzzy
+msgid "Insights Settings"
+msgstr "Insights設定"
+
+#. Name of a DocType
+#: insights/insights/doctype/insights_table/insights_table.json
+#, fuzzy
+msgid "Insights Table"
+msgstr "Insightsテーブル"
+
+#. Name of a DocType
+#: insights/insights/doctype/insights_table_column/insights_table_column.json
+#, fuzzy
+msgid "Insights Table Column"
+msgstr "Insights テーブルカラム"
+
+#. Name of a DocType
+#: insights/insights/doctype/insights_table_import/insights_table_import.json
+#, fuzzy
+msgid "Insights Table Import"
+msgstr "Insights テーブルインポート"
+
+#. Name of a DocType
+#: insights/insights/doctype/insights_table_import_job/insights_table_import_job.json
+#, fuzzy
+msgid "Insights Table Import Job"
+msgstr "Insights テーブルインポートジョブ"
+
+#. Name of a DocType
+#: insights/insights/doctype/insights_table_import_log/insights_table_import_log.json
+#, fuzzy
+msgid "Insights Table Import Log"
+msgstr "Insights テーブルインポートログ"
+
+#. Name of a DocType
+#: insights/insights/doctype/insights_table_link/insights_table_link.json
+#, fuzzy
+msgid "Insights Table Link"
+msgstr "Insights テーブルリンク"
+
+#. Name of a DocType
+#: insights/insights/doctype/insights_table_link_v3/insights_table_link_v3.json
+#, fuzzy
+msgid "Insights Table Link v3"
+msgstr "Insights テーブルリンク v3"
+
+#. Name of a DocType
+#: insights/insights/doctype/insights_table_v3/insights_table_v3.json
+#, fuzzy
+msgid "Insights Table v3"
+msgstr "Insights テーブル v3"
+
+#. Name of a DocType
+#: insights/insights/doctype/insights_team/insights_team.json
+#, fuzzy
+msgid "Insights Team"
+msgstr "Insights チーム"
+
+#. Name of a DocType
+#: insights/insights/doctype/insights_team_member/insights_team_member.json
+#, fuzzy
+msgid "Insights Team Member"
+msgstr "Insights チームメンバー"
+
+#. Name of a role
+#: insights/insights/doctype/insights_alert/insights_alert.json
+#: insights/insights/doctype/insights_chart/insights_chart.json
+#: insights/insights/doctype/insights_chart_v3/insights_chart_v3.json
+#: insights/insights/doctype/insights_dashboard/insights_dashboard.json
+#: insights/insights/doctype/insights_dashboard_v3/insights_dashboard_v3.json
+#: insights/insights/doctype/insights_data_source/insights_data_source.json
+#: insights/insights/doctype/insights_data_source_v3/insights_data_source_v3.json
+#: insights/insights/doctype/insights_folder/insights_folder.json
+#: insights/insights/doctype/insights_notebook/insights_notebook.json
+#: insights/insights/doctype/insights_notebook_page/insights_notebook_page.json
+#: insights/insights/doctype/insights_query/insights_query.json
+#: insights/insights/doctype/insights_query_chart/insights_query_chart.json
+#: insights/insights/doctype/insights_query_execution_log/insights_query_execution_log.json
+#: insights/insights/doctype/insights_query_result/insights_query_result.json
+#: insights/insights/doctype/insights_query_v3/insights_query_v3.json
+#: insights/insights/doctype/insights_settings/insights_settings.json
+#: insights/insights/doctype/insights_table/insights_table.json
+#: insights/insights/doctype/insights_table_import/insights_table_import.json
+#: insights/insights/doctype/insights_table_link_v3/insights_table_link_v3.json
+#: insights/insights/doctype/insights_table_v3/insights_table_v3.json
+#: insights/insights/doctype/insights_team/insights_team.json
+#: insights/insights/doctype/insights_user_invitation/insights_user_invitation.json
+#: insights/insights/doctype/insights_workbook/insights_workbook.json
+#, fuzzy
+msgid "Insights User"
+msgstr "Insights ユーザー"
+
+#. Name of a DocType
+#: insights/insights/doctype/insights_user_invitation/insights_user_invitation.json
+#, fuzzy
+msgid "Insights User Invitation"
+msgstr "Insights ユーザー招待"
+
+#. Name of a DocType
+#: insights/insights/doctype/insights_workbook/insights_workbook.json
+#, fuzzy
+msgid "Insights Workbook"
+msgstr "Insights ブックマーク"
+
+#. Option for the 'Type' (Select) field in DocType 'Insights Table Column'
+#: insights/insights/doctype/insights_table_column/insights_table_column.json
+msgid "Integer"
+msgstr "整数"
+
+#. Label of the integrations_section (Section Break) field in DocType
+#. 'Insights
+#. Settings'
+#: insights/insights/doctype/insights_settings/insights_settings.json
+msgid "Integrations"
+msgstr "連携"
+
+#: frontend/src2/settings/UsersSettings.vue:44
+#: frontend/src2/users/UserList.vue:44
+#, fuzzy
+msgid "Invitation Expired"
+msgstr "招待の有効期限切れ"
+
+#: frontend/src2/settings/UsersSettings.vue:43
+#: frontend/src2/users/UserList.vue:43
+#, fuzzy
+msgid "Invitation Sent"
+msgstr "招待送信済"
+
+#: frontend/src2/settings/UsersSettings.vue:85
+#: frontend/src2/settings/UsersSettings.vue:173
+#: frontend/src2/users/UserList.vue:84 frontend/src2/users/UserList.vue:175
+#, fuzzy
+msgid "Invite User"
+msgstr "ユーザーを招待"
+
+#. Label of the invited_by (Link) field in DocType 'Insights User Invitation'
+#: insights/insights/doctype/insights_user_invitation/insights_user_invitation.json
+#, fuzzy
+msgid "Invited By"
+msgstr "招待者"
+
+#. Label of the is_assisted_query (Check) field in DocType 'Insights Query'
+#: insights/insights/doctype/insights_query/insights_query.json
+#, fuzzy
+msgid "Is Assisted Query"
+msgstr "アシストクエリ"
+
+#. Label of the is_builder_query (Check) field in DocType 'Insights Query v3'
+#: insights/insights/doctype/insights_query_v3/insights_query_v3.json
+#, fuzzy
+msgid "Is Builder Query"
+msgstr "ビルダークエリ"
+
+#. Label of the is_ducklake (Check) field in DocType 'Insights Data Source v3'
+#: insights/insights/doctype/insights_data_source_v3/insights_data_source_v3.json
+#, fuzzy
+msgid "Is DuckLake"
+msgstr "DuckLake"
+
+#. Label of the is_expanded (Check) field in DocType 'Insights Folder'
+#: insights/insights/doctype/insights_folder/insights_folder.json
+#, fuzzy
+msgid "Is Expanded"
+msgstr "展開済"
+
+#. Label of the is_expression (Check) field in DocType 'Insights Query Column'
+#: insights/insights/doctype/insights_query_column/insights_query_column.json
+#, fuzzy
+msgid "Is Expression"
+msgstr "式"
+
+#. Label of the is_frappe_db (Check) field in DocType 'Insights Data Source
+#. v3'
+#: insights/insights/doctype/insights_data_source_v3/insights_data_source_v3.json
+#, fuzzy
+msgid "Is Frappe Database"
+msgstr "Frappe データベース"
+
+#. Label of the is_native_query (Check) field in DocType 'Insights Query'
+#. Label of the is_native_query (Check) field in DocType 'Insights Query v3'
+#: insights/insights/doctype/insights_query/insights_query.json
+#: insights/insights/doctype/insights_query_v3/insights_query_v3.json
+#, fuzzy
+msgid "Is Native Query"
+msgstr "ネイティブクエリ"
+
+#. Label of the is_public (Check) field in DocType 'Insights Chart'
+#. Label of the is_public (Check) field in DocType 'Insights Chart v3'
+#. Label of the is_public (Check) field in DocType 'Insights Dashboard'
+#. Label of the is_public (Check) field in DocType 'Insights Dashboard v3'
+#: insights/insights/doctype/insights_chart/insights_chart.json
+#: insights/insights/doctype/insights_chart_v3/insights_chart_v3.json
+#: insights/insights/doctype/insights_dashboard/insights_dashboard.json
+#: insights/insights/doctype/insights_dashboard_v3/insights_dashboard_v3.json
+#, fuzzy
+msgid "Is Public"
+msgstr "公開である"
+
+#. Label of the is_query_based (Check) field in DocType 'Insights Table'
+#: insights/insights/doctype/insights_table/insights_table.json
+#, fuzzy
+msgid "Is Query Based"
+msgstr "クエリベース"
+
+#. Label of the is_saved_as_table (Check) field in DocType 'Insights Query'
+#: insights/insights/doctype/insights_query/insights_query.json
+#, fuzzy
+msgid "Is Saved as Table"
+msgstr "テーブルとして保存済"
+
+#. Label of the is_script_query (Check) field in DocType 'Insights Query'
+#. Label of the is_script_query (Check) field in DocType 'Insights Query v3'
+#: insights/insights/doctype/insights_query/insights_query.json
+#: insights/insights/doctype/insights_query_v3/insights_query_v3.json
+#, fuzzy
+msgid "Is Script Query"
+msgstr "スクリプトクエリ"
+
+#. Label of the is_site_db (Check) field in DocType 'Insights Data Source v3'
+#: insights/insights/doctype/insights_data_source_v3/insights_data_source_v3.json
+#, fuzzy
+msgid "Is Site Database"
+msgstr "サイトデータベース"
+
+#. Label of the items (Table) field in DocType 'Insights Dashboard'
+#. Label of the items (JSON) field in DocType 'Insights Dashboard v3'
+#: insights/insights/doctype/insights_dashboard/insights_dashboard.json
+#: insights/insights/doctype/insights_dashboard_v3/insights_dashboard_v3.json
+msgid "Items"
+msgstr "品目"
+
+#. Label of the json (Code) field in DocType 'Insights Query'
+#: insights/insights/doctype/insights_query/insights_query.json
+#, fuzzy
+msgid "JSON"
+msgstr "JSON"
+
+#. Label of the join (Code) field in DocType 'Insights Query Table'
+#: insights/insights/doctype/insights_query_table/insights_query_table.json
+msgid "Join"
+msgstr "参加"
+
+#: frontend/src2/query/components/AddOperationPopover.vue:50
+#: frontend/src2/query/components/JoinSelectorDialog.vue:251
+#, fuzzy
+msgid "Join Table"
+msgstr "結合テーブル"
+
+#: frontend/src2/components/UserDropdown.vue:121
+#, fuzzy
+msgid "Join Telegram Group"
+msgstr "Telegram グループに参加"
+
+#: frontend/src2/query/components/AddOperationPopover.vue:51
+#, fuzzy
+msgid "Join this table with another table or query"
+msgstr "このテーブルを別のテーブルまたはクエリと結合する"
+
+#: frontend/src2/charts/components/SankeyChartConfigForm.vue:69
+#, fuzzy
+msgid "Justify"
+msgstr "両端揃え"
+
+#. Label of the key (Data) field in DocType 'Insights Secret Key'
+#. Label of the key (Data) field in DocType 'Insights User Invitation'
+#: insights/insights/doctype/insights_secret_key/insights_secret_key.json
+#: insights/insights/doctype/insights_user_invitation/insights_user_invitation.json
+msgid "Key"
+msgstr "キー"
+
+#. Label of the label (Data) field in DocType 'Insights Query Table'
+#. Label of the label (Data) field in DocType 'Insights Table'
+#. Label of the label (Data) field in DocType 'Insights Table Column'
+#. Label of the label (Data) field in DocType 'Insights Table v3'
+#: frontend/src2/dashboard/DashboardFilterEditor.vue:188
+#: insights/insights/doctype/insights_query_table/insights_query_table.json
+#: insights/insights/doctype/insights_table/insights_table.json
+#: insights/insights/doctype/insights_table_column/insights_table_column.json
+#: insights/insights/doctype/insights_table_v3/insights_table_v3.json
+msgid "Label"
+msgstr "ラベル"
+
+#: frontend/src2/users/UserList.vue:65
+#, fuzzy
+msgid "Last Active"
+msgstr "最終アクティブ"
+
+#. Label of the last_execution (Datetime) field in DocType 'Insights Query'
+#: insights/insights/doctype/insights_query/insights_query.json
+#: insights/insights/doctype/insights_table_v3/insights_table_v3.js:77
+#, fuzzy
+msgid "Last Executed On"
+msgstr "最終実行日時"
+
+#. Label of the last_execution (Datetime) field in DocType 'Insights Alert'
+#: frontend/src2/query/components/QueryAlertsDialog.vue:56
+#: insights/insights/doctype/insights_alert/insights_alert.json
+#, fuzzy
+msgid "Last Execution"
+msgstr "最終実行"
+
+#: insights/insights/doctype/insights_table_v3/insights_table_v3.js:66
+#, fuzzy
+msgid "Last Import Duration"
+msgstr "前回のインポート所要時間"
+
+#: insights/insights/doctype/insights_table_v3/insights_table_v3.js:63
+#, fuzzy
+msgid "Last Import Rows"
+msgstr "前回のインポート行数"
+
+#. Label of the last_log (Link) field in DocType 'Insights Table Import Job'
+#: insights/insights/doctype/insights_table_import_job/insights_table_import_job.json
+#, fuzzy
+msgid "Last Log"
+msgstr "最後のログ"
+
+#. Label of the last_run (Datetime) field in DocType 'Insights Table Import
+#. Job'
+#: insights/insights/doctype/insights_table_import_job/insights_table_import_job.json
+#, fuzzy
+msgid "Last Run"
+msgstr "最終実行"
+
+#. Label of the last_status (Data) field in DocType 'Insights Table Import
+#. Job'
+#: insights/insights/doctype/insights_table_import_job/insights_table_import_job.json
+#, fuzzy
+msgid "Last Status"
+msgstr "前回のステータス"
+
+#. Label of the last_sync_bookmark (Data) field in DocType 'Insights Table v3'
+#: insights/insights/doctype/insights_table_v3/insights_table_v3.json
+#, fuzzy
+msgid "Last Sync Bookmark"
+msgstr "最終同期ブックマーク"
+
+#: frontend/src2/data_store/DataStoreList.vue:48
+#, fuzzy
+msgid "Last Synced"
+msgstr "最終同期日時"
+
+#. Label of the last_synced_on (Datetime) field in DocType 'Insights Table v3'
+#: insights/insights/doctype/insights_table_v3/insights_table_v3.js:60
+#: insights/insights/doctype/insights_table_v3/insights_table_v3.json
+#, fuzzy
+msgid "Last Synced On"
+msgstr "最終同期日時"
+
+#. Description of the 'Last Sync Bookmark' (Data) field in DocType 'Insights
+#. Table v3'
+#: insights/insights/doctype/insights_table_v3/insights_table_v3.json
+#, fuzzy
+msgid "Last synced cursor value (set automatically)"
+msgstr "最終同期カーソル値 (自動設定)"
+
+#: frontend/src2/charts/components/DonutChartConfigForm.vue:59
+#: frontend/src2/charts/components/SankeyChartConfigForm.vue:70
+msgid "Left"
+msgstr "左"
+
+#. Label of the left_column (Data) field in DocType 'Insights Table Link v3'
+#: frontend/src2/query/components/JoinSelectorDialog.vue:280
+#: insights/insights/doctype/insights_table_link_v3/insights_table_link_v3.json
+#, fuzzy
+msgid "Left Column"
+msgstr "左側のカラム"
+
+#. Label of the left_table (Data) field in DocType 'Insights Table Link v3'
+#: insights/insights/doctype/insights_table_link_v3/insights_table_link_v3.json
+#, fuzzy
+msgid "Left Table"
+msgstr "左側のテーブル"
+
+#. Label of the tab_break_tvwi (Tab Break) field in DocType 'Insights
+#. Settings'
+#: insights/insights/doctype/insights_settings/insights_settings.json
+#, fuzzy
+msgid "Legacy"
+msgstr "レガシー"
+
+#: frontend/src2/workbook/WorkbookList.vue:146
+#: frontend/src2/workbook/WorkbookList.vue:206
+msgid "Library"
+msgstr "ライブラリ"
+
+#. Label of the limit (Int) field in DocType 'Insights Query'
+#: insights/insights/doctype/insights_query/insights_query.json
+msgid "Limit"
+msgstr "制限"
+
+#. Label of the linked_charts (Table MultiSelect) field in DocType 'Insights
+#. Dashboard v3'
+#: frontend/src2/dashboard/DashboardFilterEditor.vue:204
+#: insights/insights/doctype/insights_dashboard_v3/insights_dashboard_v3.json
+#, fuzzy
+msgid "Linked Charts"
+msgstr "リンクされたチャート"
+
+#. Label of the table_links (Table) field in DocType 'Insights Table'
+#: insights/insights/doctype/insights_table/insights_table.json
+msgid "Links"
+msgstr "リンク"
+
+#: frontend/src2/dashboard/DashboardList.vue:176
+#: frontend/src2/workbook/WorkbookList.vue:230
+#, fuzzy
+msgid "Load more"
+msgstr "さらに読み込む"
+
+#: frontend/src2/workbook/WorkbookLineageDialog.vue:179
+#, fuzzy
+msgid "Loading\\u2026"
+msgstr "読み込み中…"
+
+#. Label of the output (Code) field in DocType 'Insights Table Import Log'
+#: insights/insights/doctype/insights_table_import_log/insights_table_import_log.json
+msgid "Log"
+msgstr "ログ"
+
+#: frontend/src2/components/UserDropdown.vue:126
+#: frontend/src2/components/UserDropdown.vue:130
+msgid "Log out"
+msgstr "ログアウト"
+
+#: frontend/src2/components/UserDropdown.vue:158
+#, fuzzy
+msgid "Login to Frappe Cloud"
+msgstr "Frappe Cloud にログイン"
+
+#: frontend/src2/components/UserDropdown.vue:80
+#, fuzzy
+msgid "Login to Frappe Cloud?"
+msgstr "Frappe Cloud にログインしますか？"
+
+#: frontend/src2/query/components/ScriptQueryEditor.vue:82
+#: frontend/src2/query/components/ScriptQueryEditor.vue:113
+#, fuzzy
+msgid "Logs"
+msgstr "ログ"
+
+#. Option for the 'Type' (Select) field in DocType 'Insights Table Column'
+#: insights/insights/doctype/insights_table_column/insights_table_column.json
+#, fuzzy
+msgid "Long Int"
+msgstr "長整数"
+
+#. Option for the 'Type' (Select) field in DocType 'Insights Table Column'
+#: insights/insights/doctype/insights_table_column/insights_table_column.json
+#, fuzzy
+msgid "Long Text"
+msgstr "長文テキスト"
+
+#: frontend/src2/teams/ManageTeamDialog.vue:64
+#, fuzzy
+msgid "Manage Team"
+msgstr "チーム管理"
+
+#: frontend/src2/workbook/WorkbookShareDialog.vue:92
+#, fuzzy
+msgid "Manage Workbook Access"
+msgstr "ブックマークアクセス管理"
+
+#. Option for the 'Database Type' (Select) field in DocType 'Insights Data
+#. Source'
+#. Option for the 'Database Type' (Select) field in DocType 'Insights Data
+#. Source v3'
+#: frontend/src2/data_source/DataSourceList.vue:40
+#: insights/insights/doctype/insights_data_source/insights_data_source.json
+#: insights/insights/doctype/insights_data_source_v3/insights_data_source_v3.json
+#, fuzzy
+msgid "MariaDB"
+msgstr "MariaDB"
+
+#: frontend/src2/dashboard/DashboardList.vue:65
+#, fuzzy
+msgid "Mark a dashboard as favorite to see it here."
+msgstr "ダッシュボードを気に入りに追加して、ここに表示させます。"
+
+#: insights/insights/doctype/insights_table_import_log/insights_table_import_log.js:7
+#, fuzzy
+msgid "Mark as Failed"
+msgstr "失敗としてマーク"
+
+#: frontend/src2/dashboard/DashboardText.vue:54
+#, fuzzy
+msgid "Markdown supported"
+msgstr "Markdown 対応"
+
+#. Label of the max_execution_time (Int) field in DocType 'Insights Settings'
+#: insights/insights/doctype/insights_settings/insights_settings.json
+#, fuzzy
+msgid "Max Execution Time (Seconds)"
+msgstr "最大実行時間 (秒)"
+
+#. Label of the max_memory_usage (Int) field in DocType 'Insights Settings'
+#: insights/insights/doctype/insights_settings/insights_settings.json
+#, fuzzy
+msgid "Max Memory Usage"
+msgstr "最大メモリ使用量"
+
+#. Label of the max_records_to_sync (Int) field in DocType 'Insights Settings'
+#: insights/insights/doctype/insights_settings/insights_settings.json
+#, fuzzy
+msgid "Max Records To Sync"
+msgstr "同期する最大レコード数"
+
+#: frontend/src2/charts/components/MeasurePicker.vue:140
+#, fuzzy
+msgid "Maximum of..."
+msgstr "の最大値..."
+
+#: frontend/src2/charts/components/NewMeasureSelectorDialog.vue:112
+#, fuzzy
+msgid "Measure Name"
+msgstr "メジャー名"
+
+#. Label of the memory_limit (Int) field in DocType 'Insights Table Import
+#. Log'
+#: insights/insights/doctype/insights_table_import_log/insights_table_import_log.json
+#, fuzzy
+msgid "Memory Limit (MB)"
+msgstr "メモリ制限 (MB)"
+
+#. Label of the message (Markdown Editor) field in DocType 'Insights Alert'
+#: frontend/src2/query/components/AlertSetupDialog.vue:238
+#: insights/insights/doctype/insights_alert/insights_alert.json
+msgid "Message"
+msgstr "メッセージ"
+
+#: frontend/src2/charts/components/MeasurePicker.vue:139
+#, fuzzy
+msgid "Minimum of..."
+msgstr "の最小値..."
+
+#: frontend/src2/data_source/DataSourceList.vue:120
+#, fuzzy
+msgid "Modified"
+msgstr "変更済"
+
+#. Option for the 'Week Starts On' (Select) field in DocType 'Insights
+#. Settings'
+#: insights/insights/doctype/insights_settings/insights_settings.json
+msgid "Monday"
+msgstr "月曜日"
+
+#. Option for the 'Frequency' (Select) field in DocType 'Insights Alert'
+#: insights/insights/doctype/insights_alert/insights_alert.json
+msgid "Monthly"
+msgstr "月次"
+
+#. Option for the 'Cardinality' (Select) field in DocType 'Insights Table
+#. Link'
+#: insights/insights/doctype/insights_table_link/insights_table_link.json
+#, fuzzy
+msgid "N:1"
+msgstr "N:1"
+
+#. Option for the 'Cardinality' (Select) field in DocType 'Insights Table
+#. Link'
+#: insights/insights/doctype/insights_table_link/insights_table_link.json
+#, fuzzy
+msgid "N:N"
+msgstr "N:N"
+
+#. Label of the column (Data) field in DocType 'Insights Query Column'
+#: frontend/src2/components/VariablesDialog.vue:84
+#: insights/insights/doctype/insights_query_column/insights_query_column.json
+msgid "Name"
+msgstr "名前"
+
+#: frontend/src2/query/components/QueryAlertsDialog.vue:79
+#: frontend/src2/query/components/QueryAlertsDialog.vue:108
+#, fuzzy
+msgid "New Alert"
+msgstr "新規アラート"
+
+#: frontend/src2/workbook/WorkbookTabSwitcher.vue:63
+msgid "New Chart"
+msgstr "新規Chart"
+
+#: frontend/src2/workbook/WorkbookTabSwitcher.vue:64
+#, fuzzy
+msgid "New Dashboard"
+msgstr "新規ダッシュボード"
+
+#: frontend/src2/data_source/DataSourceList.vue:133
+#: frontend/src2/data_source/DataSourceList.vue:148
+#, fuzzy
+msgid "New Data Source"
+msgstr "新規データソース"
+
+#: frontend/src2/workbook/WorkbookTabSwitcher.vue:62
+#, fuzzy
+msgid "New Query"
+msgstr "新規クエリ"
+
+#: frontend/src2/home/HomeQuickActions.vue:28
+#: frontend/src2/workbook/WorkbookList.vue:155
+#: frontend/src2/workbook/WorkbookList.vue:216
+#, fuzzy
+msgid "New Workbook"
+msgstr "新規ブックマーク"
+
+#. Label of the next_execution (Datetime) field in DocType 'Insights Alert'
+#: insights/insights/doctype/insights_alert/insights_alert.json
+#, fuzzy
+msgid "Next Execution"
+msgstr "次の実行"
+
+#: frontend/src2/query/components/UnionSelectorDialog.vue:144
+msgid "No"
+msgstr "いいえ"
+
+#: frontend/src2/dashboard/DashboardList.vue:64
+#, fuzzy
+msgid "No Favorites"
+msgstr "お気に入りはありません"
+
+#: frontend/src2/query/components/source_selector/WorkbookQueryList.vue:90
+#, fuzzy
+msgid "No Queries Found"
+msgstr "クエリが見つかりません"
+
+#: frontend/src2/dashboard/DashboardList.vue:69
+#, fuzzy
+msgid "No Recents"
+msgstr "履歴はありません"
+
+#: frontend/src2/data_source/DataSourceTableList.vue:40
+#: frontend/src2/query/components/source_selector/DataSourceTableList.vue:58
+#, fuzzy
+msgid "No Tables Found"
+msgstr "テーブルが見つかりません"
+
+#: frontend/src2/data_store/DataStoreList.vue:57
+#, fuzzy
+msgid "No Tables Stored"
+msgstr "保存されたテーブルはありません"
+
+#: frontend/src2/workbook/WorkbookList.vue:115
+#: frontend/src2/workbook/WorkbookList.vue:194
+#, fuzzy
+msgid "No Workbooks"
+msgstr "ブックマークはありません"
+
+#: frontend/src2/query/components/QueryAlertsDialog.vue:76
+#, fuzzy
+msgid "No alerts"
+msgstr "アラートはありません"
+
+#: frontend/src2/query/components/ColumnsSelectorDialog.vue:108
+#, fuzzy
+msgid "No columns selected"
+msgstr "カラムが選択されていません"
+
+#: frontend/src2/dashboard/DashboardList.vue:85
+#, fuzzy
+msgid "No dashboards to display."
+msgstr "表示するダッシュボードはありません。"
+
+#: frontend/src2/workbook/WorkbookTemplates.vue:131
+#, fuzzy
+msgid "No data found on this site — dashboards may look empty."
+msgstr "このサイトにデータが見つかりません — ダッシュボードが空のように見えることがあります。"
+
+#: frontend/src2/data_source/DataSourceList.vue:131
+#, fuzzy
+msgid "No data sources to display."
+msgstr "表示するデータソースはありません。"
+
+#: frontend/src2/data_source/DataSourceList.vue:130
+#, fuzzy
+msgid "No data sources."
+msgstr "データソースがありません。"
+
+#: frontend/src2/data_source/DataSourceTableList.vue:41
+#, fuzzy
+msgid "No tables found for the selected data source."
+msgstr "選択したデータソースのテーブルが見つかりません。"
+
+#: frontend/src2/data_store/DataStoreList.vue:58
+#, fuzzy
+msgid "No tables found in the data store."
+msgstr "データストアにテーブルが見つかりません。"
+
+#: frontend/src2/settings/PermissionsSettings.vue:64
+#: frontend/src2/teams/TeamList.vue:62
+#, fuzzy
+msgid "No teams to display."
+msgstr "表示するチームはありません。"
+
+#: frontend/src2/settings/PermissionsSettings.vue:63
+#: frontend/src2/teams/TeamList.vue:61
+#, fuzzy
+msgid "No teams."
+msgstr "チームはありません。"
+
+#: frontend/src2/settings/UsersSettings.vue:82
+#: frontend/src2/users/UserList.vue:81
+#, fuzzy
+msgid "No users to display."
+msgstr "表示するユーザーはありません。"
+
+#: frontend/src2/settings/UsersSettings.vue:81
+#: frontend/src2/users/UserList.vue:80
+#, fuzzy
+msgid "No users."
+msgstr "ユーザーはありません。"
+
+#: frontend/src2/home/HomeWorkbookList.vue:66
+#, fuzzy
+msgid "No workbooks created"
+msgstr "作成されたブックマークはありません"
+
+#: frontend/src2/workbook/WorkbookList.vue:116
+#: frontend/src2/workbook/WorkbookList.vue:200
+#, fuzzy
+msgid "No workbooks to display."
+msgstr "表示するブックマークはありません。"
+
+#. Option for the 'Authentication Type' (Select) field in DocType 'Insights
+#. Data Source v3'
+#: insights/insights/doctype/insights_data_source_v3/insights_data_source_v3.json
+msgid "None"
+msgstr "なし"
+
+#. Label of the notebook (Link) field in DocType 'Insights Notebook Page'
+#: insights/insights/doctype/insights_notebook_page/insights_notebook_page.json
+#, fuzzy
+msgid "Notebook"
+msgstr "ノートブック"
+
+#: frontend/src2/dashboard/DashboardList.vue:74
+#: frontend/src2/dashboard/DashboardList.vue:79
+#: frontend/src2/dashboard/DashboardList.vue:84
+#, fuzzy
+msgid "Nothing here"
+msgstr "ここには何もありません"
+
+#. Label of the old_name (Data) field in DocType 'Insights Chart v3'
+#. Label of the old_name (Data) field in DocType 'Insights Dashboard v3'
+#. Label of the old_name (Data) field in DocType 'Insights Query v3'
+#: insights/insights/doctype/insights_chart_v3/insights_chart_v3.json
+#: insights/insights/doctype/insights_dashboard_v3/insights_dashboard_v3.json
+#: insights/insights/doctype/insights_query_v3/insights_query_v3.json
+#, fuzzy
+msgid "Old Name"
+msgstr "旧名前"
+
+#. Label of the onboarding_complete (Check) field in DocType 'Insights
+#. Settings'
+#: insights/insights/doctype/insights_settings/insights_settings.json
+#, fuzzy
+msgid "Onboarding Complete"
+msgstr "オンボーディング完了"
+
+#: frontend/src2/workbook/WorkbookTemplates.vue:146
+msgid "Open"
+msgstr "未処理"
+
+#: frontend/src2/dashboard/Dashboard.vue:68
+#: frontend/src2/dashboard/DashboardList.vue:104
+#, fuzzy
+msgid "Open Workbook"
+msgstr "ブックマークを開く"
+
+#: frontend/src2/charts/components/ChartBuilderToolbar.vue:65
+#: frontend/src2/workbook/WorkbookNavbarActions.vue:79
+#, fuzzy
+msgid "Open in Desk"
+msgstr "デスクで開く"
+
+#. Label of the operations (JSON) field in DocType 'Insights Query v3'
+#: insights/insights/doctype/insights_query_v3/insights_query_v3.json
+msgid "Operations"
+msgstr "運営"
+
+#: frontend/src2/query/components/FormatRule.vue:416
+msgid "Operator"
+msgstr "オペレーター"
+
+#. Label of the options (JSON) field in DocType 'Insights Chart'
+#. Label of the options (JSON) field in DocType 'Insights Dashboard Item'
+#. Label of the options (JSON) field in DocType 'Insights Query Transform'
+#: insights/insights/doctype/insights_chart/insights_chart.json
+#: insights/insights/doctype/insights_dashboard_item/insights_dashboard_item.json
+#: insights/insights/doctype/insights_query_transform/insights_query_transform.json
+msgid "Options"
+msgstr "オプション"
+
+#. Label of the order_by (Select) field in DocType 'Insights Query Column'
+#: insights/insights/doctype/insights_query_column/insights_query_column.json
+msgid "Order By"
+msgstr "注文"
+
+#: frontend/src2/settings/Settings.vue:20
+#, fuzzy
+msgid "Organization"
+msgstr "組織"
+
+#. Option for the 'Action if table exists' (Select) field in DocType 'Insights
+#. Table Import'
+#: insights/insights/doctype/insights_table_import/insights_table_import.json
+#, fuzzy
+msgid "Overwrite"
+msgstr "上書き"
+
+#: frontend/src2/data_source/DataSourceList.vue:106
+#: frontend/src2/teams/TeamList.vue:34
+#, fuzzy
+msgid "Owner"
+msgstr "所有者"
+
+#. Label of the parquet_file (Text) field in DocType 'Insights Table Import
+#. Log'
+#: insights/insights/doctype/insights_table_import_log/insights_table_import_log.json
+#, fuzzy
+msgid "Parquet File"
+msgstr "Parquet ファイル"
+
+#. Option for the 'Status' (Select) field in DocType 'Insights Table Import'
+#: insights/insights/doctype/insights_table_import/insights_table_import.json
+#, fuzzy
+msgid "Partial Success"
+msgstr "部分的な成功"
+
+#. Label of the password (Password) field in DocType 'Insights Data Source'
+#. Label of the password (Password) field in DocType 'Insights Data Source v3'
+#: frontend/src2/data_source/ConnectClickhouseDialog.vue:63
+#: frontend/src2/data_source/ConnectMariaDBDialog.vue:63
+#: frontend/src2/data_source/ConnectPostgreSQLDialog.vue:71
+#: insights/insights/doctype/insights_data_source/insights_data_source.json
+#: insights/insights/doctype/insights_data_source_v3/insights_data_source_v3.json
+msgid "Password"
+msgstr "パスワード"
+
+#. Option for the 'Status' (Select) field in DocType 'Insights User
+#. Invitation'
+#: insights/insights/doctype/insights_user_invitation/insights_user_invitation.json
+msgid "Pending"
+msgstr "保留中"
+
+#. Option for the 'Status' (Select) field in DocType 'Insights Query'
+#: insights/insights/doctype/insights_query/insights_query.json
+#, fuzzy
+msgid "Pending Execution"
+msgstr "実行保留中"
+
+#: frontend/src2/settings/Settings.vue:38
+msgid "Permissions"
+msgstr "権限"
+
+#: frontend/src2/workbook/WorkbookShareDialog.vue:82
+#, fuzzy
+msgid "Permissions updated"
+msgstr "権限が更新されました"
+
+#. Description of the 'State (JSON)' (Code) field in DocType 'Insights Table
+#. Import Job'
+#: insights/insights/doctype/insights_table_import_job/insights_table_import_job.json
+#, fuzzy
+msgid "Persistent state storage for the script"
+msgstr "スクリプトの永続的な状態ストレージ"
+
+#: frontend/src2/query/components/source_selector/SourceSelectorDialog.vue:125
+#, fuzzy
+msgid "Pick Starting Data"
+msgstr "開始データの選択"
+
+#. Option for the 'Type' (Select) field in DocType 'Insights Query Transform'
+#: frontend/src2/query/components/AddOperationPopover.vue:74
+#: insights/insights/doctype/insights_query_transform/insights_query_transform.json
+#, fuzzy
+msgid "Pivot"
+msgstr "ピボット"
+
+#: frontend/src2/query/components/NativeQueryEditor.vue:29
+#, fuzzy
+msgid "Please select a data source first"
+msgstr "最初にデータソースを選択してください"
+
+#: frontend/src2/query/components/source_selector/DataSourceTableList.vue:53
+#, fuzzy
+msgid "Please wait while we refresh the tables from your data source"
+msgstr "データソースからテーブルを更新中ですので、しばらくお待ちください"
+
+#. Label of the port (Data) field in DocType 'Insights Data Source'
+#. Label of the port (Int) field in DocType 'Insights Data Source v3'
+#: frontend/src2/data_source/ConnectClickhouseDialog.vue:41
+#: frontend/src2/data_source/ConnectMariaDBDialog.vue:41
+#: frontend/src2/data_source/ConnectPostgreSQLDialog.vue:42
+#: insights/insights/doctype/insights_data_source/insights_data_source.json
+#: insights/insights/doctype/insights_data_source_v3/insights_data_source_v3.json
+#, fuzzy
+msgid "Port"
+msgstr "ポート"
+
+#. Label of the layout (JSON) field in DocType 'Insights Dashboard Item'
+#: insights/insights/doctype/insights_dashboard_item/insights_dashboard_item.json
+#, fuzzy
+msgid "Position & Size"
+msgstr "位置とサイズ"
+
+#. Option for the 'Database Type' (Select) field in DocType 'Insights Data
+#. Source'
+#. Option for the 'Database Type' (Select) field in DocType 'Insights Data
+#. Source v3'
+#: frontend/src2/data_source/DataSourceList.vue:49
+#: insights/insights/doctype/insights_data_source/insights_data_source.json
+#: insights/insights/doctype/insights_data_source_v3/insights_data_source_v3.json
+#, fuzzy
+msgid "PostgreSQL"
+msgstr "PostgreSQL"
+
+#: frontend/src2/workbook/WorkbookTemplates.vue:77
+#, fuzzy
+msgid ""
+"Prebuilt workbooks your installed apps bring to Insights. Import one to add "
+"it to your site's workbooks — everyone can use it."
+msgstr ""
+"インストール済みアプリによってInsightsに追加された事前構築済みワークブックです。インポートしてサイトのワークブックに追加すると、全員が使用できるようになります。"
+
+#. Label of the preview_image (Data) field in DocType 'Insights Dashboard v3'
+#: insights/insights/doctype/insights_dashboard_v3/insights_dashboard_v3.json
+#, fuzzy
+msgid "Preview Image"
+msgstr "プレビュー画像"
+
+#. Label of the primary_key (Data) field in DocType 'Insights Table Link'
+#: insights/insights/doctype/insights_table_link/insights_table_link.json
+#, fuzzy
+msgid "Primary Key"
+msgstr "主キー"
+
+#. Label of the sync_primary_key_column (Data) field in DocType 'Insights
+#. Table
+#. v3'
+#: insights/insights/doctype/insights_table_v3/insights_table_v3.json
+#, fuzzy
+msgid "Primary Key Column"
+msgstr "主キー列"
+
+#: frontend/src2/settings/Settings.vue:13
+#, fuzzy
+msgid "Profile"
+msgstr "プロフィール"
+
+#. Label of the public_key (Data) field in DocType 'Insights Chart'
+#. Label of the public_key (Data) field in DocType 'Insights Dashboard'
+#: insights/insights/doctype/insights_chart/insights_chart.json
+#: insights/insights/doctype/insights_dashboard/insights_dashboard.json
+#, fuzzy
+msgid "Public Key"
+msgstr "公開鍵"
+
+#: frontend/src2/query/components/source_selector/SourceSelectorDialog.vue:89
+#: frontend/src2/query/components/source_selector/WorkbookQueryList.vue:59
+#: frontend/src2/workbook/WorkbookSidebar.vue:29
+#, fuzzy
+msgid "Queries"
+msgstr "クエリ"
+
+#. Label of the query (Link) field in DocType 'Insights Alert'
+#. Label of the query (Link) field in DocType 'Insights Chart'
+#. Label of the query (Link) field in DocType 'Insights Chart v3'
+#. Label of the tab_break_1 (Tab Break) field in DocType 'Insights Query'
+#. Label of the query (Link) field in DocType 'Insights Query Chart'
+#. Label of the query (Data) field in DocType 'Insights Query Execution Log'
+#. Label of the query (Link) field in DocType 'Insights Query Reference'
+#. Option for the 'Reference Type' (Select) field in DocType 'Insights Query
+#. Reference'
+#. Label of the query (Link) field in DocType 'Insights Query Result'
+#. Label of the query_section (Section Break) field in DocType 'Insights
+#. Settings'
+#: frontend/src2/query/components/JoinSelectorDialog.vue:164
+#: frontend/src2/query/components/UnionSelectorDialog.vue:71
+#: frontend/src2/workbook/WorkbookLineageDialog.vue:207
+#: insights/insights/doctype/insights_alert/insights_alert.json
+#: insights/insights/doctype/insights_chart/insights_chart.json
+#: insights/insights/doctype/insights_chart_v3/insights_chart_v3.json
+#: insights/insights/doctype/insights_query/insights_query.json
+#: insights/insights/doctype/insights_query_chart/insights_query_chart.json
+#: insights/insights/doctype/insights_query_execution_log/insights_query_execution_log.json
+#: insights/insights/doctype/insights_query_reference/insights_query_reference.json
+#: insights/insights/doctype/insights_query_result/insights_query_result.json
+#: insights/insights/doctype/insights_settings/insights_settings.json
+msgid "Query"
+msgstr "クエリ"
+
+#: frontend/src2/workbook/WorkbookLineageDialog.vue:149
+#, fuzzy
+msgid "Query Lineage"
+msgstr "クエリの系統"
+
+#. Label of the query_result_limit (Int) field in DocType 'Insights Settings'
+#: insights/insights/doctype/insights_settings/insights_settings.json
+#, fuzzy
+msgid "Query Result Limit"
+msgstr "クエリ結果の制限"
+
+#. Option for the 'Status' (Select) field in DocType 'Insights Table Import'
+#: insights/insights/doctype/insights_table_import/insights_table_import.json
+msgid "Queued"
+msgstr "キュー待ち"
+
+#: frontend/src2/home/HomeQuickActions.vue:21
+#, fuzzy
+msgid "Quick Actions"
+msgstr "クイックアクション"
+
+#. Option for the 'Type' (Select) field in DocType 'Insights Data Source v3'
+#: insights/insights/doctype/insights_data_source_v3/insights_data_source_v3.json
+#, fuzzy
+msgid "REST API"
+msgstr "REST API"
+
+#: frontend/src2/query/components/FormatRule.vue:478
+#, fuzzy
+msgid "Ranking Condition"
+msgstr "ランキング条件"
+
+#: frontend/src2/query/components/FormatRule.vue:225
+#, fuzzy
+msgid "Ranking Rules"
+msgstr "ランキングルール"
+
+#: frontend/src2/dashboard/DashboardList.vue:21
+#, fuzzy
+msgid "Recents"
+msgstr "最近の項目"
+
+#. Label of the recipients (Small Text) field in DocType 'Insights Alert'
+#: frontend/src2/query/components/AlertSetupDialog.vue:181
+#: insights/insights/doctype/insights_alert/insights_alert.json
+msgid "Recipients"
+msgstr "受信者"
+
+#: frontend/src2/query/components/FormatRule.vue:159
+msgid "Red"
+msgstr "赤"
+
+#: frontend/src2/query/components/FormatRule.vue:209
+#, fuzzy
+msgid "Red-Green"
+msgstr "赤緑"
+
+#. Label of the ref_type (Select) field in DocType 'Insights Query Reference'
+#: insights/insights/doctype/insights_query_reference/insights_query_reference.json
+msgid "Reference Type"
+msgstr "参照種類"
+
+#. Label of the ref_query (Link) field in DocType 'Insights Query Reference'
+#: insights/insights/doctype/insights_query_reference/insights_query_reference.json
+#, fuzzy
+msgid "Referenced Query"
+msgstr "参照されるクエリ"
+
+#: insights/insights/doctype/insights_table_v3/insights_table_v3.js:84
+#, fuzzy
+msgid "Referencing Queries"
+msgstr "参照しているクエリ"
+
+#: frontend/src2/dashboard/Dashboard.vue:51
+#: frontend/src2/data_source/DataSourceTableList.vue:43
+msgid "Refresh"
+msgstr "更新"
+
+#: frontend/src2/dashboard/DashboardList.vue:109
+#, fuzzy
+msgid "Refresh Preview"
+msgstr "プレビューを更新"
+
+#: frontend/src2/query/components/QueryToolbar.vue:28
+#, fuzzy
+msgid "Refresh Stored Tables"
+msgstr "保存されたテーブルを更新"
+
+#: frontend/src2/query/components/source_selector/DataSourceTableList.vue:62
+#: frontend/src2/query/components/source_selector/DataSourceTableList.vue:87
+#, fuzzy
+msgid "Refresh Tables"
+msgstr "テーブルを更新"
+
+#: frontend/src2/query/components/source_selector/DataSourceTableList.vue:52
+#, fuzzy
+msgid "Refreshing Tables"
+msgstr "テーブルを更新中"
+
+#: frontend/src2/query/components/FiltersSelector.vue:126
+#: frontend/src2/workbook/WorkbookShareDialog.vue:39
+msgid "Remove"
+msgstr "削除"
+
+#: frontend/src2/components/DataTableColumn.vue:30
+#, fuzzy
+msgid "Remove Sort"
+msgstr "並べ替えを削除"
+
+#: frontend/src2/dashboard/DashboardBuilder.vue:170
+#, fuzzy
+msgid "Reset Layout"
+msgstr "レイアウトをリセット"
+
+#: frontend/src2/charts/components/ChartBuilderToolbar.vue:49
+#, fuzzy
+msgid "Reset Options"
+msgstr "オプションをリセット"
+
+#: frontend/src2/charts/components/RegionMappingDialog.vue:194
+#, fuzzy
+msgid "Resolve Locations"
+msgstr "場所を解決"
+
+#. Label of the resource_name (Dynamic Link) field in DocType 'Insights
+#. Resource Permission'
+#: insights/insights/doctype/insights_resource_permission/insights_resource_permission.json
+msgid "Resource"
+msgstr "リソース"
+
+#. Label of the resource_type (Link) field in DocType 'Insights Resource
+#. Permission'
+#: insights/insights/doctype/insights_resource_permission/insights_resource_permission.json
+#, fuzzy
+msgid "Resource Type"
+msgstr "リソース種類"
+
+#. Label of the result_name (Data) field in DocType 'Insights Query'
+#: insights/insights/doctype/insights_query/insights_query.json
+msgid "Result"
+msgstr "結果"
+
+#. Label of the results_row_count (Int) field in DocType 'Insights Query'
+#: insights/insights/doctype/insights_query/insights_query.json
+#, fuzzy
+msgid "Result Row Count"
+msgstr "結果行数"
+
+#. Label of the results (Code) field in DocType 'Insights Query Result'
+#: insights/insights/doctype/insights_query_result/insights_query_result.json
+#, fuzzy
+msgid "Results"
+msgstr "結果"
+
+#. Label of the results_row_count (Int) field in DocType 'Insights Query
+#. Result'
+#: insights/insights/doctype/insights_query_result/insights_query_result.json
+#, fuzzy
+msgid "Results Row Count"
+msgstr "結果行数"
+
+#: frontend/src2/charts/components/DonutChartConfigForm.vue:60
+#: frontend/src2/charts/components/SankeyChartConfigForm.vue:71
+msgid "Right"
+msgstr "右"
+
+#. Label of the right_column (Data) field in DocType 'Insights Table Link v3'
+#: frontend/src2/query/components/JoinSelectorDialog.vue:294
+#: insights/insights/doctype/insights_table_link_v3/insights_table_link_v3.json
+#, fuzzy
+msgid "Right Column"
+msgstr "右の列"
+
+#. Label of the right_table (Data) field in DocType 'Insights Table Link v3'
+#: frontend/src2/query/components/JoinSelectorDialog.vue:260
+#: insights/insights/doctype/insights_table_link_v3/insights_table_link_v3.json
+#, fuzzy
+msgid "Right Table"
+msgstr "右のテーブル"
+
+#. Label of the row_limit (Int) field in DocType 'Insights Table Import Log'
+#. Label of the row_limit (Int) field in DocType 'Insights Table v3'
+#: insights/insights/doctype/insights_table_import_log/insights_table_import_log.json
+#: insights/insights/doctype/insights_table_v3/insights_table_v3.json
+#, fuzzy
+msgid "Row Limit"
+msgstr "行制限"
+
+#. Label of the row_size (Float) field in DocType 'Insights Table Import Log'
+#: insights/insights/doctype/insights_table_import_log/insights_table_import_log.json
+#, fuzzy
+msgid "Row Size (KB)"
+msgstr "行サイズ (KB)"
+
+#. Label of the rows (Int) field in DocType 'Insights Table Import'
+#: insights/insights/doctype/insights_table_import/insights_table_import.json
+#, fuzzy
+msgid "Rows"
+msgstr "行"
+
+#. Label of the rows_imported (Int) field in DocType 'Insights Table Import
+#. Log'
+#: insights/insights/doctype/insights_table_import_log/insights_table_import_log.json
+#, fuzzy
+msgid "Rows Imported"
+msgstr "インポート済みの行"
+
+#: frontend/src2/query/components/FormatRule.vue:405
+#, fuzzy
+msgid "Rule Type"
+msgstr "ルールタイプ"
+
+#: frontend/src2/query/components/ScriptQueryEditor.vue:94
+#: insights/insights/doctype/insights_query/insights_query.js:7
+#, fuzzy
+msgid "Run"
+msgstr "実行"
+
+#: insights/insights/doctype/insights_table_import_job/insights_table_import_job.js:37
+#, fuzzy
+msgid "Run {0} of {1}"
+msgstr "{0} / {1} を実行"
+
+#. Label of the sql (Code) field in DocType 'Insights Query'
+#. Label of the sql (Code) field in DocType 'Insights Query Execution Log'
+#: insights/insights/doctype/insights_query/insights_query.json
+#: insights/insights/doctype/insights_query_execution_log/insights_query_execution_log.json
+#, fuzzy
+msgid "SQL"
+msgstr "SQL"
+
+#. Option for the 'Database Type' (Select) field in DocType 'Insights Data
+#. Source'
+#. Option for the 'Database Type' (Select) field in DocType 'Insights Data
+#. Source v3'
+#: insights/insights/doctype/insights_data_source/insights_data_source.json
+#: insights/insights/doctype/insights_data_source_v3/insights_data_source_v3.json
+#, fuzzy
+msgid "SQLite"
+msgstr "SQLite"
+
+#: frontend/src2/settings/GeneralSettings.vue:23
+#, fuzzy
+msgid "Sample data and workbook have been set up successfully"
+msgstr "サンプルデータとワークブックが正常に設定されました"
+
+#: frontend/src2/components/DemoDataBanner.vue:27
+#, fuzzy
+msgid "Sample data with workbook has been set up successfully"
+msgstr "ワークブック付きのサンプルデータが正常に設定されました"
+
+#. Option for the 'Week Starts On' (Select) field in DocType 'Insights
+#. Settings'
+#: insights/insights/doctype/insights_settings/insights_settings.json
+msgid "Saturday"
+msgstr "土曜日"
+
+#: frontend/src2/dashboard/DashboardFilterEditor.vue:168
+#: frontend/src2/dashboard/DashboardText.vue:27
+#: frontend/src2/workbook/WorkbookShareDialog.vue:95
+msgid "Save"
+msgstr "保存"
+
+#: frontend/src2/charts/components/RegionMappingDialog.vue:314
+#, fuzzy
+msgid "Save Changes"
+msgstr "変更を保存"
+
+#: frontend/src2/components/VariablesDialog.vue:133
+#, fuzzy
+msgid "Save Variables"
+msgstr "変数を保存"
+
+#. Label of the schedule (Data) field in DocType 'Insights Table Import Job'
+#: insights/insights/doctype/insights_table_import_job/insights_table_import_job.json
+#, fuzzy
+msgid "Schedule (Cron)"
+msgstr "スケジュール (Cron)"
+
+#. Label of the schema (Data) field in DocType 'Insights Data Source v3'
+#: frontend/src2/data_source/ConnectPostgreSQLDialog.vue:57
+#: insights/insights/doctype/insights_data_source_v3/insights_data_source_v3.json
+#, fuzzy
+msgid "Schema"
+msgstr "スキーマ"
+
+#. Label of the script (Code) field in DocType 'Insights Query'
+#. Label of the script (Code) field in DocType 'Insights Table Import Job'
+#: insights/insights/doctype/insights_query/insights_query.json
+#: insights/insights/doctype/insights_table_import_job/insights_table_import_job.json
+msgid "Script"
+msgstr "スクリプト"
+
+#. Label of the script_log (Text) field in DocType 'Insights Query'
+#: insights/insights/doctype/insights_query/insights_query.json
+#, fuzzy
+msgid "Script Log"
+msgstr "スクリプトログ"
+
+#: frontend/src2/data_store/DataStoreList.vue:92
+#: frontend/src2/query/components/QueryAlertsDialog.vue:102
+#: frontend/src2/settings/UsersSettings.vue:149
+#: frontend/src2/teams/TeamList.vue:100 frontend/src2/users/UserList.vue:163
+msgid "Search"
+msgstr "検索"
+
+#: frontend/src2/query/components/source_selector/DataSourceTableList.vue:75
+#: frontend/src2/query/components/source_selector/WorkbookQueryList.vue:63
+#, fuzzy
+msgid "Search by Title"
+msgstr "タイトルで検索"
+
+#: frontend/src2/dashboard/DashboardChartSelectorDialog.vue:85
+#, fuzzy
+msgid "Search by name"
+msgstr "名前で検索"
+
+#: frontend/src2/dashboard/DashboardList.vue:146
+#: frontend/src2/workbook/WorkbookList.vue:173
+#, fuzzy
+msgid "Search by title"
+msgstr "タイトルで検索"
+
+#: frontend/src2/workbook/WorkbookLineageDialog.vue:163
+#, fuzzy
+msgid "Search nodes\\u2026"
+msgstr "ノードを検索…"
+
+#. Label of the secrets (Table) field in DocType 'Insights Table Import Job'
+#: insights/insights/doctype/insights_table_import_job/insights_table_import_job.json
+#, fuzzy
+msgid "Secrets"
+msgstr "シークレット"
+
+#: frontend/src2/dashboard/DashboardChartSelectorDialog.vue:64
+#, fuzzy
+msgid "Select Charts"
+msgstr "チャートを選択"
+
+#: frontend/src2/query/components/ColumnsSelectorDialog.vue:62
+#, fuzzy
+msgid "Select Columns"
+msgstr "列を選択"
+
+#: frontend/src2/query/components/JoinSelectorDialog.vue:363
+#, fuzzy
+msgid "Select Columns to Add"
+msgstr "追加する列を選択"
+
+#: frontend/src2/query/components/AlertSetupDialog.vue:203
+#, fuzzy
+msgid "Select Field"
+msgstr "フィールドを選択"
+
+#: frontend/src2/query/components/JoinSelectorDialog.vue:335
+#, fuzzy
+msgid "Select Join Type"
+msgstr "結合タイプを選択"
+
+#: frontend/src2/query/components/AddOperationPopover.vue:32
+#, fuzzy
+msgid "Select Source"
+msgstr "ソースを選択"
+
+#: frontend/src2/query/components/UnionSelectorDialog.vue:126
+#, fuzzy
+msgid "Select Table"
+msgstr "テーブルを選択"
+
+#: frontend/src2/dashboard/DashboardFilterEditor.vue:223
+#, fuzzy
+msgid "Select a column"
+msgstr "列を選択"
+
+#: frontend/src2/data_source/DataSourceList.vue:170
+#, fuzzy
+msgid "Select a data source"
+msgstr "データソースを選択"
+
+#: frontend/src2/query/components/AddOperationPopover.vue:33
+#, fuzzy
+msgid "Select a table or query to start building your query"
+msgstr "クエリの構築を開始するテーブルまたはクエリを選択してください"
+
+#: frontend/src2/query/components/AddOperationPopover.vue:145
+#, fuzzy
+msgid "Select an operation"
+msgstr "操作を選択"
+
+#: frontend/src2/dashboard/DashboardFilterEditor.vue:266
+#, fuzzy
+msgid "Select operator..."
+msgstr "演算子を選択..."
+
+#: insights/insights/doctype/insights_alert/insights_alert.js:6
+#, fuzzy
+msgid "Send Alert"
+msgstr "アラートを送信"
+
+#: frontend/src2/settings/UsersSettings.vue:177
+#: frontend/src2/users/UserList.vue:178
+#, fuzzy
+msgid "Send Invitation"
+msgstr "招待を送信"
+
+#: frontend/src2/query/components/AlertSetupDialog.vue:117
+#, fuzzy
+msgid "Send Test Alert"
+msgstr "テストアラートを送信"
+
+#: frontend/src2/query/components/AlertSetupDialog.vue:197
+#, fuzzy
+msgid "Send alert when"
+msgstr "条件を満たしたときにアラートを送信"
+
+#: insights/insights/doctype/insights_alert/insights_alert.js:7
+#, fuzzy
+msgid "Sending Alert..."
+msgstr "アラートを送信中..."
+
+#: frontend/src2/components/UserDropdown.vue:70
+#, fuzzy
+msgid "Set Insights v2 as default"
+msgstr "Insights v2をデフォルトに設定"
+
+#: frontend/src2/query/components/QueryAlertsDialog.vue:77
+#, fuzzy
+msgid "Set up alerts to get notified when a condition is met"
+msgstr "条件が満たされたときに通知を受け取るアラートを設定します"
+
+#: frontend/src2/components/AppSidebar.vue:95
+#: frontend/src2/settings/Settings.vue:58
+msgid "Settings"
+msgstr "設定"
+
+#: frontend/src2/dashboard/DashboardFilterEditor.vue:33
+msgid "Setup"
+msgstr "セットアップ"
+
+#: frontend/src2/query/components/AlertSetupDialog.vue:113
+#, fuzzy
+msgid "Setup Alert"
+msgstr "アラートを設定"
+
+#. Label of the setup_complete (Check) field in DocType 'Insights Settings'
+#: insights/insights/doctype/insights_settings/insights_settings.json
+#, fuzzy
+msgid "Setup Complete"
+msgstr "セットアップ完了"
+
+#: frontend/src2/components/DemoDataBanner.vue:64
+#, fuzzy
+msgid "Setup Demo Data"
+msgstr "デモデータをセットアップ"
+
+#: frontend/src2/components/DemoDataBanner.vue:32
+#: frontend/src2/settings/GeneralSettings.vue:28
+#, fuzzy
+msgid "Setup Failed"
+msgstr "セットアップに失敗しました"
+
+#: frontend/src2/charts/components/ChartBuilderToolbar.vue:38
+#: frontend/src2/charts/components/ChartShareDialog.vue:35
+#, fuzzy
+msgid "Share Chart"
+msgstr "チャートを共有"
+
+#: frontend/src2/dashboard/DashboardShareDialog.vue:83
+#, fuzzy
+msgid "Share Dashboard"
+msgstr "ダッシュボードを共有"
+
+#. Label of the share_link (Data) field in DocType 'Insights Dashboard v3'
+#: insights/insights/doctype/insights_dashboard_v3/insights_dashboard_v3.json
+#, fuzzy
+msgid "Share Link"
+msgstr "リンクを共有"
+
+#: frontend/src2/dashboard/DashboardList.vue:24
+#: frontend/src2/workbook/WorkbookList.vue:33
+msgid "Shared"
+msgstr "共有済"
+
+#: frontend/src2/charts/components/FunnelChartConfigForm.vue:51
+#, fuzzy
+msgid "Show Percentage"
+msgstr "パーセンテージを表示"
+
+#: frontend/src2/query/components/AddOperationPopover.vue:39
+#, fuzzy
+msgid "Show or hide columns from the table"
+msgstr "テーブルの列を表示または非表示にする"
+
+#. Label of the is_site_db (Check) field in DocType 'Insights Data Source'
+#: insights/insights/doctype/insights_data_source/insights_data_source.json
+#, fuzzy
+msgid "Site Database"
+msgstr "サイトデータベース"
+
+#: frontend/src2/components/DataTableColumn.vue:20
+#, fuzzy
+msgid "Sort Ascending"
+msgstr "昇順で並べ替え"
+
+#: frontend/src2/components/DataTableColumn.vue:25
+#, fuzzy
+msgid "Sort Descending"
+msgstr "降順で並べ替え"
+
+#. Label of the sort_order (Int) field in DocType 'Insights Folder'
+#: insights/insights/doctype/insights_folder/insights_folder.json
+#, fuzzy
+msgid "Sort Order"
+msgstr "ソート順"
+
+#. Label of the source (Attach) field in DocType 'Insights Table Import'
+#: frontend/src2/query/components/source_selector/WorkbookQueryList.vue:38
+#: insights/insights/doctype/insights_table_import/insights_table_import.json
+msgid "Source"
+msgstr "ソース"
+
+#: frontend/src2/dashboard/DashboardShareDialog.vue:114
+#, fuzzy
+msgid "Specific people can view"
+msgstr "特定のユーザーが表示可能"
+
+#: frontend/src2/query/components/AddOperationPopover.vue:75
+#, fuzzy
+msgid "Spreading column values into separate columns"
+msgstr "列の値を展開して個別の列にする"
+
+#. Description of the 'Primary Key Column' (Data) field in DocType 'Insights
+#. Table v3'
+#: insights/insights/doctype/insights_table_v3/insights_table_v3.json
+#, fuzzy
+msgid ""
+"Stable key used to identify the latest version of each logical row during "
+"incremental upserts."
+msgstr "増分アップサート中に各論理行の最新バージョンを特定するために使用される安定キー。"
+
+#. Description of the 'Sync From' (Datetime) field in DocType 'Insights Table
+#. v3'
+#: insights/insights/doctype/insights_table_v3/insights_table_v3.json
+#, fuzzy
+msgid ""
+"Start importing rows from this datetime onward (used on first sync only)"
+msgstr "この日時以降の行のインポートを開始します (初回同期でのみ使用されます)"
+
+#. Option for the 'Status' (Select) field in DocType 'Insights Table Import'
+#: insights/insights/doctype/insights_table_import/insights_table_import.json
+msgid "Started"
+msgstr "開始済"
+
+#. Label of the started_at (Datetime) field in DocType 'Insights Table Import
+#. Log'
+#: insights/insights/doctype/insights_table_import_log/insights_table_import_log.json
+#, fuzzy
+msgid "Started At"
+msgstr "開始日時"
+
+#: insights/insights/doctype/insights_table_import_job/insights_table_import_job.js:27
+#, fuzzy
+msgid "Starting..."
+msgstr "開始中..."
+
+#. Label of the state (Code) field in DocType 'Insights Table Import Job'
+#: insights/insights/doctype/insights_table_import_job/insights_table_import_job.json
+#, fuzzy
+msgid "State (JSON)"
+msgstr "状態 (JSON)"
+
+#: insights/insights/doctype/insights_table_v3/insights_table_v3.js:32
+msgid "Statistics"
+msgstr "統計"
+
+#: insights/insights/doctype/insights_table_v3/insights_table_v3.js:91
+#, fuzzy
+msgid "Statistics — {0}"
+msgstr "統計 — {0}"
+
+#. Label of the status (Select) field in DocType 'Insights Data Source'
+#. Label of the status (Select) field in DocType 'Insights Data Source v3'
+#. Label of the status (Select) field in DocType 'Insights Query'
+#. Label of the status (Select) field in DocType 'Insights Table Import'
+#. Label of the status (Select) field in DocType 'Insights Table Import Log'
+#. Label of the status (Select) field in DocType 'Insights User Invitation'
+#: frontend/src2/data_source/DataSourceList.vue:98
+#: frontend/src2/query/components/QueryAlertsDialog.vue:41
+#: frontend/src2/settings/UsersSettings.vue:37
+#: frontend/src2/users/UserList.vue:37
+#: insights/insights/doctype/insights_data_source/insights_data_source.json
+#: insights/insights/doctype/insights_data_source_v3/insights_data_source_v3.json
+#: insights/insights/doctype/insights_query/insights_query.json
+#: insights/insights/doctype/insights_table_import/insights_table_import.json
+#: insights/insights/doctype/insights_table_import_log/insights_table_import_log.json
+#: insights/insights/doctype/insights_user_invitation/insights_user_invitation.json
+msgid "Status"
+msgstr "ステータス"
+
+#. Label of the is_stored (Check) field in DocType 'Insights Query'
+#. Label of the stored (Check) field in DocType 'Insights Table v3'
+#: insights/insights/doctype/insights_query/insights_query.json
+#: insights/insights/doctype/insights_table_v3/insights_table_v3.json
+#, fuzzy
+msgid "Stored"
+msgstr "保存済"
+
+#. Option for the 'Type' (Select) field in DocType 'Insights Table Column'
+#: insights/insights/doctype/insights_table_column/insights_table_column.json
+#, fuzzy
+msgid "String"
+msgstr "文字列"
+
+#. Option for the 'Status' (Select) field in DocType 'Insights Table Import'
+#: insights/insights/doctype/insights_table_import/insights_table_import.json
+msgid "Success"
+msgstr "成功"
+
+#: frontend/src2/charts/components/MeasurePicker.vue:137
+#, fuzzy
+msgid "Sum of..."
+msgstr "の合計..."
+
+#. Option for the 'Week Starts On' (Select) field in DocType 'Insights
+#. Settings'
+#: insights/insights/doctype/insights_settings/insights_settings.json
+msgid "Sunday"
+msgstr "日曜日"
+
+#: frontend/src2/components/UserDropdown.vue:148
+#, fuzzy
+msgid "Switch to Desk"
+msgstr "デスクに切り替え"
+
+#: frontend/src2/components/UserDropdown.vue:54
+#: frontend/src2/components/UserDropdown.vue:140
+#, fuzzy
+msgid "Switch to Insights v2"
+msgstr "Insights v2に切り替え"
+
+#: insights/insights/doctype/insights_table_v3/insights_table_v3.js:58
+msgid "Sync"
+msgstr "同期"
+
+#. Label of the sync_from (Datetime) field in DocType 'Insights Table v3'
+#: insights/insights/doctype/insights_table_v3/insights_table_v3.json
+#, fuzzy
+msgid "Sync From"
+msgstr "同期元"
+
+#. Label of the sync_mode (Select) field in DocType 'Insights Table v3'
+#: insights/insights/doctype/insights_table_v3/insights_table_v3.json
+#, fuzzy
+msgid "Sync Mode"
+msgstr "同期モード"
+
+#. Label of the sync_strategy (Select) field in DocType 'Insights Table v3'
+#: insights/insights/doctype/insights_table_v3/insights_table_v3.json
+#, fuzzy
+msgid "Sync Strategy"
+msgstr "同期戦略"
+
+#: frontend/src2/query/components/source_selector/DataSourceTableList.vue:59
+#, fuzzy
+msgid "Sync tables from your data source to get started"
+msgstr "データソースからテーブルを同期して開始します"
+
+#. Name of a role
+#: insights/insights/doctype/insights_chart/insights_chart.json
+#: insights/insights/doctype/insights_dashboard/insights_dashboard.json
+#: insights/insights/doctype/insights_data_source/insights_data_source.json
+#: insights/insights/doctype/insights_notebook/insights_notebook.json
+#: insights/insights/doctype/insights_notebook_page/insights_notebook_page.json
+#: insights/insights/doctype/insights_query/insights_query.json
+#: insights/insights/doctype/insights_query_chart/insights_query_chart.json
+#: insights/insights/doctype/insights_query_reference/insights_query_reference.json
+#: insights/insights/doctype/insights_query_result/insights_query_result.json
+#: insights/insights/doctype/insights_settings/insights_settings.json
+#: insights/insights/doctype/insights_table/insights_table.json
+#: insights/insights/doctype/insights_table_import/insights_table_import.json
+#: insights/insights/doctype/insights_table_import_job/insights_table_import_job.json
+#: insights/insights/doctype/insights_table_import_log/insights_table_import_log.json
+msgid "System Manager"
+msgstr "システム管理者"
+
+#. Label of the table (Data) field in DocType 'Insights Query Column'
+#. Option for the 'Reference Type' (Select) field in DocType 'Insights Query
+#. Reference'
+#. Label of the table (Data) field in DocType 'Insights Query Table'
+#. Label of the table (Data) field in DocType 'Insights Table'
+#. Label of the table (Data) field in DocType 'Insights Table v3'
+#: frontend/src2/query/components/JoinSelectorDialog.vue:262
+#: frontend/src2/query/components/UnionSelectorDialog.vue:129
+#: frontend/src2/query/components/source_selector/DataSourceTableList.vue:28
+#: frontend/src2/workbook/WorkbookLineageDialog.vue:201
+#: insights/insights/doctype/insights_query_column/insights_query_column.json
+#: insights/insights/doctype/insights_query_reference/insights_query_reference.json
+#: insights/insights/doctype/insights_query_table/insights_query_table.json
+#: insights/insights/doctype/insights_table/insights_table.json
+#: insights/insights/doctype/insights_table_v3/insights_table_v3.json
+msgid "Table"
+msgstr "テーブル"
+
+#: frontend/src2/data_source/UploadCSVFileDialog.vue:64
+#, fuzzy
+msgid "Table Imported"
+msgstr "テーブルをインポートしました"
+
+#. Label of the table_label (Data) field in DocType 'Insights Query Column'
+#. Label of the table_label (Data) field in DocType 'Insights Table Import'
+#: insights/insights/doctype/insights_query_column/insights_query_column.json
+#: insights/insights/doctype/insights_table_import/insights_table_import.json
+#, fuzzy
+msgid "Table Label"
+msgstr "テーブルラベル"
+
+#. Label of the table_name (Data) field in DocType 'Insights Query Reference'
+#. Label of the table_name (Data) field in DocType 'Insights Table Import'
+#. Label of the table_name (Data) field in DocType 'Insights Table Import Job'
+#. Label of the table_name (Data) field in DocType 'Insights Table Import Log'
+#: frontend/src2/data_source/DataSourceTableList.vue:28
+#: frontend/src2/data_store/DataStoreList.vue:36
+#: insights/insights/doctype/insights_query_reference/insights_query_reference.json
+#: insights/insights/doctype/insights_table_import/insights_table_import.json
+#: insights/insights/doctype/insights_table_import_job/insights_table_import_job.json
+#: insights/insights/doctype/insights_table_import_log/insights_table_import_log.json
+#, fuzzy
+msgid "Table Name"
+msgstr "テーブル名"
+
+#. Label of the table_restrictions (Data) field in DocType 'Insights Resource
+#. Permission'
+#: insights/insights/doctype/insights_resource_permission/insights_resource_permission.json
+#, fuzzy
+msgid "Table Restrictions"
+msgstr "テーブルの制限"
+
+#. Label of the tables (Table) field in DocType 'Insights Query'
+#: insights/insights/doctype/insights_query/insights_query.json
+#, fuzzy
+msgid "Tables"
+msgstr "テーブル"
+
+#: frontend/src2/teams/TeamList.vue:30
+#, fuzzy
+msgid "Team"
+msgstr "チーム"
+
+#. Label of the team_members (Table) field in DocType 'Insights Team'
+#: insights/insights/doctype/insights_team/insights_team.json
+#, fuzzy
+msgid "Team Members"
+msgstr "チームメンバー"
+
+#. Label of the team_name (Data) field in DocType 'Insights Team'
+#: frontend/src2/settings/PermissionsSettings.vue:45
+#: insights/insights/doctype/insights_team/insights_team.json
+#, fuzzy
+msgid "Team Name"
+msgstr "チーム名"
+
+#. Label of the team_permissions (Table) field in DocType 'Insights Team'
+#: insights/insights/doctype/insights_team/insights_team.json
+#, fuzzy
+msgid "Team Permissions"
+msgstr "チーム権限"
+
+#: frontend/src2/teams/TeamList.vue:83
+#, fuzzy
+msgid "Teams"
+msgstr "チーム"
+
+#. Option for the 'Channel' (Select) field in DocType 'Insights Alert'
+#: insights/insights/doctype/insights_alert/insights_alert.json
+#, fuzzy
+msgid "Telegram"
+msgstr "Telegram"
+
+#. Label of the telegram_api_token (Password) field in DocType 'Insights
+#. Settings'
+#: insights/insights/doctype/insights_settings/insights_settings.json
+#, fuzzy
+msgid "Telegram API Token"
+msgstr "Telegram APIトークン"
+
+#. Label of the telegram_chat_id (Data) field in DocType 'Insights Alert'
+#: frontend/src2/query/components/AlertSetupDialog.vue:188
+#: insights/insights/doctype/insights_alert/insights_alert.json
+#, fuzzy
+msgid "Telegram Chat ID"
+msgstr "TelegramチャットID"
+
+#. Description of the 'Cursor Column' (Data) field in DocType 'Insights Table
+#. v3'
+#: insights/insights/doctype/insights_table_v3/insights_table_v3.json
+#, fuzzy
+msgid ""
+"Temporal column used to detect rows that changed since the last sync. Use "
+"<b>modified</b> for mutable tables and <b>creation</b> for append-only "
+"tables."
+msgstr ""
+"最後の同期以降に変更された行を検出するために使用される時間的列。変更可能なテーブルには <b>modified</b> を使用し、追加専用のテーブルには"
+" <b>creation</b> を使用します。"
+
+#. Option for the 'Type' (Select) field in DocType 'Insights Table Column'
+#: insights/insights/doctype/insights_table_column/insights_table_column.json
+msgid "Text"
+msgstr "テキスト"
+
+#: frontend/src2/query/components/FormatRule.vue:230
+#, fuzzy
+msgid "Text Rules"
+msgstr "テキストルール"
+
+#: frontend/src2/query/components/ColumnFilterTypeDate.vue:58
+#, fuzzy
+msgid "This FY"
+msgstr "今期"
+
+#: frontend/src2/query/components/ColumnFilterTypeDate.vue:55
+#, fuzzy
+msgid "This Month"
+msgstr "今月"
+
+#: frontend/src2/query/components/ColumnFilterTypeDate.vue:56
+#, fuzzy
+msgid "This Quarter"
+msgstr "今四半期"
+
+#: frontend/src2/query/components/ColumnFilterTypeDate.vue:54
+#, fuzzy
+msgid "This Week"
+msgstr "今週"
+
+#: frontend/src2/query/components/ColumnFilterTypeDate.vue:57
+#, fuzzy
+msgid "This Year"
+msgstr "今年"
+
+#: insights/insights/doctype/insights_dashboard_v3/insights_dashboard_v3.py:93
+#, fuzzy
+msgid "This column is not available as a filter on this dashboard"
+msgstr "このカラムはこのダッシュボードのフィルターとして利用できません"
+
+#: insights/insights/doctype/insights_table_v3/insights_table_v3.js:15
+#, fuzzy
+msgid ""
+"This will delete all warehouse data for <b>{0}</b> and reset the sync "
+"bookmark. Are you sure?"
+msgstr "これにより、<b>{0}</b>のすべての倉庫データが削除され、同期ブックマークがリセットされます。よろしいですか？"
+
+#. Option for the 'Week Starts On' (Select) field in DocType 'Insights
+#. Settings'
+#: insights/insights/doctype/insights_settings/insights_settings.json
+msgid "Thursday"
+msgstr "木曜日"
+
+#. Option for the 'Type' (Select) field in DocType 'Insights Table Column'
+#: insights/insights/doctype/insights_table_column/insights_table_column.json
+msgid "Time"
+msgstr "時刻"
+
+#. Label of the time_taken (Float) field in DocType 'Insights Query Execution
+#. Log'
+#: insights/insights/doctype/insights_query_execution_log/insights_query_execution_log.json
+#, fuzzy
+msgid "Time Taken (Seconds)"
+msgstr "所要時間（秒）"
+
+#. Label of the title (Data) field in DocType 'Insights Alert'
+#. Label of the title (Data) field in DocType 'Insights Chart v3'
+#. Label of the title (Data) field in DocType 'Insights Dashboard'
+#. Label of the title (Data) field in DocType 'Insights Dashboard v3'
+#. Label of the title (Data) field in DocType 'Insights Data Source'
+#. Label of the title (Data) field in DocType 'Insights Data Source v3'
+#. Label of the title (Data) field in DocType 'Insights Folder'
+#. Label of the title (Data) field in DocType 'Insights Notebook'
+#. Label of the title (Data) field in DocType 'Insights Notebook Page'
+#. Label of the title (Data) field in DocType 'Insights Query'
+#. Label of the title (Data) field in DocType 'Insights Query Chart'
+#. Label of the title (Data) field in DocType 'Insights Query v3'
+#. Label of the title (Data) field in DocType 'Insights Table Import Job'
+#. Label of the title (Data) field in DocType 'Insights Workbook'
+#: frontend/src2/data_source/ConnectClickhouseDialog.vue:27
+#: frontend/src2/data_source/ConnectDuckDBDialog.vue:22
+#: frontend/src2/data_source/ConnectMariaDBDialog.vue:27
+#: frontend/src2/data_source/ConnectPostgreSQLDialog.vue:28
+#: frontend/src2/data_source/DataSourceList.vue:90
+#: frontend/src2/query/components/QueryAlertsDialog.vue:37
+#: frontend/src2/query/components/source_selector/WorkbookQueryList.vue:32
+#: insights/insights/doctype/insights_alert/insights_alert.json
+#: insights/insights/doctype/insights_chart_v3/insights_chart_v3.json
+#: insights/insights/doctype/insights_dashboard/insights_dashboard.json
+#: insights/insights/doctype/insights_dashboard_v3/insights_dashboard_v3.json
+#: insights/insights/doctype/insights_data_source/insights_data_source.json
+#: insights/insights/doctype/insights_data_source_v3/insights_data_source_v3.json
+#: insights/insights/doctype/insights_folder/insights_folder.json
+#: insights/insights/doctype/insights_notebook/insights_notebook.json
+#: insights/insights/doctype/insights_notebook_page/insights_notebook_page.json
+#: insights/insights/doctype/insights_query/insights_query.json
+#: insights/insights/doctype/insights_query_chart/insights_query_chart.json
+#: insights/insights/doctype/insights_query_v3/insights_query_v3.json
+#: insights/insights/doctype/insights_table_import_job/insights_table_import_job.json
+#: insights/insights/doctype/insights_workbook/insights_workbook.json
+msgid "Title"
+msgstr "タイトル"
+
+#: frontend/src2/query/components/ColumnFilterTypeDate.vue:53
+msgid "Today"
+msgstr "今日"
+
+#: frontend/src2/charts/components/DonutChartConfigForm.vue:57
+msgid "Top"
+msgstr "上部"
+
+#: frontend/src2/query/components/FormatRule.vue:201
+#, fuzzy
+msgid "Top N percent"
+msgstr "上位Nパーセント"
+
+#: frontend/src2/query/components/FormatRule.vue:199
+#, fuzzy
+msgid "Top N values"
+msgstr "上位N値"
+
+#: insights/insights/doctype/insights_table_v3/insights_table_v3.js:70
+#, fuzzy
+msgid "Total Sync Time"
+msgstr "合計同期時間"
+
+#: insights/insights/doctype/insights_table_v3/insights_table_v3.js:69
+#, fuzzy
+msgid "Total Syncs"
+msgstr "合計同期回数"
+
+#. Label of the transform_tab (Tab Break) field in DocType 'Insights Query'
+#: insights/insights/doctype/insights_query/insights_query.json
+#, fuzzy
+msgid "Transform"
+msgstr "変換"
+
+#. Label of the transforms (Table) field in DocType 'Insights Query'
+#: insights/insights/doctype/insights_query/insights_query.json
+#, fuzzy
+msgid "Transforms"
+msgstr "変換"
+
+#. Option for the 'Type' (Select) field in DocType 'Insights Query Transform'
+#: insights/insights/doctype/insights_query_transform/insights_query_transform.json
+#, fuzzy
+msgid "Transpose"
+msgstr "転置"
+
+#: frontend/src2/components/DemoDataBanner.vue:50
+#, fuzzy
+msgid "Try demo data"
+msgstr "デモデータを試す"
+
+#. Option for the 'Week Starts On' (Select) field in DocType 'Insights
+#. Settings'
+#: insights/insights/doctype/insights_settings/insights_settings.json
+msgid "Tuesday"
+msgstr "火曜日"
+
+#. Label of the item_type (Data) field in DocType 'Insights Dashboard Item'
+#. Label of the type (Select) field in DocType 'Insights Data Source v3'
+#. Label of the type (Select) field in DocType 'Insights Folder'
+#. Label of the type (Data) field in DocType 'Insights Query Chart'
+#. Label of the type (Data) field in DocType 'Insights Query Column'
+#. Label of the type (Select) field in DocType 'Insights Query Transform'
+#. Label of the type (Select) field in DocType 'Insights Table Column'
+#: frontend/src2/dashboard/DashboardFilterEditor.vue:196
+#: insights/insights/doctype/insights_dashboard_item/insights_dashboard_item.json
+#: insights/insights/doctype/insights_data_source_v3/insights_data_source_v3.json
+#: insights/insights/doctype/insights_folder/insights_folder.json
+#: insights/insights/doctype/insights_query_chart/insights_query_chart.json
+#: insights/insights/doctype/insights_query_column/insights_query_column.json
+#: insights/insights/doctype/insights_query_transform/insights_query_transform.json
+#: insights/insights/doctype/insights_table_column/insights_table_column.json
+msgid "Type"
+msgstr "種類"
+
+#: frontend/src2/charts/components/NewMeasureSelectorDialog.vue:72
+#, fuzzy
+msgid "Unexpected validation error"
+msgstr "予期せぬ検証エラー"
+
+#: frontend/src2/charts/components/MeasurePicker.vue:141
+#, fuzzy
+msgid "Unique Count of..."
+msgstr "のユニーク件数..."
+
+#. Option for the 'Type' (Select) field in DocType 'Insights Query Transform'
+#: insights/insights/doctype/insights_query_transform/insights_query_transform.json
+#, fuzzy
+msgid "Unpivot"
+msgstr "アンピボット"
+
+#: frontend/src2/query/components/AlertSetupDialog.vue:129
+#, fuzzy
+msgid "Update Alert"
+msgstr "アラートの更新"
+
+#: frontend/src2/data_source/DataSourceTableList.vue:95
+#, fuzzy
+msgid "Update Table Links"
+msgstr "テーブルリンクの更新"
+
+#: frontend/src2/data_source/DataSourceTableList.vue:82
+#, fuzzy
+msgid "Update Tables"
+msgstr "テーブルの更新"
+
+#. Option for the 'Sync Strategy' (Select) field in DocType 'Insights Table
+#. v3'
+#: insights/insights/doctype/insights_table_v3/insights_table_v3.json
+#, fuzzy
+msgid "Update or Insert"
+msgstr "更新または挿入"
+
+#: frontend/src2/data_source/DataSourceList.vue:76
+#, fuzzy
+msgid "Upload CSV or Excel"
+msgstr "CSVまたはExcelのアップロード"
+
+#: frontend/src2/data_source/UploadCSVFileDialog.vue:96
+#, fuzzy
+msgid "Upload CSV/Excel/JSON File"
+msgstr "CSV/Excel/JSONファイルのアップロード"
+
+#: frontend/src2/data_source/UploadCSVFileDialog.vue:37
+#, fuzzy
+msgid "Upload Failed"
+msgstr "アップロード失敗"
+
+#: frontend/src2/data_source/DataSourceList.vue:78
+#, fuzzy
+msgid "Upload a CSV or Excel file to create a new data source"
+msgstr "CSVまたはExcelファイルをアップロードして新しいデータソースを作成します"
+
+#: insights/insights/doctype/insights_table_v3/insights_table_v3.js:75
+#, fuzzy
+msgid "Usage"
+msgstr "使用状況"
+
+#: frontend/src2/query/components/AlertSetupDialog.vue:231
+#, fuzzy
+msgid "Use Custom Condition"
+msgstr "カスタム条件を使用"
+
+#. Label of the use_live_connection (Check) field in DocType 'Insights Query
+#. v3'
+#: insights/insights/doctype/insights_query_v3/insights_query_v3.json
+#, fuzzy
+msgid "Use Live Connection"
+msgstr "ライブ接続を使用"
+
+#. Label of the use_ssl (Check) field in DocType 'Insights Data Source'
+#. Label of the use_ssl (Check) field in DocType 'Insights Data Source v3'
+#: insights/insights/doctype/insights_data_source/insights_data_source.json
+#: insights/insights/doctype/insights_data_source_v3/insights_data_source_v3.json
+#, fuzzy
+msgid "Use SSL"
+msgstr "SSLを使用"
+
+#: frontend/src2/data_source/ConnectClickhouseDialog.vue:69
+#: frontend/src2/data_source/ConnectMariaDBDialog.vue:69
+#: frontend/src2/data_source/ConnectPostgreSQLDialog.vue:77
+#, fuzzy
+msgid "Use secure connection (SSL)?"
+msgstr "セキュア接続 (SSL) を使用しますか？"
+
+#. Label of the user (Link) field in DocType 'Insights Team Member'
+#: frontend/src2/settings/UsersSettings.vue:29
+#: frontend/src2/users/UserList.vue:29
+#: insights/insights/doctype/insights_team_member/insights_team_member.json
+msgid "User"
+msgstr "ユーザー"
+
+#. Label of the username (Data) field in DocType 'Insights Data Source'
+#. Label of the username (Data) field in DocType 'Insights Data Source v3'
+#: frontend/src2/data_source/ConnectClickhouseDialog.vue:56
+#: frontend/src2/data_source/ConnectMariaDBDialog.vue:56
+#: frontend/src2/data_source/ConnectPostgreSQLDialog.vue:64
+#: insights/insights/doctype/insights_data_source/insights_data_source.json
+#: insights/insights/doctype/insights_data_source_v3/insights_data_source_v3.json
+#, fuzzy
+msgid "Username"
+msgstr "ユーザー名"
+
+#: frontend/src2/settings/Settings.vue:33 frontend/src2/users/UserList.vue:146
+msgid "Users"
+msgstr "ユーザー"
+
+#: frontend/src2/charts/components/NewMeasureSelectorDialog.vue:57
+#, fuzzy
+msgid "Validation failed"
+msgstr "検証に失敗しました"
+
+#. Label of the value (Password) field in DocType 'Insights Secret Key'
+#: frontend/src2/components/VariablesDialog.vue:85
+#: frontend/src2/dashboard/DashboardFilterEditor.vue:306
+#: frontend/src2/query/components/FormatRule.vue:425
+#: insights/insights/doctype/insights_secret_key/insights_secret_key.json
+msgid "Value"
+msgstr "値"
+
+#: frontend/src2/query/components/FormatRule.vue:224
+#, fuzzy
+msgid "Value Rules"
+msgstr "値ルール"
+
+#. Label of the variable_name (Data) field in DocType 'Insights Query
+#. Variable'
+#: insights/insights/doctype/insights_query_variable/insights_query_variable.json
+#, fuzzy
+msgid "Variable Name"
+msgstr "変数名"
+
+#. Label of the variable_value (Password) field in DocType 'Insights Query
+#. Variable'
+#: insights/insights/doctype/insights_query_variable/insights_query_variable.json
+#, fuzzy
+msgid "Variable Value"
+msgstr "変数「値」"
+
+#. Label of the variables (Table) field in DocType 'Insights Query'
+#. Label of the variables (Table) field in DocType 'Insights Query v3'
+#: frontend/src2/components/VariablesDialog.vue:56
+#: frontend/src2/components/VariablesDialog.vue:62
+#: frontend/src2/query/components/ScriptQueryEditor.vue:108
+#: insights/insights/doctype/insights_query/insights_query.json
+#: insights/insights/doctype/insights_query_v3/insights_query_v3.json
+#, fuzzy
+msgid "Variables"
+msgstr "変数"
+
+#: frontend/src2/components/VariablesDialog.vue:69
+#, fuzzy
+msgid ""
+"Variables are used to store sensitive information such as API keys and "
+"credentials. They can be referenced and combined in your script just like "
+"any other variable. For eg."
+msgstr ""
+"変数は、APIキーや資格情報などの機密情報を保存するために使用されます。他の変数と同様に、スクリプト内で参照して組み合わせることができます。例:"
+
+#: frontend/src2/charts/components/SankeyChartConfigForm.vue:61
+#, fuzzy
+msgid "Vertical"
+msgstr "垂直"
+
+#. Label of the vertical_compact_layout (Check) field in DocType 'Insights
+#. Dashboard v3'
+#: insights/insights/doctype/insights_dashboard_v3/insights_dashboard_v3.json
+#, fuzzy
+msgid "Vertical Compact Layout"
+msgstr "垂直コンパクトレイアウト"
+
+#: frontend/src2/workbook/WorkbookNavbarActions.vue:54
+#, fuzzy
+msgid "View Lineage"
+msgstr "リネージを表示"
+
+#: frontend/src2/charts/components/ChartBuilderToolbar.vue:55
+#: frontend/src2/query/components/QueryToolbar.vue:40
+#, fuzzy
+msgid "View SQL"
+msgstr "SQLを表示"
+
+#: insights/insights/doctype/insights_table_v3/insights_table_v3.js:22
+#, fuzzy
+msgid "Warehouse data cleared"
+msgstr "倉庫データがクリアされました"
+
+#. Option for the 'Week Starts On' (Select) field in DocType 'Insights
+#. Settings'
+#: insights/insights/doctype/insights_settings/insights_settings.json
+msgid "Wednesday"
+msgstr "水曜日"
+
+#. Label of the week_starts_on (Select) field in DocType 'Insights Settings'
+#: insights/insights/doctype/insights_settings/insights_settings.json
+#, fuzzy
+msgid "Week Starts On"
+msgstr "週の開始曜日"
+
+#. Option for the 'Frequency' (Select) field in DocType 'Insights Alert'
+#: insights/insights/doctype/insights_alert/insights_alert.json
+msgid "Weekly"
+msgstr "週次"
+
+#. Label of the workbook (Link) field in DocType 'Insights Chart v3'
+#. Label of the workbook (Link) field in DocType 'Insights Dashboard v3'
+#. Label of the workbook (Link) field in DocType 'Insights Folder'
+#. Label of the workbook (Link) field in DocType 'Insights Query v3'
+#: insights/insights/doctype/insights_chart_v3/insights_chart_v3.json
+#: insights/insights/doctype/insights_dashboard_v3/insights_dashboard_v3.json
+#: insights/insights/doctype/insights_folder/insights_folder.json
+#: insights/insights/doctype/insights_query_v3/insights_query_v3.json
+#, fuzzy
+msgid "Workbook"
+msgstr "ブック"
+
+#: frontend/src2/workbook/WorkbookTemplates.vue:73
+#, fuzzy
+msgid "Workbook Library"
+msgstr "ブックライブラリ"
+
+#: insights/api/templates.py:108
+#, fuzzy
+msgid "Workbook template {0} does not exist"
+msgstr "ブックテンプレート {0} は存在しません"
+
+#: insights/api/templates.py:271
+#, fuzzy
+msgid "Workbook template {0} requires apps that are not installed: {1}"
+msgstr "ブックテンプレート {0} にはインストールされていないアプリが必要です: {1}"
+
+#: frontend/src2/components/AppSidebar.vue:79
+#: frontend/src2/home/HomeWorkbookList.vue:36
+#: frontend/src2/workbook/WorkbookList.vue:142
+#, fuzzy
+msgid "Workbooks"
+msgstr "ブック"
+
+#: frontend/src2/charts/components/MapChartConfigForm.vue:54
+#, fuzzy
+msgid "World Map"
+msgstr "世界地図"
+
+#. Description of the 'Script' (Code) field in DocType 'Insights Table Import
+#. Job'
+#: insights/insights/doctype/insights_table_import_job/insights_table_import_job.json
+#, fuzzy
+msgid ""
+"Write Python code to fetch and transform data. Available globals:<br>• "
+"client: API client for the selected data source<br>• table: Write data to "
+"warehouse. Methods: insert(data, overwrite=False)<br>• state: Persist data "
+"between runs. Methods: get(key, default=None), set(key, value), delete(key),"
+" clear()<br>• secrets: Access secret keys. Methods: get(key)<br>• "
+"log(message): Log execution messages"
+msgstr ""
+"Pythonコードを記述してデータを取得および変換します。利用可能なグローバル変数:<br>• client: "
+"選択されたデータソース用のAPIクライアント<br>• table: 倉庫にデータを書き込みます。メソッド: insert(data, "
+"overwrite=False)<br>• state: 実行間でデータを保持します。メソッド: get(key, default=None), "
+"set(key, value), delete(key), clear()<br>• secrets: シークレットキーにアクセスします。メソッド: "
+"get(key)<br>• log(message): 実行メッセージをログに記録します"
+
+#: frontend/src2/query/components/UnionSelectorDialog.vue:143
+msgid "Yes"
+msgstr "はい"
+
+#: frontend/src2/query/components/AlertSetupDialog.vue:251
+#, fuzzy
+msgid ""
+"You can use markdown to format the message. Use double asterisks (**) for "
+"bold text. You can use the following fields in the message:"
+msgstr ""
+"マークダウンを使用してメッセージをフォーマットできます。太字にするには二重アスタリスク (**) "
+"を使用します。メッセージ内で次のフィールドを使用できます:"
+
+#: insights/insights/doctype/insights_query_v3/insights_query_v3.py:349
+#, fuzzy
+msgid "You do not have access to one of the linked queries"
+msgstr "リンクされたクエリのいずれかに対するアクセス権がありません"
+
+#: insights/decorators.py:26
+#, fuzzy
+msgid "You do not have permission to access this resource"
+msgstr "このリソースにアクセスする権限がありません"
+
+#: insights/api/workbooks.py:224 insights/api/workbooks.py:243
+#: insights/api/workbooks.py:256 insights/api/workbooks.py:284
+#: insights/api/workbooks.py:296 insights/api/workbooks.py:310
+#, fuzzy
+msgid "You do not have permission to modify this workbook"
+msgstr "このブックを変更する権限がありません"
+
+#: insights/api/workbooks.py:120 insights/api/workbooks.py:176
+#, fuzzy
+msgid "You do not have permission to share this workbook"
+msgstr "このブックを共有する権限がありません"
+
+#: frontend/src2/dashboard/DashboardList.vue:75
+#, fuzzy
+msgid "You haven't created any dashboards yet."
+msgstr "ダッシュボードがまだ作成されていません。"
+
+#: insights/insights/doctype/insights_query_v3/insights_query_v3.py:234
+#, fuzzy
+msgid ""
+"Your role does not have the export permission for queries. Contact your "
+"administrator."
+msgstr "あなたのロールには、クエリのエクスポート権限がありません。管理者にお問い合わせください。"
+
+#: frontend/src2/home/HomeWorkbookList.vue:68
+#, fuzzy
+msgid "Your workbooks will appear here. Create a new workbook to get started."
+msgstr "ここにブックが表示されます。新しいブックを作成して開始してください。"
+
+#: frontend/src2/query/components/FormatRule.vue:194
+#, fuzzy
+msgid "after date"
+msgstr "指定日以降"
+
+#. Option for the 'Order By' (Select) field in DocType 'Insights Query Column'
+#: insights/insights/doctype/insights_query_column/insights_query_column.json
+#, fuzzy
+msgid "asc"
+msgstr "昇順"
+
+#: frontend/src2/query/components/FormatRule.vue:193
+#, fuzzy
+msgid "before date"
+msgstr "指定日以前"
+
+#: frontend/src2/query/components/FormatRule.vue:195
+#, fuzzy
+msgid "between dates"
+msgstr "期間内"
+
+#. Option for the 'Type' (Select) field in DocType 'Insights Folder'
+#: insights/insights/doctype/insights_folder/insights_folder.json
+#, fuzzy
+msgid "chart"
+msgstr "チャート"
+
+#: frontend/src2/query/components/FormatRule.vue:174
+#, fuzzy
+msgid "contains"
+msgstr "含む"
+
+#. Option for the 'Order By' (Select) field in DocType 'Insights Query Column'
+#: insights/insights/doctype/insights_query_column/insights_query_column.json
+#, fuzzy
+msgid "desc"
+msgstr "降順"
+
+#: frontend/src2/query/components/FormatRule.vue:175
+#, fuzzy
+msgid "does not contain"
+msgstr "含まない"
+
+#: frontend/src2/query/components/FormatRule.vue:179
+#, fuzzy
+msgid "does not equal"
+msgstr "等しくない"
+
+#: frontend/src2/query/components/AlertSetupDialog.vue:165
+#, fuzzy
+msgid "e.g. 0 0 12 * * ?"
+msgstr "例: 0 0 12 * * ?"
+
+#: frontend/src2/query/components/AlertSetupDialog.vue:190
+#, fuzzy
+msgid "e.g. 123456789"
+msgstr "例: 123456789"
+
+#: frontend/src2/query/components/AlertSetupDialog.vue:146
+#, fuzzy
+msgid "e.g. Low Inventory"
+msgstr "例: 在庫不足"
+
+#: frontend/src2/components/VariablesDialog.vue:99
+#, fuzzy
+msgid "e.g. api_key"
+msgstr "例: api_key"
+
+#: frontend/src2/query/components/AlertSetupDialog.vue:183
+#, fuzzy
+msgid "e.g. john@example.com, henry@example.com"
+msgstr "例: john@example.com, henry@example.com"
+
+#: frontend/src2/workbook/WorkbookLineageDialog.vue:158
+#, fuzzy
+msgid "edges"
+msgstr "エッジ"
+
+#: frontend/src2/query/components/FormatRule.vue:177
+#, fuzzy
+msgid "ends with"
+msgstr "次で終わる"
+
+#: frontend/src2/query/components/FormatRule.vue:165
+#: frontend/src2/query/components/FormatRule.vue:178
+#, fuzzy
+msgid "equals"
+msgstr "等しい"
+
+#. Label of the folder (Data) field in DocType 'Insights Chart v3'
+#. Label of the folder (Data) field in DocType 'Insights Query v3'
+#: insights/insights/doctype/insights_chart_v3/insights_chart_v3.json
+#: insights/insights/doctype/insights_query_v3/insights_query_v3.json
+#, fuzzy
+msgid "folder"
+msgstr "フォルダ"
+
+#: frontend/src2/query/components/FormatRule.vue:167
+#, fuzzy
+msgid "greater than"
+msgstr "より大きい"
+
+#: frontend/src2/query/components/FormatRule.vue:168
+#, fuzzy
+msgid "greater than or equals"
+msgstr "以上"
+
+#: frontend/src2/query/components/FormatRule.vue:180
+#, fuzzy
+msgid "is empty"
+msgstr "空である"
+
+#: frontend/src2/query/components/FormatRule.vue:191
+#, fuzzy
+msgid "is last month"
+msgstr "先月"
+
+#: frontend/src2/query/components/FormatRule.vue:189
+#, fuzzy
+msgid "is last week"
+msgstr "先週"
+
+#: frontend/src2/query/components/FormatRule.vue:181
+#, fuzzy
+msgid "is not empty"
+msgstr "空ではない"
+
+#: frontend/src2/query/components/FormatRule.vue:190
+#, fuzzy
+msgid "is this month"
+msgstr "今月"
+
+#: frontend/src2/query/components/FormatRule.vue:188
+#, fuzzy
+msgid "is this week"
+msgstr "今週"
+
+#: frontend/src2/query/components/FormatRule.vue:192
+#, fuzzy
+msgid "is this year"
+msgstr "今年"
+
+#: frontend/src2/query/components/FormatRule.vue:185
+#, fuzzy
+msgid "is today"
+msgstr "今日"
+
+#: frontend/src2/query/components/FormatRule.vue:187
+#, fuzzy
+msgid "is tomorrow"
+msgstr "明日"
+
+#: frontend/src2/query/components/FormatRule.vue:186
+#, fuzzy
+msgid "is yesterday"
+msgstr "昨日"
+
+#: frontend/src2/query/components/FormatRule.vue:169
+#, fuzzy
+msgid "less than"
+msgstr "より小さい"
+
+#: frontend/src2/query/components/FormatRule.vue:170
+#, fuzzy
+msgid "less than or equals"
+msgstr "以下"
+
+#: frontend/src2/workbook/WorkbookLineageDialog.vue:157
+#, fuzzy
+msgid "nodes"
+msgstr "ノード"
+
+#: frontend/src2/query/components/FormatRule.vue:166
+#, fuzzy
+msgid "not equals"
+msgstr "等しくない"
+
+#. Option for the 'Type' (Select) field in DocType 'Insights Folder'
+#: insights/insights/doctype/insights_folder/insights_folder.json
+#, fuzzy
+msgid "query"
+msgstr "クエリ"
+
+#. Label of the sort_order (Int) field in DocType 'Insights Chart v3'
+#. Label of the sort_order (Int) field in DocType 'Insights Query v3'
+#: insights/insights/doctype/insights_chart_v3/insights_chart_v3.json
+#: insights/insights/doctype/insights_query_v3/insights_query_v3.json
+#, fuzzy
+msgid "sort_order"
+msgstr "ソート順"
+
+#: frontend/src2/query/components/FormatRule.vue:176
+#, fuzzy
+msgid "starts with"
+msgstr "次で始まる"
+
+#: frontend/src2/query/components/ColumnsSelectorDialog.vue:120
+#, fuzzy
+msgid "{0} columns selected"
+msgstr "{0} 列が選択されました"
+
+#: frontend/src2/workbook/WorkbookTemplates.vue:51
+#, fuzzy
+msgid "{0} imported"
+msgstr "{0} 件をインポートしました"

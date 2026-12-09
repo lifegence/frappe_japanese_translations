@@ -1,0 +1,87 @@
+0 = unlimited,0 = 無制限
+<b>{0}</b> selected job(s) are running or completed and will be skipped.,選択したジョブのうち <b>{0}</b> 件は実行中か完了済みのため、スキップします。
+"<p class=""text-muted small"">Vision calls go to the AI gateway above. Provider API keys (Google, OpenAI and others) are managed in the gateway, not here.</p>","<p class=""text-muted small"">画像の解析は、上の AI ゲートウェイを通して行います。Google・OpenAI などの API キーはここではなく、ゲートウェイで管理します。</p>"
+AI Hint,AI へのヒント
+AI Prompt,AI への指示
+Array,配列
+Auto Tag,自動タグ
+Background job timeout in seconds,バックグラウンドジョブのタイムアウト（秒）
+Cannot cancel job with status: {0},この状態のジョブは取り消せません：{0}
+Completed with notes,注意付きで完了
+Cost Tracking,費用の記録
+Cost per 1M input tokens (JPY). 0 = use built-in defaults for known models.,入力 100 万トークンあたりの費用（円）。0 なら、既知のモデルは組み込みの単価を使います。
+Cost per 1M output tokens (JPY). 0 = use built-in defaults for known models.,出力 100 万トークンあたりの費用（円）。0 なら、既知のモデルは組み込みの単価を使います。
+Could not resolve path part: {0},パスの一部を解決できません：{0}
+Create Journal Entry Draft,仕訳の下書きを作成
+Created from scan result {0},スキャン結果 {0} から作成
+Data Type,データ型
+Default Team,既定のチーム
+Default Upload Folder,既定のアップロード先フォルダ
+Delete this Scan Job and related Drive files?,このスキャンジョブと、関連する Drive のファイルを削除しますか？
+Delete with Files,ファイルごと削除
+Deleted job + {0} source file(s) + {1} result file(s),ジョブと、元ファイル {0} 件、結果ファイル {1} 件を削除しました
+Deleted {0} job(s) / {1} source file(s) / {2} result file(s),ジョブ {0} 件、元ファイル {1} 件、結果ファイル {2} 件を削除しました
+Deleting {0} job(s)...,ジョブ {0} 件を削除しています...
+Deleting...,削除しています...
+Drive file or folder not found: {0},Drive のファイルまたはフォルダが見つかりません：{0}
+Drive file {0} not found.,Drive のファイル {0} が見つかりません。
+Drive folder {0} not found.,Drive のフォルダ {0} が見つかりません。
+Empty folder,空のフォルダ
+Errors:,エラー：
+Extraction Fields,抽出する項目
+File '{0}' is not a supported format. Supported: {1},ファイル「{0}」は対応していない形式です。対応形式：{1}
+Folder selected,フォルダを選択しました
+Input Cost,入力の費用
+Invalid 'drive_files' payload (expected JSON list).,drive_files の形式が正しくありません（JSON の配列が必要です）。
+Job not eligible for deletion,このジョブは削除できません
+Lifegence Drive folder (File with is_folder=1).,Lifegence Drive のフォルダ（is_folder=1 の File）。
+Lifegence Drive folder (File with is_folder=1). Leave empty to use the Source Folder.,Lifegence Drive のフォルダ（is_folder=1 の File）。空欄なら元のフォルダを使います。
+Lifegence Drive folder that per-upload folders are created in. Leave empty for the Default Team's home folder.,アップロードごとのフォルダを作る、Lifegence Drive のフォルダ。空欄なら既定のチームのホームフォルダ。
+Lifegence Drive team scans are saved to when no folder is given. Leave empty for each user's personal team.,フォルダを指定しないときにスキャン結果を保存する Lifegence Drive のチーム。空欄なら各ユーザーの個人チーム。
+"LiteLLM model identifier (e.g. gemini/gemini-2.0-flash, openai/gpt-4o, anthropic/claude-sonnet-4-5-20250929)",LiteLLM のモデル名（例：gemini/gemini-2.0-flash、openai/gpt-4o、anthropic/claude-sonnet-4-5-20250929）
+No Drive team to save scans to. Set a Default Team in Scanner Settings or set up Drive first.,スキャン結果を保存する Drive のチームがありません。スキャナー設定で既定のチームを設定するか、先に Drive を設定してください。
+No files provided for scanning.,スキャンするファイルがありません。
+No files provided. Send files via the multipart 'files' field or select existing files via 'drive_files'.,ファイルがありません。multipart の files 項目で送るか、drive_files で既存のファイルを選んでください。
+No template was provided and no active Scan Template could be auto-selected. Create at least one active template first.,テンプレートが指定されておらず、有効なスキャンテンプレートも自動で選べませんでした。先に有効なテンプレートを1つ以上作成してください。
+Not permitted to delete Scan Job {0},スキャンジョブ {0} を削除する権限がありません
+Nothing to delete,削除するものがありません
+Object,オブジェクト
+Only System Manager may seed demo scan results.,デモ用のスキャン結果を作れるのは System Manager だけです。
+"Optional integration. ""Create Lead"" hits lifegence_crm; ""Create Journal Entry Draft"" hits JP Accounting on lifegence_jp. Safely skipped when the target app isn't installed.",任意の連携。「リードを作成」は lifegence_crm、「仕訳の下書きを作成」は lifegence_jp の日本の会計に連携します。対象のアプリが無いときは何もしません。
+Optional. Lifegence Drive tag applied to every result file. Falls back to `category` when empty.,任意。すべての結果ファイルに付ける Lifegence Drive のタグ。空欄なら `category` を使います。
+Output Cost,出力の費用
+Output Schema (JSON),出力スキーマ（JSON）
+Paste Drive path here or use Select button,Drive のパスを貼り付けるか、選択ボタンを使ってください
+Permanently delete <b>{0}</b> Scan Job(s) and all their source/result files in Drive?,スキャンジョブ <b>{0}</b> 件と、Drive にあるその元ファイル・結果ファイルをすべて完全に削除しますか？
+Post-Scan Action,スキャン後の処理
+"Pricing (per 1M tokens, JPY)",単価（100 万トークンあたり、円）
+Processed,処理済み
+Processing Limits,処理の上限
+Queue Timeout (seconds),キューのタイムアウト（秒）
+Scan Items,スキャン対象
+Scan Template '{0}' is not active.,スキャンテンプレート「{0}」は有効ではありません。
+Scan Template '{0}' not found.,スキャンテンプレート「{0}」が見つかりません。
+Scan failed: {0},スキャンに失敗しました：{0}
+Scan job created: {0},スキャンジョブを作成しました：{0}
+Scanner Manager,スキャナー管理者
+Scanner User,スキャナー利用者
+Select Current Folder,このフォルダを選択
+Select File,ファイルを選択
+Select at least one Scan Job,スキャンジョブを1件以上選んでください
+Select from Drive,Drive から選択
+Single file selected,ファイルを1件選択しました
+Some files could not be deleted,削除できなかったファイルがあります
+Source File (Single File Scan),元ファイル（1ファイルのスキャン）
+Source Path,元のパス
+String,文字列
+Template {0} is not active,テンプレート {0} は有効ではありません
+The Drive team is out of storage.,Drive のチームの保存容量が足りません。
+Token Usage,トークン使用量
+Upload Settings,アップロードの設定
+Used for local cost estimation. LiteLLM gateway provides authoritative cost tracking via callbacks.,手元での費用の見積もりに使います。正確な費用は LiteLLM ゲートウェイが記録します。
+Vision AI Settings,Vision AI の設定
+Vision Model,Vision のモデル
+You do not have access to this file.,このファイルへのアクセス権がありません。
+You do not have access to this folder.,このフォルダへのアクセス権がありません。
+You don't have upload access to this Drive folder.,この Drive のフォルダにアップロードする権限がありません。
+{0} must be valid JSON,{0} は正しい JSON にしてください

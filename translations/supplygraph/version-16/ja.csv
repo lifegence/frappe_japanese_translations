@@ -1,0 +1,49 @@
+AMBER,AMBER（限定共有）
+CE DoC,CE 適合宣言書
+CLEAR,CLEAR（公開可）
+CWE IDs,CWE ID
+GREEN,GREEN（コミュニティ内）
+PMDA Approval,PMDA 承認
+RED,RED（当事者のみ）
+SG Administrator,SG 管理者
+SG BOM,SG 部品表（BOM）
+SG Catalog,SG カタログ
+SG Compliance,SG コンプライアンス
+SG Compliance Officer,SG コンプライアンス担当
+SG Configuration Manager,SG 構成管理者
+SG Exchange,SG データ交換
+SG PSIRT Manager,SG PSIRT 管理者
+SG Product,SG 製品
+SG Release Manager,SG リリース管理者
+SG Security Analyst,SG セキュリティアナリスト
+SG Viewer,SG 閲覧者
+Tier 1,Tier 1（一次サプライヤー）
+Tier 2,Tier 2（二次サプライヤー）
+Tier 3,Tier 3（三次サプライヤー）
+UNECE Type Approval,UNECE 型式認可
+application,アプリケーション
+component_not_present,コンポーネントが含まれていない
+container,コンテナ
+contains,含む
+data,データ
+depends-on,依存する
+dev-dependency,開発時の依存
+device,デバイス
+excluded,除外
+file,ファイル
+firmware,ファームウェア
+framework,フレームワーク
+generated-from,生成元
+hardware,ハードウェア
+inline_mitigations_already_exist,コード内で既に緩和策がある
+library,ライブラリ
+machine-learning-model,機械学習モデル
+operating-system,OS
+optional,任意
+optional-dependency,任意の依存
+provided-by,提供元
+required,必須
+variant-of,派生元
+vulnerable_code_cannot_be_controlled_by_adversary,脆弱なコードを攻撃者が制御できない
+vulnerable_code_not_in_execute_path,脆弱なコードが実行経路にない
+vulnerable_code_not_present,脆弱なコードが含まれていない

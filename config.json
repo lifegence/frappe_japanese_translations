@@ -73,6 +73,174 @@
         "version-16": "v3.2.0"
       },
       "notes": "Raven ships no Japanese. Draft by Lifegence (machine translation with the Raven glossary), 2026-11-16; review pending. version-16 = Raven v3.2.0."
+    },
+    "crm": {
+      "type": "community",
+      "format": "po",
+      "crowdin": false,
+      "repo": "https://github.com/frappe/crm",
+      "pot_path": "crm/locale/main.pot",
+      "versions": {
+        "version-16": "v16.0.x"
+      },
+      "notes": "Lifegence Cloud standard app. Draft by Lifegence (Gemini 2.5 Flash with the glossary, exact matches reused from frappe/erpnext/hrms), 2026-12-09; review pending. Source: v16.0.x (hq-main)."
+    },
+    "helpdesk": {
+      "type": "community",
+      "format": "po",
+      "crowdin": false,
+      "repo": "https://github.com/frappe/helpdesk",
+      "pot_path": "helpdesk/locale/main.pot",
+      "versions": {
+        "version-16": "v16.2.2"
+      },
+      "notes": "Lifegence Cloud standard app. Draft by Lifegence (Gemini 2.5 Flash with the glossary, exact matches reused from frappe/erpnext/hrms), 2026-12-09; review pending. Source: v16.2.2 (hq-main)."
+    },
+    "telephony": {
+      "type": "community",
+      "format": "po",
+      "crowdin": false,
+      "repo": "https://github.com/frappe/telephony",
+      "versions": {
+        "version-16": "develop"
+      },
+      "notes": "Lifegence Cloud standard app. Draft by Lifegence (Gemini 2.5 Flash with the glossary, exact matches reused from frappe/erpnext/hrms), 2026-12-09; review pending. Source: develop (POT generated with bench generate-pot-file)."
+    },
+    "wiki": {
+      "type": "community",
+      "format": "po",
+      "crowdin": false,
+      "repo": "https://github.com/frappe/wiki",
+      "versions": {
+        "version-16": "v3.5.0"
+      },
+      "notes": "Lifegence Cloud standard app. Draft by Lifegence (Gemini 2.5 Flash with the glossary, exact matches reused from frappe/erpnext/hrms), 2026-12-09; review pending. Source: v3.5.0 (POT generated with bench generate-pot-file)."
+    },
+    "lms": {
+      "type": "community",
+      "format": "po",
+      "crowdin": false,
+      "repo": "https://github.com/frappe/lms",
+      "pot_path": "lms/locale/main.pot",
+      "versions": {
+        "version-16": "v16.1.1"
+      },
+      "notes": "Lifegence Cloud standard app. Draft by Lifegence (Gemini 2.5 Flash with the glossary, exact matches reused from frappe/erpnext/hrms), 2026-12-09; review pending. Source: v16.1.1."
+    },
+    "insights": {
+      "type": "community",
+      "format": "po",
+      "crowdin": false,
+      "repo": "https://github.com/frappe/insights",
+      "pot_path": "insights/locale/main.pot",
+      "versions": {
+        "version-16": "v3.15.1"
+      },
+      "notes": "Lifegence Cloud standard app. Draft by Lifegence (Gemini 2.5 Flash with the glossary, exact matches reused from frappe/erpnext/hrms), 2026-12-09; review pending. Source: v3.15.1."
+    },
+    "builder": {
+      "type": "community",
+      "format": "po",
+      "crowdin": false,
+      "repo": "https://github.com/frappe/builder",
+      "pot_path": "builder/locale/main.pot",
+      "versions": {
+        "version-16": "v1.38.0"
+      },
+      "notes": "Lifegence Cloud standard app. Draft by Lifegence (Gemini 2.5 Flash with the glossary, exact matches reused from frappe/erpnext/hrms), 2026-12-09; review pending. Source: v1.38.0."
+    },
+    "payments": {
+      "type": "community",
+      "format": "po",
+      "crowdin": false,
+      "repo": "https://github.com/frappe/payments",
+      "versions": {
+        "version-16": "develop"
+      },
+      "notes": "Lifegence Cloud standard app. Draft by Lifegence (Gemini 2.5 Flash with the glossary, exact matches reused from frappe/erpnext/hrms), 2026-12-09; review pending. Source: develop (POT generated with bench generate-pot-file)."
+    },
+    "eventmeet": {
+      "type": "lifegence",
+      "format": "csv",
+      "crowdin": false,
+      "repo": "https://github.com/lifegence/eventmeet",
+      "notes": "Lifegence app. Fills strings missing from the app's own translations (product names, codes and naming series left as they are), 2026-12-09."
+    },
+    "japan_compliance": {
+      "type": "lifegence",
+      "format": "csv",
+      "crowdin": false,
+      "repo": "https://github.com/lifegence/japan_compliance",
+      "notes": "Lifegence app. Fills strings missing from the app's own translations (product names, codes and naming series left as they are), 2026-12-09."
+    },
+    "japan_hr_compliance": {
+      "type": "lifegence",
+      "format": "csv",
+      "crowdin": false,
+      "repo": "https://github.com/lifegence/japan_hr_compliance",
+      "notes": "Lifegence app. Fills strings missing from the app's own translations (product names, codes and naming series left as they are), 2026-12-09."
+    },
+    "japan_workplace": {
+      "type": "lifegence",
+      "format": "csv",
+      "crowdin": false,
+      "repo": "https://github.com/lifegence/japan_workplace",
+      "notes": "Lifegence app. Fills strings missing from the app's own translations (product names, codes and naming series left as they are), 2026-12-09."
+    },
+    "lifegence_drive": {
+      "type": "lifegence",
+      "format": "csv",
+      "crowdin": false,
+      "repo": "https://github.com/lifegence/lifegence_drive",
+      "notes": "Lifegence app. Fills strings missing from the app's own translations (product names, codes and naming series left as they are), 2026-12-09."
+    },
+    "supplygraph": {
+      "type": "lifegence",
+      "format": "csv",
+      "crowdin": false,
+      "repo": "https://github.com/lifegence/supplygraph",
+      "notes": "Lifegence app. Fills strings missing from the app's own translations (product names, codes and naming series left as they are), 2026-12-09."
+    },
+    "frappe_chat_translate": {
+      "type": "lifegence",
+      "format": "csv",
+      "crowdin": false,
+      "repo": "https://github.com/lifegence/frappe_chat_translate",
+      "notes": "Lifegence app. Fills strings missing from the app's own translations (product names, codes and naming series left as they are), 2026-12-09."
+    },
+    "lifegence_marketing": {
+      "type": "lifegence",
+      "format": "csv",
+      "crowdin": false,
+      "repo": "https://github.com/lifegence/lifegence_marketing",
+      "notes": "Lifegence app. Fills strings missing from the app's own translations (product names, codes and naming series left as they are), 2026-12-09."
+    },
+    "lifegence_scanner": {
+      "type": "lifegence",
+      "format": "csv",
+      "crowdin": false,
+      "repo": "https://github.com/lifegence/lifegence_scanner",
+      "notes": "Lifegence app. Fills strings missing from the app's own translations (product names, codes and naming series left as they are), 2026-12-09."
+    },
+    "ai_agent_app": {
+      "type": "lifegence",
+      "format": "csv",
+      "crowdin": false,
+      "repo": "https://github.com/lifegence/ai_agent_app",
+      "notes": "Lifegence app. Fills strings missing from the app's own translations (product names, codes and naming series left as they are), 2026-12-09."
+    },
+    "lifegence_process_builder": {
+      "type": "lifegence",
+      "format": "csv",
+      "crowdin": false,
+      "repo": "https://github.com/lifegence/lifegence_process_builder",
+      "notes": "Lifegence app. Fills strings missing from the app's own translations (product names, codes and naming series left as they are), 2026-12-09."
+    },
+    "lifegence_cloud_extra": {
+      "type": "lifegence",
+      "format": "po",
+      "crowdin": false,
+      "notes": "Strings the standard apps of Lifegence Cloud show but do not list in their POT (DocType labels, front-end strings, newer versions). Collected from a local bench with the full app set and drafted with Gemini 2.5 Flash, 2026-12-09; review pending. Add-only: never rewords another app."
     }
   },
   "defaults": {
