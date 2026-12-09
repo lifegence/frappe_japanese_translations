@@ -1,0 +1,42 @@
+A named version is kept until the name is removed,名前を付けた版は、名前を外すまで残ります
+Choose a file to attach,添付するファイルを選択
+"Choose a file, or open a folder",ファイルを選ぶか、フォルダを開いてください
+Content Docname,コンテンツの文書名
+Content Doctype,コンテンツの DocType
+Could not upload to Drive,Drive にアップロードできませんでした
+Could not upload to Site files,サイトのファイルにアップロードできませんでした
+Drive Admin,Drive 管理者
+Drive File Edit Session,Drive ファイルの編集セッション
+Drive File Version,Drive ファイルの版
+Drive Properties,Drive のプロパティ
+Drive Token,Drive トークン
+Drive User,Drive ユーザー
+Editors,編集者
+Empty folder,空のフォルダ
+"Everyone who edited this content, one per line",このコンテンツを編集した全員（1行に1人）
+File Modified,ファイルの更新日時
+File Owner,ファイルの所有者
+First save of the current editing session,今回の編集セッションの最初の保存
+Go to original,元のファイルへ移動
+Last Saved,最終保存
+"Make all uploaded files to be managed through Drive, instead of Framework.",アップロードしたファイルをすべて、Framework ではなく Drive で管理します。
+Method not allowed,許可されていない操作です
+Next Editors,次の編集者
+Original Name ,元の名前 
+People who edited in the current session,今回のセッションで編集した人
+People who opened the file for editing after the session went quiet,セッションが途切れたあとに、編集のためにファイルを開いた人
+Saved At,保存日時
+Search results,検索結果
+Select a team,チームを選択
+Storage Path,保存先のパス
+Storage key of the saved content,保存したコンテンツの格納キー
+The preview could not be generated.,プレビューを作成できませんでした。
+Upload & attach,アップロードして添付
+Upload failed,アップロードに失敗しました
+Upload new,新しくアップロード
+Use Drive for file management,ファイル管理に Drive を使う
+"Versions count toward this person's storage, like the file",版も、ファイルと同じくこの人の保存容量に含まれます
+When this content was last saved,このコンテンツを最後に保存した日時
+You do not have permission to view this file,このファイルを表示する権限がありません
+You don't have access to this team.,このチームへのアクセス権がありません。
+You don't have the permissions for this action.,この操作を行う権限がありません。

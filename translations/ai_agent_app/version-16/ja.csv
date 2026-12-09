@@ -1,0 +1,12 @@
+AI Agent Session Event,AI エージェントのセッションイベント
+AI Agent Session State,AI エージェントのセッション状態
+Agent Job,エージェントのジョブ
+"Approved, running",承認済み・実行中
+Deprecated,非推奨
+Executed,実行済み
+Execution failed,実行に失敗しました
+Finalize,確定
+Row {0} of {1} is not a set of fields,{1} の {0} 行目が項目の組になっていません
+This conversation was not found.,この会話は見つかりませんでした。
+Vertical,業種
+{0} has no row #{1},{0} に {1} 行目はありません

@@ -1,0 +1,25 @@
+Chat Channel,チャットチャンネル
+Chat Message Translation,チャットメッセージの翻訳
+Chat Translate,チャット翻訳
+Chat Translate Settings,チャット翻訳の設定
+Claude API Key,Claude の API キー
+Claude Model,Claude のモデル
+Data handling,データの扱い
+Effort,推論の深さ
+Gemini API Key,Gemini の API キー
+Gemini Model,Gemini のモデル
+Glossary,用語集
+Leave empty to use the ANTHROPIC_API_KEY environment variable.,空欄にすると、環境変数 ANTHROPIC_API_KEY を使います。
+Leave empty to use the GEMINI_API_KEY (or GOOGLE_API_KEY) environment variable.,空欄にすると、環境変数 GEMINI_API_KEY（または GOOGLE_API_KEY）を使います。
+Leave empty to use the OPENAI_API_KEY environment variable.,空欄にすると、環境変数 OPENAI_API_KEY を使います。
+Lower effort answers faster; raise it if translations miss nuance. OpenAI: sent only when Base URL is empty.,低くすると速く訳します。ニュアンスが抜けるときは上げてください。OpenAI：Base URL が空のときだけ送ります。
+"One entry per line. ""term"" keeps the term untranslated; ""term => rendering"" fixes the rendering.",1行に1つ。「用語」と書くとその用語は訳さず、「用語 => 訳」と書くと訳を固定します。
+OpenAI Model,OpenAI のモデル
+"Optional. An OpenAI-compatible Chat Completions endpoint (e.g. the LiteLLM AI Gateway, Azure OpenAI, a self-hosted server). Empty = OpenAI.",任意。OpenAI 互換の Chat Completions エンドポイント（例：LiteLLM の AI ゲートウェイ、Azure OpenAI、自社のサーバー）。空欄なら OpenAI。
+Optional. Comma-separated language codes to restrict translation to. Empty = every member receives messages in their own language (taken from the user's language setting).,任意。翻訳する言語をカンマ区切りの言語コードで限定します。空欄なら、メンバーそれぞれが自分の言語（ユーザーの言語設定）で受け取ります。
+"Optional. Who is talking to whom, e.g. ""a Japanese company and a Vietnamese software development team"". Helps the translation choose the right tone and terms.",任意。誰と誰の会話か（例：「日本の会社とベトナムのソフトウェア開発チーム」）。訳の口調や用語を選ぶ手がかりになります。
+Restrict to Languages,翻訳する言語
+Source Language,元の言語
+Translation Context,翻訳の前提
+Translation Engine,翻訳エンジン
+"With a Base URL, the model or deployment name of that service.",Base URL を指定したときは、そのサービスのモデル名またはデプロイ名。

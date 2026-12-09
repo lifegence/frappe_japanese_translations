@@ -1,0 +1,61 @@
+Acknowledgement,受付通知
+Are you sure you want to reset 'Create Quotation from CRM Deal' Form Script?,「CRM商談からの見積書作成」フォームスクリプトをリセットしてもよろしいですか？
+Auto Update Expected Deal Value,予想商談値を自動更新
+Auto update Expected Deal Value,予想商談値を自動更新
+"Automatically enrich a new CRM Lead, Deal or Organization in the background as soon as it is created (requires a website on the record). Only applies to the doctypes enabled above. When off, enrichment is triggered manually with the Enrich button.",新規のCRM見込み客、商談、または組織の作成時に、バックグラウンドで自動的にエンリッチします（レコードにウェブサイトが必要です）。上記で有効にしたDocTypeのみに適用されます。オフの場合、エンリッチは「エンリッチ」ボタンで手動トリガーされます。
+"Automatically enrich new Leads, Deals and Organizations in the background when they have a website. When off, use the Enrich button on the record.",ウェブサイトを持つ新規の見込み客、商談、組織をバックグラウンドで自動的にエンリッチします。オフの場合は、レコード上の「エンリッチ」ボタンを使用します。
+"Automatically update ""Expected Deal Value"" based on the total value of associated products in a deal",商談内の関連製品の合計値に基づいて「予想商談値」を自動更新します
+Avg Deal Value,平均商談値
+Avg Ongoing Deal Value,平均進行中商談値
+Avg Time to Close a Deal,商談成約までの平均時間
+Avg Won Deal Value,平均成約商談値
+CRM Deal,CRM商談
+CRM Deal Status,CRM商談ステータス
+CRM Deal has no field {0},CRM商談にはフィールド {0} がありません
+Convert to Deal,商談に変換
+Create Deal,商談を作成
+Created Deal {0},商談 {0} を作成しました
+Deal,商談
+Deal Status,商談ステータス
+Deal Statuses,商談ステータス
+Deal Value,商談値
+Deal field overrides must be a JSON object,商談フィールドの上書きはJSONオブジェクトである必要があります
+Deal generation channel analysis,商談獲得チャネル分析
+Deal status is required,商談ステータスは必須です
+Deal value,商談値
+Deals,商談
+Deals by Ongoing & Won Stage,進行中および獲得済ステージ別商談
+Deals by Salesperson,営業担当者別商談
+Deals by Source,ソース別商談
+Deals by Stage,ステージ別商談
+Deals by Territory,テリトリー別商談
+Deals by ongoing & won stage,進行中および獲得済ステージ別商談
+Deals by salesperson,営業担当者別商談
+Deals by source,ソース別商談
+Deals by stage,ステージ別商談
+Deals by territory,テリトリー別商談
+Expected Deal Value,予想商談値
+"It will make deal's ""Expected Closure Date"" & ""Expected Deal Value"" mandatory to get accurate forecasting insights",正確な予測インサイトを得るために、商談の「予定完了日」と「予想商談金額」が必須になります
+Knowledge Base,ナレッジベース
+Knowledge Base Contributor,ナレッジベース貢献者
+Knowledge Base Editor,ナレッジベース編集者
+Knowledge Bases,ナレッジベース
+Knowledge base title is required.,ナレッジベースのタイトルは必須です。
+"Knowledge bases this agent can search. Anyone who can use the agent can read them, whatever their own access.",このエージェントが検索できるナレッジベース。エージェントを使用できるすべてのユーザーは、自身のアクセス権に関わらず、それらを読み取ることができます。
+Knowledge search requires at least one knowledge base.,知識検索には、少なくとも1つのナレッジベースが必要です。
+Lead {0} is already converted to Deal {1},見込み客 {0} はすでに商談 {1} に変換されています
+"Makes ""Expected Closure Date"" and ""Expected Deal Value"" mandatory for deal value forecasting",商談予測のために「予想完了日」と「予想商談金額」を必須にします
+My Open Deals,自分のオープンな商談
+New Deal,新規商談
+No Knowledge Base,ナレッジベースなし
+Not allowed to add contact to Deal,商談への連絡先の追加が許可されていません
+Not allowed to convert Lead to Deal,見込み客から商談への変換が許可されていません
+Not allowed to remove contact from Deal,商談からの連絡先の削除が許可されていません
+Not allowed to set primary contact for Deal,商談のプライマリー連絡先の設定が許可されていません
+Reply from contact,お客様からの返信
+Set an embedding model in Flow Knowledge Settings before adding knowledge bases or sources.,ナレッジベースまたはソースを追加する前に、フロー知識設定で埋め込みモデルを設定してください。
+Shown to the agent: what this knowledge base contains and when to search it. Helps the agent decide whether to use it.,エージェントに表示されます: このナレッジベースに何が含まれ、いつ検索するか。エージェントがそれを使用するかどうかを決定するのに役立ちます。
+Ticket #{0}: We've received your request,チケット #{0}：お問い合わせを受け付けました
+Use New Deal to create a deal for this contact.,「新規商談」を使用して、この連絡先の商談を作成します。
+Use New Deal to create a deal for this organization.,「新規商談」を使用して、この組織の商談を作成します。
+Won Deals,獲得した商談

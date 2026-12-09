@@ -4,6 +4,29 @@ All notable changes to this project are recorded here.
 
 ## [Unreleased]
 
+### Added (2026-12-09 Lifegence Cloud standard apps)
+- New version-16 sets for the standard apps of Lifegence Cloud: Frappe CRM,
+  Helpdesk, Telephony, Wiki, LMS, Insights, Builder and Payments. CRM and
+  Helpdesk follow the POTs of the versions running on our servers; Telephony,
+  Wiki and Payments ship no POT, so theirs were generated with
+  `bench generate-pot-file`.
+- Strings identical to frappe/erpnext/hrms entries reuse those translations;
+  the rest (about 7,800) were drafted with Gemini 2.5 Flash and flagged fuzzy.
+  Entries that failed the placeholder check stay untranslated.
+- `lifegence_cloud_extra`: strings these apps show but do not list in their
+  POTs (DocType labels, front-end strings, newer versions), collected from a
+  local bench with the full app set. Add-only.
+- Sets for Lifegence's own apps (EventMeet, Lifegence Drive, Scanner,
+  Marketing, Process Builder, the AI agent layer, SupplyGraph, the Japanese
+  compliance and workplace apps, Chat Translate) that fill strings missing from
+  the apps' own translations, written by hand. Product names, codes and naming
+  series are left as they are.
+- `translations/overrides/version-16.csv`: ナレッジベース (not 知識ベース),
+  商談 for CRM deals, and the Helpdesk acknowledgement subject.
+- Shipped file rebuilt: 35,489 entries (was 26,982). Five existing entries
+  changed through load order (for example Capitalize → 大文字に変換).
+- Review by Japanese users still to come.
+
 ### Changed (2026-11-24 version-16 refresh)
 - Merged the version-16 sets with the current upstream version-16 POTs
   (frappe, erpnext, hrms, healthcare; lending from version-16-hotfix). Upstream

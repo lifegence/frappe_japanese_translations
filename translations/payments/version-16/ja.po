@@ -1,0 +1,906 @@
+# Translations template for Payments.
+# Copyright (C) 2026 Frappe Technologies
+# This file is distributed under the same license as the Payments project.
+# Automatically generated, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Payments VERSION\n"
+"Report-Msgid-Bugs-To: hello@frappe.io\n"
+"POT-Creation-Date: 2026-12-09 05:33+0000\n"
+"PO-Revision-Date: 2026-12-09 05:33+0000\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: none\n"
+"Language: ja\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.18.0\n"
+
+#. Label of the online_passkey (Password) field in DocType 'Mpesa Settings'
+#: payments/payment_gateways/doctype/mpesa_settings/mpesa_settings.json:65
+#, fuzzy
+msgid " Online PassKey"
+msgstr " オンラインパスキー"
+
+#. Label of the api_key (Password) field in DocType 'Paymob Settings'
+#. Label of the api_key (Data) field in DocType 'Razorpay Settings'
+#: payments/payment_gateways/doctype/paymob_settings/paymob_settings.json:32
+#: payments/payment_gateways/doctype/razorpay_settings/razorpay_settings.json:26
+#, fuzzy
+msgid "API Key"
+msgstr "APIキー"
+
+#. Label of the api_password (Password) field in DocType 'PayPal Settings'
+#: payments/payment_gateways/doctype/paypal_settings/paypal_settings.json:54
+#, fuzzy
+msgid "API Password"
+msgstr "APIパスワード"
+
+#. Label of the api_secret (Password) field in DocType 'Razorpay Settings'
+#: payments/payment_gateways/doctype/razorpay_settings/razorpay_settings.json:54
+#, fuzzy
+msgid "API Secret"
+msgstr "APIシークレット"
+
+#. Label of the api_username (Data) field in DocType 'PayPal Settings'
+#: payments/payment_gateways/doctype/paypal_settings/paypal_settings.json:26
+#, fuzzy
+msgid "API Username"
+msgstr "APIユーザー名"
+
+#. Label of the access_token (Data) field in DocType 'GoCardless Settings'
+#: payments/payment_gateways/doctype/gocardless_settings/gocardless_settings.json:33
+#, fuzzy
+msgid "Access Token"
+msgstr "アクセストークン"
+
+#: payments/payment_gateways/doctype/paymob_settings/paymob_settings.js:23
+#, fuzzy
+msgid "Access Token Updated"
+msgstr "アクセストークンが更新されました"
+
+#. Label of the account_balance (Long Text) field in DocType 'Mpesa Settings'
+#: payments/payment_gateways/doctype/mpesa_settings/mpesa_settings.json:82
+msgid "Account Balance"
+msgstr "残高"
+
+#: payments/payment_gateways/doctype/mpesa_settings/account_balance.html:6
+msgid "Account Type"
+msgstr "勘定科目タイプ"
+
+#. Name of a role
+#: payments/payment_gateways/doctype/mpesa_settings/mpesa_settings.json:133
+#: payments/payment_gateways/doctype/paymob_settings/paymob_settings.json:125
+#, fuzzy
+msgid "Accounts Manager"
+msgstr "経理マネージャー"
+
+#. Name of a role
+#: payments/payment_gateways/doctype/mpesa_settings/mpesa_settings.json:145
+#: payments/payment_gateways/doctype/paymob_settings/paymob_settings.json:135
+#, fuzzy
+msgid "Accounts User"
+msgstr "経理ユーザー"
+
+#: payments/overrides/payment_webform.py:23
+#, fuzzy
+msgid "Amount must be greater than 0."
+msgstr "金額は0より大きくなければなりません。"
+
+#: payments/templates/pages/stripe_checkout.html:52
+#, fuzzy
+msgid "An error occured during the payment process. Please contact us."
+msgstr "支払い処理中にエラーが発生しました。お問い合わせください。"
+
+#: payments/payment_gateways/doctype/mpesa_settings/account_balance.html:8
+#, fuzzy
+msgid "Available Balance"
+msgstr "利用可能残高"
+
+#: payments/payment_gateways/doctype/mpesa_settings/account_balance.html:2
+#, fuzzy
+msgid "Balance Details"
+msgstr "残高詳細"
+
+#. Name of a DocType
+#: payments/payment_gateways/doctype/braintree_settings/braintree_settings.json:240
+#, fuzzy
+msgid "Braintree Settings"
+msgstr "Braintree設定"
+
+#. Label of the business_shortcode (Data) field in DocType 'Mpesa Settings'
+#: payments/payment_gateways/doctype/mpesa_settings/mpesa_settings.json:94
+#, fuzzy
+msgid "Business Shortcode"
+msgstr "ビジネスショートコード"
+
+#: payments/templates/pages/stripe_checkout.html:43
+#, fuzzy
+msgid "Card Details"
+msgstr "カード詳細"
+
+#. Description of the 'Use Sandbox' (Check) field in DocType 'PayPal Settings'
+#: payments/payment_gateways/doctype/paypal_settings/paypal_settings.json:102
+#, fuzzy
+msgid "Check this if you are testing your payment using the Sandbox API"
+msgstr "サンドボックスAPIを使用して支払いをテストする場合は、これをチェックしてください"
+
+#: payments/payment_gateways/doctype/razorpay_settings/razorpay_settings.js:6
+#, fuzzy
+msgid "Clear"
+msgstr "クリア"
+
+#. Label of the consumer_key (Data) field in DocType 'Mpesa Settings'
+#: payments/payment_gateways/doctype/mpesa_settings/mpesa_settings.json:35
+#, fuzzy
+msgid "Consumer Key"
+msgstr "コンシューマーキー"
+
+#. Label of the consumer_secret (Password) field in DocType 'Mpesa Settings'
+#: payments/payment_gateways/doctype/mpesa_settings/mpesa_settings.json:42
+#, fuzzy
+msgid "Consumer Secret"
+msgstr "コンシューマーシークレット"
+
+#: payments/templates/pages/payment-cancel.html:13
+#: payments/templates/pages/payment-failed.html:13
+#: payments/templates/pages/payment-success.html:17
+msgid "Continue"
+msgstr "続行"
+
+#: payments/payment_gateways/doctype/razorpay_settings/razorpay_settings.py:570
+#, fuzzy
+msgid "Controller method get_razorpay_order missing"
+msgstr "コントローラーメソッド get_razorpay_order が見つかりません"
+
+#: payments/payment_gateways/doctype/paymob_settings/paymob_settings.py:155
+#, fuzzy
+msgid "Could not create Paymob order"
+msgstr "Paymob注文を作成できませんでした"
+
+#: payments/payment_gateways/doctype/razorpay_settings/razorpay_settings.py:571
+#, fuzzy
+msgid "Could not create Razorpay order. Please contact Administrator"
+msgstr "Razorpay注文を作成できませんでした。管理者にお問い合わせください"
+
+#: payments/payment_gateways/doctype/razorpay_settings/razorpay_settings.py:365
+#, fuzzy
+msgid "Could not create razorpay order"
+msgstr "Razorpay注文を作成できませんでした"
+
+#: payments/payment_gateways/doctype/paymob_settings/paymob_settings.py:112
+#, fuzzy
+msgid "Could not generate Paymob payment URL"
+msgstr "Paymob支払いURLを生成できませんでした"
+
+#. Label of the credentials_section (Section Break) field in DocType 'Paymob
+#. Settings'
+#: payments/payment_gateways/doctype/paymob_settings/paymob_settings.json:26
+#, fuzzy
+msgid "Credentials"
+msgstr "認証情報"
+
+#: payments/payment_gateways/doctype/mpesa_settings/account_balance.html:7
+#, fuzzy
+msgid "Current Balance"
+msgstr "現在残高"
+
+#. Label of the disabled (Check) field in DocType 'GoCardless Mandate'
+#: payments/payment_gateways/doctype/gocardless_mandate/gocardless_mandate.json:18
+msgid "Disabled"
+msgstr "無効"
+
+#: payments/templates/pages/stripe_checkout.html:36
+msgid "Email"
+msgstr "メール"
+
+#: payments/payment_gateways/doctype/mpesa_settings/mpesa_settings.py:263
+msgid "Error"
+msgstr "エラー"
+
+#: payments/utils/utils.py:11
+#, fuzzy
+msgid "Expired Token"
+msgstr "期限切れトークン"
+
+#. Label of the expires_in (Datetime) field in DocType 'Paymob Settings'
+#: payments/payment_gateways/doctype/paymob_settings/paymob_settings.json:86
+#, fuzzy
+msgid "Expires In"
+msgstr "有効期限まで"
+
+#: payments/payment_gateways/doctype/paymob_settings/paymob_settings.py:139
+#, fuzzy
+msgid "Failed to create order in Paymob"
+msgstr "Paymobでの注文作成に失敗しました"
+
+#: payments/payment_gateways/doctype/paymob_settings/paymob_settings.py:103
+#, fuzzy
+msgid "Failed to retrieve payment token from Paymob"
+msgstr "Paymobからの支払いトークンの取得に失敗しました"
+
+#: payments/payment_gateways/doctype/paypal_settings/paypal_settings.py:452
+#, fuzzy
+msgid "Failed while amending subscription"
+msgstr "サブスクリプションの修正中に失敗しました"
+
+#: payments/payment_gateways/doctype/stripe_settings/stripe_settings.py:188
+#, python-brace-format, fuzzy
+msgid "For currency {0}, the minimum transaction amount should be {1}"
+msgstr "通貨 {0} の場合、最低取引金額は {1} でなければなりません"
+
+#: payments/payment_gateways/doctype/paytm_settings/paytm_settings.js:7
+#, python-brace-format, fuzzy
+msgid "For more information, {0}."
+msgstr "詳細については、{0} を参照してください。"
+
+#. Label of the gateway (Data) field in DocType 'Payment Gateway'
+#: payments/payments/doctype/payment_gateway/payment_gateway.json:18
+#, fuzzy
+msgid "Gateway"
+msgstr "ゲートウェイ"
+
+#. Label of the gateway_controller (Dynamic Link) field in DocType 'Payment
+#. Gateway'
+#: payments/payments/doctype/payment_gateway/payment_gateway.json:31
+#, fuzzy
+msgid "Gateway Controller"
+msgstr "ゲートウェイコントローラー"
+
+#. Label of the gateway_settings (Link) field in DocType 'Payment Gateway'
+#: payments/payments/doctype/payment_gateway/payment_gateway.json:25
+#, fuzzy
+msgid "Gateway Settings"
+msgstr "ゲートウェイ設定"
+
+#: payments/payment_gateways/doctype/paymob_settings/paymob_settings.js:6
+#, fuzzy
+msgid "Get Access Token"
+msgstr "アクセストークンの取得"
+
+#. Label of the get_account_balance (Button) field in DocType 'Mpesa Settings'
+#: payments/payment_gateways/doctype/mpesa_settings/mpesa_settings.json:88
+#, fuzzy
+msgid "Get Account Balance"
+msgstr "口座残高の取得"
+
+#: payments/payment_gateways/doctype/paymob_settings/paymob_settings.js:17
+#, fuzzy
+msgid "Getting Access Token ..."
+msgstr "アクセストークンを取得中..."
+
+#. Label of the gocardless_customer (Data) field in DocType 'GoCardless
+#. Mandate'
+#: payments/payment_gateways/doctype/gocardless_mandate/gocardless_mandate.json:32
+#, fuzzy
+msgid "GoCardless Customer"
+msgstr "GoCardless顧客"
+
+#. Name of a DocType
+#: payments/payment_gateways/doctype/gocardless_mandate/gocardless_mandate.json:41
+#, fuzzy
+msgid "GoCardless Mandate"
+msgstr "GoCardless委任"
+
+#. Name of a DocType
+#: payments/payment_gateways/doctype/gocardless_settings/gocardless_settings.json:57
+#, fuzzy
+msgid "GoCardless Settings"
+msgstr "GoCardless設定"
+
+#. Label of the hmac (Password) field in DocType 'Paymob Settings'
+#: payments/payment_gateways/doctype/paymob_settings/paymob_settings.json:46
+#, fuzzy
+msgid "HMAC"
+msgstr "HMAC"
+
+#. Label of the header_img (Attach Image) field in DocType 'Braintree
+#. Settings'
+#. Label of the header_img (Attach Image) field in DocType 'GoCardless
+#. Settings'
+#. Label of the header_img (Attach Image) field in DocType 'Stripe Settings'
+#: payments/payment_gateways/doctype/braintree_settings/braintree_settings.json:211
+#: payments/payment_gateways/doctype/gocardless_settings/gocardless_settings.json:50
+#: payments/payment_gateways/doctype/stripe_settings/stripe_settings.json:190
+#, fuzzy
+msgid "Header Image"
+msgstr "ヘッダー画像"
+
+#. Label of the iframe (Data) field in DocType 'Paymob Settings'
+#: payments/payment_gateways/doctype/paymob_settings/paymob_settings.json:74
+#, fuzzy
+msgid "Iframe"
+msgstr "Iframe"
+
+#: payments/payment_gateways/doctype/paypal_settings/paypal_settings.py:491
+#, fuzzy
+msgid "In Valid Request"
+msgstr "無効なリクエスト"
+
+#. Label of the industry_type_id (Data) field in DocType 'Paytm Settings'
+#: payments/payment_gateways/doctype/paytm_settings/paytm_settings.json:61
+#, fuzzy
+msgid "Industry Type ID"
+msgstr "業界タイプID"
+
+#. Label of the initiator_name (Data) field in DocType 'Mpesa Settings'
+#: payments/payment_gateways/doctype/mpesa_settings/mpesa_settings.json:71
+#, fuzzy
+msgid "Initiator Name"
+msgstr "イニシエータ名"
+
+#: payments/payment_gateways/doctype/mpesa_settings/mpesa_settings.py:159
+#, fuzzy
+msgid "Invalid Checkout Request ID"
+msgstr "無効なチェックアウト要求ID"
+
+#: payments/payment_gateways/doctype/mpesa_settings/mpesa_settings.py:273
+#, fuzzy
+msgid "Invalid Conversation ID"
+msgstr "無効な会話ID"
+
+#: payments/payment_gateways/doctype/paymob_settings/paymob_settings.py:172
+#, fuzzy
+msgid "Invalid HMAC"
+msgstr "無効なHMAC"
+
+#: payments/payment_gateways/doctype/razorpay_settings/razorpay_settings.py:659
+#, fuzzy
+msgid "Invalid Subscription"
+msgstr "無効なサブスクリプション"
+
+#: payments/templates/pages/paytm_checkout.py:31
+#: payments/templates/pages/razorpay_checkout.py:48
+#, fuzzy
+msgid "Invalid Token"
+msgstr "無効なトークン"
+
+#: payments/payment_gateways/doctype/paypal_settings/paypal_settings.py:171
+#, fuzzy
+msgid "Invalid payment gateway credentials"
+msgstr "無効な決済ゲートウェイ認証情報"
+
+#: payments/payment_gateways/doctype/mpesa_settings/mpesa_settings.py:142
+#, fuzzy
+msgid ""
+"Issue detected with Mpesa configuration, check the error logs for more "
+"details"
+msgstr "Mpesa設定で問題が検出されました。詳細はエラーログを確認してください"
+
+#: payments/payment_gateways/doctype/stripe_settings/stripe_settings.py:213
+#: payments/payment_gateways/stripe_integration.py:30
+#, fuzzy
+msgid ""
+"It seems that there is an issue with the server's stripe configuration. In "
+"case of failure, the amount will get refunded to your account."
+msgstr "サーバーのStripe設定に問題があるようです。失敗した場合、金額はアカウントに返金されます。"
+
+#: payments/templates/pages/stripe_checkout.html:29
+#, fuzzy
+msgid "John Doe"
+msgstr "John Doe"
+
+#: payments/templates/pages/gocardless_checkout.html:13
+#, fuzzy
+msgid "Loading Payment System"
+msgstr "支払いシステムの読み込み中"
+
+#: payments/templates/pages/braintree_checkout.py:48
+#: payments/templates/pages/gocardless_checkout.py:46
+#: payments/templates/pages/gocardless_confirmation.py:28
+#: payments/templates/pages/stripe_checkout.py:54
+#, fuzzy
+msgid ""
+"Looks like someone sent you to an incomplete URL. Please ask them to look "
+"into it."
+msgstr "不完全なURLにアクセスしたようです。送信元にお問い合わせください。"
+
+#: payments/payment_gateways/doctype/paypal_settings/paypal_settings.py:216
+#, fuzzy
+msgid "Looks like something is wrong with this site's Paypal configuration."
+msgstr "このサイトのPayPal設定に問題があるようです。"
+
+#: payments/utils/utils.py:41
+#, fuzzy
+msgid ""
+"Looks like something is wrong with this site's payment gateway "
+"configuration. No payment has been made."
+msgstr "このサイトの決済ゲートウェイ設定に問題があるようです。支払いは実行されませんでした。"
+
+#: payments/payment_gateways/doctype/paypal_settings/paypal_settings.py:281
+#, python-brace-format, fuzzy
+msgid ""
+"Looks like something went wrong during the transaction. Since we haven't "
+"confirmed the payment, Paypal will automatically refund you this amount. If "
+"it doesn't, please send us an email and mention the Correlation ID: {0}."
+msgstr ""
+"取引中に問題が発生したようです。支払いが確認されていないため、PayPalはこの金額を自動的に返金します。返金されない場合は、相関ID（{0}）を添えてメールでお問い合わせください。"
+
+#. Label of the mandate (Data) field in DocType 'GoCardless Mandate'
+#: payments/payment_gateways/doctype/gocardless_mandate/gocardless_mandate.json:23
+#, fuzzy
+msgid "Mandate"
+msgstr "委任"
+
+#. Description of the 'Redirect To' (Data) field in DocType 'PayPal Settings'
+#. Description of the 'Redirect To' (Data) field in DocType 'Razorpay
+#. Settings'
+#: payments/payment_gateways/doctype/paypal_settings/paypal_settings.json:131
+#: payments/payment_gateways/doctype/razorpay_settings/razorpay_settings.json:74
+#, fuzzy
+msgid "Mention transaction completion page URL"
+msgstr "取引完了ページURLを指定してください"
+
+#. Description of the 'Redirect To' (Data) field in DocType 'Paymob Settings'
+#: payments/payment_gateways/doctype/paymob_settings/paymob_settings.json:93
+#, fuzzy
+msgid ""
+"Mention transaction completion page URL\n"
+"\n"
+msgstr ""
+"トランザクション完了ページのURLを指定\n"
+"\n"
+
+#. Label of the merchant_id (Data) field in DocType 'Braintree Settings'
+#. Label of the merchant_id (Data) field in DocType 'Paytm Settings'
+#: payments/payment_gateways/doctype/braintree_settings/braintree_settings.json:91
+#: payments/payment_gateways/doctype/paytm_settings/paytm_settings.json:20
+#, fuzzy
+msgid "Merchant ID"
+msgstr "マーチャントID"
+
+#. Label of the merchant_key (Password) field in DocType 'Paytm Settings'
+#: payments/payment_gateways/doctype/paytm_settings/paytm_settings.json:29
+#, fuzzy
+msgid "Merchant Key"
+msgstr "マーチャントキー"
+
+#: payments/utils/utils.py:217
+#, fuzzy
+msgid "Missing ERPNext App"
+msgstr "ERPNextアプリがありません"
+
+#: payments/payment_gateways/doctype/paymob_settings/paymob_settings.py:164
+#, fuzzy
+msgid "Missing HMAC"
+msgstr "HMACがありません"
+
+#: payments/payment_gateways/doctype/paymob_settings/paymob_settings.py:192
+#, fuzzy
+msgid "Missing order ID"
+msgstr "注文IDがありません"
+
+#: payments/payment_gateways/doctype/paymob_settings/paymob_settings.py:69
+#, fuzzy
+msgid "Missing order ID or amount"
+msgstr "注文IDまたは金額がありません"
+
+#: payments/payment_gateways/doctype/mpesa_settings/mpesa_settings.py:143
+#, fuzzy
+msgid "Mpesa Express Error"
+msgstr "Mpesaエクスプレスエラー"
+
+#. Name of a DocType
+#: payments/payment_gateways/doctype/mpesa_settings/mpesa_settings.json:109
+#, fuzzy
+msgid "Mpesa Settings"
+msgstr "Mpesa設定"
+
+#: payments/templates/pages/stripe_checkout.html:28
+msgid "Name"
+msgstr "名前"
+
+#: payments/payment_gateways/doctype/paymob_settings/paymob_settings.py:241
+#, fuzzy
+msgid "No Integration Request found for this order"
+msgstr "この注文の統合リクエストが見つかりません"
+
+#: payments/templates/pages/braintree_checkout.html:29
+#: payments/templates/pages/stripe_checkout.html:50
+#, fuzzy
+msgid "Pay"
+msgstr "支払う"
+
+#: payments/templates/pages/gocardless_checkout.py:87
+#, python-brace-format, fuzzy
+msgid "Pay {0} {1}"
+msgstr "{0} {1} を支払う"
+
+#. Name of a DocType
+#: payments/payment_gateways/doctype/paypal_settings/paypal_settings.json:169
+#, fuzzy
+msgid "PayPal Settings"
+msgstr "PayPal設定"
+
+#: payments/templates/pages/payment-cancel.html:3
+#: payments/templates/pages/payment-cancel.html:9
+#, fuzzy
+msgid "Payment Cancelled"
+msgstr "支払いはキャンセルされました"
+
+#. Label of the payment_config (Section Break) field in DocType 'Paymob
+#. Settings'
+#: payments/payment_gateways/doctype/paymob_settings/paymob_settings.json:68
+#, fuzzy
+msgid "Payment Config"
+msgstr "支払い設定"
+
+#: payments/templates/pages/gocardless_confirmation.html:13
+#, fuzzy
+msgid "Payment Confirmation"
+msgstr "支払い確認"
+
+#: payments/templates/pages/payment-failed.html:3
+#: payments/templates/pages/payment-failed.html:9
+msgid "Payment Failed"
+msgstr "支払い失敗"
+
+#. Name of a DocType
+#: payments/payments/doctype/payment_gateway/payment_gateway.json:39
+#, fuzzy
+msgid "Payment Gateway"
+msgstr "支払ゲートウェイ"
+
+#. Label of the gateway_name (Data) field in DocType 'Braintree Settings'
+#. Label of the gateway_name (Data) field in DocType 'GoCardless Settings'
+#. Label of the payment_gateway_name (Data) field in DocType 'Mpesa Settings'
+#. Label of the gateway_name (Data) field in DocType 'Stripe Settings'
+#: payments/payment_gateways/doctype/braintree_settings/braintree_settings.json:31
+#: payments/payment_gateways/doctype/gocardless_settings/gocardless_settings.json:21
+#: payments/payment_gateways/doctype/mpesa_settings/mpesa_settings.json:27
+#: payments/payment_gateways/doctype/stripe_settings/stripe_settings.json:32
+#, fuzzy
+msgid "Payment Gateway Name"
+msgstr "決済ゲートウェイ名"
+
+#. Label of the payment_integration (Int) field in DocType 'Paymob Settings'
+#: payments/payment_gateways/doctype/paymob_settings/paymob_settings.json:80
+#, fuzzy
+msgid "Payment Integration"
+msgstr "支払い統合"
+
+#: payments/templates/pages/payment-success.html:3
+#, fuzzy
+msgid "Payment Success"
+msgstr "支払い成功"
+
+#: payments/config/desktop.py:5
+msgid "Payments"
+msgstr "支払い"
+
+#. Name of a DocType
+#: payments/payment_gateways/doctype/paymob_settings/paymob_settings.json:106
+#, fuzzy
+msgid "Paymob Settings"
+msgstr "Paymob設定"
+
+#. Name of a DocType
+#: payments/payment_gateways/doctype/paytm_settings/paytm_settings.json:72
+#, fuzzy
+msgid "Paytm Settings"
+msgstr "Paytm設定"
+
+#: payments/payment_gateways/doctype/mpesa_settings/mpesa_settings.py:263
+#, fuzzy
+msgid "Please check your configuration and try again"
+msgstr "設定を確認してもう一度お試しください"
+
+#: payments/overrides/payment_webform.py:21
+#, fuzzy
+msgid "Please select a Amount Field."
+msgstr "金額フィールドを選択してください。"
+
+#: payments/payment_gateways/doctype/gocardless_settings/gocardless_settings.py:95
+#, python-brace-format, fuzzy
+msgid ""
+"Please select another payment method. Go Cardless does not support "
+"transactions in currency '{0}'"
+msgstr "別の支払い方法を選択してください。Go Cardlessは通貨 '{0}' での取引をサポートしていません"
+
+#: payments/payment_gateways/doctype/mpesa_settings/mpesa_settings.py:27
+#, python-brace-format, fuzzy
+msgid ""
+"Please select another payment method. Mpesa does not support transactions in"
+" currency '{0}'"
+msgstr "別の支払い方法を選択してください。Mpesaは通貨 '{0}' での取引をサポートしていません"
+
+#: payments/payment_gateways/doctype/paypal_settings/paypal_settings.py:130
+#, python-brace-format, fuzzy
+msgid ""
+"Please select another payment method. PayPal does not support transactions "
+"in currency '{0}'"
+msgstr "別の支払い方法を選択してください。PayPalは通貨 '{0}' での取引をサポートしていません"
+
+#: payments/payment_gateways/doctype/paytm_settings/paytm_settings.py:37
+#, python-brace-format, fuzzy
+msgid ""
+"Please select another payment method. Paytm does not support transactions in"
+" currency '{0}'"
+msgstr "別の支払い方法を選択してください。Paytmは通貨 '{0}' での取引をサポートしていません"
+
+#: payments/payment_gateways/doctype/razorpay_settings/razorpay_settings.py:243
+#, python-brace-format, fuzzy
+msgid ""
+"Please select another payment method. Razorpay does not support transactions"
+" in currency '{0}'"
+msgstr "別の支払い方法を選択してください。Razorpayは通貨 '{0}' での取引をサポートしていません"
+
+#: payments/payment_gateways/doctype/braintree_settings/braintree_settings.py:184
+#: payments/payment_gateways/doctype/stripe_settings/stripe_settings.py:180
+#, python-brace-format, fuzzy
+msgid ""
+"Please select another payment method. Stripe does not support transactions "
+"in currency '{0}'"
+msgstr "別の支払い方法を選択してください。Stripeは通貨 '{0}' での取引をサポートしていません"
+
+#: payments/payment_gateways/doctype/mpesa_settings/mpesa_settings.js:19
+#, fuzzy
+msgid "Please set the initiator name and the security credential"
+msgstr "イニシエータ名とセキュリティ認証情報を設定してください"
+
+#. Label of the private_key (Password) field in DocType 'Braintree Settings'
+#: payments/payment_gateways/doctype/braintree_settings/braintree_settings.json:151
+#, fuzzy
+msgid "Private Key"
+msgstr "プライベートキー"
+
+#: payments/templates/includes/stripe_checkout.js:33
+msgid "Processing..."
+msgstr "処理中..."
+
+#. Label of the public_key (Data) field in DocType 'Braintree Settings'
+#. Label of the public_key (Password) field in DocType 'Paymob Settings'
+#: payments/payment_gateways/doctype/braintree_settings/braintree_settings.json:121
+#: payments/payment_gateways/doctype/paymob_settings/paymob_settings.json:39
+#, fuzzy
+msgid "Public Key"
+msgstr "パブリックキー"
+
+#. Label of the publishable_key (Data) field in DocType 'Stripe Settings'
+#: payments/payment_gateways/doctype/stripe_settings/stripe_settings.json:64
+#, fuzzy
+msgid "Publishable Key"
+msgstr "公開可能キー"
+
+#. Name of a DocType
+#: payments/payment_gateways/doctype/razorpay_settings/razorpay_settings.json:112
+#, fuzzy
+msgid "Razorpay Settings"
+msgstr "Razorpay設定"
+
+#: payments/payment_gateways/doctype/razorpay_settings/razorpay_settings.py:496
+#, fuzzy
+msgid "Razorpay Signature Verification Failed"
+msgstr "Razorpay署名検証に失敗しました"
+
+#. Label of the redirect_to (Data) field in DocType 'Paymob Settings'
+#. Label of the redirect_to (Data) field in DocType 'PayPal Settings'
+#. Label of the redirect_to (Data) field in DocType 'Razorpay Settings'
+#: payments/payment_gateways/doctype/paymob_settings/paymob_settings.json:96
+#: payments/payment_gateways/doctype/paypal_settings/paypal_settings.json:140
+#: payments/payment_gateways/doctype/razorpay_settings/razorpay_settings.json:83
+#, fuzzy
+msgid "Redirect To"
+msgstr "リダイレクト先"
+
+#. Label of the redirect_url (Data) field in DocType 'Stripe Settings'
+#: payments/payment_gateways/doctype/stripe_settings/stripe_settings.json:253
+#, fuzzy
+msgid "Redirect URL"
+msgstr "リダイレクトURL"
+
+#: payments/payment_gateways/doctype/mpesa_settings/account_balance.html:9
+#, fuzzy
+msgid "Reserved Balance"
+msgstr "予約済残高"
+
+#. Label of the sandbox (Check) field in DocType 'Mpesa Settings'
+#: payments/payment_gateways/doctype/mpesa_settings/mpesa_settings.json:56
+#, fuzzy
+msgid "Sandbox"
+msgstr "サンドボックス"
+
+#. Label of the secret_key (Password) field in DocType 'Paymob Settings'
+#. Label of the secret_key (Password) field in DocType 'Stripe Settings'
+#: payments/payment_gateways/doctype/paymob_settings/paymob_settings.json:62
+#: payments/payment_gateways/doctype/stripe_settings/stripe_settings.json:127
+#, fuzzy
+msgid "Secret Key"
+msgstr "シークレットキー"
+
+#. Label of the security_credential (Small Text) field in DocType 'Mpesa
+#. Settings'
+#: payments/payment_gateways/doctype/mpesa_settings/mpesa_settings.json:76
+#, fuzzy
+msgid "Security Credential"
+msgstr "セキュリティ認証情報"
+
+#: payments/payment_gateways/doctype/razorpay_settings/razorpay_settings.py:237
+#, fuzzy
+msgid "Seems API Key or API Secret is wrong !!!"
+msgstr "APIキーまたはAPIシークレットが間違っているようです！"
+
+#: payments/payment_gateways/doctype/stripe_settings/stripe_settings.py:174
+#, fuzzy
+msgid "Seems Publishable Key or Secret Key is wrong !!!"
+msgstr "公開可能キーまたはシークレットキーが間違っているようです！"
+
+#: payments/payment_gateways/doctype/razorpay_settings/razorpay_settings.py:381
+#, fuzzy
+msgid ""
+"Seems issue with server's razorpay config. Don't worry, in case of failure "
+"amount will get refunded to your account."
+msgstr "サーバーのRazorpay設定に問題があるようです。失敗した場合でも、金額はお客様のアカウントに返金されますのでご安心ください。"
+
+#: payments/templates/pages/paytm_checkout.py:32
+#: payments/templates/pages/razorpay_checkout.py:49
+#, fuzzy
+msgid "Seems token you are using is invalid!"
+msgstr "使用しているトークンが無効なようです！"
+
+#: payments/payment_gateways/doctype/braintree_settings/braintree_settings.py:202
+#: payments/payment_gateways/doctype/gocardless_settings/gocardless_settings.py:113
+#: payments/payment_gateways/doctype/razorpay_settings/razorpay_settings.py:379
+#: payments/payment_gateways/doctype/stripe_settings/stripe_settings.py:211
+#: payments/payment_gateways/stripe_integration.py:28
+#, fuzzy
+msgid "Server Error"
+msgstr "サーバーエラー"
+
+#. Label of the signature (Data) field in DocType 'PayPal Settings'
+#: payments/payment_gateways/doctype/paypal_settings/paypal_settings.json:82
+msgid "Signature"
+msgstr "署名"
+
+#: payments/templates/pages/braintree_checkout.py:47
+#: payments/templates/pages/gocardless_checkout.py:45
+#: payments/templates/pages/gocardless_confirmation.py:27
+#: payments/templates/pages/stripe_checkout.py:53
+#, fuzzy
+msgid "Some information is missing"
+msgstr "一部の情報が不足しています"
+
+#: payments/payment_gateways/doctype/paypal_settings/paypal_settings.py:279
+#: payments/utils/utils.py:39
+#, fuzzy
+msgid "Something went wrong"
+msgstr "問題が発生しました"
+
+#. Label of the staging (Check) field in DocType 'Paytm Settings'
+#: payments/payment_gateways/doctype/paytm_settings/paytm_settings.json:38
+#, fuzzy
+msgid "Staging"
+msgstr "ステージング"
+
+#. Name of a DocType
+#: payments/payment_gateways/doctype/stripe_settings/stripe_settings.json:283
+#, fuzzy
+msgid "Stripe Settings"
+msgstr "Stripe設定"
+
+#: payments/templates/pages/payment-success.html:9
+msgid "Success"
+msgstr "成功"
+
+#. Name of a role
+#: payments/payment_gateways/doctype/braintree_settings/braintree_settings.json:258
+#: payments/payment_gateways/doctype/gocardless_mandate/gocardless_mandate.json:53
+#: payments/payment_gateways/doctype/gocardless_settings/gocardless_settings.json:69
+#: payments/payment_gateways/doctype/mpesa_settings/mpesa_settings.json:121
+#: payments/payment_gateways/doctype/paymob_settings/paymob_settings.json:115
+#: payments/payment_gateways/doctype/paypal_settings/paypal_settings.json:188
+#: payments/payment_gateways/doctype/paytm_settings/paytm_settings.json:81
+#: payments/payment_gateways/doctype/razorpay_settings/razorpay_settings.json:131
+#: payments/payment_gateways/doctype/stripe_settings/stripe_settings.json:300
+#: payments/payments/doctype/payment_gateway/payment_gateway.json:47
+msgid "System Manager"
+msgstr "システム管理者"
+
+#: payments/payment_gateways/doctype/gocardless_settings/gocardless_settings.py:115
+#, fuzzy
+msgid ""
+"There seems to be an issue with the server's GoCardless configuration. Don't"
+" worry, in case of failure, the amount will get refunded to your account."
+msgstr "サーバーのGoCardless設定に問題が発生しているようです。失敗した場合でも、金額はお客様の口座に返金されますのでご安心ください。"
+
+#: payments/payment_gateways/doctype/braintree_settings/braintree_settings.py:204
+#, fuzzy
+msgid ""
+"There seems to be an issue with the server's braintree configuration. Don't "
+"worry, in case of failure, the amount will get refunded to your account."
+msgstr "サーバーのBraintree設定に問題が発生しているようです。失敗した場合でも、金額はお客様の口座に返金されますのでご安心ください。"
+
+#. Label of the till_number (Data) field in DocType 'Mpesa Settings'
+#: payments/payment_gateways/doctype/mpesa_settings/mpesa_settings.json:49
+#, fuzzy
+msgid "Till Number"
+msgstr "ティル番号"
+
+#. Label of the token (Password) field in DocType 'Paymob Settings'
+#: payments/payment_gateways/doctype/paymob_settings/paymob_settings.json:56
+msgid "Token"
+msgstr "トークン"
+
+#: payments/payment_gateways/doctype/mpesa_settings/mpesa_settings.py:103
+#, fuzzy
+msgid "Transaction Error"
+msgstr "トランザクションエラー"
+
+#. Label of the transaction_limit (Float) field in DocType 'Mpesa Settings'
+#: payments/payment_gateways/doctype/mpesa_settings/mpesa_settings.json:101
+#, fuzzy
+msgid "Transaction Limit"
+msgstr "トランザクション制限"
+
+#: payments/payment_gateways/doctype/mpesa_settings/account_balance.html:10
+#, fuzzy
+msgid "Uncleared Balance"
+msgstr "未決済残高"
+
+#. Label of the use_sandbox (Check) field in DocType 'Braintree Settings'
+#. Label of the use_sandbox (Check) field in DocType 'GoCardless Settings'
+#. Label of the paypal_sandbox (Check) field in DocType 'PayPal Settings'
+#: payments/payment_gateways/doctype/braintree_settings/braintree_settings.json:181
+#: payments/payment_gateways/doctype/gocardless_settings/gocardless_settings.json:45
+#: payments/payment_gateways/doctype/paypal_settings/paypal_settings.json:111
+#, fuzzy
+msgid "Use Sandbox"
+msgstr "サンドボックスを使用"
+
+#. Label of the webhooks_secret (Data) field in DocType 'GoCardless Settings'
+#: payments/payment_gateways/doctype/gocardless_settings/gocardless_settings.json:39
+#, fuzzy
+msgid "Webhooks Secret"
+msgstr "Webhookシークレット"
+
+#. Label of the website (Data) field in DocType 'Paytm Settings'
+#: payments/payment_gateways/doctype/paytm_settings/paytm_settings.json:46
+msgid "Website"
+msgstr "ウェブサイト"
+
+#: payments/overrides/payment_webform.py:71
+#, fuzzy
+msgid "You are not allowed to update this Web Form Document"
+msgstr "このウェブフォームドキュメントを更新する権限がありません"
+
+#: payments/overrides/payment_webform.py:115
+#, fuzzy
+msgid "You must login to submit this form"
+msgstr "このフォームを提出するにはログインする必要があります"
+
+#: payments/templates/pages/stripe_checkout.html:53
+#, fuzzy
+msgid "Your payment has been successfully registered."
+msgstr "支払いが正常に登録されました。"
+
+#: payments/templates/pages/payment-failed.html:11
+#, fuzzy
+msgid "Your payment has failed."
+msgstr "支払いに失敗しました。"
+
+#: payments/templates/pages/payment-cancel.html:11
+#, fuzzy
+msgid "Your payment is cancelled."
+msgstr "支払いはキャンセルされました。"
+
+#: payments/templates/pages/payment-success.html:11
+#, fuzzy
+msgid "Your payment was successfully accepted"
+msgstr "支払いが正常に受け付けられました"
+
+#: payments/utils/utils.py:211
+#, python-brace-format, fuzzy
+msgid "erpnext app is not installed. Please install it from {} or {}"
+msgstr "erpnextアプリがインストールされていません。{}または{}からインストールしてください"
+
+#: payments/templates/pages/stripe_checkout.html:37
+#, fuzzy
+msgid "john@doe.com"
+msgstr "john@doe.com"
+
+#: payments/utils/utils.py:21 payments/utils/utils.py:26
+#, python-brace-format, fuzzy
+msgid "{0} Settings not found"
+msgstr "{0}設定が見つかりません"

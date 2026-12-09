@@ -1,0 +1,6469 @@
+# Translations template for Frappe Builder.
+# Copyright (C) 2026 Frappe Technologies Pvt Ltd
+# This file is distributed under the same license as the Frappe Builder project.
+# Automatically generated, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Frappe Builder VERSION\n"
+"Report-Msgid-Bugs-To: suraj@frappe.io\n"
+"POT-Creation-Date: 2026-09-21 06:42+0000\n"
+"PO-Revision-Date: 2026-09-21 06:42+0000\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: none\n"
+"Language: ja\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.16.0\n"
+
+#: frontend/src/components/Modals/TokenManager.vue:1042
+#, fuzzy
+msgid "({0} invalid entries skipped)"
+msgstr "({0}件の無効なエントリがスキップされました)"
+
+#: frontend/src/components/Modals/TokenManager.vue:1041
+#, fuzzy
+msgid "({0} invalid entry skipped)"
+msgstr "({0}件の無効なエントリがスキップされました)"
+
+#: frontend/src/components/RouteTreeNode.vue:104
+#: frontend/src/components/RouteTreeView.vue:45
+#, fuzzy
+msgid "({0} remaining)"
+msgstr "(残り {0} 件)"
+
+#: frontend/src/components/Modals/TokenManager.vue:1047
+#, fuzzy
+msgid "({0} standard token skipped)"
+msgstr "({0}件の標準トークンがスキップされました)"
+
+#: frontend/src/components/Modals/TokenManager.vue:1048
+#, fuzzy
+msgid "({0} standard tokens skipped)"
+msgstr "({0}件の標準トークンがスキップされました)"
+
+#: frontend/src/components/ShadowHandler.vue:137
+#, fuzzy
+msgid "+ Add Shadow Layer"
+msgstr "+ シャドウレイヤーを追加"
+
+#: frontend/src/components/Settings/GlobalRedirects.vue:144
+#, fuzzy
+msgid "301 - Moved Permanently"
+msgstr "301 - 永続的に移動しました"
+
+#: frontend/src/components/Settings/GlobalRedirects.vue:145
+#, fuzzy
+msgid "302 - Found (Temporary)"
+msgstr "302 - 発見されました（一時的）"
+
+#: frontend/src/components/Settings/GlobalRedirects.vue:146
+#, fuzzy
+msgid "307 - Temporary Redirect"
+msgstr "307 - 一時リダイレクト"
+
+#: frontend/src/components/Settings/GlobalRedirects.vue:147
+#, fuzzy
+msgid "308 - Permanent Redirect"
+msgstr "308 - 永続リダイレクト"
+
+#: frontend/src/pages/PagePersonaSurvey.vue:142
+#, fuzzy
+msgid "A booking site for my clinic"
+msgstr "クリニックの予約サイト"
+
+#: frontend/src/components/Settings/GlobalDomains.vue:185
+#, fuzzy
+msgid "A record points to wrong IP: {0}"
+msgstr "レコードが誤ったIPを指しています: {0}"
+
+#: frontend/src/components/Settings/index.ts:145
+msgid "AI"
+msgstr "AI"
+
+#. Label of the ai_api_key (Password) field in DocType 'Builder Settings'
+#: builder/builder/doctype/builder_settings/builder_settings.json
+#, fuzzy
+msgid "AI API Key"
+msgstr "AI APIキー"
+
+#. Label of the ai_section (Section Break) field in DocType 'Builder Settings'
+#: builder/builder/doctype/builder_settings/builder_settings.json
+#: frontend/src/components/Settings/index.ts:146
+#, fuzzy
+msgid "AI Settings"
+msgstr "AI設定"
+
+#: builder/ai/session.py:91
+#, fuzzy
+msgid "AI session does not belong to this page"
+msgstr "AIセッションはこのページに属していません"
+
+#: builder/ai/session.py:86
+#, fuzzy
+msgid "AI session not found"
+msgstr "AIセッションが見つかりません"
+
+#. Label of the api_base (Data) field in DocType 'Builder AI Provider'
+#: builder/builder/doctype/builder_ai_provider/builder_ai_provider.json
+#, fuzzy
+msgid "API Base"
+msgstr "APIベース"
+
+#. Label of the api_key (Password) field in DocType 'Builder AI Provider'
+#: builder/builder/doctype/builder_ai_provider/builder_ai_provider.json
+#, fuzzy
+msgid "API Key"
+msgstr "APIキー"
+
+#. Description of the 'AI API Key' (Password) field in DocType 'Builder
+#. Settings'
+#: builder/builder/doctype/builder_settings/builder_settings.json
+#, fuzzy
+msgid "API key for the selected AI model provider"
+msgstr "選択されたAIモデルプロバイダーのAPIキー"
+
+#: builder/ai/api.py:640
+#, fuzzy
+msgid "API key is valid"
+msgstr "APIキーは有効です"
+
+#: frontend/src/components/BlockPropertySections/AccessibilitySection.ts:109
+#, fuzzy
+msgid "Accessibility"
+msgstr "アクセシビリティ"
+
+#. Option for the 'Status' (Select) field in DocType 'Builder AI Session'
+#: builder/builder/doctype/builder_ai_session/builder_ai_session.json
+#, fuzzy
+msgid "Active"
+msgstr "有効"
+
+#: frontend/src/components/ArrayEditor.vue:14
+#: frontend/src/components/MoreStylesPanel.vue:43
+#: frontend/src/components/ObjectEditor.vue:30
+#: frontend/src/components/PropsEditor.vue:86
+msgid "Add"
+msgstr "追加"
+
+#: frontend/src/components/MoreStylesPanel.vue:22
+#, fuzzy
+msgid "Add CSS property"
+msgstr "CSSプロパティを追加"
+
+#. Label of the set_meta_tags (Button) field in DocType 'Builder Page'
+#: builder/builder/doctype/builder_page/builder_page.json
+#, fuzzy
+msgid "Add Custom Meta Tags"
+msgstr "カスタムメタタグを追加"
+
+#: frontend/src/components/Settings/GlobalDomains.vue:80
+#, fuzzy
+msgid "Add Domain"
+msgstr "ドメインを追加"
+
+#: frontend/src/components/MoreStylesPanel.vue:168
+#, fuzzy
+msgid "Add Property"
+msgstr "プロパティを追加"
+
+#: frontend/src/components/Settings/GlobalRedirects.vue:28
+#: frontend/src/components/Settings/GlobalRedirects.vue:68
+#: frontend/src/components/Settings/GlobalRedirects.vue:69
+#, fuzzy
+msgid "Add Redirect"
+msgstr "リダイレクトを追加"
+
+#: frontend/src/components/PageClientScriptManager.vue:107
+#, fuzzy
+msgid "Add Script"
+msgstr "スクリプトを追加"
+
+#: frontend/src/components/Modals/TokenManager.vue:16
+#, fuzzy
+msgid "Add Token"
+msgstr "トークンを追加"
+
+#: frontend/src/components/DataLoaderBlock.vue:6
+#, fuzzy
+msgid "Add a block to repeat"
+msgstr "繰り返すブロックを追加"
+
+#: builder/ai/api.py:620
+#, fuzzy
+msgid "Add a model to this provider first"
+msgstr "まずこのプロバイダーにモデルを追加してください"
+
+#: frontend/src/components/Settings/PageCode.vue:7
+#, fuzzy
+msgid "Add meta tags, styles, and scripts to page head"
+msgstr "ページヘッダーにメタタグ、スタイル、スクリプトを追加"
+
+#: frontend/src/components/Settings/PageCode.vue:17
+#, fuzzy
+msgid "Add scripts to page body"
+msgstr "ページ本文にスクリプトを追加"
+
+#: frontend/src/components/Settings/GlobalCode.vue:15
+#, fuzzy
+msgid "Added to end of body. For adding scripts."
+msgstr "bodyの終了タグの前に追加されます。スクリプトの追加用です。"
+
+#: frontend/src/components/Settings/GlobalCode.vue:6
+#, fuzzy
+msgid "Added to end of head. For meta tags, styles, and scripts."
+msgstr "headの終了タグの前に追加されます。メタタグ、スタイル、スクリプト用です。"
+
+#: frontend/src/components/Templates/TemplateGallery.vue:242
+#, fuzzy
+msgid "Adding all pages..."
+msgstr "すべてのページを追加中..."
+
+#: frontend/src/components/Settings/GlobalRedirects.vue:253
+#, fuzzy
+msgid "Adding redirect..."
+msgstr "リダイレクトを追加中..."
+
+#: frontend/src/data/domains.ts:60
+#, fuzzy
+msgid "Adding {0}…"
+msgstr "{0}を追加中…"
+
+#: frontend/src/components/Settings/GlobalUsers.vue:62
+msgid "Admin"
+msgstr "管理者"
+
+#. Option for the 'Category' (Select) field in DocType 'Block Template'
+#: builder/builder/doctype/block_template/block_template.json
+#: frontend/src/components/Settings/GlobalRedirects.vue:92
+#, fuzzy
+msgid "Advanced"
+msgstr "詳細"
+
+#: frontend/src/pages/PagePersonaSurvey.vue:134
+#, fuzzy
+msgid "Agency / Freelancer"
+msgstr "代理店 / フリーランス"
+
+#: frontend/src/utils/helpers.ts:48
+#, fuzzy
+msgid "Alert"
+msgstr "アラート"
+
+#: frontend/src/components/BlockPropertySections/TypographySection.ts:148
+msgid "Align"
+msgstr "配置"
+
+#: frontend/src/components/DashboardHead.vue:35
+#: frontend/src/components/Templates/TemplateGallery.vue:65
+#, fuzzy
+msgid "All"
+msgstr "すべて"
+
+#: frontend/src/components/DashboardHead.vue:5
+#: frontend/src/components/DashboardHead.vue:6
+#: frontend/src/components/DashboardSidebar.vue:8
+#, fuzzy
+msgid "All Pages"
+msgstr "すべてのページ"
+
+#: frontend/src/components/BlockPropertySections/TransitionSection.ts:71
+#, fuzzy
+msgid "All Properties"
+msgstr "すべてのプロパティ"
+
+#: frontend/src/components/PageClientScriptManager.vue:99
+#, fuzzy
+msgid ""
+"All client scripts are executed in preview mode and on published pages."
+msgstr "すべてのクライアントスクリプトは、プレビューモードおよび公開済みページで実行されます。"
+
+#: frontend/src/components/Templates/TemplateGallery.vue:243
+#, fuzzy
+msgid "All pages added"
+msgstr "すべてのページを追加しました"
+
+#. Description of the 'Auto convert images to WebP' (Check) field in DocType
+#. 'Builder Settings'
+#: builder/builder/doctype/builder_settings/builder_settings.json
+#, fuzzy
+msgid ""
+"All the images uploaded to Canvas will be auto converted to WebP for better "
+"page performance."
+msgstr "Canvasにアップロードされたすべての画像は、ページのパフォーマンス向上のために自動的にWebPに変換されます。"
+
+#: frontend/src/components/Settings/GlobalGeneral.vue:69
+#, fuzzy
+msgid ""
+"All the images uploaded via Builder will be converted to WebP for better "
+"page performance"
+msgstr "Builder経由でアップロードされたすべての画像は、ページのパフォーマンス向上のためにWebPに変換されます"
+
+#: frontend/src/components/DashboardHead.vue:62
+#, fuzzy
+msgid "Alphabetically (A-Z)"
+msgstr "アルファベット順 (A-Z)"
+
+#: frontend/src/components/DashboardHead.vue:66
+#, fuzzy
+msgid "Alphabetically (Z-A)"
+msgstr "アルファベット逆順 (Z-A)"
+
+#: frontend/src/components/Settings/GlobalUsers.vue:184
+#, fuzzy
+msgid "Already a member: {0}"
+msgstr "すでにメンバーです: {0}"
+
+#: frontend/src/components/Settings/GlobalUsers.vue:181
+#, fuzzy
+msgid "Already invited: {0}"
+msgstr "すでに招待済みです: {0}"
+
+#: frontend/src/components/BlockPropertySections/ImageOptionsSection.ts:76
+#, fuzzy
+msgid "Alt Text"
+msgstr "代替テキスト"
+
+#. Description of the 'Favicon' (Attach Image) field in DocType 'Builder Page'
+#: builder/builder/doctype/builder_page/builder_page.json
+#, fuzzy
+msgid ""
+"An icon file with .ico extension. Should be 16 x 16 px.\n"
+"You can generate using favicon-generator.org"
+msgstr ""
+".ico拡張子のアイコンファイル。16 x 16 pxである必要があります。\n"
+"favicon-generator.orgを使用して生成できます"
+
+#. Description of the 'Favicon' (Attach Image) field in DocType 'Builder
+#. Settings'
+#: builder/builder/doctype/builder_settings/builder_settings.json
+#, fuzzy
+msgid ""
+"An icon file with .ico extension. Should be 16 x 16 px.<br>You can generate "
+"using <a href=\"https://favicon-generator.org\" target=\"_blank\">favicon-"
+"generator.org</a>"
+msgstr ""
+".ico拡張子のアイコンファイル。16 x 16 pxである必要があります。<br>生成には<a href=\"https://favicon-"
+"generator.org\" target=\"_blank\">favicon-generator.org</a>をご利用いただけます"
+
+#: frontend/src/components/Settings/index.ts:68
+#: frontend/src/components/Settings/index.ts:128
+msgid "Analytics"
+msgstr "分析"
+
+#: builder/ai/api.py:95
+#, fuzzy
+msgid "Another AI request is still processing. Please wait."
+msgstr "別のAIリクエストがまだ処理中です。お待ちください。"
+
+#. Label of the app (Select) field in DocType 'Builder Page'
+#: builder/builder/doctype/builder_page/builder_page.json
+#: frontend/src/components/Settings/PageGeneral.vue:138
+msgid "App"
+msgstr "アプリ"
+
+#: builder/export_import_standard_page.py:29
+#, fuzzy
+msgid "App {0} is not installed"
+msgstr "アプリ{0}はインストールされていません"
+
+#: frontend/src/components/Settings/GlobalGeneral.vue:46
+#: frontend/src/components/Settings/PageGeneral.vue:81
+#, fuzzy
+msgid ""
+"Appears next to the title in your browser tab. Recommended size is 32x32 px "
+"in PNG or ICO"
+msgstr "ブラウザタブのタイトルの横に表示されます。推奨サイズはPNGまたはICO形式で32x32 pxです"
+
+#: frontend/src/components/Settings/GlobalRedirects.vue:105
+#, fuzzy
+msgid "Append the original query string to the target URL"
+msgstr "元のクエリ文字列をターゲットURLに追加する"
+
+#: frontend/src/components/Settings/GlobalCode.vue:33
+#, fuzzy
+msgid "Applies to all pages"
+msgstr "すべてのページに適用"
+
+#: frontend/src/components/DashboardSidebar.vue:176
+msgid "Apps"
+msgstr "アプリ"
+
+#. Option for the 'Status' (Select) field in DocType 'Builder AI Session'
+#: builder/builder/doctype/builder_ai_session/builder_ai_session.json
+msgid "Archived"
+msgstr "アーカイブ済"
+
+#: frontend/src/components/Settings/GlobalUsers.vue:207
+#, fuzzy
+msgid "Are you sure you want to cancel the invitation to {0}?"
+msgstr "{0} への招待をキャンセルしてもよろしいですか？"
+
+#: frontend/src/stores/componentStore.ts:441
+#, fuzzy
+msgid "Are you sure you want to delete component: {0}?"
+msgstr "コンポーネントを削除してもよろしいですか: {0}?"
+
+#: frontend/src/stores/pageStore.ts:203
+#, fuzzy
+msgid "Are you sure you want to delete page: {0}?"
+msgstr "ページを削除してもよろしいですか: {0}?"
+
+#: frontend/src/components/Settings/GlobalRedirects.vue:271
+#, fuzzy
+msgid "Are you sure you want to delete the redirect from \"{0}\" to \"{1}\"?"
+msgstr "\"{0}\" から \"{1}\" へのリダイレクトを削除してもよろしいですか？"
+
+#: frontend/src/components/DashboardSidebar.vue:236
+#, fuzzy
+msgid ""
+"Are you sure you want to delete this folder? All the pages under this folder"
+" will be visible under \"All Pages\""
+msgstr "このフォルダーを削除してもよろしいですか？このフォルダー下のすべてのページは「すべてのページ」に表示されます"
+
+#: frontend/src/components/Settings/GlobalRedirects.vue:272
+#, fuzzy
+msgid "Are you sure you want to delete this redirect?"
+msgstr "このリダイレクトを削除してもよろしいですか？"
+
+#: frontend/src/components/Modals/TokenManager.vue:808
+#, fuzzy
+msgid "Are you sure you want to delete {0} token?"
+msgstr "{0} トークンを削除してもよろしいですか？"
+
+#: frontend/src/components/Modals/TokenManager.vue:809
+#, fuzzy
+msgid "Are you sure you want to delete {0} tokens?"
+msgstr "{0} トークンを削除してもよろしいですか？"
+
+#: frontend/src/stores/canvasStore.ts:198
+#, fuzzy
+msgid "Are you sure you want to exit without saving?"
+msgstr "保存せずに終了してもよろしいですか？"
+
+#: builder/builder/doctype/builder_settings/builder_settings.js:72
+#, fuzzy
+msgid "Are you sure you want to replace {0} with {1}?"
+msgstr "{0} を {1} に置き換えてもよろしいですか？"
+
+#: frontend/src/components/BlockContextMenuOptions/index.ts:197
+#, fuzzy
+msgid "Are you sure you want to reset?"
+msgstr "リセットしてもよろしいですか？"
+
+#: frontend/src/stores/pageStore.ts:304
+#, fuzzy
+msgid ""
+"Are you sure you want to unpublish \"{0}\"? It will no longer be accessible "
+"on the website."
+msgstr "\"{0}\" の公開を解除してもよろしいですか？ウェブサイトでアクセスできなくなります。"
+
+#: frontend/src/components/BlockPropertySections/AccessibilitySection.ts:49
+#, fuzzy
+msgid "Aria Label"
+msgstr "ARIAラベル"
+
+#: frontend/src/components/PropsPopoverContent.vue:171
+msgid "Array"
+msgstr "配列"
+
+#: builder/ai/agent/pending.py:114
+#, fuzzy
+msgid "At least one field is required"
+msgstr "少なくとも1つのフィールドが必要です"
+
+#: frontend/src/components/PageClientScriptManager.vue:88
+#: frontend/src/components/PageClientScriptManager.vue:91
+#, fuzzy
+msgid "Attach Script"
+msgstr "スクリプトを添付"
+
+#: frontend/src/components/Controls/SearchBlock.vue:228
+#, fuzzy
+msgid "Attributes"
+msgstr "属性"
+
+#. Label of the authenticated_access (Check) field in DocType 'Builder Page'
+#: builder/builder/doctype/builder_page/builder_page.json
+#, fuzzy
+msgid "Authenticated Access"
+msgstr "認証されたアクセス"
+
+#: frontend/src/components/BackgroundHandler.vue:303
+#: frontend/src/components/BlockGridLayoutHandler.vue:13
+#: frontend/src/components/BlockPositionHandler.vue:11
+#: frontend/src/components/BlockPropertySections/StyleSection.ts:29
+#: frontend/src/components/DimensionInput.vue:9
+msgid "Auto"
+msgstr "自動"
+
+#. Label of the auto_convert_images_to_webp (Check) field in DocType 'Builder
+#. Settings'
+#: builder/builder/doctype/builder_settings/builder_settings.json
+#: frontend/src/components/Settings/GlobalGeneral.vue:67
+#, fuzzy
+msgid "Auto convert images to WebP"
+msgstr "画像を自動的にWebPに変換"
+
+#: frontend/src/components/Settings/GlobalDomains.vue:160
+#, fuzzy
+msgid "Automatically follows server IP changes. Best choice for subdomains."
+msgstr "サーバーIPの変更に自動的に追従します。サブドメインに最適です。"
+
+#: frontend/src/components/BlockPropertySections/VideoOptionsSection.ts:58
+#, fuzzy
+msgid "Autoplay"
+msgstr "自動再生"
+
+#: frontend/src/components/Templates/TemplatePreview.vue:7
+#: frontend/src/pages/PagePersonaSurvey.vue:27
+#, fuzzy
+msgid "Back"
+msgstr "戻る"
+
+#: frontend/src/pages/PagePreview.vue:156
+#, fuzzy
+msgid "Back to Builder"
+msgstr "Builderに戻る"
+
+#: frontend/src/components/MainMenu.vue:52
+#, fuzzy
+msgid "Back to Dashboard"
+msgstr "ダッシュボードに戻る"
+
+#: builder/www/404.html:27
+#, fuzzy
+msgid "Back to Home"
+msgstr "ホームに戻る"
+
+#: frontend/src/components/Templates/TemplateGallery.vue:18
+#, fuzzy
+msgid "Back to all templates"
+msgstr "すべてのテンプレートに戻る"
+
+#: frontend/src/pages/PagePreview.vue:8
+#, fuzzy
+msgid "Back to builder"
+msgstr "ビルダーに戻る"
+
+#: frontend/src/components/BackgroundHandler.vue:11
+#, fuzzy
+msgid "Background"
+msgstr "背景"
+
+#: frontend/src/components/BlockPropertySections/TransitionSection.ts:74
+#, fuzzy
+msgid "Background Only"
+msgstr "背景のみ"
+
+#. Description of the 'API Base' (Data) field in DocType 'Builder AI Provider'
+#: builder/builder/doctype/builder_ai_provider/builder_ai_provider.json
+#, fuzzy
+msgid "Base URL for an OpenAI-compatible gateway. Leave empty for OpenRouter."
+msgstr "OpenAI互換ゲートウェイのベースURL。OpenRouterの場合は空のままにしてください。"
+
+#. Option for the 'Category' (Select) field in DocType 'Block Template'
+#: builder/builder/doctype/block_template/block_template.json
+msgid "Basic"
+msgstr "基本"
+
+#. Option for the 'Category' (Select) field in DocType 'Block Template'
+#: builder/builder/doctype/block_template/block_template.json
+#, fuzzy
+msgid "Basic Forms"
+msgstr "基本フォーム"
+
+#: frontend/src/utils/fontManager.ts:26
+#, fuzzy
+msgid "Black"
+msgstr "黒"
+
+#: frontend/src/components/Templates/TemplatePageGrid.vue:12
+#, fuzzy
+msgid "Blank Page"
+msgstr "白紙のページ"
+
+#. Label of the block (JSON) field in DocType 'Block Template'
+#. Label of the block (Long Text) field in DocType 'Builder Component'
+#: builder/builder/doctype/block_template/block_template.json
+#: builder/builder/doctype/builder_component/builder_component.json
+#, fuzzy
+msgid "Block"
+msgstr "ブロック"
+
+#: frontend/src/components/PageScript.vue:108
+#, fuzzy
+msgid "Block CSS"
+msgstr "ブロックCSS"
+
+#: frontend/src/pages/PageBuilder.vue:226
+#, fuzzy
+msgid "Block Client Script"
+msgstr "ブロッククライアントスクリプト"
+
+#. Label of the block_id (Data) field in DocType 'Builder AI Message'
+#: builder/builder/doctype/builder_ai_message/builder_ai_message.json
+#, fuzzy
+msgid "Block ID"
+msgstr "ブロックID"
+
+#: frontend/src/components/PageScript.vue:96
+#, fuzzy
+msgid "Block JavaScript"
+msgstr "ブロックJavaScript"
+
+#: frontend/src/components/PageScript.vue:33
+#, fuzzy
+msgid "Block Props"
+msgstr "ブロックプロパティ"
+
+#. Name of a DocType
+#: builder/builder/doctype/block_template/block_template.json
+#, fuzzy
+msgid "Block Template"
+msgstr "ブロックテンプレート"
+
+#: frontend/src/components/PageScript.vue:205
+#, fuzzy
+msgid "Block Template Client Script"
+msgstr "ブロックテンプレートクライアントスクリプト"
+
+#: frontend/src/components/PageScript.vue:205
+#, fuzzy
+msgid "Block Template Data Script"
+msgstr "ブロックテンプレートデータスクリプト"
+
+#: frontend/src/stores/blockTemplateStore.ts:94
+#, fuzzy
+msgid "Block template saved!"
+msgstr "ブロックテンプレートを保存しました！"
+
+#. Label of the blocks (Long Text) field in DocType 'Builder Page'
+#: builder/builder/doctype/builder_page/builder_page.json
+#, fuzzy
+msgid "Blocks"
+msgstr "ブロック"
+
+#: frontend/src/components/ShadowHandler.vue:159
+#, fuzzy
+msgid "Blur"
+msgstr "ぼかし"
+
+#: frontend/src/components/LeftPanelTabs/index.ts:87
+#, fuzzy
+msgid "Bob AI"
+msgstr "Bob AI"
+
+#. Label of the body_html (Code) field in DocType 'Builder Page'
+#. Label of the body_html (Code) field in DocType 'Builder Settings'
+#: builder/builder/doctype/builder_page/builder_page.json
+#: builder/builder/doctype/builder_settings/builder_settings.json
+#, fuzzy
+msgid "Body HTML"
+msgstr "Body HTML"
+
+#: frontend/src/utils/fontManager.ts:24
+#, fuzzy
+msgid "Bold"
+msgstr "太字"
+
+#: frontend/src/components/PropsPopoverContent.vue:169
+#, fuzzy
+msgid "Boolean"
+msgstr "真偽値"
+
+#: frontend/src/components/BlockPropertySections/StyleSection.ts:120
+#, fuzzy
+msgid "Border Color"
+msgstr "ボーダーの色"
+
+#: frontend/src/components/BlockPropertySections/StyleSection.ts:162
+#, fuzzy
+msgid "Border Style"
+msgstr "ボーダーのスタイル"
+
+#: frontend/src/components/BlockPropertySections/StyleSection.ts:145
+#, fuzzy
+msgid "Border Width"
+msgstr "ボーダーの幅"
+
+#: frontend/src/components/BlockPositionHandler.vue:61
+msgid "Bottom"
+msgstr "下部"
+
+#: frontend/src/components/BlockGridLayoutHandler.vue:137
+#: frontend/src/components/BlockGridLayoutHandler.vue:200
+#, fuzzy
+msgid "Bottom Center"
+msgstr "下中央"
+
+#: frontend/src/components/BlockGridLayoutHandler.vue:141
+#: frontend/src/components/BlockGridLayoutHandler.vue:204
+#, fuzzy
+msgid "Bottom Left"
+msgstr "左下"
+
+#: frontend/src/components/BlockGridLayoutHandler.vue:133
+#: frontend/src/components/BlockGridLayoutHandler.vue:196
+#, fuzzy
+msgid "Bottom Right"
+msgstr "右下"
+
+#: frontend/src/components/BuilderCommandPalette.vue:87
+#, fuzzy
+msgid "Browse all settings"
+msgstr "すべての設定を参照"
+
+#. Name of a DocType
+#: builder/builder/doctype/builder_ai_memory/builder_ai_memory.json
+#, fuzzy
+msgid "Builder AI Memory"
+msgstr "Builder AIメモリ"
+
+#. Name of a DocType
+#: builder/builder/doctype/builder_ai_message/builder_ai_message.json
+#, fuzzy
+msgid "Builder AI Message"
+msgstr "Builder AIメッセージ"
+
+#. Name of a DocType
+#: builder/builder/doctype/builder_ai_model/builder_ai_model.json
+#, fuzzy
+msgid "Builder AI Model"
+msgstr "Builder AIモデル"
+
+#. Name of a DocType
+#: builder/builder/doctype/builder_ai_provider/builder_ai_provider.json
+#, fuzzy
+msgid "Builder AI Provider"
+msgstr "Builder AIプロバイダー"
+
+#. Name of a DocType
+#: builder/builder/doctype/builder_ai_session/builder_ai_session.json
+#, fuzzy
+msgid "Builder AI Session"
+msgstr "Builder AIセッション"
+
+#. Name of a DocType
+#: builder/builder/doctype/builder_client_script/builder_client_script.json
+#, fuzzy
+msgid "Builder Client Script"
+msgstr "Builderクライアントスクリプト"
+
+#. Name of a DocType
+#: builder/builder/doctype/builder_component/builder_component.json
+#, fuzzy
+msgid "Builder Component"
+msgstr "Builderコンポーネント"
+
+#. Name of a DocType
+#: builder/builder/doctype/builder_page/builder_page.json
+#, fuzzy
+msgid "Builder Page"
+msgstr "Builderページ"
+
+#. Name of a DocType
+#: builder/builder/doctype/builder_page_click/builder_page_click.json
+#, fuzzy
+msgid "Builder Page Click"
+msgstr "ビルダーページクリック"
+
+#. Name of a DocType
+#: builder/builder/doctype/builder_page_client_script/builder_page_client_script.json
+#, fuzzy
+msgid "Builder Page Client Script"
+msgstr "ビルダーページクライアントスクリプト"
+
+#: builder/builder/doctype/builder_settings/builder_settings.js:20
+#, fuzzy
+msgid "Builder Page Filter"
+msgstr "ビルダーページフィルター"
+
+#. Name of a DocType
+#: builder/builder/doctype/builder_project_folder/builder_project_folder.json
+#, fuzzy
+msgid "Builder Project Folder"
+msgstr "ビルダープロジェクトフォルダー"
+
+#. Label of the builder_script (Link) field in DocType 'Builder Page Client
+#. Script'
+#: builder/builder/doctype/builder_page_client_script/builder_page_client_script.json
+#, fuzzy
+msgid "Builder Script"
+msgstr "ビルダー脚本"
+
+#. Name of a DocType
+#: builder/builder/doctype/builder_settings/builder_settings.json
+#: frontend/src/components/BuilderToolbar.vue:39
+#, fuzzy
+msgid "Builder Settings"
+msgstr "ビルダー設定"
+
+#. Name of a DocType
+#: builder/builder/doctype/builder_snapshot/builder_snapshot.json
+#, fuzzy
+msgid "Builder Snapshot"
+msgstr "ビルダーのスナップショット"
+
+#. Name of a DocType
+#: builder/builder/doctype/builder_token/builder_token.json
+#, fuzzy
+msgid "Builder Token"
+msgstr "ビルダーのトークン"
+
+#: frontend/src/components/Settings/GlobalDomains.vue:184
+#, fuzzy
+msgid "CNAME record points to wrong destination: {0}"
+msgstr "CNAMEレコードが誤った宛先を指しています: {0}"
+
+#: frontend/src/components/PageClientScriptManager.vue:76
+#: frontend/src/components/PageScript.vue:194
+#: frontend/src/pages/PageBuilder.vue:230
+#, fuzzy
+msgid "CSS"
+msgstr "CSS"
+
+#: frontend/src/components/Controls/SearchBlock.vue:242
+#, fuzzy
+msgid "CSS Classes"
+msgstr "CSSクラス"
+
+#: frontend/src/components/Modals/TokenManager.vue:966
+#, fuzzy
+msgid "CSV must contain 'Token Name' and 'Light Mode' columns"
+msgstr "CSVには「Token Name」および「Light Mode」カラムが含まれている必要があります"
+
+#: frontend/src/components/Modals/TokenManager.vue:954
+#, fuzzy
+msgid "CSV must have at least a header row and one data row"
+msgstr "CSVには少なくともヘッダー行と1つのデータ行が必要です"
+
+#: frontend/src/components/Settings/TopClicksList.vue:13
+#, fuzzy
+msgid "CTR"
+msgstr "CTR"
+
+#: frontend/src/utils/helpers.ts:34
+msgid "Cancel"
+msgstr "キャンセル"
+
+#: frontend/src/components/Settings/GlobalUsers.vue:40
+#, fuzzy
+msgid "Cancel invitation"
+msgstr "招待のキャンセル"
+
+#: frontend/src/utils/useCanvasUtils.ts:235
+#, fuzzy
+msgid "Cannot delete root block"
+msgstr "ルートブロックを削除できません"
+
+#. Label of the canonical_url (Data) field in DocType 'Builder Page'
+#: builder/builder/doctype/builder_page/builder_page.json
+#: frontend/src/components/Settings/PageMeta.vue:55
+#, fuzzy
+msgid "Canonical URL"
+msgstr "正規URL"
+
+#: frontend/src/utils/useBuilderEvents.ts:298
+#: frontend/src/utils/useBuilderEvents.ts:308
+#: frontend/src/utils/useBuilderEvents.ts:318
+#: frontend/src/utils/useBuilderEvents.ts:329
+#: frontend/src/utils/useBuilderEvents.ts:340
+#: frontend/src/utils/useBuilderEvents.ts:351
+#: frontend/src/utils/useBuilderEvents.ts:362
+#: frontend/src/utils/useBuilderEvents.ts:372
+#, fuzzy
+msgid "Canvas"
+msgstr "キャンバス"
+
+#. Label of the capability_section (Section Break) field in DocType 'Builder
+#. AI
+#. Model'
+#: builder/builder/doctype/builder_ai_model/builder_ai_model.json
+#, fuzzy
+msgid "Capabilities"
+msgstr "機能"
+
+#: frontend/src/components/BlockPropertySections/TypographySection.ts:132
+#, fuzzy
+msgid "Capitalize"
+msgstr "大文字に変換"
+
+#. Label of the category (Select) field in DocType 'Block Template'
+#: builder/builder/doctype/block_template/block_template.json
+#: frontend/src/components/Modals/NewBlockTemplate.vue:32
+msgid "Category"
+msgstr "カテゴリ"
+
+#: frontend/src/components/BlockGridLayoutHandler.vue:67
+#: frontend/src/components/BlockGridLayoutHandler.vue:125
+#: frontend/src/components/BlockGridLayoutHandler.vue:188
+#: frontend/src/components/BlockPropertySections/TypographySection.ts:159
+msgid "Center"
+msgstr "中央"
+
+#: frontend/src/components/BlockGridLayoutHandler.vue:129
+#: frontend/src/components/BlockGridLayoutHandler.vue:192
+#, fuzzy
+msgid "Center Left"
+msgstr "中央左"
+
+#: frontend/src/components/BlockGridLayoutHandler.vue:121
+#: frontend/src/components/BlockGridLayoutHandler.vue:184
+#, fuzzy
+msgid "Center Right"
+msgstr "中央右"
+
+#: frontend/src/components/Controls/ImageUploader.vue:15
+msgid "Change"
+msgstr "変更"
+
+#: frontend/src/components/BlockPropertySections/InputOptionsSection.ts:84
+#, fuzzy
+msgid "Checked"
+msgstr "チェック済"
+
+#: frontend/src/pages/PagePersonaSurvey.vue:12
+#, fuzzy
+msgid "Choose a template to get a head start, or start from scratch."
+msgstr "テンプレートを選択してスムーズに開始するか、最初から作成してください。"
+
+#: frontend/src/components/BlockPropertySections/OptionsSection.ts:16
+#, fuzzy
+msgid "Class"
+msgstr "クラス"
+
+#: frontend/src/components/BackgroundHandler.vue:124
+#, fuzzy
+msgid "Clear Gradient"
+msgstr "グラデーションをクリア"
+
+#: frontend/src/components/Controls/SearchBlock.vue:58
+#, fuzzy
+msgid "Clear all filters"
+msgstr "すべてのフィルターをクリア"
+
+#: frontend/src/components/BackgroundHandler.vue:113
+#, fuzzy
+msgid "Clear image"
+msgstr "画像をクリア"
+
+#: frontend/src/components/Modals/TokenManager.vue:379
+#, fuzzy
+msgid "Click 'Add Token' to create your first one."
+msgstr "「トークンの追加」をクリックして最初のトークンを作成します。"
+
+#: frontend/src/components/Settings/AnalyticsOverview.vue:20
+#, fuzzy
+msgid "Click-through Rate"
+msgstr "クリック率"
+
+#: frontend/src/components/Settings/TopClicksList.vue:12
+#, fuzzy
+msgid "Clicks"
+msgstr "クリック数"
+
+#: frontend/src/components/PageScript.vue:5
+#: frontend/src/components/Settings/GlobalCode.vue:22
+#, fuzzy
+msgid "Client Script"
+msgstr "クライアントスクリプト"
+
+#. Label of the client_scripts (Table MultiSelect) field in DocType 'Builder
+#. Page'
+#: builder/builder/doctype/builder_page/builder_page.json
+#, fuzzy
+msgid "Client Scripts"
+msgstr "クライアントスクリプト"
+
+#: frontend/src/components/BackgroundHandler.vue:134
+#, fuzzy
+msgid "Clip Background to Text"
+msgstr "テキストに背景をクリップ"
+
+#: frontend/src/components/CommandPalette.vue:33
+#, fuzzy
+msgid "Close"
+msgstr "閉じる"
+
+#: frontend/src/components/Controls/CodeMirror/CustomSearchPanel.vue:72
+#, fuzzy
+msgid "Close (Esc)"
+msgstr "閉じる (Esc)"
+
+#: frontend/src/components/LeftPanelTabs/index.ts:61
+#: frontend/src/components/Settings/index.ts:52
+#: frontend/src/components/Settings/index.ts:94
+#, fuzzy
+msgid "Code"
+msgstr "コード"
+
+#: frontend/src/components/BlockGridLayoutHandler.vue:148
+#, fuzzy
+msgid "Col Span"
+msgstr "列スパン"
+
+#: frontend/src/components/DashboardHead.vue:51
+msgid "Collapse"
+msgstr "折りたたむ"
+
+#: frontend/src/components/Commands/index.ts:161
+#, fuzzy
+msgid "Collapse All Layers"
+msgstr "すべてのレイヤーを折りたたむ"
+
+#: frontend/src/components/RouteTreeView.vue:388
+#, fuzzy
+msgid "Collapse Node or Move Up in Page Tree"
+msgstr "ノードを折りたたむかページツリーで上に移動する"
+
+#: frontend/src/components/BlockPropertySections/CollectionOptionsSection.ts:125
+#, fuzzy
+msgid "Collection"
+msgstr "コレクション"
+
+#. Option for the 'Type' (Select) field in DocType 'Builder Token'
+#: builder/builder/doctype/builder_token/builder_token.json
+#: frontend/src/components/PropsPopoverContent.vue:174
+msgid "Color"
+msgstr "色"
+
+#: frontend/src/components/Modals/TokenManager.vue:485
+#, fuzzy
+msgid "Colors"
+msgstr "色"
+
+#: frontend/src/components/BlockPropertySections/TransitionSection.ts:75
+#, fuzzy
+msgid "Colors Only"
+msgstr "色のみ"
+
+#: frontend/src/components/BlockGridLayoutHandler.vue:87
+#, fuzzy
+msgid "Column"
+msgstr "列"
+
+#: frontend/src/components/BlockGridLayoutHandler.vue:95
+#, fuzzy
+msgid "Column Dense"
+msgstr "高密度列"
+
+#: frontend/src/components/BlockGridLayoutHandler.vue:17
+#, fuzzy
+msgid "Columns"
+msgstr "列"
+
+#: frontend/src/components/CommandPalette.vue:9
+#, fuzzy
+msgid "Command Palette"
+msgstr "コマンドパレット"
+
+#: frontend/src/components/BuilderCommandPalette.vue:311
+msgid "Commands"
+msgstr "コマンド"
+
+#: frontend/src/components/PageScript.vue:204
+#, fuzzy
+msgid "Component Client Script"
+msgstr "コンポーネントクライアントスクリプト"
+
+#: frontend/src/components/PageScript.vue:23
+#: frontend/src/components/PageScript.vue:134
+#, fuzzy
+msgid "Component Data Preview"
+msgstr "コンポーネントデータプレビュー"
+
+#. Label of the component_data_script (Code) field in DocType 'Builder
+#. Component'
+#: builder/builder/doctype/builder_component/builder_component.json
+#: frontend/src/components/PageScript.vue:204
+#, fuzzy
+msgid "Component Data Script"
+msgstr "コンポーネントデータスクリプト"
+
+#. Label of the component_id (Data) field in DocType 'Builder Component'
+#: builder/builder/doctype/builder_component/builder_component.json
+#, fuzzy
+msgid "Component ID"
+msgstr "コンポーネントID"
+
+#. Label of the component_name (Data) field in DocType 'Builder Component'
+#: builder/builder/doctype/builder_component/builder_component.json
+#: frontend/src/utils/dialogs.ts:59
+#, fuzzy
+msgid "Component Name"
+msgstr "コンポーネント名"
+
+#: frontend/src/components/BlockPropertySections/StandardPropsInputSection.ts:149
+#, fuzzy
+msgid "Component Options"
+msgstr "コンポーネントオプション"
+
+#: frontend/src/components/PageScript.vue:33
+#, fuzzy
+msgid "Component Props"
+msgstr "コンポーネントプロパティ"
+
+#: frontend/src/stores/componentStore.ts:99
+#, fuzzy
+msgid "Component draft is unavailable."
+msgstr "コンポーネントの下書きを利用できません。"
+
+#: frontend/src/stores/componentStore.ts:439
+#, fuzzy
+msgid "Component is used in current page. You cannot delete it."
+msgstr "コンポーネントは現在のページで使用されています。削除できません。"
+
+#: builder/builder/doctype/builder_settings/builder_settings.js:86
+#, fuzzy
+msgid "Component replaced successfully"
+msgstr "コンポーネントが正常に置換されました"
+
+#: frontend/src/stores/componentStore.ts:111
+#, fuzzy
+msgid "Component saved!"
+msgstr "コンポーネントが保存されました！"
+
+#: frontend/src/stores/componentStore.ts:130
+#, fuzzy
+msgid "Component synced in all the pages!"
+msgstr "コンポーネントがすべてのページで同期されました！"
+
+#: frontend/src/components/ComponentUpdates.vue:18
+#, fuzzy
+msgid "Component updates"
+msgstr "コンポーネントの更新"
+
+#: frontend/src/components/ComponentUpdates.vue:2
+#, fuzzy
+msgid "Component updates available"
+msgstr "利用可能なコンポーネントの更新"
+
+#: builder/builder/component_versions.py:236
+#, fuzzy
+msgid "Component {0} was deleted and will not render"
+msgstr "コンポーネント {0} は削除されたためレンダリングされません"
+
+#: frontend/src/components/LeftPanelTabs/index.ts:53
+#, fuzzy
+msgid "Components"
+msgstr "コンポーネント"
+
+#: frontend/src/components/BlockPropertySections/OptionsSection.ts:30
+msgid "Condition"
+msgstr "条件"
+
+#: frontend/src/components/DashboardSidebar.vue:98
+#, fuzzy
+msgid "Configure global settings for this builder project."
+msgstr "このビルダープロジェクトのグローバル設定を構成します。"
+
+#: frontend/src/components/BuilderToolbar.vue:41
+#, fuzzy
+msgid "Configure page and global settings for this project."
+msgstr "このプロジェクトのページおよびグローバル設定を構成します。"
+
+#: frontend/src/utils/helpers.ts:25 frontend/src/utils/helpers.ts:39
+msgid "Confirm"
+msgstr "確認"
+
+#: builder/ai/codex.py:102 builder/ai/presets.py:256
+#, fuzzy
+msgid "Connected"
+msgstr "接続済"
+
+#. Label of the connection_section (Section Break) field in DocType 'Builder
+#. AI
+#. Provider'
+#: builder/builder/doctype/builder_ai_provider/builder_ai_provider.json
+#, fuzzy
+msgid "Connection"
+msgstr "接続"
+
+#: frontend/src/components/ToolbarItems/ModeSwitcher.vue:22
+#, fuzzy
+msgid "Container (c)"
+msgstr "コンテナ (c)"
+
+#: frontend/src/utils/useBuilderEvents.ts:381
+#, fuzzy
+msgid "Container Mode"
+msgstr "コンテナモード"
+
+#. Label of the content (Small Text) field in DocType 'Builder AI Memory'
+#. Label of the content (Long Text) field in DocType 'Builder AI Message'
+#. Label of the content_tab (Tab Break) field in DocType 'Builder Page'
+#: builder/builder/doctype/builder_ai_memory/builder_ai_memory.json
+#: builder/builder/doctype/builder_ai_message/builder_ai_message.json
+#: builder/builder/doctype/builder_page/builder_page.json
+#: frontend/src/components/BlockPropertySections/TypographySection.ts:22
+#: frontend/src/components/Controls/SearchBlock.vue:197
+msgid "Content"
+msgstr "コンテンツ"
+
+#. Label of the max_tokens (Int) field in DocType 'Builder AI Model'
+#: builder/builder/doctype/builder_ai_model/builder_ai_model.json
+#, fuzzy
+msgid "Context Window"
+msgstr "コンテキストウィンドウ"
+
+#: frontend/src/components/BlockPropertySections/VideoOptionsSection.ts:41
+#, fuzzy
+msgid "Controls"
+msgstr "コントロール"
+
+#: frontend/src/components/BlockContextMenuOptions/index.ts:75
+#, fuzzy
+msgid "Convert to Collection"
+msgstr "コレクションに変換"
+
+#: frontend/src/components/BlockContextMenuOptions/index.ts:42
+#, fuzzy
+msgid "Convert to Image File"
+msgstr "画像ファイルに変換"
+
+#: frontend/src/components/BlockPropertySections/HTMLOptionsSection.ts:54
+#, fuzzy
+msgid "Convert to Image File ({0} KB)"
+msgstr "画像ファイルに変換 ({0} KB)"
+
+#: frontend/src/utils/imageUtils.ts:33
+#, fuzzy
+msgid "Convert to WebP"
+msgstr "WebPに変換"
+
+#: frontend/src/utils/imageUtils.ts:57
+#, fuzzy
+msgid "Converting..."
+msgstr "変換中..."
+
+#: frontend/src/components/Settings/GlobalDomains.vue:209
+#, fuzzy
+msgid "Copied to clipboard"
+msgstr "クリップボードにコピーされました"
+
+#: frontend/src/components/BlockContextMenuOptions/index.ts:49
+#, fuzzy
+msgid "Copy"
+msgstr "コピー"
+
+#: frontend/src/components/Commands/index.ts:262
+#: frontend/src/components/Commands/index.ts:266
+#, fuzzy
+msgid "Copy Block Styles"
+msgstr "ブロックのスタイルをコピー"
+
+#: frontend/src/components/MainMenu.vue:68
+#, fuzzy
+msgid "Copy Page"
+msgstr "ページをコピー"
+
+#: frontend/src/components/BlockContextMenuOptions/index.ts:54
+#, fuzzy
+msgid "Copy Style"
+msgstr "スタイルをコピー"
+
+#: frontend/src/utils/useBuilderEvents.ts:473
+#, fuzzy
+msgid "Copy entire page?"
+msgstr "ページ全体をコピーしますか？"
+
+#: frontend/src/components/Modals/TokenManager.vue:217
+#, fuzzy
+msgid "Copy var(--{0})"
+msgstr "var(--{0}) をコピー"
+
+#: frontend/src/components/Templates/TemplateGallery.vue:244
+#, fuzzy
+msgid "Could not add pages"
+msgstr "ページを追加できませんでした"
+
+#: frontend/src/components/Templates/TemplateGallery.vue:211
+#: frontend/src/components/ToolbarItems/ReadOnlyBadge.vue:36
+#, fuzzy
+msgid "Could not create page from template"
+msgstr "テンプレートからページを作成できませんでした"
+
+#: builder/api.py:590
+#, fuzzy
+msgid "Could not import any pages from this template group."
+msgstr "このテンプレートグループからページをインポートできませんでした。"
+
+#: builder/api.py:558
+#, fuzzy
+msgid "Could not load the selected template. Please try again."
+msgstr "選択したテンプレートを読み込めませんでした。もう一度お試しください。"
+
+#: builder/ai/api.py:351
+#, fuzzy
+msgid "Could not reach {0}: {1}"
+msgstr "{0} に到達できませんでした: {1}"
+
+#: builder/api.py:330
+#, fuzzy
+msgid "Could not resolve hostname: {0}"
+msgstr "ホスト名を解決できませんでした: {0}"
+
+#: frontend/src/components/Modals/TokenManager.vue:474
+#, fuzzy
+msgid "Couldn't copy to clipboard"
+msgstr "クリップボードにコピーできませんでした"
+
+#: builder/ai/presets.py:284
+#, fuzzy
+msgid ""
+"Couldn't reach the server. Check the address is right and that it's running."
+msgstr "サーバーに接続できませんでした。アドレスが正しいこと、サーバーが稼働していることを確認してください。"
+
+#: frontend/src/components/Settings/TopReferrersList.vue:29
+msgid "Count"
+msgstr "件数"
+
+#: frontend/src/components/Modals/NewBuilderToken.vue:9
+msgid "Create"
+msgstr "作成"
+
+#: frontend/src/utils/dialogs.ts:40
+#, fuzzy
+msgid "Create Folder"
+msgstr "フォルダを作成"
+
+#: frontend/src/utils/dialogs.ts:38
+#, fuzzy
+msgid "Create New Folder"
+msgstr "新規フォルダーの作成"
+
+#: frontend/src/utils/builderBlockCopyPaste.ts:277
+#, fuzzy
+msgid "Create New Page"
+msgstr "新規ページの作成"
+
+#: frontend/src/components/Templates/TemplatesDialog.vue:4
+#, fuzzy
+msgid "Create a new page"
+msgstr "新規ページを作成"
+
+#: frontend/src/components/Modals/TokenManager.vue:1032
+#, fuzzy
+msgid "Create {0} new token and update {1} existing token?"
+msgstr "{0} 個の新しいトークンを作成し、{1} 個の既存のトークンを更新しますか？"
+
+#: frontend/src/components/Modals/TokenManager.vue:1033
+#, fuzzy
+msgid "Create {0} new token and update {1} existing tokens?"
+msgstr "{0} 個の新しいトークンを作成し、{1} 個の既存のトークンを更新しますか？"
+
+#: frontend/src/components/Modals/TokenManager.vue:1035
+#, fuzzy
+msgid "Create {0} new tokens and update {1} existing token?"
+msgstr "{0} 個の新しいトークンを作成し、{1} 個の既存のトークンを更新しますか？"
+
+#: frontend/src/components/Modals/TokenManager.vue:1036
+#, fuzzy
+msgid "Create {0} new tokens and update {1} existing tokens?"
+msgstr "{0} 個の新しいトークンを作成し、{1} 個の既存のトークンを更新しますか？"
+
+#: builder/ai/agent/pending.py:131
+#, fuzzy
+msgid "Created DocType {0} with {1} field(s)"
+msgstr "DocType {0} を {1} 個のフィールドで作成しました"
+
+#: frontend/src/components/PageListItem.vue:53
+#, fuzzy
+msgid "Created by {0}"
+msgstr "{0} によって作成"
+
+#: frontend/src/components/PageCard.vue:24
+#, fuzzy
+msgid "Created {0}"
+msgstr "{0}を作成しました"
+
+#: frontend/src/components/PageListItem.vue:39
+#, fuzzy
+msgid "Created {0} by {1}"
+msgstr "{0} が {1} によって作成されました"
+
+#: frontend/src/components/Modals/TokenManager.vue:1104
+#, fuzzy
+msgid "Created {0} token"
+msgstr "{0} トークンを作成しました"
+
+#: frontend/src/components/Modals/TokenManager.vue:1104
+#, fuzzy
+msgid "Created {0} tokens"
+msgstr "{0} 個のトークンを作成しました"
+
+#: frontend/src/components/ToolbarItems/ReadOnlyBadge.vue:34
+#, fuzzy
+msgid "Creating an editable copy..."
+msgstr "編集可能なコピーを作成中..."
+
+#: frontend/src/components/Templates/TemplateGallery.vue:209
+#, fuzzy
+msgid "Creating page from template..."
+msgstr "テンプレートからページを作成中..."
+
+#: frontend/src/components/BlockPropertySections/StyleSection.ts:276
+#, fuzzy
+msgid "Crosshair"
+msgstr "十字線"
+
+#: frontend/src/components/Settings/index.ts:28
+#, fuzzy
+msgid "Current Page"
+msgstr "現在のページ"
+
+#: frontend/src/components/VersionHistory.vue:50
+#, fuzzy
+msgid "Current version"
+msgstr "現在のバージョン"
+
+#: frontend/src/components/VersionHistory.vue:77
+#, fuzzy
+msgid "Currently live"
+msgstr "現在公開中"
+
+#: frontend/src/components/BlockPropertySections/StyleSection.ts:268
+#, fuzzy
+msgid "Cursor"
+msgstr "カーソル"
+
+#: frontend/src/components/Controls/FontInput.vue:140
+#: frontend/src/components/Settings/AnalyticsFilters.vue:57
+#: frontend/src/components/ShadowHandler.vue:191
+msgid "Custom"
+msgstr "カスタム"
+
+#: frontend/src/components/Settings/index.ts:119
+#, fuzzy
+msgid "Custom Domains"
+msgstr "カスタムドメイン"
+
+#: frontend/src/components/Settings/GlobalDomains.vue:188
+#, fuzzy
+msgid "DNS is verified but SSL certificate provisioning failed. Please retry."
+msgstr "DNSは検証されましたが、SSL証明書のプロビジョニングに失敗しました。再試行してください。"
+
+#: frontend/src/components/Modals/TokenManager.vue:52
+#, fuzzy
+msgid "Dark"
+msgstr "ダーク"
+
+#: frontend/src/components/BlockPropertySections/ImageOptionsSection.ts:23
+#, fuzzy
+msgid "Dark Mode"
+msgstr "ダークモード"
+
+#: frontend/src/components/Modals/NewBuilderToken.vue:42
+#, fuzzy
+msgid "Dark Mode Color"
+msgstr "ダークモードの色"
+
+#. Label of the dark_value (Data) field in DocType 'Builder Token'
+#: builder/builder/doctype/builder_token/builder_token.json
+#, fuzzy
+msgid "Dark Value"
+msgstr "ダーク値"
+
+#: frontend/src/components/DashboardContent.vue:139
+msgid "Dashboard"
+msgstr "ダッシュボード"
+
+#: frontend/src/components/BlockPropertySections/StyleSection.ts:167
+#, fuzzy
+msgid "Dashed"
+msgstr "破線"
+
+#. Label of the data (Code) field in DocType 'Builder Snapshot'
+#: builder/builder/doctype/builder_snapshot/builder_snapshot.json
+#: frontend/src/components/Controls/SearchBlock.vue:177
+msgid "Data"
+msgstr "データ"
+
+#: frontend/src/components/BlockPropertySections/DataKeySection.ts:51
+#, fuzzy
+msgid "Data Key"
+msgstr "データキー"
+
+#: frontend/src/components/PageScript.vue:76
+#, fuzzy
+msgid "Data Preview"
+msgstr "データプレビュー"
+
+#: frontend/src/components/PageScript.vue:7
+#, fuzzy
+msgid "Data Script"
+msgstr "データスクリプト"
+
+#: frontend/src/components/PageScript.vue:224
+#, fuzzy
+msgid "Data script saved"
+msgstr "データスクリプトが保存されました"
+
+#: frontend/src/components/BlockPropertySections/StyleSection.ts:272
+#: frontend/src/components/Controls/FontInput.vue:144
+msgid "Default"
+msgstr "デフォルト"
+
+#. Description of the 'Default Language' (Data) field in DocType 'Builder
+#. Settings'
+#: builder/builder/doctype/builder_settings/builder_settings.json
+#: frontend/src/components/Settings/GlobalGeneral.vue:17
+#, fuzzy
+msgid "Default HTML lang code (e.g., en, es, fr)"
+msgstr "デフォルトのHTML言語コード（例: ja、en、es）"
+
+#: frontend/src/components/PropsOptions/ArrayOptions.vue:19
+#: frontend/src/components/PropsOptions/ObjectOptions.vue:19
+#, fuzzy
+msgid "Default Items"
+msgstr "デフォルト品目"
+
+#. Label of the default_language (Data) field in DocType 'Builder Settings'
+#: builder/builder/doctype/builder_settings/builder_settings.json
+#, fuzzy
+msgid "Default Language"
+msgstr "デフォルト言語"
+
+#: frontend/src/components/PropsOptions/BooleanOptions.vue:20
+#: frontend/src/components/PropsOptions/ColorOptions.vue:5
+#: frontend/src/components/PropsOptions/ImageOptions.vue:4
+#: frontend/src/components/PropsOptions/NumberOptions.vue:19
+#: frontend/src/components/PropsOptions/NumberOptions.vue:28
+#: frontend/src/components/PropsOptions/SelectOptions.vue:8
+#: frontend/src/components/PropsOptions/StringOptions.vue:4
+#, fuzzy
+msgid "Default Value"
+msgstr "デフォルト値"
+
+#: frontend/src/components/BlockContextMenuOptions/index.ts:274
+#: frontend/src/components/PageActionsDropdown.vue:31
+msgid "Delete"
+msgstr "削除"
+
+#: frontend/src/components/DashboardSidebar.vue:75
+#, fuzzy
+msgid "Delete Folder"
+msgstr "フォルダーを削除"
+
+#: frontend/src/components/MainMenu.vue:79
+#, fuzzy
+msgid "Delete Page"
+msgstr "ページを削除"
+
+#: frontend/src/utils/useBuilderEvents.ts:259
+#: frontend/src/utils/useBuilderEvents.ts:273
+#, fuzzy
+msgid "Delete Selected Blocks"
+msgstr "選択したブロックを削除"
+
+#: frontend/src/components/Modals/TokenManager.vue:833
+#, fuzzy
+msgid "Delete Variable"
+msgstr "変数を削除"
+
+#: frontend/src/components/Modals/TokenManager.vue:833
+#, fuzzy
+msgid "Delete {0} Variables"
+msgstr "{0} 個の変数を削除"
+
+#: frontend/src/components/Modals/TokenManager.vue:824
+#, fuzzy
+msgid "Deleted {0} token"
+msgstr "{0} トークンを削除しました"
+
+#: frontend/src/components/Modals/TokenManager.vue:824
+#, fuzzy
+msgid "Deleted {0} tokens"
+msgstr "{0} トークンを削除しました"
+
+#: frontend/src/stores/pageStore.ts:207
+#, fuzzy
+msgid "Deleting page"
+msgstr "ページを削除中"
+
+#: frontend/src/components/Settings/GlobalRedirects.vue:281
+#, fuzzy
+msgid "Deleting redirect..."
+msgstr "リダイレクトを削除中..."
+
+#. Label of the meta_description (Small Text) field in DocType 'Builder Page'
+#: builder/builder/doctype/builder_page/builder_page.json
+#: frontend/src/components/Settings/PageMeta.vue:15
+msgid "Description"
+msgstr "説明"
+
+#: frontend/src/components/DashboardContent.vue:138
+#, fuzzy
+msgid "Deselect Pages"
+msgstr "ページの選択を解除"
+
+#: frontend/src/components/LeftPanelTabs/index.ts:78
+#: frontend/src/components/Modals/TokenManager.vue:20
+#, fuzzy
+msgid "Design Tokens"
+msgstr "デザイン・トークン"
+
+#: frontend/src/components/Controls/FontInput.vue:137
+#, fuzzy
+msgid "Design tokens"
+msgstr "デザイン・トークン"
+
+#: frontend/src/pages/PagePersonaSurvey.vue:130
+#, fuzzy
+msgid "Designer"
+msgstr "デザイナー"
+
+#: frontend/src/components/BuilderCanvas.vue:233
+msgid "Desktop"
+msgstr "デスクトップ"
+
+#: frontend/src/components/BlockContextMenuOptions/index.ts:239
+#, fuzzy
+msgid "Detach Component"
+msgstr "コンポーネントのリンクを解除"
+
+#. Description of the 'Context Window' (Int) field in DocType 'Builder AI
+#. Model'
+#: builder/builder/doctype/builder_ai_model/builder_ai_model.json
+#, fuzzy
+msgid "Detected automatically. 200,000 is assumed when unknown."
+msgstr "自動検知されました。不明な場合は200,000と仮定されます。"
+
+#: frontend/src/components/Settings/index.ts:137
+#: frontend/src/pages/PagePersonaSurvey.vue:131
+#, fuzzy
+msgid "Developer"
+msgstr "開発者"
+
+#. Label of the developer_options_section (Section Break) field in DocType
+#. 'Builder Settings'
+#: builder/builder/doctype/builder_settings/builder_settings.json
+#, fuzzy
+msgid "Developer Options"
+msgstr "開発者オプション"
+
+#: frontend/src/components/Settings/index.ts:138
+#, fuzzy
+msgid "Developer Settings"
+msgstr "開発者設定"
+
+#. Option for the 'Type' (Select) field in DocType 'Builder Token'
+#: builder/builder/doctype/builder_token/builder_token.json
+#: frontend/src/components/BlockPropertySections/DimensionSection.ts:77
+#, fuzzy
+msgid "Dimension"
+msgstr "ディメンション"
+
+#: frontend/src/components/Modals/TokenManager.vue:487
+#, fuzzy
+msgid "Dimensions"
+msgstr "ディメンション"
+
+#: frontend/src/components/BlockFlexLayoutHandler.vue:6
+#, fuzzy
+msgid "Direction"
+msgstr "方向"
+
+#. Label of the disable_auto_dark_mode (Check) field in DocType 'Builder
+#. Settings'
+#: builder/builder/doctype/builder_settings/builder_settings.json
+#: frontend/src/components/Settings/GlobalGeneral.vue:77
+#, fuzzy
+msgid "Disable Auto Dark Mode"
+msgstr "自動ダークモードを無効化"
+
+#. Label of the disable_indexing (Check) field in DocType 'Builder Page'
+#: builder/builder/doctype/builder_page/builder_page.json
+#: frontend/src/components/Settings/PageGeneral.vue:122
+#, fuzzy
+msgid "Disable Indexing"
+msgstr "インデックス作成を無効化"
+
+#: frontend/src/components/Settings/GlobalDomains.vue:246
+#, fuzzy
+msgid "Disable Redirect"
+msgstr "リダイレクトを無効化"
+
+#. Description of the 'Disable Auto Dark Mode' (Check) field in DocType
+#. 'Builder Settings'
+#: builder/builder/doctype/builder_settings/builder_settings.json
+#, fuzzy
+msgid ""
+"Disable automatic dark mode color scheme adjustments for all pages globally."
+msgstr "すべてのページの自動ダークモード配色調整をグローバルに無効にします。"
+
+#: frontend/src/data/domains.ts:88
+#, fuzzy
+msgid "Disabling redirect…"
+msgstr "リダイレクトを無効化しています…"
+
+#: frontend/src/components/BlockFlexLayoutHandler.vue:22
+#, fuzzy
+msgid "Distribution"
+msgstr "配布"
+
+#: frontend/src/utils/useBuilderEvents.ts:474
+#, fuzzy
+msgid "Do you want to copy the entire page including settings and scripts?"
+msgstr "設定やスクリプトを含めてページ全体をコピーしますか？"
+
+#: frontend/src/utils/helpers.ts:560
+#, fuzzy
+msgid "Do you want to upload the font \"{0}\"?"
+msgstr "フォント「{0}」をアップロードしますか？"
+
+#: builder/ai/agent/pending.py:97
+#, fuzzy
+msgid "DocType {0} already exists"
+msgstr "DocType {0} は既に存在します"
+
+#: builder/ai/agent/pending.py:138
+#, fuzzy
+msgid "DocType {0} does not exist"
+msgstr "DocType {0}は存在しません"
+
+#: builder/ai/agent/pending.py:95
+#, fuzzy
+msgid "Doctype name is required"
+msgstr "Doctype名は必須です"
+
+#: frontend/src/components/Settings/TopReferrersList.vue:12
+msgid "Domain"
+msgstr "ドメイン"
+
+#: frontend/src/components/Settings/GlobalDomains.vue:177
+#: frontend/src/components/Settings/GlobalDomains.vue:192
+#, fuzzy
+msgid "Domain setup failed. Please retry or contact support."
+msgstr "ドメインのセットアップに失敗しました。再試行するかサポートにお問い合わせください。"
+
+#: frontend/src/data/domains.ts:54
+#, fuzzy
+msgid "Domain verification failed"
+msgstr "ドメインの検証に失敗しました"
+
+#: frontend/src/components/Settings/index.ts:118
+#, fuzzy
+msgid "Domains"
+msgstr "ドメイン"
+
+#. Option for the 'Execute Block Scripts in Editor' (Select) field in DocType
+#. 'Builder Settings'
+#: builder/builder/doctype/builder_settings/builder_settings.json
+#, fuzzy
+msgid "Don't Execute"
+msgstr "実行しない"
+
+#: frontend/src/utils/builderBlockCopyPaste.ts:184
+#: frontend/src/utils/builderBlockCopyPaste.ts:295
+#: frontend/src/utils/builderBlockCopyPaste.ts:316
+msgid "Done"
+msgstr "完了"
+
+#: frontend/src/components/BlockPropertySections/StyleSection.ts:168
+#, fuzzy
+msgid "Dotted"
+msgstr "点線"
+
+#: frontend/src/components/Modals/TokenManager.vue:415
+#, fuzzy
+msgid "Download sample"
+msgstr "サンプルをダウンロード"
+
+#: frontend/src/components/DashboardHead.vue:38
+#: frontend/src/components/Settings/PageGeneral.vue:204
+#: frontend/src/utils/pageStatus.ts:37
+msgid "Draft"
+msgstr "下書き"
+
+#. Label of the draft_blocks (Long Text) field in DocType 'Builder Page'
+#: builder/builder/doctype/builder_page/builder_page.json
+#, fuzzy
+msgid "Draft Blocks"
+msgstr "下書きブロック"
+
+#: frontend/src/components/BuilderAIChatPanel.vue:353
+#, fuzzy
+msgid "Drop image to attach"
+msgstr "画像をドロップして添付"
+
+#: frontend/src/components/BlockContextMenuOptions/index.ts:69
+#: frontend/src/components/PageActionsDropdown.vue:9
+msgid "Duplicate"
+msgstr "複製"
+
+#: frontend/src/components/Commands/index.ts:276
+#: frontend/src/components/Commands/index.ts:280
+#, fuzzy
+msgid "Duplicate Block"
+msgstr "ブロックを複製"
+
+#: frontend/src/components/Commands/index.ts:134
+#: frontend/src/components/MainMenu.vue:74
+#, fuzzy
+msgid "Duplicate Page"
+msgstr "ページを複製"
+
+#: frontend/src/components/ToolbarItems/ReadOnlyBadge.vue:11
+#, fuzzy
+msgid "Duplicate to edit"
+msgstr "複製して編集"
+
+#: frontend/src/stores/pageStore.ts:190
+#, fuzzy
+msgid "Duplicating page"
+msgstr "ページを複製中"
+
+#. Label of the dynamic_route (Check) field in DocType 'Builder Page'
+#: builder/builder/doctype/builder_page/builder_page.json
+#, fuzzy
+msgid "Dynamic Route"
+msgstr "動的ルート"
+
+#: frontend/src/components/BlockPropertySections/TransitionSection.ts:53
+#, fuzzy
+msgid "Ease In"
+msgstr "イーズイン"
+
+#: frontend/src/components/BlockPropertySections/TransitionSection.ts:55
+#, fuzzy
+msgid "Ease In Out"
+msgstr "イーズインアウト"
+
+#: frontend/src/components/BlockPropertySections/TransitionSection.ts:54
+#, fuzzy
+msgid "Ease Out"
+msgstr "イーズアウト"
+
+#: frontend/src/components/Commands/index.ts:43
+#: frontend/src/utils/colorOptions.ts:80
+#: frontend/src/utils/useBuilderEvents.ts:260
+#: frontend/src/utils/useBuilderEvents.ts:274
+msgid "Edit"
+msgstr "編集"
+
+#: frontend/src/pages/PageBuilder.vue:227
+#, fuzzy
+msgid "Edit Block Client Script"
+msgstr "ブロック・クライアント・スクリプトの編集"
+
+#: frontend/src/pages/PageBuilder.vue:231
+#, fuzzy
+msgid "Edit CSS"
+msgstr "CSSの編集"
+
+#: frontend/src/components/BlockContextMenuOptions/index.ts:216
+#, fuzzy
+msgid "Edit Component"
+msgstr "コンポーネントの編集"
+
+#: frontend/src/components/BlockContextMenuOptions/index.ts:36
+#: frontend/src/pages/PageBuilder.vue:224
+#, fuzzy
+msgid "Edit HTML"
+msgstr "HTMLを編集"
+
+#: frontend/src/components/Settings/GlobalRedirects.vue:68
+#, fuzzy
+msgid "Edit Redirect"
+msgstr "リダイレクトの編集"
+
+#: frontend/src/components/Modals/NewBuilderToken.vue:5
+#, fuzzy
+msgid "Edit Token"
+msgstr "トークンの編集"
+
+#: frontend/src/components/Templates/TemplatePageCard.vue:28
+#, fuzzy
+msgid "Edit template"
+msgstr "テンプレートの編集"
+
+#: frontend/src/components/PageCard.vue:24
+#, fuzzy
+msgid "Edited {0}"
+msgstr "{0} を編集しました"
+
+#: frontend/src/utils/useSiteReadOnlyNotice.ts:19
+#, fuzzy
+msgid ""
+"Editing is disabled while the site is being updated. Please try again in a "
+"few minutes."
+msgstr "サイトの更新中は編集が無効になります。数分後にもう一度お試しください。"
+
+#: frontend/src/components/BlockPropertySections/EditorConfigSection.ts:53
+#, fuzzy
+msgid "Editor Config"
+msgstr "エディター設定"
+
+#. Label of the element (Data) field in DocType 'Builder Page Click'
+#: builder/builder/doctype/builder_page_click/builder_page_click.json
+#, fuzzy
+msgid "Element"
+msgstr "要素"
+
+#: frontend/src/components/Settings/GlobalUsers.vue:81
+#, fuzzy
+msgid "Email addresses"
+msgstr "メールアドレス"
+
+#: frontend/src/components/Settings/GlobalGeneral.vue:55
+#: frontend/src/components/Settings/TrackingDisabledNotice.vue:17
+#, fuzzy
+msgid "Enable View Tracking"
+msgstr "閲覧追跡を有効化"
+
+#. Label of the enabled (Check) field in DocType 'Builder AI Model'
+#. Label of the enabled (Check) field in DocType 'Builder AI Provider'
+#: builder/builder/doctype/builder_ai_model/builder_ai_model.json
+#: builder/builder/doctype/builder_ai_provider/builder_ai_provider.json
+msgid "Enabled"
+msgstr "有効"
+
+#: frontend/src/data/domains.ts:84
+#, fuzzy
+msgid "Enabling redirect…"
+msgstr "リダイレクトを有効化しています…"
+
+#: frontend/src/components/BlockGridLayoutHandler.vue:71
+msgid "End"
+msgstr "終了"
+
+#: builder/ai/api.py:413
+#, fuzzy
+msgid "Enter a model id to test with"
+msgstr "テストに使用するモデルIDを入力してください"
+
+#: frontend/src/components/PropsOptions/BooleanOptions.vue:35
+#: frontend/src/components/PropsOptions/NumberOptions.vue:32
+#: frontend/src/components/PropsOptions/SelectOptions.vue:14
+#: frontend/src/components/PropsOptions/StringOptions.vue:8
+#, fuzzy
+msgid "Enter default value"
+msgstr "デフォルト値を入力"
+
+#: frontend/src/components/PropsOptions/BooleanOptions.vue:16
+#, fuzzy
+msgid "Enter false label display"
+msgstr "偽ラベルの表示を入力"
+
+#: frontend/src/components/PropsOptions/ImageOptions.vue:6
+#, fuzzy
+msgid "Enter image URL or upload one"
+msgstr "画像URLを入力するかアップロードしてください"
+
+#: frontend/src/components/PropsOptions/ArrayOptions.vue:16
+#: frontend/src/components/PropsOptions/ObjectOptions.vue:16
+#, fuzzy
+msgid "Enter max number of items"
+msgstr "最大アイテム数を入力"
+
+#: frontend/src/components/PropsOptions/NumberOptions.vue:15
+#: frontend/src/components/PropsOptions/NumberOptions.vue:24
+#, fuzzy
+msgid "Enter max value"
+msgstr "最大値を入力"
+
+#: frontend/src/components/PropsOptions/ArrayOptions.vue:8
+#: frontend/src/components/PropsOptions/ObjectOptions.vue:8
+#, fuzzy
+msgid "Enter min number of items"
+msgstr "最小アイテム数を入力"
+
+#: frontend/src/components/PropsOptions/NumberOptions.vue:8
+#, fuzzy
+msgid "Enter min value"
+msgstr "最小値を入力"
+
+#: frontend/src/components/PropsPopoverContent.vue:20
+#, fuzzy
+msgid "Enter prop key"
+msgstr "プロパティキーを入力"
+
+#: frontend/src/components/PropsPopoverContent.vue:12
+#, fuzzy
+msgid "Enter prop label"
+msgstr "プロパティラベルを入力"
+
+#: frontend/src/components/PropsOptions/BooleanOptions.vue:8
+#, fuzzy
+msgid "Enter true label display"
+msgstr "真ラベルの表示を入力"
+
+#: frontend/src/components/ArrayEditor.vue:5
+#, fuzzy
+msgid "Enter value"
+msgstr "値を入力"
+
+#: frontend/src/components/Settings/GlobalDomains.vue:42
+#, fuzzy
+msgid "Enter your domain"
+msgstr "ドメインを入力してください"
+
+#: frontend/src/components/Settings/GlobalRedirects.vue:253
+#, fuzzy
+msgid "Error adding redirect"
+msgstr "リダイレクトの追加エラー"
+
+#: frontend/src/components/Settings/GlobalRedirects.vue:281
+#, fuzzy
+msgid "Error deleting redirect"
+msgstr "リダイレクトの削除エラー"
+
+#: frontend/src/stores/componentStore.ts:132
+#, fuzzy
+msgid "Error syncing component in all the pages!"
+msgstr "すべてのページでのコンポーネント同期エラー！"
+
+#: frontend/src/components/Settings/GlobalRedirects.vue:264
+#, fuzzy
+msgid "Error updating redirect"
+msgstr "リダイレクトの更新エラー"
+
+#: frontend/src/components/Settings/GlobalRedirects.vue:154
+#, fuzzy
+msgid "Exact path"
+msgstr "完全一致パス"
+
+#: frontend/src/components/PageScript.vue:81
+#: frontend/src/components/PageScript.vue:139
+#, fuzzy
+msgid "Example:"
+msgstr "例:"
+
+#: frontend/src/components/Settings/GlobalRedirects.vue:112
+msgid "Examples"
+msgstr "例"
+
+#: frontend/src/components/Settings/GlobalDeveloper.vue:5
+#, fuzzy
+msgid "Execute Block Client Scripts in Editor"
+msgstr "エディターでブロック・クライアント・スクリプトを実行"
+
+#. Label of the execute_block_scripts_in_editor (Select) field in DocType
+#. 'Builder Settings'
+#: builder/builder/doctype/builder_settings/builder_settings.json
+#, fuzzy
+msgid "Execute Block Scripts in Editor"
+msgstr "エディターでブロック・スクリプトを実行"
+
+#: frontend/src/utils/useBuilderEvents.ts:287
+#, fuzzy
+msgid "Exit Current Mode"
+msgstr "現在のモードを終了"
+
+#: frontend/src/components/BlockPropertySections/HTMLOptionsSection.ts:33
+#: frontend/src/components/DashboardHead.vue:51
+msgid "Expand"
+msgstr "展開する"
+
+#: frontend/src/components/Commands/index.ts:148
+#, fuzzy
+msgid "Expand All Layers"
+msgstr "すべてのレイヤーを展開"
+
+#: frontend/src/components/RouteTreeView.vue:369
+#, fuzzy
+msgid "Expand Node or Move Down in Page Tree"
+msgstr "ページツリーでノードを展開または下に移動"
+
+#: frontend/src/components/Settings/GlobalRedirects.vue:155
+#, fuzzy
+msgid "External URL"
+msgstr "外部URL"
+
+#: frontend/src/utils/fontManager.ts:25
+#, fuzzy
+msgid "Extra Bold"
+msgstr "極太"
+
+#: frontend/src/utils/fontManager.ts:19
+#, fuzzy
+msgid "Extra Light"
+msgstr "極細"
+
+#: builder/domain.py:35
+#, fuzzy
+msgid "FC API returned {0}"
+msgstr "FC APIが {0} を返しました"
+
+#: frontend/src/utils/imageUtils.ts:59
+#, fuzzy
+msgid "Failed to convert image to WebP"
+msgstr "画像をWebPに変換できませんでした"
+
+#: frontend/src/components/Settings/GlobalDomains.vue:211
+#, fuzzy
+msgid "Failed to copy"
+msgstr "コピーに失敗しました"
+
+#: frontend/src/components/Modals/NewBuilderToken.vue:108
+#, fuzzy
+msgid "Failed to create token"
+msgstr "トークンの作成に失敗しました"
+
+#: frontend/src/components/Modals/TokenManager.vue:1113
+#, fuzzy
+msgid "Failed to create {0} token"
+msgstr "{0} トークンの作成に失敗しました"
+
+#: frontend/src/components/Modals/TokenManager.vue:1114
+#, fuzzy
+msgid "Failed to create {0} tokens"
+msgstr "{0} トークンの作成に失敗しました"
+
+#: frontend/src/components/Modals/TokenManager.vue:820
+#, fuzzy
+msgid "Failed to delete \"{0}\""
+msgstr "「{0}」の削除に失敗しました"
+
+#: frontend/src/utils/imageUtils.ts:59
+#, fuzzy
+msgid "Failed to pull image to local"
+msgstr "画像をローカルにプルできませんでした"
+
+#: frontend/src/components/Modals/TokenManager.vue:945
+#, fuzzy
+msgid "Failed to read CSV file"
+msgstr "CSVファイルの読み込みに失敗しました"
+
+#: frontend/src/components/EditableSpan.vue:63
+#, fuzzy
+msgid "Failed to rename"
+msgstr "名前変更に失敗しました"
+
+#: frontend/src/stores/componentStore.ts:98
+#: frontend/src/stores/componentStore.ts:139
+#, fuzzy
+msgid "Failed to save component"
+msgstr "コンポーネントの保存に失敗しました"
+
+#: frontend/src/components/PageClientScriptManager.vue:277
+#: frontend/src/components/PageScript.vue:231
+#, fuzzy
+msgid "Failed to save script"
+msgstr "スクリプトの保存に失敗しました"
+
+#: frontend/src/components/PageClientScriptManager.vue:401
+#, fuzzy
+msgid "Failed to update script order"
+msgstr "スクリプト順序の更新に失敗しました"
+
+#: frontend/src/components/Modals/NewBuilderToken.vue:108
+#, fuzzy
+msgid "Failed to update token"
+msgstr "トークンの更新に失敗しました"
+
+#: frontend/src/components/Modals/TokenManager.vue:1119
+#, fuzzy
+msgid "Failed to update {0} token"
+msgstr "{0}トークンの更新に失敗しました"
+
+#: frontend/src/components/Modals/TokenManager.vue:1120
+#, fuzzy
+msgid "Failed to update {0} tokens"
+msgstr "{0}トークンの更新に失敗しました"
+
+#: frontend/src/utils/helpers.ts:384
+#, fuzzy
+msgid "Failed to upload"
+msgstr "アップロードに失敗しました"
+
+#: frontend/src/utils/helpers.ts:599
+#, fuzzy
+msgid "Failed to upload font"
+msgstr "フォントのアップロードに失敗しました"
+
+#: frontend/src/components/PropsOptions/BooleanOptions.vue:12
+#, fuzzy
+msgid "False Label"
+msgstr "偽のラベル"
+
+#: frontend/src/components/BlockPropertySections/TypographySection.ts:41
+#, fuzzy
+msgid "Family"
+msgstr "ファミリー"
+
+#: frontend/src/components/BlockPropertySections/TransitionSection.ts:16
+#, fuzzy
+msgid "Fast"
+msgstr "高速"
+
+#. Label of the favicon (Attach Image) field in DocType 'Builder Page'
+#. Label of the favicon (Attach Image) field in DocType 'Builder Settings'
+#: builder/builder/doctype/builder_page/builder_page.json
+#: builder/builder/doctype/builder_settings/builder_settings.json
+#: frontend/src/components/Settings/GlobalGeneral.vue:28
+#: frontend/src/components/Settings/GlobalGeneral.vue:39
+#: frontend/src/components/Settings/PageGeneral.vue:59
+#: frontend/src/components/Settings/PageGeneral.vue:74
+#, fuzzy
+msgid "Favicon"
+msgstr "ファビコン"
+
+#: frontend/src/components/ImageUploadInput.vue:120
+#, fuzzy
+msgid "Fill & Crop"
+msgstr "塗りつぶしとクロップ"
+
+#: frontend/src/components/BackgroundHandler.vue:301
+#: frontend/src/components/ImageUploadInput.vue:182
+#, fuzzy
+msgid "Fill & crop"
+msgstr "塗りつぶしとクロップ"
+
+#: builder/builder/doctype/builder_settings/builder_settings.js:67
+#, fuzzy
+msgid "Filter Builder Pages"
+msgstr "フィルタービルダーページ"
+
+#: frontend/src/components/Settings/AnalyticsFilters.vue:5
+#, fuzzy
+msgid "Filter by route"
+msgstr "ルートでフィルター"
+
+#: frontend/src/components/DashboardHead.vue:18
+#, fuzzy
+msgid "Filter by title or route"
+msgstr "タイトルまたはルートでフィルター"
+
+#: frontend/src/components/Controls/SearchBlock.vue:43
+#, fuzzy
+msgid "Filter search results by:"
+msgstr "検索結果のフィルター条件:"
+
+#: frontend/src/components/Controls/SearchBlock.vue:26
+msgid "Filters"
+msgstr "フィルター"
+
+#: frontend/src/components/Controls/CodeMirror/CustomSearchPanel.vue:24
+#, fuzzy
+msgid "Find"
+msgstr "検索"
+
+#: frontend/src/components/Controls/SearchBlock.vue:8
+#, fuzzy
+msgid "Find & Replace"
+msgstr "検索と置換"
+
+#: frontend/src/components/Controls/CodeMirror/CustomSearchPanel.vue:60
+#, fuzzy
+msgid "Find Next (Enter)"
+msgstr "次を検索 (Enter)"
+
+#: frontend/src/components/Controls/CodeMirror/CustomSearchPanel.vue:54
+#, fuzzy
+msgid "Find Previous (Shift+Enter)"
+msgstr "前を検索 (Shift+Enter)"
+
+#: frontend/src/components/Controls/SearchBlock.vue:17
+#, fuzzy
+msgid "Find..."
+msgstr "検索..."
+
+#: frontend/src/components/BackgroundHandler.vue:302
+#: frontend/src/components/ImageUploadInput.vue:183
+#, fuzzy
+msgid "Fit"
+msgstr "合わせる"
+
+#: frontend/src/utils/useBuilderEvents.ts:307
+#, fuzzy
+msgid "Fit Canvas to Screen"
+msgstr "カンバスを画面に合わせる"
+
+#: frontend/src/components/DimensionInput.vue:13
+#, fuzzy
+msgid "Fit Content"
+msgstr "コンテンツに合わせる"
+
+#: frontend/src/components/ImageUploadInput.vue:119
+#, fuzzy
+msgid "Fit Inside"
+msgstr "内部に合わせる"
+
+#: frontend/src/components/BlockGridLayoutHandler.vue:12
+#: frontend/src/components/BlockPositionHandler.vue:15
+msgid "Fixed"
+msgstr "固定"
+
+#: frontend/src/components/Commands/index.ts:250
+#: frontend/src/components/Commands/index.ts:254
+#, fuzzy
+msgid "Focus Property Search"
+msgstr "プロパティ検索にフォーカス"
+
+#: frontend/src/components/Settings/PageGeneral.vue:157
+#: frontend/src/utils/dialogs.ts:103
+msgid "Folder"
+msgstr "フォルダ"
+
+#. Label of the folder_name (Data) field in DocType 'Builder Project Folder'
+#: builder/builder/doctype/builder_project_folder/builder_project_folder.json
+#: frontend/src/utils/dialogs.ts:41
+msgid "Folder Name"
+msgstr "フォルダ名"
+
+#: frontend/src/components/DashboardSidebar.vue:19
+#, fuzzy
+msgid "Folders"
+msgstr "フォルダー"
+
+#. Option for the 'Type' (Select) field in DocType 'Builder Token'
+#: builder/builder/doctype/builder_token/builder_token.json
+msgid "Font"
+msgstr "フォント"
+
+#: frontend/src/utils/helpers.ts:553
+#, fuzzy
+msgid "Font \"{0}\" already exists in the project"
+msgstr "フォント「{0}」はプロジェクト内に既に存在します"
+
+#: frontend/src/utils/helpers.ts:598
+#, fuzzy
+msgid "Font \"{0}\" uploaded successfully"
+msgstr "フォント「{0}」が正常にアップロードされました"
+
+#. Label of the font_file (Attach) field in DocType 'User Font'
+#: builder/builder/doctype/user_font/user_font.json
+#, fuzzy
+msgid "Font File"
+msgstr "フォントファイル"
+
+#. Label of the font_name (Data) field in DocType 'User Font'
+#: builder/builder/doctype/user_font/user_font.json
+#, fuzzy
+msgid "Font Name"
+msgstr "フォント名"
+
+#: frontend/src/components/Modals/TokenManager.vue:486
+#, fuzzy
+msgid "Fonts"
+msgstr "フォント"
+
+#. Label of the for_web_page (Link) field in DocType 'Builder Component'
+#: builder/builder/doctype/builder_component/builder_component.json
+#, fuzzy
+msgid "For Web Page"
+msgstr "ウェブページ用"
+
+#: builder/ai/agent/pending.py:213
+#, fuzzy
+msgid ""
+"Form connected. Submissions save to '{0}'. View them in Desk: "
+"[/app/{1}](/app/{1})"
+msgstr "フォームが接続されました。送信データは「{0}」に保存されます。Deskで確認: [/app/{1}](/app/{1})"
+
+#. Option for the 'Category' (Select) field in DocType 'Block Template'
+#: builder/builder/doctype/block_template/block_template.json
+#, fuzzy
+msgid "Form parts"
+msgstr "フォームパーツ"
+
+#: frontend/src/components/Settings/GlobalRedirects.vue:104
+#, fuzzy
+msgid "Forward query parameters"
+msgstr "クエリパラメータを転送"
+
+#: frontend/src/components/Controls/SearchBlock.vue:321
+#, fuzzy
+msgid "Found in: {0}"
+msgstr "見つかった場所: {0}"
+
+#: frontend/src/pages/PagePersonaSurvey.vue:132
+#, fuzzy
+msgid "Founder / Business owner"
+msgstr "創業者 / 事業主"
+
+#: frontend/src/pages/PagePersonaSurvey.vue:119
+#, fuzzy
+msgid "Frappe / ERPNext"
+msgstr "Frappe / ERPNext"
+
+#. Name of a Workspace
+#: builder/builder/workspace/frappe_builder/frappe_builder.json
+#, fuzzy
+msgid "Frappe Builder"
+msgstr "Frappe Builder"
+
+#: frontend/src/components/BuilderToolbar.vue:32
+#, fuzzy
+msgid "Frappe Builder - Get Started"
+msgstr "Frappe Builder - はじめに"
+
+#: frontend/src/components/BlockPositionHandler.vue:12
+#, fuzzy
+msgid "Free"
+msgstr "無料"
+
+#: frontend/src/pages/PagePersonaSurvey.vue:118
+#, fuzzy
+msgid "Friend / colleague"
+msgstr "友人 / 同僚"
+
+#: frontend/src/components/BlockPropertySections/LayoutSection.ts:12
+#, fuzzy
+msgid "Gap"
+msgstr "ギャップ"
+
+#: frontend/src/components/BuilderCommandPalette.vue:44
+#: frontend/src/components/BuilderCommandPalette.vue:78
+#: frontend/src/components/Commands/index.ts:42
+#: frontend/src/components/Commands/index.ts:206
+#: frontend/src/components/Settings/index.ts:44
+#: frontend/src/components/Settings/index.ts:45
+#: frontend/src/components/Settings/index.ts:78
+#: frontend/src/components/Settings/index.ts:79
+#: frontend/src/utils/useBuilderEvents.ts:248
+#: frontend/src/utils/useBuilderEvents.ts:288
+msgid "General"
+msgstr "一般"
+
+#: frontend/src/components/BuilderToolbar.vue:27
+#, fuzzy
+msgid "Get Started"
+msgstr "開始する"
+
+#: builder/ai/presets.py:189
+#, fuzzy
+msgid "Give this provider a name"
+msgstr "このプロバイダーに名前を付けてください"
+
+#: frontend/src/components/BuilderCommandPalette.vue:263
+#: frontend/src/components/Settings/index.ts:29
+#, fuzzy
+msgid "Global"
+msgstr "グローバル"
+
+#: frontend/src/components/DashboardSidebar.vue:96
+#, fuzzy
+msgid "Global Builder Settings"
+msgstr "グローバルビルダー設定"
+
+#: frontend/src/components/Settings/index.ts:95
+#, fuzzy
+msgid "Global Code"
+msgstr "グローバルコード"
+
+#: frontend/src/utils/dialogs.ts:63
+#, fuzzy
+msgid "Global Component"
+msgstr "グローバルコンポーネント"
+
+#. Description of the 'Script' (Code) field in DocType 'Builder Settings'
+#: builder/builder/doctype/builder_settings/builder_settings.json
+#, fuzzy
+msgid ""
+"Global script that will be loaded with every page built with Frappe Builder"
+msgstr "Frappe Builderで構築されたすべてのページで読み込まれるグローバルスクリプト"
+
+#. Description of the 'Style' (Code) field in DocType 'Builder Settings'
+#: builder/builder/doctype/builder_settings/builder_settings.json
+#, fuzzy
+msgid ""
+"Global style that will be loaded with every page built with Frappe Builder"
+msgstr "Frappe Builderで構築されたすべてのページで読み込まれるグローバルスタイル"
+
+#: frontend/src/components/PublishButton.vue:24
+#, fuzzy
+msgid "Go Live"
+msgstr "公開"
+
+#: frontend/src/components/Commands/index.ts:100
+#, fuzzy
+msgid "Go to Dashboard"
+msgstr "ダッシュボードへ移動"
+
+#: frontend/src/components/BackgroundHandler.vue:239
+#, fuzzy
+msgid "Gradient"
+msgstr "グラデーション"
+
+#: frontend/src/components/BlockPropertySections/LayoutSection.ts:44
+#: frontend/src/components/DashboardHead.vue:76
+#, fuzzy
+msgid "Grid"
+msgstr "グリッド"
+
+#: frontend/src/components/BlockGridLayoutHandler.vue:6
+#, fuzzy
+msgid "Grid Type"
+msgstr "グリッドタイプ"
+
+#. Label of the group (Data) field in DocType 'Builder Token'
+#: builder/builder/doctype/builder_token/builder_token.json
+msgid "Group"
+msgstr "グループ"
+
+#: frontend/src/components/BlockPropertySections/InputOptionsSection.ts:56
+#, fuzzy
+msgid ""
+"Group name for this radio button. Radio buttons with the same name are "
+"grouped together."
+msgstr "このラジオボタンのグループ名。同じ名前のラジオボタンがグループ化されます。"
+
+#: frontend/src/components/BlockFlexLayoutHandler.vue:41
+#, fuzzy
+msgid "Grow"
+msgstr "拡大"
+
+#: frontend/src/components/BlockPropertySections/HTMLOptionsSection.ts:23
+#: frontend/src/pages/PageBuilder.vue:223
+#, fuzzy
+msgid "HTML"
+msgstr "HTML"
+
+#: frontend/src/components/BlockPropertySections/CustomAttributesSection.ts:23
+#, fuzzy
+msgid "HTML Attributes"
+msgstr "HTML属性"
+
+#: frontend/src/components/BlockPropertySections/HTMLOptionsSection.ts:68
+#, fuzzy
+msgid "HTML Options"
+msgstr "HTMLオプション"
+
+#: frontend/src/components/Settings/GlobalRedirects.vue:48
+#, fuzzy
+msgid "HTTP {0}"
+msgstr "HTTP {0}"
+
+#: frontend/src/components/Settings/GlobalRedirects.vue:48
+#, fuzzy
+msgid "HTTP {0} · forwards query parameters"
+msgstr "HTTP {0} · クエリパラメータを転送"
+
+#. Label of the head_html (Code) field in DocType 'Builder Page'
+#. Label of the head_html (Code) field in DocType 'Builder Settings'
+#: builder/builder/doctype/builder_page/builder_page.json
+#: builder/builder/doctype/builder_settings/builder_settings.json
+#, fuzzy
+msgid "Head HTML"
+msgstr "ヘッドHTML"
+
+#: frontend/src/components/BlockPropertySections/DimensionSection.ts:49
+#: frontend/src/components/BlockPropertySections/TypographySection.ts:90
+#, fuzzy
+msgid "Height"
+msgstr "高さ"
+
+#: frontend/src/components/DashboardSidebar.vue:197
+#: frontend/src/components/MainMenu.vue:111
+msgid "Help"
+msgstr "ヘルプ"
+
+#: frontend/src/components/BlockPropertySections/StyleSection.ts:37
+msgid "Hidden"
+msgstr "非表示"
+
+#: frontend/src/components/BlockPropertySections/EditorConfigSection.ts:40
+#: frontend/src/components/BlockPropertySections/VideoOptionsSection.ts:44
+msgid "Hide"
+msgstr "非表示"
+
+#: frontend/src/components/Commands/index.ts:174
+#, fuzzy
+msgid "Hide Left Panel"
+msgstr "左パネルを隠す"
+
+#: frontend/src/components/Controls/CodeMirror/CustomSearchPanel.vue:10
+#, fuzzy
+msgid "Hide Replace"
+msgstr "置換を隠す"
+
+#: frontend/src/components/Commands/index.ts:185
+#, fuzzy
+msgid "Hide Right Panel"
+msgstr "右パネルを隠す"
+
+#: frontend/src/pages/PageBuilder.vue:193
+#, fuzzy
+msgid "Hold for Move Mode"
+msgstr "移動モードのために長押し"
+
+#: frontend/src/components/Settings/PageGeneral.vue:213
+#: frontend/src/utils/dialogs.ts:90
+msgid "Home"
+msgstr "ホーム"
+
+#. Label of the home_page (Data) field in DocType 'Builder Settings'
+#: builder/builder/doctype/builder_settings/builder_settings.json
+#, fuzzy
+msgid "Home Page"
+msgstr "ホームページ"
+
+#: frontend/src/components/RouteTreeNode.vue:50
+#, fuzzy
+msgid "Home page"
+msgstr "ホームページ"
+
+#: builder/ai/agent/pending.py:75
+#, fuzzy
+msgid "Home page set to /{0}"
+msgstr "ホームページを/{0}に設定しました"
+
+#: frontend/src/components/Settings/GlobalGeneral.vue:5
+#: frontend/src/components/Settings/PageGeneral.vue:94
+#, fuzzy
+msgid "Homepage"
+msgstr "ホームページ"
+
+#: frontend/src/stores/builderStore.ts:99
+#, fuzzy
+msgid "Homepage set successfully"
+msgstr "ホームページが正常に設定されました"
+
+#: frontend/src/components/BlockFlexLayoutHandler.vue:9
+#, fuzzy
+msgid "Horizontal"
+msgstr "水平"
+
+#: frontend/src/pages/PagePersonaSurvey.vue:112
+#, fuzzy
+msgid "How did you hear about Builder?"
+msgstr "Builderについてどこで知りましたか？"
+
+#: frontend/src/pages/PagePersonaSurvey.vue:114
+#, fuzzy
+msgid "I heard from the community"
+msgstr "コミュニティから知りました"
+
+#: frontend/src/pages/PagePersonaSurvey.vue:128
+#, fuzzy
+msgid "I'm a student building my first site"
+msgstr "最初のサイトを作っている学生です"
+
+#. Label of the meta_image (Attach Image) field in DocType 'Builder Page'
+#: builder/builder/doctype/builder_page/builder_page.json
+#: frontend/src/components/BackgroundHandler.vue:243
+#: frontend/src/components/ImageUploadInput.vue:55
+#: frontend/src/components/PropsPopoverContent.vue:173
+msgid "Image"
+msgstr "画像"
+
+#: frontend/src/components/ToolbarItems/ModeSwitcher.vue:24
+#, fuzzy
+msgid "Image (i)"
+msgstr "画像 (i)"
+
+#: frontend/src/components/ImageUploadInput.vue:114
+#, fuzzy
+msgid "Image Fit"
+msgstr "画像フィット"
+
+#: frontend/src/utils/useBuilderEvents.ts:390
+#, fuzzy
+msgid "Image Mode"
+msgstr "画像モード"
+
+#: frontend/src/components/BlockPropertySections/ImageOptionsSection.ts:88
+#, fuzzy
+msgid "Image Options"
+msgstr "画像オプション"
+
+#: frontend/src/components/BlockPropertySections/ImageOptionsSection.ts:16
+#, fuzzy
+msgid "Image URL"
+msgstr "画像URL"
+
+#: frontend/src/utils/imageUtils.ts:58
+#, fuzzy
+msgid "Image converted to WebP"
+msgstr "画像がWebPに変換されました"
+
+#: builder/ai/block_codec.py:256
+#, fuzzy
+msgid "Image is too large. Please use an image smaller than 5 MB."
+msgstr "画像が大きすぎます。5MB未満の画像を使用してください。"
+
+#: frontend/src/utils/imageUtils.ts:58
+#, fuzzy
+msgid "Image pulled to local"
+msgstr "画像がローカルに取得されました"
+
+#: frontend/src/components/BlockPropertySections/InputOptionsSection.ts:109
+#, fuzzy
+msgid "Input Options"
+msgstr "入力オプション"
+
+#: frontend/src/components/LeftPanelTabs/index.ts:37
+msgid "Insert"
+msgstr "挿入"
+
+#: frontend/src/components/ShadowHandler.vue:116
+#, fuzzy
+msgid "Inset Shadow"
+msgstr "内側シャドウ"
+
+#. Description of the 'Persona Survey Done' (Check) field in DocType 'Builder
+#. Settings'
+#: builder/builder/doctype/builder_settings/builder_settings.json
+#, fuzzy
+msgid ""
+"Internal flag: set once the persona onboarding survey has been shown. Site-"
+"wide (Builder Settings is a Single) — acceptable proxy for per-user on "
+"single-user trial sites."
+msgstr ""
+"内部フラグ: ペルソナのオンボーディング調査が表示されたら設定されます。サイト全体（Builder設定はシングル） — "
+"単一ユーザーの試用サイトにおけるユーザーごとの代替として受け入れ可能です。"
+
+#: frontend/src/pages/PagePersonaSurvey.vue:148
+#, fuzzy
+msgid "Internal tool / dashboard"
+msgstr "社内ツール / ダッシュボード"
+
+#: builder/api.py:326
+#, fuzzy
+msgid "Invalid URL: missing hostname."
+msgstr "無効なURL: ホスト名がありません。"
+
+#: builder/ai/block_codec.py:254
+#, fuzzy
+msgid "Invalid image data: must be a base64-encoded data URL"
+msgstr "無効な画像データ: base64エンコードされたデータURLである必要があります"
+
+#: builder/ai/block_codec.py:252
+#, fuzzy
+msgid "Invalid image data: must be a base64-encoded image data URL"
+msgstr "無効な画像データ: base64エンコードされた画像データURLである必要があります"
+
+#: frontend/src/components/PropsOptions/ArrayOptions.vue:111
+#: frontend/src/components/PropsOptions/ArrayOptions.vue:126
+#: frontend/src/components/PropsOptions/NumberOptions.vue:106
+#: frontend/src/components/PropsOptions/ObjectOptions.vue:122
+#: frontend/src/components/PropsOptions/ObjectOptions.vue:137
+#, fuzzy
+msgid "Invalid option configuration!"
+msgstr "無効なオプション構成です！"
+
+#: frontend/src/components/Settings/GlobalUsers.vue:210
+#, fuzzy
+msgid "Invitation cancelled"
+msgstr "招待がキャンセルされました"
+
+#: frontend/src/components/Settings/GlobalUsers.vue:200
+#, fuzzy
+msgid "Invitation resent to {0}"
+msgstr "{0}に招待を再送信しました"
+
+#: frontend/src/components/Settings/GlobalUsers.vue:178
+#, fuzzy
+msgid "Invitation sent to {0}"
+msgstr "{0}に招待を送信しました"
+
+#: frontend/src/components/Settings/GlobalUsers.vue:11
+#, fuzzy
+msgid "Invite"
+msgstr "招待"
+
+#: frontend/src/components/Settings/GlobalUsers.vue:75
+#, fuzzy
+msgid "Invite Users"
+msgstr "ユーザーを招待"
+
+#: frontend/src/components/Settings/GlobalUsers.vue:29
+#, fuzzy
+msgid "Invited {0}"
+msgstr "{0}を招待しました"
+
+#: frontend/src/components/Settings/GlobalUsers.vue:29
+#, fuzzy
+msgid "Invited {0} by {1}"
+msgstr "{1}によって{0}を招待しました"
+
+#: frontend/src/components/PropsPopoverContent.vue:33
+#, fuzzy
+msgid "Is Required"
+msgstr "必須"
+
+#. Label of the is_running (Check) field in DocType 'Builder AI Session'
+#: builder/builder/doctype/builder_ai_session/builder_ai_session.json
+#, fuzzy
+msgid "Is Running"
+msgstr "実行中です"
+
+#. Label of the is_standard (Check) field in DocType 'Builder Page'
+#. Label of the is_standard (Check) field in DocType 'Builder Project Folder'
+#. Label of the is_standard (Check) field in DocType 'Builder Token'
+#: builder/builder/doctype/builder_page/builder_page.json
+#: builder/builder/doctype/builder_project_folder/builder_project_folder.json
+#: builder/builder/doctype/builder_token/builder_token.json
+#, fuzzy
+msgid "Is Standard"
+msgstr "標準である"
+
+#. Label of the is_template (Check) field in DocType 'Builder Page'
+#: builder/builder/doctype/builder_page/builder_page.json
+msgid "Is Template"
+msgstr "テンプレート"
+
+#. Label of the is_unique (Check) field in DocType 'Builder Page Click'
+#: builder/builder/doctype/builder_page_click/builder_page_click.json
+#, fuzzy
+msgid "Is Unique"
+msgstr "ユニークである"
+
+#: frontend/src/components/BlockGridLayoutHandler.vue:34
+#, fuzzy
+msgid "Item Width"
+msgstr "品目幅"
+
+#: frontend/src/components/ArrayInput.vue:20
+#: frontend/src/components/ObjectInput.vue:20
+msgid "Items"
+msgstr "品目"
+
+#: frontend/src/components/PageClientScriptManager.vue:75
+#: frontend/src/components/PageScript.vue:193
+#, fuzzy
+msgid "JavaScript"
+msgstr "JavaScript"
+
+#: frontend/src/pages/PagePersonaSurvey.vue:113
+#, fuzzy
+msgid "Just curious, it helps us know what's working."
+msgstr "単なる興味ですが、何が機能しているかを把握するのに役立ちます。"
+
+#: frontend/src/pages/PagePersonaSurvey.vue:149
+#, fuzzy
+msgid "Just exploring"
+msgstr "探索中"
+
+#: frontend/src/components/BlockPropertySections/TypographySection.ts:171
+#, fuzzy
+msgid "Justify"
+msgstr "両端揃え"
+
+#: frontend/src/utils/dialogs.ts:29
+#, fuzzy
+msgid "Keep Inline"
+msgstr "インラインを維持"
+
+#: frontend/src/components/BlockPropertySections/CollectionOptionsSection.ts:102
+#: frontend/src/components/BlockPropertySections/DataKeySection.ts:11
+#: frontend/src/components/PropsPopoverContent.vue:16
+msgid "Key"
+msgstr "キー"
+
+#: frontend/src/components/Commands/index.ts:204
+msgid "Keyboard Shortcuts"
+msgstr "キーボードショートカット"
+
+#. Label of the label (Data) field in DocType 'Builder AI Model'
+#. Label of the label (Data) field in DocType 'Builder Snapshot'
+#: builder/builder/doctype/builder_ai_model/builder_ai_model.json
+#: builder/builder/doctype/builder_snapshot/builder_snapshot.json
+#: frontend/src/components/PropsPopoverContent.vue:8
+msgid "Label"
+msgstr "ラベル"
+
+#. Label of the landing_page_section (Section Break) field in DocType 'Builder
+#. Settings'
+#: builder/builder/doctype/builder_settings/builder_settings.json
+#, fuzzy
+msgid "Landing Page"
+msgstr "ランディングページ"
+
+#. Label of the language (Data) field in DocType 'Builder Page'
+#: builder/builder/doctype/builder_page/builder_page.json
+#: frontend/src/components/Settings/GlobalGeneral.vue:16
+#: frontend/src/components/Settings/PageMeta.vue:65
+msgid "Language"
+msgstr "言語"
+
+#. Description of the 'Language' (Data) field in DocType 'Builder Page'
+#: builder/builder/doctype/builder_page/builder_page.json
+#: frontend/src/components/Settings/PageMeta.vue:66
+#, fuzzy
+msgid "Language code for HTML (e.g., en, es, fr, de). Uses default if unset."
+msgstr "HTMLの言語コード（例: en, es, fr, de）。未設定の場合はデフォルトを使用します。"
+
+#: frontend/src/components/ShadowHandler.vue:190
+#, fuzzy
+msgid "Large"
+msgstr "大"
+
+#: frontend/src/utils/dialogs.ts:23
+#, fuzzy
+msgid "Large SVG"
+msgstr "大容量SVG"
+
+#: frontend/src/components/Settings/AnalyticsFilters.vue:55
+#, fuzzy
+msgid "Last 30 Days"
+msgstr "過去30日間"
+
+#: frontend/src/components/Settings/AnalyticsFilters.vue:54
+#, fuzzy
+msgid "Last 7 Days"
+msgstr "過去7日間"
+
+#: frontend/src/components/DashboardHead.vue:59
+#, fuzzy
+msgid "Last Created"
+msgstr "作成日時"
+
+#. Label of the last_interaction_on (Datetime) field in DocType 'Builder AI
+#. Session'
+#: builder/builder/doctype/builder_ai_session/builder_ai_session.json
+#, fuzzy
+msgid "Last Interaction On"
+msgstr "最終インタラクション日時"
+
+#: frontend/src/components/DashboardHead.vue:60
+#, fuzzy
+msgid "Last Modified"
+msgstr "最終更新日時"
+
+#. Label of the last_task_type (Data) field in DocType 'Builder AI Session'
+#: builder/builder/doctype/builder_ai_session/builder_ai_session.json
+#, fuzzy
+msgid "Last Task Type"
+msgstr "最終タスクタイプ"
+
+#: frontend/src/components/BlockPropertySections/EditorConfigSection.ts:22
+#, fuzzy
+msgid "Layer Icon"
+msgstr "レイヤーアイコン"
+
+#: frontend/src/components/ShadowHandler.vue:67
+#, fuzzy
+msgid "Layer {0}"
+msgstr "レイヤー {0}"
+
+#: frontend/src/components/Commands/index.ts:40
+#: frontend/src/components/Commands/index.ts:150
+#: frontend/src/components/Commands/index.ts:163
+#: frontend/src/components/LeftPanelTabs/index.ts:45
+#, fuzzy
+msgid "Layers"
+msgstr "レイヤー"
+
+#: frontend/src/components/BlockPropertySections/LayoutSection.ts:125
+msgid "Layout"
+msgstr "レイアウト"
+
+#. Description of the 'API Key' (Password) field in DocType 'Builder AI
+#. Provider'
+#: builder/builder/doctype/builder_ai_provider/builder_ai_provider.json
+#, fuzzy
+msgid "Leave empty to fall back to the OpenRouter key in Builder Settings."
+msgstr "Builder設定のOpenRouterキーにフォールバックする場合は空のままにしてください。"
+
+#. Description of the 'Supports Vision' (Check) field in DocType 'Builder AI
+#. Model'
+#: builder/builder/doctype/builder_ai_model/builder_ai_model.json
+#, fuzzy
+msgid ""
+"Leave off unless the model accepts image input. Sending an image to a text-"
+"only model fails the whole turn."
+msgstr "モデルが画像入力を受け付けない限りオフにしてください。テキストのみのモデルに画像を送信すると、ターン全体が失敗します。"
+
+#: frontend/src/components/BlockPositionHandler.vue:31
+#: frontend/src/components/BlockPropertySections/TypographySection.ts:153
+msgid "Left"
+msgstr "左"
+
+#: frontend/src/components/BlockPropertySections/TypographySection.ts:102
+#, fuzzy
+msgid "Letter"
+msgstr "レター"
+
+#: frontend/src/components/Modals/TokenManager.vue:51
+#: frontend/src/utils/fontManager.ts:20
+#, fuzzy
+msgid "Light"
+msgstr "ライト"
+
+#: frontend/src/components/Modals/NewBuilderToken.vue:35
+#, fuzzy
+msgid "Light Mode Color"
+msgstr "ライトモードの色"
+
+#: frontend/src/components/PageListItem.vue:26
+#, fuzzy
+msgid "Limited access"
+msgstr "アクセス制限あり"
+
+#: builder/builder/doctype/builder_settings/builder_settings.js:21
+#: builder/builder/doctype/builder_settings/builder_settings.js:67
+#, fuzzy
+msgid "Limits the pages where the component is replaced"
+msgstr "コンポーネントが置き換えられるページを制限します"
+
+#: frontend/src/components/BlockPropertySections/TransitionSection.ts:52
+#: frontend/src/components/Controls/GradientEditor.vue:7
+#, fuzzy
+msgid "Linear"
+msgstr "リニア"
+
+#: frontend/src/components/BlockPropertySections/LinkSection.ts:91
+msgid "Link"
+msgstr "リンク"
+
+#: frontend/src/components/BlockPropertySections/LinkSection.ts:12
+#, fuzzy
+msgid "Link To"
+msgstr "リンク先"
+
+#: frontend/src/components/DashboardHead.vue:82
+msgid "List"
+msgstr "リスト"
+
+#. Label of the litellm_provider (Data) field in DocType 'Builder AI Provider'
+#: builder/builder/doctype/builder_ai_provider/builder_ai_provider.json
+#, fuzzy
+msgid "LiteLLM Provider"
+msgstr "LiteLLMプロバイダー"
+
+#: frontend/src/components/DashboardHead.vue:36
+#: frontend/src/components/Settings/PageGeneral.vue:199
+#: frontend/src/utils/pageStatus.ts:35
+#, fuzzy
+msgid "Live"
+msgstr "ライブ"
+
+#: frontend/src/components/Settings/PageGeneral.vue:199
+#, fuzzy
+msgid "Live with limited access"
+msgstr "アクセス制限付きで公開"
+
+#: frontend/src/components/DashboardContent.vue:49
+#, fuzzy
+msgid "Load More"
+msgstr "さらに読み込む"
+
+#: frontend/src/components/RouteTreeNode.vue:102
+#, fuzzy
+msgid "Load {0} more"
+msgstr "さらに {0} 件読み込む"
+
+#: frontend/src/components/Settings/GlobalDomains.vue:5
+#, fuzzy
+msgid "Loading domains…"
+msgstr "ドメインを読み込み中…"
+
+#: frontend/src/components/RouteTreeView.vue:4
+#, fuzzy
+msgid "Loading pages…"
+msgstr "ページを読み込み中…"
+
+#: frontend/src/components/BuilderSettings.vue:37
+#: frontend/src/components/Settings/AnalyticsOverview.vue:26
+#: frontend/src/components/Settings/GlobalAnalytics.vue:25
+#: frontend/src/components/Settings/TopClicksList.vue:5
+#: frontend/src/components/Settings/TopReferrersList.vue:5
+#: frontend/src/components/ToolbarItems/PageTitlePopover.vue:6
+msgid "Loading..."
+msgstr "読み込み中..."
+
+#: frontend/src/components/BlockPropertySections/VideoOptionsSection.ts:92
+#, fuzzy
+msgid "Loop"
+msgstr "ループ"
+
+#: frontend/src/components/BlockPropertySections/TypographySection.ts:128
+#, fuzzy
+msgid "Lowercase"
+msgstr "小文字"
+
+#: frontend/src/components/Settings/PageGeneral.vue:132
+#, fuzzy
+msgid "Make this page a standard page that can be exported to an app"
+msgstr "このページをアプリにエクスポートできる標準ページにする"
+
+#. Description of the 'Dynamic Route' (Check) field in DocType 'Builder Page'
+#: builder/builder/doctype/builder_page/builder_page.json
+#, fuzzy
+msgid ""
+"Map route parameters into form variables. Example "
+"<code>/profile/:user</code>"
+msgstr "ルートパラメータをフォーム変数にマッピングします。例: <code>/profile/:user</code>"
+
+#: frontend/src/components/BlockPropertySections/SpacingSection.ts:13
+#, fuzzy
+msgid "Margin"
+msgstr "余白"
+
+#: frontend/src/stores/pageStore.ts:241
+#, fuzzy
+msgid ""
+"Mark \"{0}\" as staging? It stays reachable by its link, but search engines "
+"and the sitemap stop listing it."
+msgstr "「{0}」をステージングとしてマークしますか？リンクからはアクセス可能ですが、検索エンジンやサイトマップには表示されなくなります。"
+
+#: frontend/src/components/PublishButton.vue:30
+#, fuzzy
+msgid "Mark as Staging"
+msgstr "ステージングとしてマーク"
+
+#: frontend/src/pages/PagePersonaSurvey.vue:133
+#, fuzzy
+msgid "Marketer"
+msgstr "マーケター"
+
+#: frontend/src/pages/PagePersonaSurvey.vue:144
+#, fuzzy
+msgid "Marketing / landing site"
+msgstr "マーケティング / ランディングサイト"
+
+#: frontend/src/components/Controls/CodeMirror/CustomSearchPanel.vue:32
+#, fuzzy
+msgid "Match Case"
+msgstr "大文字と小文字を区別"
+
+#: frontend/src/components/Controls/CodeMirror/CustomSearchPanel.vue:44
+#, fuzzy
+msgid "Match Whole Word"
+msgstr "単語全体を一致させる"
+
+#: frontend/src/components/BlockPropertySections/DimensionSection.ts:69
+#, fuzzy
+msgid "Max Height"
+msgstr "最大高さ"
+
+#: frontend/src/components/BlockPropertySections/DimensionSection.ts:30
+#, fuzzy
+msgid "Max Width"
+msgstr "最大幅"
+
+#: frontend/src/components/PropsOptions/ArrayOptions.vue:12
+#: frontend/src/components/PropsOptions/ObjectOptions.vue:12
+#, fuzzy
+msgid "Max. Items"
+msgstr "最大アイテム数"
+
+#: frontend/src/components/PropsOptions/NumberOptions.vue:12
+#, fuzzy
+msgid "Max. Value"
+msgstr "最大値"
+
+#. Option for the 'Category' (Select) field in DocType 'Block Template'
+#: builder/builder/doctype/block_template/block_template.json
+#, fuzzy
+msgid "Media"
+msgstr "メディア"
+
+#: frontend/src/components/ShadowHandler.vue:189
+#: frontend/src/utils/fontManager.ts:22
+msgid "Medium"
+msgstr "中"
+
+#: frontend/src/components/Settings/GlobalUsers.vue:48
+#, fuzzy
+msgid "Members ({0})"
+msgstr "メンバー ({0})"
+
+#. Label of the message_type (Select) field in DocType 'Builder AI Message'
+#: builder/builder/doctype/builder_ai_message/builder_ai_message.json
+msgid "Message Type"
+msgstr "メッセージ種類"
+
+#. Label of the settings_tab (Tab Break) field in DocType 'Builder Page'
+#: builder/builder/doctype/builder_page/builder_page.json
+#: frontend/src/components/Settings/index.ts:60
+#: frontend/src/components/Settings/index.ts:61
+#, fuzzy
+msgid "Meta"
+msgstr "メタ"
+
+#: frontend/src/components/Settings/PageMeta.vue:23
+#, fuzzy
+msgid "Meta Image"
+msgstr "メタ画像"
+
+#. Label of the meta_column (Column Break) field in DocType 'Builder Page'
+#: builder/builder/doctype/builder_page/builder_page.json
+#, fuzzy
+msgid "Meta Tags"
+msgstr "メタタグ"
+
+#. Label of the metadata_json (Long Text) field in DocType 'Builder AI
+#. Message'
+#: builder/builder/doctype/builder_ai_message/builder_ai_message.json
+#, fuzzy
+msgid "Metadata JSON"
+msgstr "メタデータJSON"
+
+#: frontend/src/components/BlockPropertySections/DimensionSection.ts:59
+#, fuzzy
+msgid "Min Height"
+msgstr "最小高さ"
+
+#: frontend/src/components/BlockPropertySections/DimensionSection.ts:20
+#, fuzzy
+msgid "Min Width"
+msgstr "最小幅"
+
+#: frontend/src/components/PropsOptions/ArrayOptions.vue:4
+#: frontend/src/components/PropsOptions/ObjectOptions.vue:4
+#, fuzzy
+msgid "Min. Items"
+msgstr "最小アイテム数"
+
+#: frontend/src/components/PropsOptions/NumberOptions.vue:4
+#, fuzzy
+msgid "Min. Value"
+msgstr "最小値"
+
+#: frontend/src/components/BuilderCanvas.vue:248
+msgid "Mobile"
+msgstr "モバイル"
+
+#. Label of the model_id (Data) field in DocType 'Builder AI Model'
+#: builder/builder/doctype/builder_ai_model/builder_ai_model.json
+#, fuzzy
+msgid "Model ID"
+msgstr "モデルID"
+
+#: builder/builder/doctype/builder_ai_model/builder_ai_model.py:23
+#, fuzzy
+msgid "Model ID is required"
+msgstr "モデルIDは必須です"
+
+#: frontend/src/components/BlockPropertySections/MoreStylesSection.ts:15
+#, fuzzy
+msgid "More Styles"
+msgstr "その他のスタイル"
+
+#: frontend/src/components/BlockPropertySections/StyleSection.ts:274
+#: frontend/src/components/Modals/TokenManager.vue:391
+msgid "Move"
+msgstr "移動"
+
+#: frontend/src/utils/useBuilderEvents.ts:416
+#, fuzzy
+msgid "Move / Hand Mode"
+msgstr "移動 / 手のひらモード"
+
+#: frontend/src/components/RouteTreeView.vue:349
+#, fuzzy
+msgid "Move Down in Page Tree"
+msgstr "ページツリーで下に移動"
+
+#: frontend/src/components/DashboardHead.vue:11
+#, fuzzy
+msgid "Move To Folder"
+msgstr "フォルダに移動"
+
+#: frontend/src/components/RouteTreeView.vue:359
+#, fuzzy
+msgid "Move Up in Page Tree"
+msgstr "ページツリーで上に移動"
+
+#: frontend/src/components/Modals/TokenManager.vue:389
+#: frontend/src/components/Modals/TokenManager.vue:835
+#, fuzzy
+msgid "Move to Group"
+msgstr "グループに移動"
+
+#: frontend/src/components/Modals/TokenManager.vue:783
+#, fuzzy
+msgid "Moved {0} token to \"{1}\""
+msgstr "{0} 個のトークンを「{1}」に移動しました"
+
+#: frontend/src/components/Modals/TokenManager.vue:784
+#, fuzzy
+msgid "Moved {0} tokens to \"{1}\""
+msgstr "{0} 個のトークンを「{1}」に移動しました"
+
+#: frontend/src/components/BlockPropertySections/VideoOptionsSection.ts:75
+#, fuzzy
+msgid "Muted"
+msgstr "ミュート済"
+
+#: frontend/src/components/ToolbarItems/PageTitlePopover.vue:25
+#: frontend/src/components/ToolbarItems/PageTitlePopover.vue:26
+#, fuzzy
+msgid "My Page"
+msgstr "マイページ"
+
+#: frontend/src/components/BlockPropertySections/InputOptionsSection.ts:54
+#: frontend/src/components/Modals/TokenManager.vue:49
+msgid "Name"
+msgstr "名前"
+
+#: frontend/src/components/EditableSpan.vue:61
+#, fuzzy
+msgid "Name already exists"
+msgstr "名前はすでに存在します"
+
+#: frontend/src/components/VersionHistory.vue:24
+#, fuzzy
+msgid "Name this version (optional)"
+msgstr "このバージョンの名前 (オプション)"
+
+#. Description of the 'Route Prefix' (Data) field in DocType 'Builder AI
+#. Provider'
+#: builder/builder/doctype/builder_ai_provider/builder_ai_provider.json
+#, fuzzy
+msgid ""
+"Namespace for this provider's model names, e.g. <code>openrouter</code> "
+"gives <code>openrouter/anthropic/claude-sonnet-5</code>. Derived from the "
+"name when left empty."
+msgstr ""
+"このプロバイダーのモデル名の名前空間。例: <code>openrouter</code> と指定すると "
+"<code>openrouter/anthropic/claude-sonnet-5</code> になります。空欄のままにすると名前から派生します。"
+
+#: frontend/src/components/BuilderCommandPalette.vue:61
+#: frontend/src/components/CommandPalette.vue:92
+#: frontend/src/components/Commands/index.ts:38
+#: frontend/src/components/Commands/index.ts:102
+#, fuzzy
+msgid "Navigate"
+msgstr "移動"
+
+#: frontend/src/pages/PagePreview.vue:157
+msgid "Navigation"
+msgstr "ナビゲーション"
+
+#: frontend/src/components/DashboardToolbar.vue:10
+msgid "New"
+msgstr "新規"
+
+#: frontend/src/utils/dialogs.ts:53
+#, fuzzy
+msgid "New Component"
+msgstr "新規コンポーネント"
+
+#: frontend/src/components/DashboardSidebar.vue:165
+#: frontend/src/components/MainMenu.vue:63
+#, fuzzy
+msgid "New Page"
+msgstr "新規ページ"
+
+#: frontend/src/components/PageClientScriptManager.vue:81
+#, fuzzy
+msgid "New Script"
+msgstr "新規スクリプト"
+
+#: frontend/src/components/BlockPropertySections/LinkSection.ts:65
+#, fuzzy
+msgid "New Tab"
+msgstr "新しいタブ"
+
+#: frontend/src/components/Modals/NewBuilderToken.vue:5
+#, fuzzy
+msgid "New Token"
+msgstr "新規トークン"
+
+#: frontend/src/components/DashboardSidebar.vue:24
+#, fuzzy
+msgid "New folder"
+msgstr "新規フォルダ"
+
+#: frontend/src/components/Templates/TemplateGallery.vue:108
+#, fuzzy
+msgid "New page"
+msgstr "新規ページ"
+
+#: frontend/src/components/Modals/NewBuilderToken.vue:101
+#, fuzzy
+msgid "New token created"
+msgstr "新しいトークンを作成しました"
+
+#: frontend/src/pages/PagePersonaSurvey.vue:71
+#, fuzzy
+msgid "Next"
+msgstr "次へ"
+
+#: frontend/src/components/BlockFlexLayoutHandler.vue:46
+#: frontend/src/components/BlockFlexLayoutHandler.vue:55
+#: frontend/src/components/BlockPropertySections/InputOptionsSection.ts:87
+#: frontend/src/components/BlockPropertySections/VideoOptionsSection.ts:61
+#: frontend/src/components/BlockPropertySections/VideoOptionsSection.ts:78
+#: frontend/src/components/BlockPropertySections/VideoOptionsSection.ts:95
+#: frontend/src/components/PropsPopoverContent.vue:107
+msgid "No"
+msgstr "いいえ"
+
+#: frontend/src/components/Settings/GlobalDomains.vue:186
+#, fuzzy
+msgid "No DNS record found for this domain."
+msgstr "このドメインのDNSレコードが見つかりませんでした。"
+
+#: frontend/src/components/PropsEditor.vue:50
+#, fuzzy
+msgid "No Default Value"
+msgstr "デフォルト値なし"
+
+#: frontend/src/components/Controls/DynamicValueHandler.vue:24
+#: frontend/src/components/Controls/DynamicValueHandler.vue:38
+#, fuzzy
+msgid "No Value Set"
+msgstr "値が設定されていません"
+
+#: frontend/src/components/BlockFlexLayoutHandler.vue:35
+#, fuzzy
+msgid "No Wrap"
+msgstr "折り返さない"
+
+#: frontend/src/components/Modals/TokenManager.vue:459
+#, fuzzy
+msgid "No color tokens yet"
+msgstr "カラーツールのトークンがまだありません"
+
+#: frontend/src/components/CommandPalette.vue:76
+#, fuzzy
+msgid "No commands found"
+msgstr "コマンドが見つかりません"
+
+#: frontend/src/components/BuilderAssets.vue:20
+#, fuzzy
+msgid "No components saved"
+msgstr "保存されたコンポーネントはありません"
+
+#: frontend/src/components/Settings/GlobalDomains.vue:8
+#, fuzzy
+msgid "No custom domains added yet."
+msgstr "カスタムドメインがまだ追加されていません。"
+
+#: frontend/src/components/Modals/TokenManager.vue:461
+#, fuzzy
+msgid "No dimension tokens yet"
+msgstr "ディメンショントークンがまだありません"
+
+#: frontend/src/components/Controls/DynamicValueHandler.vue:46
+#, fuzzy
+msgid "No dynamic values found. Please add using"
+msgstr "動的な値が見つかりません。以下を使用して追加してください:"
+
+#: frontend/src/components/DashboardSidebar.vue:31
+#, fuzzy
+msgid "No folders yet"
+msgstr "フォルダがまだありません"
+
+#: frontend/src/components/Modals/TokenManager.vue:460
+#, fuzzy
+msgid "No font tokens yet"
+msgstr "フォントトークンがまだありません"
+
+#: frontend/src/components/BackgroundHandler.vue:88
+#: frontend/src/components/ImageUploadInput.vue:79
+#, fuzzy
+msgid "No image"
+msgstr "画像なし"
+
+#: frontend/src/components/DashboardContent.vue:12
+#, fuzzy
+msgid "No matching pages found."
+msgstr "一致するページが見つかりません。"
+
+#: frontend/src/components/MoreStylesPanel.vue:23
+#, fuzzy
+msgid "No matching properties"
+msgstr "一致するプロパティはありません"
+
+#: frontend/src/components/Settings/GlobalUsers.vue:65
+#, fuzzy
+msgid "No members match \"{0}\""
+msgstr "「{0}」に一致するメンバーはいません"
+
+#: frontend/src/components/Settings/GlobalUsers.vue:67
+#, fuzzy
+msgid "No members yet. Invite someone to give them access to Builder."
+msgstr "メンバーがまだいません。 Builderへのアクセス権を付与するユーザーを招待してください。"
+
+#: builder/api.py:575
+#, fuzzy
+msgid "No pages found in this template group."
+msgstr "このテンプレートグループにページが見つかりません。"
+
+#: frontend/src/components/RouteTreeView.vue:9
+#, fuzzy
+msgid "No pages found."
+msgstr "ページが見つかりません。"
+
+#: builder/ai/api.py:200
+#, fuzzy
+msgid "No pending action on this message"
+msgstr "このメッセージに対する保留中のアクションはありません"
+
+#: builder/api.py:40
+#, fuzzy
+msgid "No permission to preview this page"
+msgstr "このページをプレビューする権限がありません"
+
+#: frontend/src/components/Settings/GlobalRedirects.vue:62
+#, fuzzy
+msgid "No redirects match \"{0}\""
+msgstr "「{0}」に一致するリダイレクトはありません"
+
+#: frontend/src/components/BackgroundHandler.vue:308
+#, fuzzy
+msgid "No repeat"
+msgstr "繰り返さない"
+
+#: frontend/src/components/Controls/SearchBlock.vue:375
+#: frontend/src/components/Controls/SearchBlock.vue:401
+#, fuzzy
+msgid "No replacements made"
+msgstr "置換は行われませんでした"
+
+#: frontend/src/components/CommandPalette.vue:75
+#, fuzzy
+msgid "No results for \"{0}\""
+msgstr "「{0}」の結果はありません"
+
+#: frontend/src/components/Controls/SearchBlock.vue:140
+#, fuzzy
+msgid "No results found"
+msgstr "結果が見つかりません"
+
+#: frontend/src/components/VersionHistory.vue:36
+#, fuzzy
+msgid ""
+"No saved versions yet. A version is captured every time you publish, or when"
+" you save one manually."
+msgstr "保存されたバージョンがまだありません。バージョンは公開時、または手動で保存したときにキャプチャされます。"
+
+#: frontend/src/components/Modals/TokenManager.vue:373
+#, fuzzy
+msgid "No tokens found"
+msgstr "トークンが見つかりません"
+
+#: frontend/src/components/Modals/TokenManager.vue:378
+#, fuzzy
+msgid "No tokens match \"{0}\". Try a different search term."
+msgstr "「{0}」に一致するトークンはありません。別の検索ワードをお試しください。"
+
+#: frontend/src/components/Settings/AnalyticsOverview.vue:36
+#, fuzzy
+msgid "No views in this period"
+msgstr "この期間のビューはありません"
+
+#: frontend/src/utils/useBuilderEvents.ts:477
+#, fuzzy
+msgid "No, just blocks"
+msgstr "いいえ、ブロックのみです"
+
+#: frontend/src/components/BlockPropertySections/StyleSection.ts:187
+#: frontend/src/components/BlockPropertySections/TransitionSection.ts:15
+#: frontend/src/components/ShadowHandler.vue:14
+#: frontend/src/components/ShadowHandler.vue:187
+msgid "None"
+msgstr "なし"
+
+#: frontend/src/components/BlockPropertySections/TransitionSection.ts:17
+#, fuzzy
+msgid "Normal"
+msgstr "通常"
+
+#: frontend/src/components/BlockPropertySections/StyleSection.ts:277
+#, fuzzy
+msgid "Not Allowed"
+msgstr "許可されていません"
+
+#: builder/www/404.html:6
+#, fuzzy
+msgid "Not Found"
+msgstr "見つかりません"
+
+#: builder/builder/doctype/builder_settings/builder_settings.js:42
+#, fuzzy
+msgid "Not used in any page"
+msgstr "どのページでも使用されていません"
+
+#: frontend/src/components/PageClientScriptManager.vue:98
+#, fuzzy
+msgid "Note:"
+msgstr "注記:"
+
+#: frontend/src/components/Settings/GlobalDeveloper.vue:33
+#, fuzzy
+msgid ""
+"Note: Block Scripts are executed in a sandboxed environment. This may have "
+"limitations and might not perfectly replicate live site behavior. Executing "
+"untrusted scripts could be unsafe."
+msgstr ""
+"注意: ブロック "
+"スクリプトはサンドボックス環境で実行されます。これには制限があり、ライブサイトの動作を完全に再現できない場合があります。信頼できないスクリプトを実行すると安全ではない可能性があります。"
+
+#: frontend/src/components/PropsPopoverContent.vue:168
+msgid "Number"
+msgstr "番号"
+
+#: frontend/src/components/PropsPopoverContent.vue:172
+#, fuzzy
+msgid "Object"
+msgstr "オブジェクト"
+
+#: frontend/src/utils/helpers.ts:52
+#, fuzzy
+msgid "Ok"
+msgstr "OK"
+
+#: frontend/src/components/Controls/StylePropertyControl.vue:56
+#, fuzzy
+msgid "On Active"
+msgstr "アクティブ時"
+
+#: frontend/src/components/Controls/StylePropertyControl.vue:57
+#, fuzzy
+msgid "On Focus"
+msgstr "フォーカス時"
+
+#: frontend/src/components/Controls/StylePropertyControl.vue:55
+#, fuzzy
+msgid "On Hover"
+msgstr "ホバー時"
+
+#: frontend/src/pages/PagePersonaSurvey.vue:145
+#, fuzzy
+msgid "Online store / E-commerce"
+msgstr "オンラインストア / Eコマース"
+
+#: builder/api.py:323
+#, fuzzy
+msgid "Only HTTP/HTTPS URLs are allowed for external images."
+msgstr "外部画像にはHTTP/HTTPS URLのみが許可されています。"
+
+#: builder/builder/doctype/builder_page/builder_page.py:415
+#, fuzzy
+msgid "Only a live page can be marked as staging."
+msgstr "ステージングとしてマークできるのは公開中のページのみです。"
+
+#. Description of the 'Authenticated Access' (Check) field in DocType 'Builder
+#. Page'
+#: builder/builder/doctype/builder_page/builder_page.json
+#, fuzzy
+msgid "Only allow logged-in users to view this page."
+msgstr "ログインしたユーザーのみにこのページの閲覧を許可する。"
+
+#: frontend/src/components/Settings/PageGeneral.vue:116
+#, fuzzy
+msgid "Only logged-in users can access this page"
+msgstr "ログインしたユーザーのみがこのページにアクセスできます"
+
+#: frontend/src/components/BlockPropertySections/StyleSection.ts:51
+#, fuzzy
+msgid "Opacity"
+msgstr "不透明度"
+
+#: frontend/src/components/BlockPropertySections/TransitionSection.ts:73
+#, fuzzy
+msgid "Opacity Only"
+msgstr "不透明度のみ"
+
+#. Label of a shortcut in the Frappe Builder Workspace
+#: builder/builder/workspace/frappe_builder/frappe_builder.json
+#, fuzzy
+msgid "Open <strong>Frappe Builder</strong>"
+msgstr "<strong>Frappe Builder</strong>を開く"
+
+#: builder/public/js/builder.js:3
+#, fuzzy
+msgid "Open Builder"
+msgstr "Builderを開く"
+
+#: frontend/src/components/Controls/DynamicValueHandler.vue:64
+#, fuzzy
+msgid "Open Code Tab"
+msgstr "コードタブを開く"
+
+#: frontend/src/components/BuilderCommandPalette.vue:43
+#, fuzzy
+msgid "Open Command Palette"
+msgstr "コマンドパレットを開く"
+
+#: frontend/src/components/RouteTreeView.vue:404
+#, fuzzy
+msgid "Open Page or Toggle Folder in Page Tree"
+msgstr "ページツリーでページを開くかフォルダを開閉する"
+
+#: frontend/src/components/BackgroundHandler.vue:26
+#, fuzzy
+msgid "Open background picker"
+msgstr "背景ピッカーを開く"
+
+#: frontend/src/components/Controls/ColorInput.vue:49
+#, fuzzy
+msgid "Open color picker"
+msgstr "カラーピッカーを開く"
+
+#: builder/builder/doctype/builder_page/builder_page.js:9
+#, fuzzy
+msgid "Open in Builder"
+msgstr "ビルダーで開く"
+
+#: frontend/src/components/TextBlockBubbleMenu.vue:39
+#, fuzzy
+msgid "Open in New Tab"
+msgstr "新しいタブで開く"
+
+#: frontend/src/components/BlockPropertySections/LinkSection.ts:46
+#, fuzzy
+msgid "Opens in"
+msgstr "次の環境で開く:"
+
+#: frontend/src/components/Settings/PageMeta.vue:57
+#, fuzzy
+msgid ""
+"Optional. Set this to specify a preferred version of this page for search "
+"engines."
+msgstr "オプション。検索エンジンに対するこのページの優先バージョンを指定するために設定します。"
+
+#. Label of the options_tab (Tab Break) field in DocType 'Builder Page'
+#: builder/builder/doctype/builder_page/builder_page.json
+#: frontend/src/components/BlockPropertySections/OptionsSection.ts:48
+#: frontend/src/components/PropsOptions/SelectOptions.vue:3
+msgid "Options"
+msgstr "オプション"
+
+#: frontend/src/components/BlockFlexLayoutHandler.vue:59
+msgid "Order"
+msgstr "注文"
+
+#: frontend/src/components/ImageUploadInput.vue:122
+#, fuzzy
+msgid "Original Size"
+msgstr "元のサイズ"
+
+#: frontend/src/pages/PagePersonaSurvey.vue:121
+#: frontend/src/pages/PagePersonaSurvey.vue:135
+#: frontend/src/pages/PagePersonaSurvey.vue:150
+msgid "Other"
+msgstr "その他"
+
+#: frontend/src/components/ShadowHandler.vue:116
+#, fuzzy
+msgid "Outset Shadow"
+msgstr "外側シャドウ"
+
+#: frontend/src/components/BlockPropertySections/StyleSection.ts:230
+#, fuzzy
+msgid "Overflow X"
+msgstr "オーバーフロー X"
+
+#: frontend/src/components/BlockPropertySections/StyleSection.ts:249
+#, fuzzy
+msgid "Overflow Y"
+msgstr "オーバーフロー Y"
+
+#: frontend/src/components/Settings/AnalyticsOverview.vue:4
+msgid "Overview"
+msgstr "概要"
+
+#: frontend/src/components/BlockPropertySections/SpacingSection.ts:37
+#, fuzzy
+msgid "Padding"
+msgstr "パディング"
+
+#. Label of the page (Link) field in DocType 'Builder AI Session'
+#: builder/builder/doctype/builder_ai_session/builder_ai_session.json
+#: frontend/src/components/BuilderCommandPalette.vue:259
+#: frontend/src/components/Commands/index.ts:39
+#: frontend/src/components/Commands/index.ts:125
+#: frontend/src/components/Commands/index.ts:136
+#: frontend/src/pages/PageBuilder.vue:37
+msgid "Page"
+msgstr "ページ"
+
+#: frontend/src/components/Settings/index.ts:69
+#, fuzzy
+msgid "Page Analytics"
+msgstr "ページ分析"
+
+#: frontend/src/components/PageScript.vue:203
+#, fuzzy
+msgid "Page Client Script"
+msgstr "ページクライアントスクリプト"
+
+#: frontend/src/components/Settings/index.ts:53
+#, fuzzy
+msgid "Page Code"
+msgstr "ページコード"
+
+#: frontend/src/utils/builderBlockCopyPaste.ts:154
+#, fuzzy
+msgid "Page Copied"
+msgstr "ページがコピーされました"
+
+#: frontend/src/components/PageScript.vue:15
+#, fuzzy
+msgid "Page Data Preview"
+msgstr "ページデータプレビュー"
+
+#. Label of the page_data_script (Code) field in DocType 'Builder Page'
+#: builder/builder/doctype/builder_page/builder_page.json
+#: frontend/src/components/Controls/DynamicValueHandler.vue:51
+#: frontend/src/components/PageScript.vue:203
+#, fuzzy
+msgid "Page Data Script"
+msgstr "ページデータスクリプト"
+
+#. Label of the page_name (Data) field in DocType 'Builder Page'
+#: builder/builder/doctype/builder_page/builder_page.json
+msgid "Page Name"
+msgstr "ページ名"
+
+#. Label of the preview (Data) field in DocType 'Builder Page'
+#: builder/builder/doctype/builder_page/builder_page.json
+#, fuzzy
+msgid "Page Preview"
+msgstr "ページプレビュー"
+
+#: frontend/src/components/Settings/PageGeneral.vue:14
+#, fuzzy
+msgid "Page Route"
+msgstr "ページルート"
+
+#: frontend/src/components/PageOptions.vue:5
+#: frontend/src/components/Settings/PageGeneral.vue:8
+#, fuzzy
+msgid "Page Title"
+msgstr "ページタイトル"
+
+#: frontend/src/components/RouteTreeView.vue:350
+#: frontend/src/components/RouteTreeView.vue:360
+#: frontend/src/components/RouteTreeView.vue:370
+#: frontend/src/components/RouteTreeView.vue:389
+#: frontend/src/components/RouteTreeView.vue:405
+#, fuzzy
+msgid "Page Tree"
+msgstr "ページツリー"
+
+#: frontend/src/components/Templates/TemplateGallery.vue:210
+#: frontend/src/components/ToolbarItems/ReadOnlyBadge.vue:35
+#, fuzzy
+msgid "Page created"
+msgstr "ページが作成されました"
+
+#: frontend/src/stores/pageStore.ts:209
+#, fuzzy
+msgid "Page deleted"
+msgstr "ページが削除されました"
+
+#: frontend/src/stores/pageStore.ts:212
+#, fuzzy
+msgid "Page deletion failed"
+msgstr "ページの削除に失敗しました"
+
+#: frontend/src/stores/pageStore.ts:196
+#, fuzzy
+msgid "Page duplicated"
+msgstr "ページが複製されました"
+
+#: frontend/src/stores/pageStore.ts:254
+#, fuzzy
+msgid "Page marked as staging"
+msgstr "ページがステージングとしてマークされました"
+
+#: builder/www/404.html:25 frontend/src/stores/pageStore.ts:76
+msgid "Page not found"
+msgstr "ページが見つかりません"
+
+#: frontend/src/stores/pageStore.ts:318
+#, fuzzy
+msgid "Page unpublished"
+msgstr "ページの公開が取り消されました"
+
+#: frontend/src/components/BuilderCommandPalette.vue:278
+#, fuzzy
+msgid "Pages"
+msgstr "ページ"
+
+#: frontend/src/utils/useBuilderEvents.ts:317
+#: frontend/src/utils/useBuilderEvents.ts:328
+#: frontend/src/utils/useBuilderEvents.ts:339
+#: frontend/src/utils/useBuilderEvents.ts:350
+#, fuzzy
+msgid "Pan Canvas"
+msgstr "キャンバスのパン"
+
+#: frontend/src/components/BlockContextMenuOptions/index.ts:61
+#, fuzzy
+msgid "Paste Style"
+msgstr "スタイルを貼り付け"
+
+#: frontend/src/utils/builderBlockCopyPaste.ts:273
+#, fuzzy
+msgid "Pasting a page!"
+msgstr "ページを貼り付けています"
+
+#: frontend/src/utils/builderBlockCopyPaste.ts:176
+#: frontend/src/utils/builderBlockCopyPaste.ts:280
+#: frontend/src/utils/builderBlockCopyPaste.ts:302
+#, fuzzy
+msgid "Pasting..."
+msgstr "貼り付け中..."
+
+#. Label of the path (Data) field in DocType 'Builder Page Click'
+#: builder/builder/doctype/builder_page_click/builder_page_click.json
+msgid "Path"
+msgstr "パス"
+
+#: frontend/src/components/Settings/GlobalUsers.vue:17
+#, fuzzy
+msgid "Pending Invites ({0})"
+msgstr "保留中の招待 ({0})"
+
+#: builder/ai/api.py:193
+#, fuzzy
+msgid "Pending action not found"
+msgstr "保留中のアクションが見つかりません"
+
+#. Label of the persona_survey_done (Check) field in DocType 'Builder
+#. Settings'
+#: builder/builder/doctype/builder_settings/builder_settings.json
+#, fuzzy
+msgid "Persona Survey Done"
+msgstr "ペルソナ調査完了"
+
+#: frontend/src/pages/PagePersonaSurvey.vue:187
+#, fuzzy
+msgid "Pick a starting point"
+msgstr "開始点を選択してください"
+
+#: frontend/src/components/Settings/AnalyticsOverview.vue:37
+#, fuzzy
+msgid "Pick a wider date range, or share your page to start collecting data."
+msgstr "より広い日付範囲を選択するか、ページを共有してデータの収集を開始してください。"
+
+#: builder/ai/api.py:473
+#, fuzzy
+msgid "Pick at least one model"
+msgstr "モデルを少なくとも1つ選択してください"
+
+#: frontend/src/components/Modals/TokenManager.vue:101
+#: frontend/src/components/Modals/TokenManager.vue:157
+#: frontend/src/components/Modals/TokenManager.vue:293
+#: frontend/src/components/Modals/TokenManager.vue:339
+#, fuzzy
+msgid "Pick color"
+msgstr "色を選択"
+
+#: frontend/src/components/BlockPropertySections/InputOptionsSection.ts:39
+#, fuzzy
+msgid "Placeholder"
+msgstr "プレースホルダー"
+
+#: frontend/src/components/BlockFlexLayoutHandler.vue:14
+#, fuzzy
+msgid "Placement"
+msgstr "配置"
+
+#: builder/ai/api.py:38
+#, fuzzy
+msgid ""
+"Please configure an OpenRouter API key in Settings → AI, or an API key on "
+"the model's provider"
+msgstr "設定 → AI またはモデルのプロバイダーで OpenRouter API キーを設定してください"
+
+#: builder/builder/doctype/builder_page/builder_page.py:92
+#, fuzzy
+msgid "Please log in to view this page."
+msgstr "このページを表示するにはログインしてください。"
+
+#: frontend/src/components/BlockContextMenuOptions/index.ts:78
+#: frontend/src/components/BlockContextMenuOptions/index.ts:157
+#, fuzzy
+msgid "Please select a collection"
+msgstr "コレクションを選択してください"
+
+#: frontend/src/components/Settings/PageGeneral.vue:267
+#, fuzzy
+msgid "Please select an app for this standard page"
+msgstr "この標準ページ用のアプリを選択してください"
+
+#: builder/ai/api.py:626
+#, fuzzy
+msgid "Please set an OpenRouter API key"
+msgstr "OpenRouter API キーを設定してください"
+
+#: frontend/src/pages/PageBuilder.vue:8
+#, fuzzy
+msgid "Please switch to a larger screen to edit"
+msgstr "編集するにはより大きな画面に切り替えてください"
+
+#: frontend/src/components/BlockPropertySections/StyleSection.ts:273
+#, fuzzy
+msgid "Pointer"
+msgstr "ポインター"
+
+#: frontend/src/components/Settings/GlobalDomains.vue:171
+#, fuzzy
+msgid ""
+"Points your root domain directly to the server. Use @ as the host name."
+msgstr "ルートドメインをサーバーに直接指し示します。ホスト名として @ を使用してください。"
+
+#: frontend/src/pages/PagePersonaSurvey.vue:146
+#, fuzzy
+msgid "Portfolio / personal site"
+msgstr "ポートフォリオ / 個人サイト"
+
+#: frontend/src/components/BlockPropertySections/PositionSection.ts:17
+msgid "Position"
+msgstr "位置"
+
+#: frontend/src/components/BlockPropertySections/VideoOptionsSection.ts:30
+#, fuzzy
+msgid "Poster"
+msgstr "ポスター"
+
+#: frontend/src/components/ShadowHandler.vue:60
+#, fuzzy
+msgid "Presets"
+msgstr "プリセット"
+
+#: frontend/src/components/Settings/GlobalDeveloper.vue:21
+#, fuzzy
+msgid "Prevent Click Emulation"
+msgstr "クリックエミュレーションを防止"
+
+#. Description of the 'Disable Indexing' (Check) field in DocType 'Builder
+#. Page'
+#: builder/builder/doctype/builder_page/builder_page.json
+#: frontend/src/components/Settings/PageGeneral.vue:123
+#, fuzzy
+msgid "Prevent search engines from indexing this page"
+msgstr "検索エンジンがこのページをインデックスするのを防止する"
+
+#: frontend/src/components/Settings/GlobalGeneral.vue:78
+#, fuzzy
+msgid "Prevent the site from automatically switching to dark mode"
+msgstr "サイトが自動的にダークモードに切り替わるのを防止する"
+
+#: frontend/src/components/Settings/GlobalDeveloper.vue:23
+#, fuzzy
+msgid ""
+"Prevents click events from being emulated in the editor for blocks with "
+"Block Client Scripts."
+msgstr "ブロッククライアントスクリプトを持つブロックのエディター内で、クリックイベントがエミュレートされるのを防止します。"
+
+#. Label of the preview (Data) field in DocType 'Block Template'
+#: builder/builder/doctype/block_template/block_template.json
+#: frontend/src/components/Templates/TemplateGroupCard.vue:19
+#: frontend/src/components/Templates/TemplatePageCard.vue:16
+#: frontend/src/components/ToolbarItems/ToolbarActions.vue:17
+#: frontend/src/components/ToolbarItems/ToolbarActions.vue:18
+msgid "Preview"
+msgstr "プレビュー"
+
+#. Label of the preview_height (Int) field in DocType 'Block Template'
+#: builder/builder/doctype/block_template/block_template.json
+#, fuzzy
+msgid "Preview Height"
+msgstr "プレビューの高さ"
+
+#: frontend/src/components/Modals/NewBlockTemplate.vue:39
+#, fuzzy
+msgid "Preview Image"
+msgstr "プレビュー画像"
+
+#: builder/builder/doctype/block_template/block_template.py:20
+#, fuzzy
+msgid "Preview Image is mandatory"
+msgstr "プレビュー画像は必須です"
+
+#: frontend/src/components/Commands/index.ts:110
+#: frontend/src/components/Commands/index.ts:114
+#, fuzzy
+msgid "Preview Page"
+msgstr "ページプレビュー"
+
+#. Label of the preview_width (Int) field in DocType 'Block Template'
+#: builder/builder/doctype/block_template/block_template.json
+#, fuzzy
+msgid "Preview Width"
+msgstr "プレビューの幅"
+
+#: frontend/src/components/Settings/GlobalDomains.vue:22
+msgid "Primary"
+msgstr "メイン"
+
+#. Label of the project_folder (Link) field in DocType 'Builder Page'
+#: builder/builder/doctype/builder_page/builder_page.json
+#, fuzzy
+msgid "Project Folder"
+msgstr "プロジェクトフォルダ"
+
+#: frontend/src/components/BlockPropertySections/TransitionSection.ts:66
+#, fuzzy
+msgid "Properties"
+msgstr "プロパティ"
+
+#: frontend/src/components/BlockPropertySections/DataKeySection.ts:39
+#: frontend/src/components/ObjectEditor.vue:6
+msgid "Property"
+msgstr "プロパティ"
+
+#: frontend/src/components/Settings/PageGeneral.vue:114
+#, fuzzy
+msgid "Protected Page"
+msgstr "保護されたページ"
+
+#. Label of the provider (Link) field in DocType 'Builder AI Model'
+#: builder/builder/doctype/builder_ai_model/builder_ai_model.json
+msgid "Provider"
+msgstr "プロバイダ"
+
+#. Label of the provider_name (Data) field in DocType 'Builder AI Provider'
+#: builder/builder/doctype/builder_ai_provider/builder_ai_provider.json
+msgid "Provider Name"
+msgstr "プロバイダ名"
+
+#. Label of the public_url (Read Only) field in DocType 'Builder Client
+#. Script'
+#: builder/builder/doctype/builder_client_script/builder_client_script.json
+#, fuzzy
+msgid "Public URL"
+msgstr "公開URL"
+
+#: frontend/src/components/PublishButton.vue:79
+#: frontend/src/components/Settings/PageGeneral.vue:50
+#, fuzzy
+msgid "Publish"
+msgstr "公開"
+
+#: frontend/src/components/PublishButton.vue:79
+#, fuzzy
+msgid "Publish Changes"
+msgstr "変更を公開"
+
+#: frontend/src/components/Commands/index.ts:123
+#, fuzzy
+msgid "Publish Page"
+msgstr "ページを公開"
+
+#: frontend/src/components/PublishButton.vue:18
+#, fuzzy
+msgid "Publish to Staging"
+msgstr "ステージングに公開"
+
+#. Label of the published (Check) field in DocType 'Builder Page'
+#: builder/builder/doctype/builder_page/builder_page.json
+msgid "Published"
+msgstr "公開済"
+
+#. Label of the published_at (Datetime) field in DocType 'Builder Page'
+#: builder/builder/doctype/builder_page/builder_page.json
+#, fuzzy
+msgid "Published At"
+msgstr "公開日時"
+
+#: frontend/src/components/VersionHistory.vue:69
+#, fuzzy
+msgid "Published version"
+msgstr "公開済バージョン"
+
+#: frontend/src/utils/imageUtils.ts:57
+#, fuzzy
+msgid "Pulling..."
+msgstr "取得中..."
+
+#: frontend/src/components/Controls/GradientEditor.vue:8
+#, fuzzy
+msgid "Radial"
+msgstr "放射状"
+
+#: frontend/src/components/BlockPropertySections/StyleSection.ts:186
+#, fuzzy
+msgid "Radius"
+msgstr "半径"
+
+#: frontend/src/components/ToolbarItems/ReadOnlyBadge.vue:4
+#, fuzzy
+msgid "Read Only"
+msgstr "読み取り専用"
+
+#: frontend/src/stores/canvasStore.ts:86
+#, fuzzy
+msgid "Read-only preview · Use <b>Restore</b> to load this version."
+msgstr "読み取り専用プレビュー · <b>復元</b>を使用してこのバージョンを読み込んでください。"
+
+#: frontend/src/components/BuilderCommandPalette.vue:290
+#: frontend/src/components/BuilderCommandPalette.vue:341
+#, fuzzy
+msgid "Recent"
+msgstr "最近"
+
+#: frontend/src/components/Controls/GradientEditor.vue:189
+msgid "Recently used"
+msgstr "最近使用したもの"
+
+#: frontend/src/components/Settings/GlobalRedirects.vue:253
+#, fuzzy
+msgid "Redirect added"
+msgstr "リダイレクトが追加されました"
+
+#: frontend/src/components/Settings/GlobalRedirects.vue:281
+#, fuzzy
+msgid "Redirect deleted"
+msgstr "リダイレクトが削除されました"
+
+#: frontend/src/data/domains.ts:88
+#, fuzzy
+msgid "Redirect disabled for {0}"
+msgstr "{0} のリダイレクトが無効化されました"
+
+#: frontend/src/data/domains.ts:84
+#, fuzzy
+msgid "Redirect enabled for {0}"
+msgstr "{0} のリダイレクトが有効化されました"
+
+#: frontend/src/components/Settings/GlobalRedirects.vue:98
+#, fuzzy
+msgid "Redirect status"
+msgstr "リダイレクトステータス"
+
+#: frontend/src/components/Settings/GlobalDomains.vue:240
+#, fuzzy
+msgid "Redirect to Primary"
+msgstr "プライマリへリダイレクト"
+
+#: frontend/src/components/Settings/GlobalRedirects.vue:264
+#, fuzzy
+msgid "Redirect updated"
+msgstr "リダイレクトが更新されました"
+
+#: frontend/src/components/Settings/index.ts:102
+#: frontend/src/components/Settings/index.ts:103
+#, fuzzy
+msgid "Redirects"
+msgstr "リダイレクト"
+
+#: frontend/src/components/Settings/GlobalDomains.vue:20
+#, fuzzy
+msgid "Redirects to primary"
+msgstr "プライマリへリダイレクトします"
+
+#: frontend/src/components/Commands/index.ts:303
+#: frontend/src/components/Commands/index.ts:307
+msgid "Redo"
+msgstr "やり直し"
+
+#. Label of the reference_doctype (Link) field in DocType 'Builder Snapshot'
+#: builder/builder/doctype/builder_snapshot/builder_snapshot.json
+#, fuzzy
+msgid "Reference Doctype"
+msgstr "参照DocType"
+
+#. Label of the reference_name (Data) field in DocType 'Builder Snapshot'
+#: builder/builder/doctype/builder_snapshot/builder_snapshot.json
+msgid "Reference Name"
+msgstr "参照名"
+
+#: frontend/src/components/Settings/GlobalRedirects.vue:156
+#, fuzzy
+msgid "Regex capture"
+msgstr "正規表現キャプチャ"
+
+#: frontend/src/utils/fontManager.ts:21 frontend/src/utils/fontManager.ts:290
+msgid "Regular"
+msgstr "通常"
+
+#: frontend/src/components/BlockPositionHandler.vue:13
+#, fuzzy
+msgid "Relative"
+msgstr "相対"
+
+#: frontend/src/components/Controls/ImageUploader.vue:17
+#: frontend/src/components/Modals/TokenManager.vue:830
+#: frontend/src/components/MoreStylesPanel.vue:206
+msgid "Remove"
+msgstr "削除"
+
+#: frontend/src/components/BlockContextMenuOptions/index.ts:90
+#, fuzzy
+msgid "Remove Collection"
+msgstr "コレクションを削除"
+
+#: frontend/src/components/Settings/GlobalDomains.vue:253
+#, fuzzy
+msgid "Remove Domain"
+msgstr "ドメインを削除"
+
+#: frontend/src/components/PageClientScriptManager.vue:54
+#, fuzzy
+msgid "Remove Script"
+msgstr "スクリプトを削除"
+
+#: frontend/src/components/Controls/GradientEditor.vue:52
+#, fuzzy
+msgid "Remove Stop"
+msgstr "ストップを削除"
+
+#: frontend/src/components/Modals/TokenManager.vue:837
+#, fuzzy
+msgid "Remove from Group"
+msgstr "グループから削除"
+
+#: frontend/src/data/domains.ts:72
+#, fuzzy
+msgid "Removing {0}…"
+msgstr "{0} を削除中…"
+
+#: frontend/src/components/BlockContextMenuOptions/index.ts:252
+#: frontend/src/components/DashboardSidebar.vue:68
+#: frontend/src/components/PageClientScriptManager.vue:47
+msgid "Rename"
+msgstr "名前変更"
+
+#: frontend/src/components/BackgroundHandler.vue:309
+msgid "Repeat"
+msgstr "繰り返し"
+
+#: frontend/src/components/BlockContextMenuOptions/index.ts:148
+#, fuzzy
+msgid "Repeat Block"
+msgstr "ブロックを繰り返す"
+
+#: frontend/src/components/BackgroundHandler.vue:310
+#, fuzzy
+msgid "Repeat horizontally"
+msgstr "水平方向に繰り返す"
+
+#: frontend/src/components/BackgroundHandler.vue:311
+#, fuzzy
+msgid "Repeat vertically"
+msgstr "垂直方向に繰り返す"
+
+#: builder/builder/doctype/builder_settings/builder_settings.js:70
+#: frontend/src/components/BackgroundHandler.vue:101
+#: frontend/src/components/Controls/CodeMirror/CustomSearchPanel.vue:81
+#: frontend/src/components/Controls/SearchBlock.vue:130
+#: frontend/src/components/ImageUploadInput.vue:103
+#, fuzzy
+msgid "Replace"
+msgstr "置換"
+
+#: frontend/src/components/Controls/CodeMirror/CustomSearchPanel.vue:95
+#, fuzzy
+msgid "Replace All"
+msgstr "すべて置換"
+
+#: frontend/src/components/Controls/SearchBlock.vue:91
+#, fuzzy
+msgid "Replace All ({0} matches)"
+msgstr "すべて置換 ({0} 件の一致)"
+
+#: builder/builder/doctype/builder_settings/builder_settings.js:6
+#: builder/builder/doctype/builder_settings/builder_settings.js:15
+#, fuzzy
+msgid "Replace Component"
+msgstr "コンポーネントを置換"
+
+#: frontend/src/components/Controls/CodeMirror/CustomSearchPanel.vue:89
+#, fuzzy
+msgid "Replace Next"
+msgstr "次を置換"
+
+#: builder/builder/doctype/builder_settings/builder_settings.js:53
+#, fuzzy
+msgid "Replace With"
+msgstr "置換後の文字列"
+
+#: frontend/src/components/Controls/SearchBlock.vue:77
+#, fuzzy
+msgid "Replace with..."
+msgstr "置換..."
+
+#: frontend/src/components/Controls/SearchBlock.vue:373
+#, fuzzy
+msgid "Replaced in {0}"
+msgstr "{0} で置換されました"
+
+#: frontend/src/components/Controls/SearchBlock.vue:96
+#: frontend/src/components/Controls/SearchBlock.vue:396
+#, fuzzy
+msgid "Replaced in {0} block"
+msgstr "{0} ブロックで置換されました"
+
+#: frontend/src/components/Controls/SearchBlock.vue:97
+#: frontend/src/components/Controls/SearchBlock.vue:397
+#, fuzzy
+msgid "Replaced in {0} blocks"
+msgstr "{0} ブロックで置換されました"
+
+#: builder/api.py:336
+#, fuzzy
+msgid "Requests to private or internal addresses are not allowed."
+msgstr "プライベートアドレスまたは内部アドレスへのリクエストは許可されていません。"
+
+#: frontend/src/components/Settings/GlobalUsers.vue:35
+msgid "Resend"
+msgstr "再送"
+
+#: frontend/src/utils/useBuilderEvents.ts:297
+#, fuzzy
+msgid "Reset Canvas Zoom"
+msgstr "キャンバスのズームをリセット"
+
+#: frontend/src/components/BlockContextMenuOptions/index.ts:173
+#, fuzzy
+msgid "Reset Changes"
+msgstr "変更をリセット"
+
+#: frontend/src/components/BlockContextMenuOptions/index.ts:195
+#, fuzzy
+msgid "Reset Component"
+msgstr "コンポーネントをリセット"
+
+#: frontend/src/components/BlockContextMenuOptions/index.ts:164
+#, fuzzy
+msgid "Reset Overrides"
+msgstr "オーバーライドをリセット"
+
+#: frontend/src/components/BlockContextMenuOptions/index.ts:176
+#, fuzzy
+msgid "Reset changes in child blocks as well?"
+msgstr "子ブロックの変更もリセットしますか？"
+
+#: frontend/src/components/BackgroundHandler.vue:107
+#: frontend/src/components/ImageUploadInput.vue:108
+#, fuzzy
+msgid "Reset focal point"
+msgstr "焦点位置をリセット"
+
+#: frontend/src/components/VersionHistory.vue:86
+#: frontend/src/components/VersionHistory.vue:123
+#, fuzzy
+msgid "Restore this version as your draft"
+msgstr "このバージョンを下書きとして復元"
+
+#. Label of the restrict_click_handlers (Check) field in DocType 'Builder
+#. Settings'
+#: builder/builder/doctype/builder_settings/builder_settings.json
+#, fuzzy
+msgid "Restrict Click Handlers"
+msgstr "クリックハンドラーを制限"
+
+#. Option for the 'Execute Block Scripts in Editor' (Select) field in DocType
+#. 'Builder Settings'
+#: builder/builder/doctype/builder_settings/builder_settings.json
+#: frontend/src/components/Settings/GlobalDeveloper.vue:15
+#, fuzzy
+msgid "Restricted"
+msgstr "制限付き"
+
+#: frontend/src/components/Settings/GlobalDomains.vue:251
+msgid "Retry"
+msgstr "再試行"
+
+#: frontend/src/data/domains.ts:76
+#, fuzzy
+msgid "Retrying {0}"
+msgstr "{0} を再試行中"
+
+#: frontend/src/data/domains.ts:76
+#, fuzzy
+msgid "Retrying {0}…"
+msgstr "{0} を再試行中…"
+
+#: frontend/src/components/BlockPositionHandler.vue:52
+#: frontend/src/components/BlockPropertySections/TypographySection.ts:165
+msgid "Right"
+msgstr "右"
+
+#: frontend/src/components/Settings/index.ts:110
+#, fuzzy
+msgid "Robots"
+msgstr "ロボット"
+
+#: frontend/src/components/Settings/index.ts:111
+#, fuzzy
+msgid "Robots.txt"
+msgstr "Robots.txt"
+
+#: frontend/src/components/Settings/PageRobots.vue:30
+#, fuzzy
+msgid "Robots.txt Guide"
+msgstr "Robots.txt ガイド"
+
+#. Label of the role (Select) field in DocType 'Builder AI Message'
+#: builder/builder/doctype/builder_ai_message/builder_ai_message.json
+#: frontend/src/components/BlockPropertySections/AccessibilitySection.ts:63
+msgid "Role"
+msgstr "ロール"
+
+#: frontend/src/components/BlockPropertySections/StyleSection.ts:287
+#, fuzzy
+msgid "Rotation"
+msgstr "回転"
+
+#. Label of the route (Data) field in DocType 'Builder Page'
+#: builder/builder/doctype/builder_page/builder_page.json
+#: frontend/src/components/PageOptions.vue:14
+#: frontend/src/components/Settings/GlobalAnalytics.vue:31
+msgid "Route"
+msgstr "ルート"
+
+#. Label of the route_prefix (Data) field in DocType 'Builder AI Provider'
+#: builder/builder/doctype/builder_ai_provider/builder_ai_provider.json
+#, fuzzy
+msgid "Route Prefix"
+msgstr "ルートプレフィックス"
+
+#: frontend/src/components/DashboardHead.vue:88
+#, fuzzy
+msgid "Route Tree"
+msgstr "ルートツリー"
+
+#: frontend/src/components/BlockGridLayoutHandler.vue:83
+msgid "Row"
+msgstr "行"
+
+#: frontend/src/components/BlockGridLayoutHandler.vue:91
+#, fuzzy
+msgid "Row Dense"
+msgstr "行密集"
+
+#: frontend/src/components/BlockGridLayoutHandler.vue:43
+#, fuzzy
+msgid "Row Height"
+msgstr "行の高さ"
+
+#: frontend/src/components/BlockGridLayoutHandler.vue:156
+#, fuzzy
+msgid "Row Span"
+msgstr "行スパン"
+
+#: frontend/src/components/BlockGridLayoutHandler.vue:26
+#, fuzzy
+msgid "Rows"
+msgstr "行"
+
+#: frontend/src/utils/useBuilderEvents.ts:141
+#, fuzzy
+msgid ""
+"SVG with inlined image in it is not supported. Please paste it as PNG "
+"instead."
+msgstr "インライン画像を含むSVGはサポートされていません。代わりにPNGとして貼り付けてください。"
+
+#: frontend/src/components/BlockPropertySections/LinkSection.ts:61
+#, fuzzy
+msgid "Same Tab"
+msgstr "同じタブ"
+
+#: frontend/src/components/Modals/TokenManager.vue:1160
+#, fuzzy
+msgid "Sample CSV downloaded"
+msgstr "サンプルCSVがダウンロードされました"
+
+#: frontend/src/components/Controls/CodeEditor.vue:41
+#: frontend/src/components/Modals/NewBlockTemplate.vue:7
+#: frontend/src/components/PropsPopoverContent.vue:46
+#: frontend/src/components/Settings/GlobalRedirects.vue:69
+#: frontend/src/components/VersionHistory.vue:27
+#: frontend/src/pages/PageBuilder.vue:50
+#: frontend/src/stores/canvasStore.ts:172 frontend/src/utils/dialogs.ts:55
+msgid "Save"
+msgstr "保存"
+
+#: frontend/src/stores/componentStore.ts:88
+#, fuzzy
+msgid "Save Component"
+msgstr "コンポーネントを保存"
+
+#: frontend/src/utils/useBuilderEvents.ts:247
+#, fuzzy
+msgid "Save Page / Component"
+msgstr "ページ / コンポーネントを保存"
+
+#: frontend/src/stores/blockTemplateStore.ts:44
+#, fuzzy
+msgid "Save Template"
+msgstr "テンプレートを保存"
+
+#: frontend/src/components/BlockContextMenuOptions/index.ts:223
+#: frontend/src/components/Modals/NewBlockTemplate.vue:3
+#, fuzzy
+msgid "Save as Block Template"
+msgstr "ブロックテンプレートとして保存"
+
+#: frontend/src/components/BlockContextMenuOptions/index.ts:232
+#, fuzzy
+msgid "Save as Component"
+msgstr "コンポーネントとして保存"
+
+#: frontend/src/components/Controls/ColorInput.vue:38
+#, fuzzy
+msgid "Save as Token"
+msgstr "トークンとして保存"
+
+#: frontend/src/components/VersionHistory.vue:14
+#, fuzzy
+msgid "Save current version"
+msgstr "現在のバージョンを保存"
+
+#: builder/ai/api.py:553
+#, fuzzy
+msgid "Save the page before starting a chat session"
+msgstr "チャットセッションを開始する前にページを保存してください"
+
+#: frontend/src/components/ToolbarItems/ToolbarActions.vue:4
+#, fuzzy
+msgid "Saving template"
+msgstr "テンプレートを保存中"
+
+#: frontend/src/pages/PageBuilder.vue:7
+#, fuzzy
+msgid "Screen too small"
+msgstr "画面が小さすぎます"
+
+#. Label of the script (Code) field in DocType 'Builder Client Script'
+#. Label of the script (Code) field in DocType 'Builder Settings'
+#: builder/builder/doctype/builder_client_script/builder_client_script.json
+#: builder/builder/doctype/builder_settings/builder_settings.json
+msgid "Script"
+msgstr "スクリプト"
+
+#. Label of the script_public_url (Read Only) field in DocType 'Builder
+#. Settings'
+#: builder/builder/doctype/builder_settings/builder_settings.json
+#, fuzzy
+msgid "Script Public URL"
+msgstr "スクリプト公開URL"
+
+#. Label of the script_type (Autocomplete) field in DocType 'Builder Client
+#. Script'
+#: builder/builder/doctype/builder_client_script/builder_client_script.json
+msgid "Script Type"
+msgstr "スクリプト種類"
+
+#: frontend/src/components/PageClientScriptManager.vue:250
+#, fuzzy
+msgid "Script cannot be empty"
+msgstr "スクリプトを空にすることはできません"
+
+#: frontend/src/components/PageClientScriptManager.vue:397
+#, fuzzy
+msgid "Script order updated"
+msgstr "スクリプト順序が更新されました"
+
+#: frontend/src/components/PageClientScriptManager.vue:273
+#, fuzzy
+msgid "Script saved successfully"
+msgstr "スクリプトが正常に保存されました"
+
+#. Label of the scripting_tab (Tab Break) field in DocType 'Builder Page'
+#: builder/builder/doctype/builder_page/builder_page.json
+#, fuzzy
+msgid "Scripting"
+msgstr "スクリプト"
+
+#: frontend/src/components/BlockPropertySections/StyleSection.ts:41
+#, fuzzy
+msgid "Scroll"
+msgstr "スクロール"
+
+#: frontend/src/components/Controls/Autocomplete.vue:178
+#: frontend/src/components/Controls/SearchBlock.vue:7
+msgid "Search"
+msgstr "検索"
+
+#: frontend/src/pages/PagePersonaSurvey.vue:116
+#, fuzzy
+msgid "Search (Google)"
+msgstr "検索 (Google)"
+
+#: frontend/src/components/BuilderCanvas.vue:113
+#, fuzzy
+msgid "Search Block"
+msgstr "ブロックを検索"
+
+#: frontend/src/components/Commands/index.ts:240
+#: frontend/src/components/Commands/index.ts:244
+#, fuzzy
+msgid "Search Blocks"
+msgstr "ブロックを検索"
+
+#: frontend/src/components/BuilderCommandPalette.vue:59
+#: frontend/src/components/BuilderCommandPalette.vue:68
+#, fuzzy
+msgid "Search Page"
+msgstr "ページを検索"
+
+#: frontend/src/components/BuilderBlockTemplates.vue:37
+#, fuzzy
+msgid "Search Template"
+msgstr "テンプレートを検索"
+
+#: frontend/src/components/Controls/SearchBlock.vue:17
+#, fuzzy
+msgid "Search blocks..."
+msgstr "ブロックを検索..."
+
+#: frontend/src/components/Settings/GlobalUsers.vue:7
+msgid "Search by name or email"
+msgstr "名前またはメールアドレスで検索"
+
+#: frontend/src/components/BuilderCommandPalette.vue:69
+#, fuzzy
+msgid "Search by name or route..."
+msgstr "名前またはルートで検索..."
+
+#: frontend/src/components/CommandPalette.vue:26
+#, fuzzy
+msgid "Search commands..."
+msgstr "コマンドを検索..."
+
+#: frontend/src/components/BuilderAssets.vue:6
+#, fuzzy
+msgid "Search component"
+msgstr "コンポーネントを検索"
+
+#: frontend/src/components/Controls/SearchBlock.vue:69
+#, fuzzy
+msgid "Search inside selected block only"
+msgstr "選択されたブロック内のみを検索"
+
+#: frontend/src/components/BlockProperties.vue:7
+#, fuzzy
+msgid "Search properties"
+msgstr "プロパティを検索"
+
+#: frontend/src/components/Settings/GlobalRedirects.vue:9
+#, fuzzy
+msgid "Search redirects"
+msgstr "リダイレクトを検索"
+
+#: frontend/src/components/BuilderCommandPalette.vue:86
+#, fuzzy
+msgid "Search settings..."
+msgstr "設定を検索..."
+
+#: frontend/src/components/Modals/TokenManager.vue:38
+#, fuzzy
+msgid "Search tokens"
+msgstr "トークンを検索"
+
+#: frontend/src/components/Controls/SearchBlock.vue:107
+#, fuzzy
+msgid "Search your blocks"
+msgstr "自分のブロックを検索"
+
+#: frontend/src/components/CommandPalette.vue:26
+#: frontend/src/components/Controls/DynamicValueHandler.vue:9
+#, fuzzy
+msgid "Search..."
+msgstr "検索..."
+
+#: frontend/src/components/CommandPalette.vue:74
+#, fuzzy
+msgid "Searching..."
+msgstr "検索中..."
+
+#: builder/ai/agent/pending.py:145
+#, fuzzy
+msgid "Seeded {0} sample record(s) into {1}"
+msgstr "{1} に {0} 件のサンプルレコードをシードしました"
+
+#: frontend/src/components/CommandPalette.vue:98
+#: frontend/src/components/PropsPopoverContent.vue:170
+msgid "Select"
+msgstr "選択"
+
+#: frontend/src/components/ToolbarItems/ModeSwitcher.vue:21
+#, fuzzy
+msgid "Select (v)"
+msgstr "選択 (v)"
+
+#: frontend/src/components/Controls/CodeMirror/CustomSearchPanel.vue:66
+#, fuzzy
+msgid "Select All Matches (Alt+Enter)"
+msgstr "一致するすべてを選択 (Alt+Enter)"
+
+#: frontend/src/components/Settings/PageGeneral.vue:239
+#, fuzzy
+msgid "Select App"
+msgstr "アプリを選択"
+
+#: frontend/src/utils/dialogs.ts:97
+#, fuzzy
+msgid "Select Folder"
+msgstr "フォルダを選択"
+
+#: frontend/src/utils/useBuilderEvents.ts:408
+#, fuzzy
+msgid "Select Mode"
+msgstr "モードを選択"
+
+#: frontend/src/components/Templates/TemplateGroupCard.vue:16
+#, fuzzy
+msgid "Select Template"
+msgstr "テンプレートを選択"
+
+#: frontend/src/components/BlockProperties.vue:31
+#, fuzzy
+msgid "Select a block to edit properties"
+msgstr "プロパティを編集するブロックを選択してください"
+
+#: frontend/src/components/BlockPropertySections/CollectionOptionsSection.ts:104
+#, fuzzy
+msgid "Select a collection"
+msgstr "コレクションを選択"
+
+#: frontend/src/components/Settings/AnalyticsFilters.vue:15
+#, fuzzy
+msgid "Select date range"
+msgstr "日付範囲を選択"
+
+#: frontend/src/components/PropsOptions/ColorOptions.vue:10
+#, fuzzy
+msgid "Select default color"
+msgstr "デフォルトの色を選択"
+
+#: frontend/src/components/Modals/TokenManager.vue:396
+#, fuzzy
+msgid "Select or type a group name"
+msgstr "グループ名を選択または入力"
+
+#: frontend/src/components/Settings/PageGeneral.vue:140
+#, fuzzy
+msgid "Select the app for this standard page"
+msgstr "この標準ページのアプリを選択"
+
+#. Label of the selected_model (Data) field in DocType 'Builder AI Session'
+#: builder/builder/doctype/builder_ai_session/builder_ai_session.json
+#, fuzzy
+msgid "Selected Model"
+msgstr "選択されたモデル"
+
+#: frontend/src/utils/fontManager.ts:23
+#, fuzzy
+msgid "Semi Bold"
+msgstr "セミボールド"
+
+#: frontend/src/components/Settings/GlobalUsers.vue:76
+#, fuzzy
+msgid "Send Invitation"
+msgstr "招待を送信"
+
+#: frontend/src/utils/imageUtils.ts:31
+#, fuzzy
+msgid "Serve Locally"
+msgstr "ローカルで提供"
+
+#. Description of the 'Staging' (Check) field in DocType 'Builder Page'
+#: builder/builder/doctype/builder_page/builder_page.json
+#, fuzzy
+msgid "Served at its route, but hidden from search engines and the sitemap"
+msgstr "ルートで提供されますが、検索エンジンやサイトマップからは非表示になります"
+
+#. Description of the 'Component Data Script' (Code) field in DocType 'Builder
+#. Component'
+#: builder/builder/doctype/builder_component/builder_component.json
+#, fuzzy
+msgid ""
+"Server-side Python script that populates component data. Receives props as "
+"input. Use: data.events = frappe.get_list('Event')"
+msgstr ""
+"コンポーネントデータを入力するサーバーサイドPythonスクリプト。propsを入力として受け取ります。使用例: data.events = "
+"frappe.get_list('Event')"
+
+#. Label of the session (Link) field in DocType 'Builder AI Message'
+#: builder/builder/doctype/builder_ai_message/builder_ai_message.json
+#, fuzzy
+msgid "Session"
+msgstr "セッション"
+
+#. Label of the session_user (Link) field in DocType 'Builder AI Session'
+#: builder/builder/doctype/builder_ai_session/builder_ai_session.json
+#, fuzzy
+msgid "Session User"
+msgstr "セッションユーザー"
+
+#: builder/ai/api.py:178
+#, fuzzy
+msgid "Session not found"
+msgstr "セッションが見つかりません"
+
+#: frontend/src/components/Settings/PageGeneral.vue:108
+#, fuzzy
+msgid "Set As Homepage"
+msgstr "ホームページとして設定"
+
+#: frontend/src/components/BackgroundHandler.vue:14
+#, fuzzy
+msgid "Set Background"
+msgstr "背景を設定"
+
+#: frontend/src/components/Controls/ColorInput.vue:174
+#: frontend/src/components/Controls/ColorPickerContent.vue:50
+#, fuzzy
+msgid "Set Color"
+msgstr "色を設定"
+
+#: frontend/src/components/Controls/BasePropertyControl.vue:34
+#: frontend/src/components/Controls/BasePropertyControl.vue:261
+#, fuzzy
+msgid "Set Dynamic Value"
+msgstr "動的値を設定"
+
+#: frontend/src/components/Controls/FontInput.vue:76
+#, fuzzy
+msgid "Set Font"
+msgstr "フォントを設定"
+
+#: frontend/src/components/ImageUploadInput.vue:159
+#, fuzzy
+msgid "Set Image"
+msgstr "画像を設定"
+
+#: frontend/src/components/Settings/GlobalDomains.vue:237
+#, fuzzy
+msgid "Set as Primary"
+msgstr "プライマリとして設定"
+
+#: frontend/src/components/Settings/PageGeneral.vue:95
+#, fuzzy
+msgid "Set current page as Homepage"
+msgstr "現在のページをホームページとして設定"
+
+#: frontend/src/components/Settings/PageGeneral.vue:158
+#, fuzzy
+msgid "Set folder to organize your page"
+msgstr "ページを整理するためのフォルダを設定"
+
+#: frontend/src/components/Controls/SplitModeInput.vue:71
+#, fuzzy
+msgid "Set separately"
+msgstr "個別に設定"
+
+#: frontend/src/components/BuilderCommandPalette.vue:76
+#: frontend/src/components/BuilderCommandPalette.vue:85
+#: frontend/src/components/BuilderCommandPalette.vue:121
+#: frontend/src/components/BuilderCommandPalette.vue:320
+#: frontend/src/components/BuilderSettings.vue:4
+#: frontend/src/components/DashboardSidebar.vue:13
+#: frontend/src/components/DashboardSidebar.vue:186
+#: frontend/src/components/MainMenu.vue:101
+#: frontend/src/components/ToolbarItems/ToolbarActions.vue:14
+msgid "Settings"
+msgstr "設定"
+
+#: frontend/src/components/ShadowHandler.vue:11
+#, fuzzy
+msgid "Shadow"
+msgstr "シャドウ"
+
+#: frontend/src/components/ShadowHandler.vue:127
+#, fuzzy
+msgid "Shadow Color"
+msgstr "シャドウの色"
+
+#: frontend/src/components/MainMenu.vue:106
+msgid "Shortcuts"
+msgstr "ショートカット"
+
+#: frontend/src/components/BlockPropertySections/EditorConfigSection.ts:39
+#: frontend/src/components/BlockPropertySections/VideoOptionsSection.ts:43
+msgid "Show"
+msgstr "表示"
+
+#: frontend/src/components/BlockPropertySections/EditorConfigSection.ts:35
+#, fuzzy
+msgid "Show Children"
+msgstr "子を表示"
+
+#: frontend/src/components/Commands/index.ts:209
+#, fuzzy
+msgid "Show Keyboard Shortcuts"
+msgstr "キーボードショートカットを表示"
+
+#: frontend/src/components/Commands/index.ts:174
+#, fuzzy
+msgid "Show Left Panel"
+msgstr "左パネルを表示"
+
+#: frontend/src/components/Controls/CodeMirror/CustomSearchPanel.vue:10
+#, fuzzy
+msgid "Show Replace"
+msgstr "置換を表示"
+
+#: frontend/src/components/Commands/index.ts:185
+#, fuzzy
+msgid "Show Right Panel"
+msgstr "右パネルを表示"
+
+#: frontend/src/components/BlockFlexLayoutHandler.vue:50
+#, fuzzy
+msgid "Shrink"
+msgstr "縮小"
+
+#: frontend/src/components/Settings/index.ts:129
+#, fuzzy
+msgid "Site Analytics"
+msgstr "サイト分析"
+
+#: frontend/src/utils/useSiteReadOnlyNotice.ts:43
+#, fuzzy
+msgid "Site is back online"
+msgstr "サイトがオンラインに戻りました"
+
+#: frontend/src/utils/useSiteReadOnlyNotice.ts:16
+#, fuzzy
+msgid "Site is in read-only mode"
+msgstr "サイトは読み取り専用モードです"
+
+#: frontend/src/components/BlockPropertySections/TypographySection.ts:76
+msgid "Size"
+msgstr "サイズ"
+
+#: frontend/src/pages/PagePersonaSurvey.vue:76
+msgid "Skip for now"
+msgstr "今はスキップ"
+
+#: frontend/src/components/Modals/TokenManager.vue:1126
+#, fuzzy
+msgid "Skipped {0} invalid entries"
+msgstr "{0} 件の無効なエントリをスキップしました"
+
+#: frontend/src/components/Modals/TokenManager.vue:1125
+#, fuzzy
+msgid "Skipped {0} invalid entry"
+msgstr "{0} 件の無効なエントリをスキップしました"
+
+#: frontend/src/components/Modals/TokenManager.vue:1131
+#, fuzzy
+msgid "Skipped {0} standard token (read-only)"
+msgstr "{0} 件の標準トークンをスキップしました (読み取り専用)"
+
+#: frontend/src/components/Modals/TokenManager.vue:1132
+#, fuzzy
+msgid "Skipped {0} standard tokens (read-only)"
+msgstr "{0} 件の標準トークンをスキップしました (読み取り専用)"
+
+#: frontend/src/components/BlockPropertySections/TransitionSection.ts:18
+#, fuzzy
+msgid "Slow"
+msgstr "遅い"
+
+#: frontend/src/components/ShadowHandler.vue:188
+#, fuzzy
+msgid "Small"
+msgstr "小"
+
+#: frontend/src/components/BlockPropertySections/TransitionSection.ts:51
+#, fuzzy
+msgid "Smooth"
+msgstr "スムーズ"
+
+#. Label of the snapshot_type (Data) field in DocType 'Builder Snapshot'
+#: builder/builder/doctype/builder_snapshot/builder_snapshot.json
+#, fuzzy
+msgid "Snapshot Type"
+msgstr "スナップショットの種類"
+
+#: builder/builder/doctype/builder_page/builder_page.py:472
+#, fuzzy
+msgid "Snapshot does not belong to this page"
+msgstr "スナップショットはこのページに属していません"
+
+#: frontend/src/components/Settings/PageMeta.vue:33
+#, fuzzy
+msgid "Social Preview"
+msgstr "ソーシャルプレビュー"
+
+#: frontend/src/pages/PagePersonaSurvey.vue:120
+#, fuzzy
+msgid "Social media"
+msgstr "ソーシャルメディア"
+
+#: frontend/src/components/BlockPropertySections/StyleSection.ts:166
+msgid "Solid"
+msgstr "実線"
+
+#: frontend/src/data/domains.ts:11 frontend/src/data/domains.ts:44
+#, fuzzy
+msgid "Something went wrong"
+msgstr "問題が発生しました"
+
+#: frontend/src/components/DashboardHead.vue:58
+#, fuzzy
+msgid "Sort"
+msgstr "並べ替え"
+
+#. Label of the sort_order (Int) field in DocType 'Block Template'
+#: builder/builder/doctype/block_template/block_template.json
+#, fuzzy
+msgid "Sort Order"
+msgstr "ソート順"
+
+#: frontend/src/components/Settings/GlobalRedirects.vue:18
+#: frontend/src/components/Settings/GlobalRedirects.vue:78
+msgid "Source"
+msgstr "ソース"
+
+#: frontend/src/components/BlockFlexLayoutHandler.vue:25
+#, fuzzy
+msgid "Space Around"
+msgstr "周囲のスペース"
+
+#: frontend/src/components/BlockFlexLayoutHandler.vue:24
+#, fuzzy
+msgid "Space Between"
+msgstr "間隔を空ける"
+
+#: frontend/src/components/BlockFlexLayoutHandler.vue:26
+#, fuzzy
+msgid "Space Evenly"
+msgstr "均等に間隔を空ける"
+
+#: frontend/src/components/BlockPropertySections/SpacingSection.ts:58
+#, fuzzy
+msgid "Spacing"
+msgstr "間隔"
+
+#: frontend/src/components/Settings/PageRobots.vue:31
+#, fuzzy
+msgid ""
+"Specify rules to control how search engines interact with your site. For "
+"more details, visit {0}."
+msgstr "検索エンジンがサイトとどのようにやり取りするかを制御するルールを指定します。詳細については、{0} をご覧ください。"
+
+#: frontend/src/components/BlockPropertySections/TransitionSection.ts:10
+#, fuzzy
+msgid "Speed"
+msgstr "速度"
+
+#: frontend/src/components/ShadowHandler.vue:160
+#, fuzzy
+msgid "Spread"
+msgstr "広がり"
+
+#: frontend/src/components/BlockPropertySections/LayoutSection.ts:40
+msgid "Stack"
+msgstr "スタック"
+
+#. Label of the staging (Check) field in DocType 'Builder Page'
+#: builder/builder/doctype/builder_page/builder_page.json
+#: frontend/src/components/DashboardHead.vue:37
+#: frontend/src/components/Settings/PageGeneral.vue:202
+#: frontend/src/utils/pageStatus.ts:36
+#, fuzzy
+msgid "Staging"
+msgstr "ステージング"
+
+#: frontend/src/components/Settings/PageGeneral.vue:202
+#, fuzzy
+msgid "Staging with limited access"
+msgstr "アクセスが制限されたステージング"
+
+#: frontend/src/components/Settings/PageGeneral.vue:130
+#, fuzzy
+msgid "Standard Page"
+msgstr "標準ページ"
+
+#: builder/builder/doctype/builder_project_folder/builder_project_folder.py:37
+#, fuzzy
+msgid ""
+"Standard folders cannot be deleted. Please enable developer mode to delete "
+"standard folders."
+msgstr "標準フォルダは削除できません。標準フォルダを削除するには、開発者モードを有効にしてください。"
+
+#: builder/builder/doctype/builder_project_folder/builder_project_folder.js:13
+#: builder/builder/doctype/builder_project_folder/builder_project_folder.py:26
+#, fuzzy
+msgid ""
+"Standard folders cannot be modified. Please enable developer mode to edit "
+"standard folders."
+msgstr "標準フォルダは変更できません。標準フォルダを編集するには、開発者モードを有効にしてください。"
+
+#: frontend/src/components/BlockGridLayoutHandler.vue:63
+msgid "Start"
+msgstr "開始"
+
+#: frontend/src/components/Templates/TemplatesDialog.vue:6
+#, fuzzy
+msgid "Start from a blank page or pick a page from a template."
+msgstr "空白のページから開始するか、テンプレートからページを選択してください。"
+
+#: frontend/src/components/Templates/TemplateGallery.vue:109
+#, fuzzy
+msgid "Start from a blank page or pick a template."
+msgstr "空白のページから開始するか、テンプレートを選択してください。"
+
+#: frontend/src/components/Templates/TemplateGallery.vue:70
+#, fuzzy
+msgid "Start from scratch"
+msgstr "最初から作成"
+
+#: frontend/src/components/BuilderCommandPalette.vue:70
+#, fuzzy
+msgid "Start typing to search pages"
+msgstr "入力してページを検索"
+
+#. Label of the status (Data) field in DocType 'Builder AI Message'
+#. Label of the status (Select) field in DocType 'Builder AI Session'
+#: builder/builder/doctype/builder_ai_message/builder_ai_message.json
+#: builder/builder/doctype/builder_ai_session/builder_ai_session.json
+#: frontend/src/components/DashboardHead.vue:34
+#: frontend/src/components/Settings/PageGeneral.vue:28
+msgid "Status"
+msgstr "ステータス"
+
+#: frontend/src/components/BlockPositionHandler.vue:18
+#, fuzzy
+msgid "Sticky"
+msgstr "固定"
+
+#: frontend/src/components/BlockGridLayoutHandler.vue:59
+#: frontend/src/components/DimensionInput.vue:17
+#: frontend/src/components/ImageUploadInput.vue:121
+#: frontend/src/components/ImageUploadInput.vue:184
+#, fuzzy
+msgid "Stretch"
+msgstr "ストレッチ"
+
+#: frontend/src/components/PropsPopoverContent.vue:167
+#, fuzzy
+msgid "String"
+msgstr "文字列"
+
+#. Option for the 'Category' (Select) field in DocType 'Block Template'
+#: builder/builder/doctype/block_template/block_template.json
+#, fuzzy
+msgid "Structure"
+msgstr "構造"
+
+#. Label of the style (Code) field in DocType 'Builder Settings'
+#: builder/builder/doctype/builder_settings/builder_settings.json
+#: frontend/src/components/BlockPropertySections/StyleSection.ts:302
+#: frontend/src/components/Controls/SearchBlock.vue:213
+#: frontend/src/components/Settings/GlobalCode.vue:31
+msgid "Style"
+msgstr "スタイル"
+
+#. Label of the style_public_url (Read Only) field in DocType 'Builder
+#. Settings'
+#: builder/builder/doctype/builder_settings/builder_settings.json
+#, fuzzy
+msgid "Style Public URL"
+msgstr "公開URLのスタイル"
+
+#. Label of the supports_vision (Check) field in DocType 'Builder AI Model'
+#: builder/builder/doctype/builder_ai_model/builder_ai_model.json
+#, fuzzy
+msgid "Supports Vision"
+msgstr "ビジョンをサポート"
+
+#: frontend/src/components/Commands/index.ts:195
+msgid "Switch to Dark Mode"
+msgstr "ダークモードに切り替え"
+
+#: frontend/src/components/Commands/index.ts:195
+msgid "Switch to Light Mode"
+msgstr "ライトモードに切り替え"
+
+#: frontend/src/components/BlockContextMenuOptions/index.ts:188
+#, fuzzy
+msgid "Sync Component"
+msgstr "コンポーネントを同期"
+
+#: frontend/src/stores/componentStore.ts:114
+#, fuzzy
+msgid "Sync in all pages"
+msgstr "すべてのページで同期"
+
+#: frontend/src/stores/componentStore.ts:125
+#, fuzzy
+msgid "Syncing component in all the pages..."
+msgstr "すべてのページでコンポーネントを同期中..."
+
+#. Name of a role
+#: builder/builder/doctype/block_template/block_template.json
+#: builder/builder/doctype/builder_ai_memory/builder_ai_memory.json
+#: builder/builder/doctype/builder_ai_message/builder_ai_message.json
+#: builder/builder/doctype/builder_ai_model/builder_ai_model.json
+#: builder/builder/doctype/builder_ai_provider/builder_ai_provider.json
+#: builder/builder/doctype/builder_ai_session/builder_ai_session.json
+#: builder/builder/doctype/builder_client_script/builder_client_script.json
+#: builder/builder/doctype/builder_component/builder_component.json
+#: builder/builder/doctype/builder_page/builder_page.json
+#: builder/builder/doctype/builder_page_click/builder_page_click.json
+#: builder/builder/doctype/builder_project_folder/builder_project_folder.json
+#: builder/builder/doctype/builder_settings/builder_settings.json
+#: builder/builder/doctype/builder_snapshot/builder_snapshot.json
+#: builder/builder/doctype/builder_token/builder_token.json
+#: builder/builder/doctype/user_font/user_font.json
+msgid "System Manager"
+msgstr "システム管理者"
+
+#: frontend/src/components/DashboardSidebar.vue:61
+#, fuzzy
+msgid "System generated folder cannot be edited or deleted"
+msgstr "システム生成フォルダは編集または削除できません"
+
+#: frontend/src/components/BlockPropertySections/AccessibilitySection.ts:96
+#, fuzzy
+msgid "Tab Index"
+msgstr "タブインデックス"
+
+#: frontend/src/components/BuilderCanvas.vue:241
+#, fuzzy
+msgid "Tablet"
+msgstr "タブレット"
+
+#: frontend/src/components/BlockPropertySections/AccessibilitySection.ts:11
+#: frontend/src/components/Controls/SearchBlock.vue:170
+msgid "Tag"
+msgstr "タグ"
+
+#: frontend/src/components/Settings/GlobalRedirects.vue:19
+#: frontend/src/components/Settings/GlobalRedirects.vue:78
+#: frontend/src/components/Settings/TopClicksList.vue:11
+msgid "Target"
+msgstr "ターゲット"
+
+#: builder/builder/doctype/builder_settings/builder_settings.js:25
+#, fuzzy
+msgid "Target Component"
+msgstr "ターゲットコンポーネント"
+
+#. Label of the task_type (Data) field in DocType 'Builder AI Message'
+#: builder/builder/doctype/builder_ai_message/builder_ai_message.json
+#, fuzzy
+msgid "Task Type"
+msgstr "タスクタイプ"
+
+#: frontend/src/components/ToolbarItems/ReadOnlyBadge.vue:4
+msgid "Template"
+msgstr "テンプレート"
+
+#. Label of the template_group (Data) field in DocType 'Builder Page'
+#: builder/builder/doctype/builder_page/builder_page.json
+#, fuzzy
+msgid "Template Group"
+msgstr "テンプレートグループ"
+
+#. Label of the template_name (Data) field in DocType 'Block Template'
+#: builder/builder/doctype/block_template/block_template.json
+#: frontend/src/components/Modals/NewBlockTemplate.vue:26
+#, fuzzy
+msgid "Template Name"
+msgstr "テンプレート名"
+
+#: builder/api.py:571
+#, fuzzy
+msgid "Template group not found."
+msgstr "テンプレートグループが見つかりません。"
+
+#: builder/builder/doctype/builder_page/builder_page.py:346
+#, fuzzy
+msgid "Template pages can only be deleted in developer mode."
+msgstr "テンプレートページは開発者モードでのみ削除できます。"
+
+#: builder/builder/doctype/builder_page/builder_page.py:235
+#, fuzzy
+msgid "Template pages can only be modified in developer mode."
+msgstr "テンプレートページは開発者モードでのみ変更できます。"
+
+#. Label of the text (Data) field in DocType 'Builder Page Click'
+#: builder/builder/doctype/builder_page_click/builder_page_click.json
+#: frontend/src/components/BlockPropertySections/StyleSection.ts:275
+msgid "Text"
+msgstr "テキスト"
+
+#: frontend/src/components/ToolbarItems/ModeSwitcher.vue:23
+#, fuzzy
+msgid "Text (t)"
+msgstr "テキスト (t)"
+
+#: frontend/src/components/BlockPropertySections/StyleSection.ts:110
+#, fuzzy
+msgid "Text Color"
+msgstr "テキスト色"
+
+#: frontend/src/utils/useBuilderEvents.ts:399
+#, fuzzy
+msgid "Text Mode"
+msgstr "テキストモード"
+
+#: builder/ai/presets.py:273
+#, fuzzy
+msgid ""
+"That key was rejected. Check you copied all of it, and that it hasn't been "
+"revoked."
+msgstr "そのキーは拒否されました。すべてコピーされていること、および失効していないことを確認してください。"
+
+#: frontend/src/components/PageOptions.vue:15
+#, fuzzy
+msgid "The URL path for this page. For variables, use colon (e.g. /users/:id)"
+msgstr "このページのURLパス。変数の場合はコロンを使用します (例: /users/:id)"
+
+#: builder/builder/doctype/builder_settings/builder_settings.py:98
+#, fuzzy
+msgid "The component you are trying to replace with does not exist"
+msgstr "置き換えようとしているコンポーネントは存在しません"
+
+#: builder/ai/presets.py:282
+#, fuzzy
+msgid "The key is valid, but that model isn't available on this account."
+msgstr "キーは有効ですが、そのモデルはこのアカウントでは利用できません。"
+
+#: builder/ai/presets.py:278
+#, fuzzy
+msgid ""
+"The key is valid, but the account has no credit or is rate limited right "
+"now."
+msgstr "キーは有効ですが、アカウントにクレジットがないか、レート制限がかかっています。"
+
+#. Description of the 'Model ID' (Data) field in DocType 'Builder AI Model'
+#: builder/builder/doctype/builder_ai_model/builder_ai_model.json
+#, fuzzy
+msgid ""
+"The model id at the provider, e.g. <code>anthropic/claude-sonnet-5</code> or"
+" <code>llama3.2</code>. The document name is the provider's route prefix "
+"plus this id."
+msgstr ""
+"プロバイダーにおけるモデルID (例: <code>anthropic/claude-sonnet-5</code> または "
+"<code>llama3.2</code>)。ドキュメント名は、プロバイダーのルートプレフィックスにこのIDを追加したものです。"
+
+#. Description of the 'Canonical URL' (Data) field in DocType 'Builder Page'
+#: builder/builder/doctype/builder_page/builder_page.json
+#, fuzzy
+msgid ""
+"The preferred URL version of this page for search engines. If not set, the "
+"current page URL will be used."
+msgstr "検索エンジン向けの本ページの優先URLバージョン。設定されていない場合は、現在のページのURLが使用されます。"
+
+#. Description of the 'LiteLLM Provider' (Data) field in DocType 'Builder AI
+#. Provider'
+#: builder/builder/doctype/builder_ai_provider/builder_ai_provider.json
+#, fuzzy
+msgid ""
+"The provider litellm should call. Defaults to <code>openai</code> when an "
+"API Base is set (any OpenAI-compatible gateway), else "
+"<code>openrouter</code>."
+msgstr ""
+"litellmが呼び出す必要があるプロバイダー。APIベースが設定されている場合 (OpenAI互換のゲートウェイ) はデフォルトで "
+"<code>openai</code>、それ以外の場合は <code>openrouter</code> になります。"
+
+#: frontend/src/stores/pageStore.ts:409
+#, fuzzy
+msgid "There was an error while fetching page data"
+msgstr "ページデータの取得中にエラーが発生しました"
+
+#: frontend/src/components/ComponentUpdates.vue:27
+#, fuzzy
+msgid ""
+"These components changed since this page was last updated. Update to use the"
+" latest."
+msgstr "このページが最後に更新されてから、これらのコンポーネントが変更されました。最新版に更新してください。"
+
+#: frontend/src/utils/fontManager.ts:18
+#, fuzzy
+msgid "Thin"
+msgstr "細い"
+
+#: frontend/src/utils/dialogs.ts:26
+#, fuzzy
+msgid ""
+"This SVG is {0} KB. Kept inline it is stored in the page itself, which makes"
+" saving and editing slower. Upload it as a file instead?"
+msgstr ""
+"このSVGは {0} "
+"KBです。インラインのままにするとページ自体に保存されるため、保存と編集が遅くなります。代わりにファイルとしてアップロードしますか？"
+
+#: frontend/src/components/Settings/AnalyticsFilters.vue:56
+#, fuzzy
+msgid "This Year"
+msgstr "今年"
+
+#: builder/ai/api.py:198
+#, fuzzy
+msgid "This action does not belong to you"
+msgstr "このアクションはあなたのものではありません"
+
+#: builder/ai/api.py:180
+#, fuzzy
+msgid "This chat belongs to another user"
+msgstr "このチャットは別のユーザーのものです"
+
+#: frontend/src/pages/PagePersonaSurvey.vue:127
+#, fuzzy
+msgid "This helps us personalise your Builder experience"
+msgstr "これにより、Builderの体験をパーソナライズできます"
+
+#: frontend/src/components/Modals/TokenManager.vue:193
+#, fuzzy
+msgid "This is a standard variable. It cannot be modified or deleted."
+msgstr "これは標準変数です。変更または削除することはできません。"
+
+#: frontend/src/components/ToolbarItems/PageTitlePopover.vue:9
+#, fuzzy
+msgid "This is the homepage for your site"
+msgstr "これはサイトのホームページです"
+
+#: frontend/src/components/PageCard.vue:30
+#: frontend/src/components/RouteTreeNode.vue:55
+#: frontend/src/components/ToolbarItems/PageTitlePopover.vue:15
+#, fuzzy
+msgid "This page has limited access"
+msgstr "このページへのアクセスは制限されています"
+
+#: builder/builder/doctype/builder_page/builder_page.py:402
+#, fuzzy
+msgid "This page is live. Mark it as staging instead."
+msgstr "このページはライブ状態です。代わりにステージングとしてマークしてください。"
+
+#: frontend/src/components/Settings/PageGeneral.vue:273
+#, fuzzy
+msgid "This page will be exported to {0} app as standard page"
+msgstr "このページは標準ページとして {0} アプリにエクスポートされます"
+
+#: frontend/src/stores/builderStore.ts:109
+#, fuzzy
+msgid "This page will no longer be the homepage"
+msgstr "このページは今後ホームページでなくなります"
+
+#: builder/ai/api.py:337
+#, fuzzy
+msgid "This provider has no API Base to ask"
+msgstr "このプロバイダーには問い合わせるためのAPIベースがありません"
+
+#: frontend/src/components/Settings/GlobalCode.vue:24
+#, fuzzy
+msgid "This script will be executed on all the pages of your website."
+msgstr "このスクリプトはウェブサイトのすべてのページで実行されます。"
+
+#. Description of the 'Body HTML' (Code) field in DocType 'Builder Page'
+#. Description of the 'Body HTML' (Code) field in DocType 'Builder Settings'
+#: builder/builder/doctype/builder_page/builder_page.json
+#: builder/builder/doctype/builder_settings/builder_settings.json
+#, fuzzy
+msgid "This will be appended at the end of the &lt;body&gt;"
+msgstr "これは &lt;body&gt; の末尾に追加されます"
+
+#. Description of the 'Head HTML' (Code) field in DocType 'Builder Page'
+#. Description of the 'Head HTML' (Code) field in DocType 'Builder Settings'
+#: builder/builder/doctype/builder_page/builder_page.json
+#: builder/builder/doctype/builder_settings/builder_settings.json
+#, fuzzy
+msgid "This will be appended at the end of the &lt;head&gt;"
+msgstr "これは &lt;head&gt; の末尾に追加されます"
+
+#: frontend/src/components/VersionHistory.vue:249
+#, fuzzy
+msgid ""
+"This will load this version into the editor as your current draft. Your live"
+" page won't change until you publish. Continue?"
+msgstr "これにより、このバージョンが現在のドラフトとしてエディターに読み込まれます。公開するまでライブページは変更されません。続行しますか？"
+
+#: frontend/src/stores/pageStore.ts:261
+#, fuzzy
+msgid ""
+"This will revert all changes made to the page since the last publish. Are "
+"you sure you want to continue?"
+msgstr "これにより、最後の公開以降にページに行われたすべての変更が元に戻されます。続行してもよろしいですか？"
+
+#: frontend/src/components/BlockPropertySections/TransitionSection.ts:46
+#, fuzzy
+msgid "Timing"
+msgstr "タイミング"
+
+#. Label of the title (Data) field in DocType 'Builder AI Session'
+#. Label of the page_title (Data) field in DocType 'Builder Page'
+#: builder/builder/doctype/builder_ai_session/builder_ai_session.json
+#: builder/builder/doctype/builder_page/builder_page.json
+#: frontend/src/components/Settings/PageMeta.vue:9
+msgid "Title"
+msgstr "タイトル"
+
+#: frontend/src/components/Settings/AnalyticsFilters.vue:53
+msgid "Today"
+msgstr "今日"
+
+#: frontend/src/components/Commands/index.ts:230
+#: frontend/src/components/Commands/index.ts:234
+#, fuzzy
+msgid "Toggle Canvas Dark Mode"
+msgstr "キャンバスのダークモードを切り替え"
+
+#: frontend/src/components/BuilderCanvas.vue:29
+#, fuzzy
+msgid "Toggle Canvas Dark Mode (⌘⇧D)"
+msgstr "キャンバスのダークモードを切り替え (⌘⇧D)"
+
+#: frontend/src/pages/PagePreview.vue:29
+#, fuzzy
+msgid "Toggle Dark Mode"
+msgstr "ダークモードを切り替え"
+
+#: frontend/src/components/Commands/index.ts:179
+#, fuzzy
+msgid "Toggle Left Panel"
+msgstr "左パネルを切り替え"
+
+#: frontend/src/components/Commands/index.ts:217
+#: frontend/src/components/Commands/index.ts:221
+#, fuzzy
+msgid "Toggle Panels"
+msgstr "パネルを切り替え"
+
+#: frontend/src/components/DashboardSidebar.vue:181
+#: frontend/src/components/MainMenu.vue:96
+#, fuzzy
+msgid "Toggle Theme"
+msgstr "テーマを切り替える"
+
+#. Label of the token_name (Data) field in DocType 'Builder Token'
+#: builder/builder/doctype/builder_token/builder_token.json
+#: frontend/src/components/Modals/NewBuilderToken.vue:20
+#, fuzzy
+msgid "Token Name"
+msgstr "トークン名"
+
+#: frontend/src/components/Modals/TokenManager.vue:906
+#, fuzzy
+msgid "Token created"
+msgstr "トークンを作成しました"
+
+#: frontend/src/components/Modals/TokenManager.vue:80
+#, fuzzy
+msgid "Token name"
+msgstr "トークン名"
+
+#: frontend/src/components/Modals/NewBuilderToken.vue:98
+#, fuzzy
+msgid "Token updated"
+msgstr "トークンを更新しました"
+
+#: frontend/src/pages/PageBuilder.vue:194
+#: frontend/src/utils/useBuilderEvents.ts:382
+#: frontend/src/utils/useBuilderEvents.ts:391
+#: frontend/src/utils/useBuilderEvents.ts:400
+#: frontend/src/utils/useBuilderEvents.ts:409
+#: frontend/src/utils/useBuilderEvents.ts:417
+msgid "Tools"
+msgstr "ツール"
+
+#: frontend/src/components/BlockPositionHandler.vue:23
+msgid "Top"
+msgstr "上部"
+
+#: frontend/src/components/BlockGridLayoutHandler.vue:113
+#: frontend/src/components/BlockGridLayoutHandler.vue:176
+#, fuzzy
+msgid "Top Center"
+msgstr "上中央"
+
+#: frontend/src/components/Settings/TopClicksList.vue:3
+#, fuzzy
+msgid "Top Clicks"
+msgstr "トップクリック"
+
+#: frontend/src/components/BlockGridLayoutHandler.vue:117
+#: frontend/src/components/BlockGridLayoutHandler.vue:180
+#, fuzzy
+msgid "Top Left"
+msgstr "左上"
+
+#: frontend/src/components/Settings/GlobalAnalytics.vue:21
+#, fuzzy
+msgid "Top Pages"
+msgstr "トップページ"
+
+#: frontend/src/components/Settings/TopReferrersList.vue:3
+#, fuzzy
+msgid "Top Referrers"
+msgstr "トップリファラー"
+
+#: frontend/src/components/BlockGridLayoutHandler.vue:109
+#: frontend/src/components/BlockGridLayoutHandler.vue:172
+#, fuzzy
+msgid "Top Right"
+msgstr "右上"
+
+#: frontend/src/components/Settings/AnalyticsOverview.vue:16
+#, fuzzy
+msgid "Total Pageviews"
+msgstr "総ページビュー"
+
+#: frontend/src/components/BlockPropertySections/LinkSection.ts:77
+#, fuzzy
+msgid "Track Clicks"
+msgstr "クリックを追跡"
+
+#: frontend/src/components/Settings/GlobalGeneral.vue:56
+#, fuzzy
+msgid "Track the number of views on each page of your website"
+msgstr "ウェブサイトの各ページのビュー数を追跡"
+
+#: frontend/src/components/BlockPropertySections/TypographySection.ts:114
+#, fuzzy
+msgid "Transform"
+msgstr "変換"
+
+#: frontend/src/components/BlockPropertySections/TransitionSection.ts:72
+#, fuzzy
+msgid "Transform Only"
+msgstr "変換のみ"
+
+#: frontend/src/components/BlockPropertySections/TransitionSection.ts:85
+#, fuzzy
+msgid "Transition"
+msgstr "トランジション"
+
+#: frontend/src/components/PropsOptions/BooleanOptions.vue:4
+#, fuzzy
+msgid "True Label"
+msgstr "正解ラベル"
+
+#: frontend/src/components/Controls/SearchBlock.vue:141
+#, fuzzy
+msgid "Try different keywords or adjust your filters"
+msgstr "別のキーワードを試すか、フィルターを調整してください"
+
+#: frontend/src/components/Settings/TrackingDisabledNotice.vue:10
+#, fuzzy
+msgid ""
+"Turn on view tracking to start collecting page views, clicks and click-"
+"through rates for your published pages."
+msgstr "ビュー追跡を有効にして、公開されたページのページビュー、クリック、およびクリック率の収集を開始します。"
+
+#. Label of the type (Select) field in DocType 'Builder Token'
+#: builder/builder/doctype/builder_token/builder_token.json
+#: frontend/src/components/BlockPropertySections/DataKeySection.ts:25
+#: frontend/src/components/BlockPropertySections/InputOptionsSection.ts:11
+#: frontend/src/components/BlockPropertySections/LayoutSection.ts:36
+#: frontend/src/components/PropsPopoverContent.vue:24
+msgid "Type"
+msgstr "種類"
+
+#: builder/ai/api.py:160
+#, fuzzy
+msgid "Type a prompt first"
+msgstr "まずプロンプトを入力してください"
+
+#. Option for the 'Category' (Select) field in DocType 'Block Template'
+#: builder/builder/doctype/block_template/block_template.json
+#: frontend/src/components/BlockPropertySections/TypographySection.ts:186
+#, fuzzy
+msgid "Typography"
+msgstr "タイポグラフィ"
+
+#: frontend/src/components/Settings/PageGeneral.vue:22
+#, fuzzy
+msgid "URL"
+msgstr "URL"
+
+#: frontend/src/components/PageOptions.vue:22
+#, fuzzy
+msgid "URL Variables"
+msgstr "URL変数"
+
+#: frontend/src/components/Commands/index.ts:290
+#: frontend/src/components/Commands/index.ts:294
+msgid "Undo"
+msgstr "元に戻す"
+
+#: frontend/src/components/Modals/TokenManager.vue:789
+#, fuzzy
+msgid "Ungrouped {0} token"
+msgstr "未分類の {0} トークン"
+
+#: frontend/src/components/Modals/TokenManager.vue:790
+#, fuzzy
+msgid "Ungrouped {0} tokens"
+msgstr "未分類の {0} トークン"
+
+#: frontend/src/components/Settings/AnalyticsOverview.vue:12
+#, fuzzy
+msgid "Unique Visitors"
+msgstr "ユニークビジター"
+
+#: builder/ai/api.py:115
+#, fuzzy
+msgid "Unknown AI model: {0}"
+msgstr "不明なAIモデル: {0}"
+
+#: builder/ai/agent/pending.py:61
+#, fuzzy
+msgid "Unknown pending action: {0}"
+msgstr "不明な保留中のアクション: {0}"
+
+#: builder/ai/api.py:410 builder/ai/api.py:470
+#, fuzzy
+msgid "Unknown provider: {0}"
+msgstr "不明なプロバイダー: {0}"
+
+#: frontend/src/components/PageActionsDropdown.vue:20
+#: frontend/src/components/PublishButton.vue:36
+#: frontend/src/components/Settings/PageGeneral.vue:50
+#, fuzzy
+msgid "Unpublish"
+msgstr "非公開"
+
+#: frontend/src/utils/pageStatus.ts:29
+#, fuzzy
+msgid "Unpublished changes"
+msgstr "未公開の変更"
+
+#. Option for the 'Execute Block Scripts in Editor' (Select) field in DocType
+#. 'Builder Settings'
+#: builder/builder/doctype/builder_settings/builder_settings.json
+#: frontend/src/components/Settings/GlobalDeveloper.vue:16
+#, fuzzy
+msgid "Unrestricted"
+msgstr "無制限"
+
+#: builder/utils.py:69
+#, fuzzy
+msgid "Unsafe fixture name: {0}"
+msgstr "安全ではないフィクスチャ名: {0}"
+
+#: frontend/src/components/BlockPropertySections/StyleSection.ts:25
+#: frontend/src/components/BlockPropertySections/TypographySection.ts:120
+#, fuzzy
+msgid "Unset"
+msgstr "未設定"
+
+#: frontend/src/components/Settings/PageGeneral.vue:108
+#, fuzzy
+msgid "Unset Homepage"
+msgstr "ホームページの解除"
+
+#: frontend/src/App.vue:33
+#, fuzzy
+msgid "Untitled"
+msgstr "無題"
+
+#: frontend/src/components/ComponentUpdates.vue:47
+#: frontend/src/components/Modals/NewBuilderToken.vue:9
+msgid "Update"
+msgstr "更新"
+
+#: frontend/src/utils/builderBlockCopyPaste.ts:299
+#, fuzzy
+msgid "Update Current Page"
+msgstr "現在のページを更新"
+
+#: frontend/src/components/ComponentUpdates.vue:22
+#, fuzzy
+msgid "Update all"
+msgstr "すべて更新"
+
+#: frontend/src/components/BlockContextMenuOptions/index.ts:208
+#, fuzzy
+msgid "Update to Latest Component"
+msgstr "最新のコンポーネントに更新"
+
+#: builder/ai/agent/pending.py:87
+#, fuzzy
+msgid "Updated global settings: {0}"
+msgstr "グローバル設定を更新しました: {0}"
+
+#: frontend/src/components/PageListItem.vue:40
+#, fuzzy
+msgid "Updated {0} by {1}"
+msgstr "{1} によって {0} が更新されました"
+
+#: frontend/src/components/Modals/TokenManager.vue:1108
+#, fuzzy
+msgid "Updated {0} token"
+msgstr "{0} トークンを更新しました"
+
+#: frontend/src/components/Modals/TokenManager.vue:1108
+#, fuzzy
+msgid "Updated {0} tokens"
+msgstr "{0} トークンを更新しました"
+
+#: frontend/src/data/domains.ts:80
+#, fuzzy
+msgid "Updating primary domain…"
+msgstr "プライマリドメインを更新中…"
+
+#: frontend/src/components/Settings/GlobalRedirects.vue:264
+#, fuzzy
+msgid "Updating redirect..."
+msgstr "リダイレクトを更新中..."
+
+#: frontend/src/components/BackgroundHandler.vue:101
+#: frontend/src/components/Controls/ImageUploader.vue:15
+#: frontend/src/components/ImageUploadInput.vue:95
+#: frontend/src/components/ImageUploadInput.vue:103
+#: frontend/src/components/Modals/NewBlockTemplate.vue:50
+msgid "Upload"
+msgstr "アップロード"
+
+#: frontend/src/components/Modals/TokenManager.vue:409
+#, fuzzy
+msgid "Upload CSV"
+msgstr "CSVをアップロード"
+
+#: frontend/src/components/Controls/FontUploader.vue:6
+#: frontend/src/utils/helpers.ts:561
+#, fuzzy
+msgid "Upload Font"
+msgstr "フォントをアップロード"
+
+#: frontend/src/components/Settings/PageMeta.vue:24
+#, fuzzy
+msgid "Upload Meta Image"
+msgstr "メタ画像をアップロード"
+
+#: frontend/src/utils/dialogs.ts:28
+#, fuzzy
+msgid "Upload as File"
+msgstr "ファイルとしてアップロード"
+
+#: frontend/src/utils/helpers.ts:382
+#, fuzzy
+msgid "Uploaded"
+msgstr "アップロード済"
+
+#: frontend/src/utils/helpers.ts:597
+#, fuzzy
+msgid "Uploading font..."
+msgstr "フォントをアップロード中..."
+
+#: frontend/src/components/Controls/ImageUploader.vue:15
+#, fuzzy
+msgid "Uploading {0}%"
+msgstr "{0}% アップロード中"
+
+#: frontend/src/utils/helpers.ts:377
+#, fuzzy
+msgid "Uploading..."
+msgstr "アップロード中..."
+
+#: frontend/src/components/BlockPropertySections/TypographySection.ts:124
+#, fuzzy
+msgid "Uppercase"
+msgstr "大文字"
+
+#: frontend/src/components/Controls/CodeMirror/CustomSearchPanel.vue:37
+#, fuzzy
+msgid "Use Regular Expression"
+msgstr "正規表現を使用"
+
+#: frontend/src/components/Templates/TemplateGallery.vue:29
+#, fuzzy
+msgid "Use all {0} pages"
+msgstr "すべての {0} ページを使用"
+
+#: frontend/src/components/Controls/SplitModeInput.vue:70
+#, fuzzy
+msgid "Use for all"
+msgstr "すべてに使用"
+
+#: frontend/src/components/Templates/TemplatePageCard.vue:14
+#: frontend/src/components/Templates/TemplatePreview.vue:20
+#, fuzzy
+msgid "Use template"
+msgstr "テンプレートを使用"
+
+#: frontend/src/components/Settings/GlobalDomains.vue:170
+#, fuzzy
+msgid "Use this if your DNS provider doesn't support CNAME for subdomains."
+msgstr "DNSプロバイダーがサブドメインのCNAMEをサポートしていない場合はこれを使用します。"
+
+#: builder/builder/doctype/builder_settings/builder_settings.js:44
+#, fuzzy
+msgid "Used in 1 page"
+msgstr "1ページで使用"
+
+#: frontend/src/components/Modals/PageListModal.vue:2
+#, fuzzy
+msgid "Used in following pages"
+msgstr "以下のページで使用"
+
+#: builder/builder/doctype/builder_settings/builder_settings.js:45
+#, fuzzy
+msgid "Used in {0} pages"
+msgstr "{0} ページで使用"
+
+#. Name of a DocType
+#: builder/builder/doctype/user_font/user_font.json
+#, fuzzy
+msgid "User Font"
+msgstr "ユーザーフォント"
+
+#: frontend/src/components/Settings/GlobalUsers.vue:187
+#, fuzzy
+msgid "User is disabled: {0}"
+msgstr "ユーザーが無効化されています: {0}"
+
+#: frontend/src/components/Settings/index.ts:86
+#: frontend/src/components/Settings/index.ts:87
+msgid "Users"
+msgstr "ユーザー"
+
+#. Label of the value (Data) field in DocType 'Builder Token'
+#: builder/builder/doctype/builder_token/builder_token.json
+#: frontend/src/components/BlockPropertySections/InputOptionsSection.ts:69
+#: frontend/src/components/DynamicValueDropdown.vue:6
+#: frontend/src/components/Modals/NewBuilderToken.vue:26
+#: frontend/src/components/Modals/TokenManager.vue:54
+#: frontend/src/components/ObjectEditor.vue:20
+msgid "Value"
+msgstr "値"
+
+#: frontend/src/components/BlockPropertySections/InputOptionsSection.ts:71
+#, fuzzy
+msgid "Value submitted with the form when this radio button is selected."
+msgstr "このラジオボタンが選択されたときにフォームとともに送信される値。"
+
+#: frontend/src/data/domains.ts:50
+#, fuzzy
+msgid "Verifying DNS for {0}…"
+msgstr "{0} の DNS を検証中..."
+
+#: frontend/src/components/DashboardSidebar.vue:90
+#: frontend/src/components/VersionHistory.vue:114
+msgid "Version"
+msgstr "バージョン"
+
+#: frontend/src/components/ToolbarItems/ToolbarActions.vue:7
+#: frontend/src/components/VersionHistory.vue:7
+#, fuzzy
+msgid "Version History"
+msgstr "バージョン履歴"
+
+#: frontend/src/stores/pageStore.ts:297
+#, fuzzy
+msgid "Version restored"
+msgstr "バージョンが復元されました"
+
+#: frontend/src/components/VersionHistory.vue:241
+#, fuzzy
+msgid "Version saved"
+msgstr "バージョンが保存されました"
+
+#: frontend/src/components/BlockFlexLayoutHandler.vue:10
+#, fuzzy
+msgid "Vertical"
+msgstr "垂直"
+
+#: frontend/src/components/BlockPropertySections/TransitionSection.ts:19
+#, fuzzy
+msgid "Very Slow"
+msgstr "非常に遅い"
+
+#: frontend/src/components/BlockPropertySections/VideoOptionsSection.ts:106
+#, fuzzy
+msgid "Video Options"
+msgstr "ビデオオプション"
+
+#: frontend/src/components/BlockPropertySections/VideoOptionsSection.ts:15
+#, fuzzy
+msgid "Video URL"
+msgstr "ビデオURL"
+
+#: frontend/src/components/Commands/index.ts:41
+#: frontend/src/components/Commands/index.ts:176
+#: frontend/src/components/Commands/index.ts:187
+#: frontend/src/components/Commands/index.ts:197
+msgid "View"
+msgstr "ビュー"
+
+#: frontend/src/components/PageActionsDropdown.vue:14
+#, fuzzy
+msgid "View Page"
+msgstr "ページを表示"
+
+#: frontend/src/components/PageActionsDropdown.vue:26
+#, fuzzy
+msgid "View in Desk"
+msgstr "Desk で表示"
+
+#: frontend/src/components/Settings/TrackingDisabledNotice.vue:7
+#, fuzzy
+msgid "View tracking is off"
+msgstr "ビューの追跡はオフです"
+
+#: frontend/src/components/Settings/GlobalAnalytics.vue:32
+#: frontend/src/composables/useAnalytics.ts:139
+#, fuzzy
+msgid "Views"
+msgstr "ビュー"
+
+#: frontend/src/components/BlockPropertySections/StyleSection.ts:33
+#, fuzzy
+msgid "Visible"
+msgstr "表示"
+
+#. Label of the visitor_id (Data) field in DocType 'Builder Page Click'
+#: builder/builder/doctype/builder_page_click/builder_page_click.json
+#, fuzzy
+msgid "Visitor ID"
+msgstr "訪問者ID"
+
+#: frontend/src/components/Modals/TokenManager.vue:1052
+#, fuzzy
+msgid ""
+"WARNING: Updating will overwrite the existing values for the listed "
+"variables."
+msgstr "警告: 更新すると、リストされた変数の既存の値が上書きされます。"
+
+#: frontend/src/utils/useBuilderEvents.ts:140
+#: frontend/src/utils/useCanvasUtils.ts:234
+msgid "Warning"
+msgstr "警告"
+
+#: frontend/src/pages/PagePersonaSurvey.vue:141
+#, fuzzy
+msgid "We'll point you to the right starting templates"
+msgstr "適切な開始テンプレートをご案内します"
+
+#: frontend/src/pages/PagePersonaSurvey.vue:147
+#, fuzzy
+msgid "Web app UI"
+msgstr "ウェブアプリ UI"
+
+#. Name of a role
+#: builder/builder/doctype/block_template/block_template.json
+#: builder/builder/doctype/builder_ai_memory/builder_ai_memory.json
+#: builder/builder/doctype/builder_ai_message/builder_ai_message.json
+#: builder/builder/doctype/builder_ai_model/builder_ai_model.json
+#: builder/builder/doctype/builder_ai_provider/builder_ai_provider.json
+#: builder/builder/doctype/builder_ai_session/builder_ai_session.json
+#: builder/builder/doctype/builder_client_script/builder_client_script.json
+#: builder/builder/doctype/builder_component/builder_component.json
+#: builder/builder/doctype/builder_page/builder_page.json
+#: builder/builder/doctype/builder_page_click/builder_page_click.json
+#: builder/builder/doctype/builder_project_folder/builder_project_folder.json
+#: builder/builder/doctype/builder_settings/builder_settings.json
+#: builder/builder/doctype/builder_snapshot/builder_snapshot.json
+#: builder/builder/doctype/builder_token/builder_token.json
+#: builder/builder/doctype/user_font/user_font.json
+#, fuzzy
+msgid "Website Manager"
+msgstr "ウェブサイトマネージャー"
+
+#: frontend/src/components/BlockPropertySections/TypographySection.ts:55
+#, fuzzy
+msgid "Weight"
+msgstr "重量"
+
+#: frontend/src/pages/PagePersonaSurvey.vue:140
+#, fuzzy
+msgid "What do you want to build first?"
+msgstr "最初に何を構築しますか？"
+
+#: frontend/src/pages/PagePersonaSurvey.vue:126
+#, fuzzy
+msgid "Which one best describes you?"
+msgstr "あなたに最も当てはまるものはどれですか？"
+
+#: frontend/src/components/BlockPropertySections/DimensionSection.ts:10
+msgid "Width"
+msgstr "幅"
+
+#: frontend/src/components/VersionHistory.vue:52
+#, fuzzy
+msgid "Working draft · unpublished changes"
+msgstr "作業中の下書き · 未公開の変更"
+
+#: frontend/src/components/BlockFlexLayoutHandler.vue:32
+#: frontend/src/components/BlockFlexLayoutHandler.vue:36
+#, fuzzy
+msgid "Wrap"
+msgstr "ラップ"
+
+#: frontend/src/components/BlockContextMenuOptions/index.ts:100
+#, fuzzy
+msgid "Wrap in Container"
+msgstr "コンテナにラップ"
+
+#: frontend/src/components/ShadowHandler.vue:157
+#, fuzzy
+msgid "X Offset"
+msgstr "X オフセット"
+
+#: frontend/src/components/ShadowHandler.vue:158
+#, fuzzy
+msgid "Y Offset"
+msgstr "Y オフセット"
+
+#: frontend/src/components/BlockFlexLayoutHandler.vue:45
+#: frontend/src/components/BlockFlexLayoutHandler.vue:54
+#: frontend/src/components/BlockPropertySections/InputOptionsSection.ts:86
+#: frontend/src/components/BlockPropertySections/VideoOptionsSection.ts:60
+#: frontend/src/components/BlockPropertySections/VideoOptionsSection.ts:77
+#: frontend/src/components/BlockPropertySections/VideoOptionsSection.ts:94
+#: frontend/src/components/PropsPopoverContent.vue:106
+#: frontend/src/utils/useBuilderEvents.ts:486
+msgid "Yes"
+msgstr "はい"
+
+#: frontend/src/components/Settings/GlobalUsers.vue:58
+msgid "You"
+msgstr "あなた"
+
+#: frontend/src/utils/builderBlockCopyPaste.ts:274
+#, fuzzy
+msgid ""
+"You are about to paste a page with settings and scripts. Do you want to "
+"update the current page or create a new one?"
+msgstr "設定とスクリプトが含まれるページを貼り付けようとしています。現在のページを更新しますか、それとも新しいページを作成しますか？"
+
+#: builder/ai/api.py:191
+#, fuzzy
+msgid "You are not permitted to apply this change"
+msgstr "この変更を適用する権限がありません"
+
+#: builder/ai/api.py:333
+#, fuzzy
+msgid "You are not permitted to manage AI models"
+msgstr "AI モデルを管理する権限がありません"
+
+#: builder/ai/api.py:305
+#, fuzzy
+msgid "You are not permitted to manage AI providers"
+msgstr "AI プロバイダーを管理する権限がありません"
+
+#: frontend/src/utils/useSiteReadOnlyNotice.ts:43
+#, fuzzy
+msgid "You can continue editing."
+msgstr "編集を続けることができます。"
+
+#: frontend/src/components/TextBlockBubbleMenu.vue:262
+#, fuzzy
+msgid "You cannot add link inside a button block"
+msgstr "ボタンブロック内にリンクを追加することはできません"
+
+#: frontend/src/components/TextBlockBubbleMenu.vue:261
+#, fuzzy
+msgid "You cannot add link inside a link block"
+msgstr "リンクブロック内にリンクを追加することはできません"
+
+#: frontend/src/components/TextBlockBubbleMenu.vue:260
+#, fuzzy
+msgid "You cannot make heading a link"
+msgstr "見出しをリンクにすることはできません"
+
+#: builder/ai/session.py:89
+#, fuzzy
+msgid "You do not have access to this AI session"
+msgstr "このAIセッションへのアクセス権がありません。"
+
+#: frontend/src/router.ts:13
+#, fuzzy
+msgid "You do not have permission to access this page"
+msgstr "このページにアクセスする権限がありません"
+
+#: builder/utils.py:96
+#, fuzzy
+msgid "You do not have permission to modify pages"
+msgstr "ページを変更する権限がありません。"
+
+#: builder/utils.py:98
+#, fuzzy
+msgid "You do not have permission to read pages"
+msgstr "ページを読み取る権限がありません"
+
+#: frontend/src/components/DashboardContent.vue:8
+#, fuzzy
+msgid ""
+"You don't have any pages yet. Click on the + New button to create a new "
+"page."
+msgstr "ページがまだありません。「+ 新規」ボタンをクリックして新しいページを作成してください。"
+
+#: frontend/src/components/Controls/Dialog.vue:56
+#, fuzzy
+msgid "You have unsaved changes. Are you sure you want to leave?"
+msgstr "保存されていない変更があります。本当に退出しますか？"
+
+#: frontend/src/components/Controls/Dialog.vue:49
+#, fuzzy
+msgid "You have unsaved changes. Please save before leaving."
+msgstr "保存されていない変更があります。退出する前に保存してください。"
+
+#: frontend/src/pages/PagePersonaSurvey.vue:186
+#, fuzzy
+msgid "You're all set{0}. Pick a starting point"
+msgstr "準備完了です{0}。開始点を選択してください"
+
+#: frontend/src/pages/PagePersonaSurvey.vue:117
+#, fuzzy
+msgid "YouTube"
+msgstr "YouTube"
+
+#: frontend/src/components/BlockPropertySections/StyleSection.ts:216
+#, fuzzy
+msgid "Z-Index"
+msgstr "Z インデックス"
+
+#: frontend/src/utils/useBuilderEvents.ts:361
+#, fuzzy
+msgid "Zoom In"
+msgstr "拡大"
+
+#: frontend/src/utils/useBuilderEvents.ts:371
+#, fuzzy
+msgid "Zoom Out"
+msgstr "縮小"
+
+#: frontend/src/components/Controls/ImageFocusInput.vue:50
+#, fuzzy
+msgid "Zoom in"
+msgstr "拡大"
+
+#: frontend/src/components/Controls/ImageFocusInput.vue:36
+#, fuzzy
+msgid "Zoom out"
+msgstr "縮小"
+
+#. Option for the 'Role' (Select) field in DocType 'Builder AI Message'
+#: builder/builder/doctype/builder_ai_message/builder_ai_message.json
+#, fuzzy
+msgid "assistant"
+msgstr "アシスタント"
+
+#. Option for the 'Message Type' (Select) field in DocType 'Builder AI
+#. Message'
+#: builder/builder/doctype/builder_ai_message/builder_ai_message.json
+#, fuzzy
+msgid "chat"
+msgstr "チャット"
+
+#. Option for the 'Message Type' (Select) field in DocType 'Builder AI
+#. Message'
+#: builder/builder/doctype/builder_ai_message/builder_ai_message.json
+#, fuzzy
+msgid "clarification"
+msgstr "明確化"
+
+#: builder/ai/agent/pending.py:160
+#, fuzzy
+msgid "connect_form needs a doctype, fields, and a form selector"
+msgstr "connect_form には doctype、fields、および form selector が必要です"
+
+#. Description of the 'Page Data Script' (Code) field in DocType 'Builder
+#. Page'
+#: builder/builder/doctype/builder_page/builder_page.json
+#, fuzzy
+msgid ""
+"data.events = frappe.get_list(\"Event\")\n"
+"<br>\n"
+"<b>Note:</b> Each key value of data should be a list."
+msgstr ""
+"data.events = frappe.get_list(\"Event\")\n"
+"<br>\n"
+"<b>注意:</b> data の各キーの値はリストである必要があります。"
+
+#: frontend/src/components/Settings/GlobalDomains.vue:43
+#, fuzzy
+msgid "e.g. yourdomain.com"
+msgstr "例: yourdomain.com"
+
+#: frontend/src/components/Modals/NewBuilderToken.vue:23
+#, fuzzy
+msgid "e.g., primary, accent, background"
+msgstr "例: primary、accent、background"
+
+#: frontend/src/utils/helpers.ts:959
+#, fuzzy
+msgid "not used in any pages"
+msgstr "どのページでも使用されていません"
+
+#: frontend/src/components/Settings/GlobalDomains.vue:52
+msgid "or"
+msgstr "または"
+
+#. Option for the 'Message Type' (Select) field in DocType 'Builder AI
+#. Message'
+#: builder/builder/doctype/builder_ai_message/builder_ai_message.json
+#, fuzzy
+msgid "status"
+msgstr "ステータス"
+
+#: frontend/src/stores/pageStore.ts:302
+#, fuzzy
+msgid "this page"
+msgstr "このページ"
+
+#: frontend/src/components/Settings/GlobalDomains.vue:184
+#: frontend/src/components/Settings/GlobalDomains.vue:185
+#, fuzzy
+msgid "unknown"
+msgstr "不明"
+
+#: frontend/src/components/Modals/TokenManager.vue:214
+#, fuzzy
+msgid "unnamed"
+msgstr "名前なし"
+
+#: frontend/src/utils/helpers.ts:961
+#, fuzzy
+msgid "used in 1 page"
+msgstr "1ページで使用中"
+
+#: frontend/src/utils/helpers.ts:961
+#, fuzzy
+msgid "used in {0} pages"
+msgstr "{0} ページで使用中"
+
+#: frontend/src/components/PageClientScriptManager.vue:233
+#, fuzzy
+msgid "used in {0}+ pages"
+msgstr "{0}+ ページで使用中"
+
+#. Option for the 'Role' (Select) field in DocType 'Builder AI Message'
+#: builder/builder/doctype/builder_ai_message/builder_ai_message.json
+#, fuzzy
+msgid "user"
+msgstr "ユーザー"
+
+#: frontend/src/components/ToolbarItems/ViewerAvatars.vue:41
+#, fuzzy
+msgid "{0} & {1} others"
+msgstr "{0} および他 {1} 件"
+
+#: frontend/src/data/domains.ts:62
+#, fuzzy
+msgid "{0} added successfully"
+msgstr "{0} が正常に追加されました"
+
+#: builder/ai/api.py:118
+#, fuzzy
+msgid ""
+"{0} can't view images. Pick a vision-capable model or remove the image."
+msgstr "{0} は画像を表示できません。ビジョン対応モデルを選択するか、画像を削除してください。"
+
+#: frontend/src/components/Modals/TokenManager.vue:1021
+#, fuzzy
+msgid "{0} entries were invalid"
+msgstr "{0} 件のエントリが無効です"
+
+#: frontend/src/components/Modals/TokenManager.vue:1020
+#, fuzzy
+msgid "{0} entry was invalid"
+msgstr "{0} 件のエントリが無効です"
+
+#: frontend/src/components/ComponentUpdates.vue:40
+#, fuzzy
+msgid "{0} instance"
+msgstr "{0} インスタンス"
+
+#: frontend/src/components/ComponentUpdates.vue:40
+#, fuzzy
+msgid "{0} instances"
+msgstr "{0} インスタンス"
+
+#: builder/builder/doctype/builder_ai_provider/builder_ai_provider.py:42
+#, fuzzy
+msgid "{0} models still use this provider: {1}"
+msgstr "{0} 個のモデルが引き続きこのプロバイダーを使用しています: {1}"
+
+#: frontend/src/components/Templates/TemplateGroupCard.vue:30
+#, fuzzy
+msgid "{0} page"
+msgstr "{0} ページ"
+
+#: frontend/src/components/Templates/TemplateGroupCard.vue:31
+#, fuzzy
+msgid "{0} pages"
+msgstr "{0} ページ"
+
+#: frontend/src/components/Settings/GlobalDomains.vue:58
+#, fuzzy
+msgid "{0} record"
+msgstr "{0} レコード"
+
+#: frontend/src/data/domains.ts:72
+#, fuzzy
+msgid "{0} removed"
+msgstr "{0} が削除されました"
+
+#: frontend/src/data/domains.ts:80
+#, fuzzy
+msgid "{0} set as primary"
+msgstr "{0} をプライマリに設定しました"

@@ -1,0 +1,15 @@
+"A campaign, ad group or ad on an advertising channel, matched to a marketing campaign.",広告媒体上のキャンペーン・広告グループ・広告。マーケティングキャンペーンにひも付けます。
+"A destination URL with UTM parameters for a campaign and channel, with a short URL (/m/<code>) that counts clicks and a QR code.",キャンペーンと媒体ごとの UTM 付きリンク先 URL。クリック数を数える短縮 URL（/m/<code>）と QR コード付き。
+"A marketing campaign: objective, period, budget by channel and month, and targets. Its UTM campaign ties leads, deals, orders and ad performance together.",マーケティングキャンペーン：目的、期間、媒体別・月別の予算、目標。UTM キャンペーンでリード・商談・受注・広告の成果を結びつけます。
+"An advertisement's copy, image and landing page.",広告の文言・画像・ランディングページ。
+"An advertising account on a channel, optionally imported automatically by a connector.",媒体の広告アカウント。コネクタで自動で取り込むこともできます。
+"An advertising channel (media): social, search, display, conversational AI (ChatGPT), offline and others.",広告媒体：SNS、検索、ディスプレイ、対話型 AI（ChatGPT）、オフラインなど。
+"Daily figures of an ad (or ad account): impressions, reach, clicks, cost and the channel's conversions. One row per date, ad, placement and source.",広告（または広告アカウント）の日別の数値：表示回数、リーチ、クリック、費用、媒体のコンバージョン。日付・広告・掲載面・取込元ごとに1行。
+"How to read a channel's CSV export: encoding, date format and column names.",媒体の CSV の読み方：文字コード、日付の形式、列名。
+One CSV file of ad performance imported for an ad account.,広告アカウントに取り込んだ広告の成果の CSV ファイル1件。
+"One import of an ad account through its connector: period, rows, leads and the error if it failed.",コネクタによる広告アカウントの取り込み1回分：期間、行数、リード、失敗したときのエラー。
+"Settings of Lifegence Marketing: attribution, ad performance import and approval.",Lifegence Marketing の設定：流入元の記録、広告の成果の取り込み、承認。
+Term,期間
+The agency or channel that invoices the ad spend,広告費を請求する代理店または媒体
+"Where a lead came from: the first and last touch (UTM values, landing page, time), click IDs and the matching campaigns.",リードの流入元：最初と最後の接点（UTM の値、ランディングページ、日時）、クリック ID、該当するキャンペーン。
+Which campaign the leads of a lead form (Meta lead ads) belong to.,リードフォーム（Meta のリード広告）のリードがどのキャンペーンに属するか。
