@@ -241,6 +241,14 @@
       "format": "po",
       "crowdin": false,
       "notes": "Strings the standard apps of Lifegence Cloud show but do not list in their POT (DocType labels, front-end strings, newer versions). Collected from a local bench with the full app set and drafted with Gemini 2.5 Flash, 2026-12-09; review pending. Add-only: never rewords another app."
+    },
+    "frappe_flow": {
+      "type": "lifegence",
+      "format": "csv",
+      "crowdin": false,
+      "repo": "https://github.com/frappe/frappe",
+      "source_path": "flow/",
+      "notes": "Frappe Flow's chat screens (the frappe.flow.chat island, flow/frontend and flow/harness/ui/core) and the Flow messages missing from frappe's POT, written by hand, 2026-12-14. The island's strings are not in frappe's POT; scripts/flow-strings.py lists the ones a newer Frappe adds. Add-only."
     }
   },
   "defaults": {
