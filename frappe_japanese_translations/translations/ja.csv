@@ -257,7 +257,10 @@ For e.g. 1 USD = 100 Cent","1通貨 = [?] 端数
 1 day early,1日早い
 1 day late,1日遅い
 1 day to pay,支払いまで1日
+1 edit,1 か所の編集
+1 file changed,1 個のファイルを変更
 1 filter applied,1 フィルター適用済
+1 hit,1 件ヒット
 1 hour,1時間
 1 hour ago,1時間前
 1 hr,1時間
@@ -270,6 +273,7 @@ For e.g. 1 USD = 100 Cent","1通貨 = [?] 端数
 1 member added,1 人のメンバーを追加しました
 1 member selected,1 人のメンバーを選択中
 1 minute ago,1分前
+1 model,1 個のモデル
 1 month ago,1ヶ月前
 1 node,1 ノード
 1 of N,N 件中 1 件
@@ -279,8 +283,10 @@ For e.g. 1 USD = 100 Cent","1通貨 = [?] 端数
 1 print format,1 印刷フォーマット
 1 quotation,1見積書
 1 raw material,1原材料
+1 record,1 件のレコード
 1 record will be exported,1件のレコードがエクスポートされます。
 1 reply,1 件の返信
+1 result,1 件の結果
 1 result loaded,1 件の結果が読み込まれました
 1 row,1 行
 1 row from {0},{0} から1行
@@ -1337,6 +1343,7 @@ A file with same name {} already exists,A file with same name {}は既に存在�
 A folder appears when you create a file in it.,フォルダは、その中にファイルを作成すると表示されます。
 A folder cannot have a File URL,フォルダはファイルURLを持つことはできません
 A friendly reminder of an important date for our team.,私たちのチームにとって重要な日付について、念のためのお知らせです。
+A global skill named “{0}” already exists.,「{0}」という名前のグローバルのスキルがすでにあります。
 A group of tax withholding categories that apply together.,共に適用される源泉徴収税カテゴリのグループ。
 A group of units of an item made or received together.,一緒に製造または受領された品目の単位グループ。
 A group with this name already exists,同じ名前のグループがすでにあります
@@ -1350,9 +1357,11 @@ A grouping of inspection parameters.,検査パラメータのグループ化。
 "A grouping of warehouses, like transit or store.",輸送中または店舗のような、倉庫のグループ化。
 "A guarantee a bank gives on your behalf, or on a customer's or supplier's.",あなた、顧客、または仕入先に代わって銀行が提供する保証。
 "A hash of the installed package. Builder uses it as the name of the release folder, so each release has different file URLs.",インストールされたパッケージのハッシュ。Builderはこれをリリースフォルダの名前として使用するため、リリースごとに異なるファイルURLになります。
+A helper model handles approvals.,ヘルパーモデルが承認を判断します。
 "A hidden flag. Builder sets it after it shows the persona survey. Builder Settings is a Single, so the flag applies to the whole site. On a trial site with one user, this is the same as one flag for each user.",非表示のフラグ。Builderはペルソナアンケートを表示した後にこれを設定します。「Builder設定」はシングルであるため、このフラグはサイト全体に適用されます。ユーザーが1人の試用サイトでは、各ユーザーのフラグが1つあるのと同じになります。
 "A higher weight lists first in its category. Leave 0 to keep the usual order, newest first.",重みが大きいほど、カテゴリ内で上に表示されます。通常の順序（新しい順）を維持するには0のままにしてください。
 "A job title, like manager or accountant.",マネージャーや会計士のような役職。
+A key is saved. Paste a new one to replace it.,キーは保存済みです。差し替えるときは新しいキーを貼り付けてください。
 "A kind of stock entry, like material transfer or manufacture.",倉庫間移動や製造のような、在庫入力の種類。
 "A kind of work you track time against, like design or support.",設計やサポートのような、時間を追跡する作業の種類。
 "A kind of workstation, with its costs.",コストを伴うワークステーションの種類。
@@ -1372,7 +1381,9 @@ A machine or place where operations are done.,作業が行われる機械また�
 "A marketing campaign: objective, period, budget by channel and month, and targets. Its UTM campaign ties leads, deals, orders and ad performance together.",マーケティングキャンペーン：目的、期間、媒体別・月別の予算、目標。UTM キャンペーンでリード・商談・受注・広告の成果を結びつけます。
 A meeting booked with a lead or customer.,見込み客または顧客との予約された会議。
 "A meeting to review quality, with its agenda and minutes.",議題と議事録を含む品質レビュー会議。
+A message can carry at most {0} attachments.,1 通のメッセージに添付できるのは {0} 個までです。
 A migration of this dashboard is already running,このダッシュボードの移行はすでに実行中です
+A moment's thought,ごく短く考える
 A named version is kept until the name is removed,名前を付けた版は、名前を外すまで残ります
 A naming series conflict occurred while creating serial numbers. Please change the naming series for the item {0}.,シリアル番号の作成中に命名シリーズの競合が発生しました。品目 {0} の命名シリーズを変更してください。
 A new appointment has been created for you with {0},{0} との新しい予約が作成されました
@@ -1414,6 +1425,7 @@ A product or a service you sell. See [Item](https://docs.frappe.io/erpnext/user/
 "A product or service you buy, sell or keep in stock.",購入、販売、または在庫として保管する製品またはサービス。
 "A program puts courses in order, like a path for new hires or a full certification track.",プログラムは、新入社員向けのパスや完全な資格トラックのように、コースを順番に並べます。
 A progress update collected from the project team.,プロジェクトチームから収集された進捗状況の更新。
+A project skill named “{0}” already exists.,「{0}」という名前のプロジェクトのスキルがすでにあります。
 "A property item variants differ by, like size or colour.",サイズや色など、品目のバリアントが異なるプロパティ。
 "A published list of codes, like units or tax categories, used in e-invoicing.",電子請求書で使用される、単位や税カテゴリなどのコードの公開リスト。
 A quality inspection must be completed before generating a Delivery Note for this item.,この品目の納品書を作成する前に、品質検査を完了する必要があります。
@@ -1430,6 +1442,7 @@ A reminder to a customer about an overdue invoice.,顧客への期限超過請�
 "A request to buy, transfer or make items.",品目の購入、移動、または作成の要求。
 "A row blocks its whole domain. Tick Exact to block just that one URL - like ""frappe.io"" can be blocked without losing previews on ""frappe.io/blog"".",1 行でそのドメイン全体をブロックします。特定の URL だけをブロックするには「完全一致」にチェックを入れてください。たとえば「frappe.io」をブロックしても「frappe.io/blog」のプレビューは残せます。
 A row in {0} was removed because its design part is not in the new design file.,新しいデザインファイルにデザインパーツがないため、{0}の行が削除されました。
+A run belongs to its chat. Delete the chat to remove it.,実行の記録はチャットに属します。削除するにはチャットを削除してください。
 A sale made at the point of sale.,販売時点で行われた販売。
 A saved set of accounts to start journal entries from.,仕訳伝票を開始するための保存された勘定科目セット。
 A scheduled message failed to send.,予約メッセージを送信できませんでした。
@@ -1446,6 +1459,7 @@ A set of tasks to start new projects from.,新しいプロジェクトを開始�
 A shared workspace needs a module other than {0}.,共有ワークスペースには、{0} 以外のモジュールが必要です。
 "A short code added to account names, like Cash - AC.",勘定科目名に追加される短いコード、例：現金 - AC。
 A short description,簡単な説明
+"A short name with underscores, like close_overdue_orders.",アンダースコアでつないだ短い名前（例：close_overdue_orders）。
 A short summary of the course for search results.,検索結果用のコースの簡単なサマリー。
 A short summary shown in search results and link previews,検索結果やリンクプレビューに表示される短いサマリー
 A short summary. The Plugins panel shows it below the label.,簡単なサマリー。プラグインパネルのラベルの下に表示されます。
@@ -1466,6 +1480,7 @@ A standard workspace is shipped by the app; changes are saved as customizations.
 A standard workspace stays in the module that ships it.,標準ワークスペースは、それを配布するモジュールに留まります。
 "A step in making an item, like cutting or assembly.",品目の製造におけるステップ、例：切断または組み立て。
 "A step in your sales process, like qualification or negotiation.",資格認定や交渉など、販売プロセスにおけるステップ。
+A sub-agent's thread opens here.,サブエージェントのスレッドはここに開きます。
 A sub-assembly BOM is made for one unit.,サブアセンブリ部品表は1ユニットに対して作成されます。
 A subcategory cannot be pinned,サブカテゴリをピン留めすることはできません
 A subcategory cannot have subcategories,サブカテゴリにさらにサブカテゴリを持たせることはできません
@@ -1562,11 +1577,13 @@ API Token,APIトークン
 API Username,APIユーザー名
 API discovery cache is being generated. Please try again in 10 seconds.,APIディスカバリキャッシュが生成されています。10秒後にもう一度お試しください。
 API key,APIキー
+API key (if it needs one),API キー（必要な場合）
 API key for the selected AI model provider,選択されたAIモデルプロバイダーのAPIキー
 "API key for this provider. Leave empty for local servers (Ollama, LM Studio) that don't require authentication.","このプロバイダーのAPIキー。認証を必要としないローカルサーバー (Ollama, LM Studio) の場合は空のままにしてください。"
 API key is required,APIキーは必須です
 API key is valid,APIキーは有効です
 API key to authenticate with this model's endpoint. Needed when no Provider is linked.,このモデルのエンドポイントで認証するためのAPIキー。プロバイダーがリンクされていない場合に必要です。
+API key {0}(optional){1},API キー {0}（任意）{1}
 API secret,APIシークレット
 API secret is required,APIシークレットは必須です
 AR Summary,売掛金サマリ
@@ -1592,6 +1609,7 @@ Abnormal Options,異常オプション
 Abnormal Ratio,異常比率
 Abnormal To,異常終了
 Abnormal Value,異常値
+Abort,中止
 About,概要
 About Us,会社概要
 About Us Settings,About Us設定
@@ -1861,6 +1879,7 @@ Action {0} completed successfully on {1} {2}. View it {3},アクション{0}は{
 Action {0} failed on {1} {2}. View it {3},アクション{0}は{1} {2}に失敗しました。{3}で表示
 Actions,アクション
 Actions Snapshot,アクションスナップショット
+Actions agents can take.,エージェントが実行できる操作。
 Actions for this message,このメッセージのアクション
 Actions for this reminder,このリマインダーのアクション
 Actions for {0},{0} のアクション
@@ -2132,6 +2151,7 @@ Add a group or link,グループまたはリンクを追加
 Add a lesson,レッスンを追加
 Add a lesson with content,コンテンツ付きレッスンを追加
 Add a link to your own private workspaces in the user menu.,ユーザーメニューに、あなた自身のプライベートワークスペースへのリンクを追加します。
+Add a model from {0},{0} のモデルを追加
 Add a model to this provider first,まずこのプロバイダーにモデルを追加してください
 Add a name for your source,ソースの名前を追加してください
 Add a new column based on existing columns,既存の列に基づいて新しい列を追加する
@@ -2152,6 +2172,7 @@ Add a row with the difference amount,差額を伴う行を追加する
 Add a section,セクションを追加
 Add a section to the canvas to see it here.,ここで表示するには、キャンバスにセクションを追加してください。
 Add a short description,簡単な説明を追加
+Add a skill,スキルを追加
 Add a supplier,仕入先を追加する
 "Add a supplier, order from them and pay their bill.",仕入先を追加し、そこから注文して請求書を支払う。
 Add a {0} Chart,{0}チャートを追加
@@ -2187,9 +2208,11 @@ Add condition,条件を追加
 Add condition group,条件グループを追加
 Add courses to your batch,バッチにコースを追加する
 "Add custom emojis to use for your reactions. PNG, SVG and GIFs supported.",リアクションに使うカスタム絵文字を追加します。PNG、SVG、GIF に対応しています。
+Add custom endpoint,カスタムエンドポイントを追加
 Add description...,説明を追加...
 Add details,詳細を追加
 Add direct reports,直属の部下を追加
+Add endpoint,エンドポイントを追加
 Add existing system users to this CRM. Assign them a role to grant access with their current credentials.,既存のシステムユーザーをこのCRMに追加します。ロールを割り当てて、現在の資格情報でのアクセスを許可します。
 Add field,フィールドを追加
 "Add field rules below, every rule must match before the flow can run",以下にフィールドルールを追加してください。フローが実行される前に、すべてのルールが一致する必要があります。
@@ -2201,6 +2224,7 @@ Add functions that the bot can use to create or update documents in the system.,
 Add holidays here to make sure they’re excluded from SLA calculations.,SLA計算から除外されるように、ここに休日を追加してください。
 Add industry rule,業界ルールを追加
 Add initial content,初期コンテンツを追加
+Add it to the running turn,実行中のターンに追加
 Add items in the Item Locations table,品目ロケーションテーブルに品目を追加
 Add learners,学習者を追加
 Add link,リンクを追加
@@ -2213,6 +2237,7 @@ Add members to this team to get started.,メンバーをこのチームに追加
 Add members to your workspace.,ワークスペースにメンバーを追加します。
 Add members?,メンバーを追加しますか？
 "Add meta tags, styles, and scripts to page head",ページヘッダーにメタタグ、スタイル、スクリプトを追加
+Add model,モデルを追加
 Add more,さらに追加
 Add multiple,複数追加
 Add new address,新しい住所を追加
@@ -2220,6 +2245,7 @@ Add new attachments,新しい添付ファイルを追加
 Add new page,新しいページを追加
 Add new tab,新しいタブを追加
 Add numbers or special characters.,数字または特殊文字を追加します。
+"Add one in Models first, such as OpenAI's text-embedding-3-small.",先に「モデル」で追加してください（例：OpenAI の text-embedding-3-small）。
 Add one to get started,開始するには追加してください
 Add one to get started.,開始するには追加してください。
 Add one to give this workspace its first members.,最初のメンバーをこのワークスペースに追加してください。
@@ -2231,6 +2257,7 @@ Add options separated by a new line.,選択肢を改行で区切って追加し�
 Add or Deduct,加算または減算
 Add or invite users and choose their role to control what they can see and do.,ユーザーを追加または招待し、ロールを選択して表示や操作を制御します。
 Add page,ページを追加
+Add people…,ユーザーを追加…
 Add pricing and go live.,価格を追加して公開します。
 Add questions,質問を追加
 Add quiz to this video,この動画にクイズを追加
@@ -2263,6 +2290,7 @@ Add the items of each sub-assembly BOM under the sub-assembly.,各サブアセ�
 Add the people who should take this program. They get every course in it.,このプログラムを受講すべきユーザーを追加します。プログラム内のすべてのコースを受講できます。
 Add the people you work with and choose what they can see.,一緒に働く人々を追加し、彼らが見ることができるものを選択します。
 Add the rest of your organization as your users. You can also add invite Customers to your portal by adding them from Contacts,組織の残りのメンバーをユーザーとして追加します。連絡先から顧客を追加することで、ポータルに顧客を招待することもできます。
+Add the {0},{0}を追加
 Add time off,休暇を追加
 Add time targets around support milestones like first reply and resolution times.,初回返信や解決時間などのサポートマイルストーンに関する時間ターゲットを追加します。
 Add time targets around support milestones like first response,初動対応などのサポートマイルストーンに関する時間ターゲットを追加します
@@ -2278,10 +2306,12 @@ Add to Prospect,プロスペクトに追加
 Add to ToDo,ToDoに追加
 Add to Transit,追加中継
 Add to Transit cannot be enabled on the standard Stock Entry Type {0}. Create a separate Stock Entry Type for transit transfers.,標準の在庫入力タイプ{0}では「通過中に追加」を有効にできません。通過中移動用に別の在庫入力タイプを作成してください。
+Add to chat,チャットに追加
 Add to first repayment,最初の返済に追加
 Add to recipients,受信者に追加
 Add to table,テーブルに追加
 Add to the Sidebar,サイドバーに追加
+Add to the default prompt,既定のプロンプトに追加
 Add to the dock,ドックに追加
 Add to this activity by mailing to {0},{0}にメールを送信してこのアクティビティに追加
 Add unused leaves from previous allocations,以前の割当からの未使用休暇を追加
@@ -2318,6 +2348,7 @@ Added to details,詳細に追加済
 Added to end of body. For adding scripts.,bodyの終了タグの前に追加されます。スクリプトの追加用です。
 "Added to end of head. For meta tags, styles, and scripts.",headの終了タグの前に追加されます。メタタグ、スタイル、スクリプト用です。
 Added to global search,グローバル検索に追加されました
+Added to the prompt of every new chat.,新しいチャットごとにプロンプトに追加されます。
 Added {0} ({1}),{0} ({1})を追加しました
 Added {0} to {1},{1}に{0}が追加されました
 Added {1} Role to User {0}.,ユーザー {0} に {1} ロールを追加しました。
@@ -2419,6 +2450,7 @@ Adds a custom client script to a DocType,DocTypeにカスタムクライアン�
 Adds a custom field to a DocType,DocTypeにカスタムフィールドを追加します
 "Adds freight, duty and other charges to the cost of received items.",受領した品目のコストに運賃、関税、その他の費用を追加します。
 Adds the option to have employee loans,従業員向けローンのオプションを追加します
+Adds to prompt,プロンプトに追加する
 Adds unique constraints to the email and phone number fields of the Customer DocType.,顧客DocTypeのメールアドレスと電話番号フィールドに一意制約を追加します。
 Adjust Allocation,割当を調整
 Adjust within the EMI amount,EMI金額内で調整
@@ -2577,11 +2609,16 @@ Agent Unavailable Message,エージェント不在メッセージ
 Agent is required.,エージェントは必須です。
 "Agent is unavailable to take the call, please call after some time.",担当者が通話に対応できないため、しばらくしてからおかけ直しください。
 Agent name,エージェント名
+Agent preset,エージェントのプリセット
+Agent presets,エージェントのプリセット
 Agent replies,エージェントの返信
 Agent reply,エージェントの返信
+Agent: shared by everyone. User: one person only.,エージェント：全員で共有。ユーザー：本人のみ。
+Agent: {0},エージェント：{0}
 Agents,エージェント
 Agents & Teams,エージェントとチーム
 Agents involved,関与したエージェント
+Agents this one can hand a task to.,このエージェントが作業を任せられるエージェント。
 Agents this one can hand a task to. Binding one attaches the subagent tool.,このエージェントがタスクを渡せるエージェント。1つをバインドすると、サブエージェントツールがアタッチされます。
 Agents will no longer be able to view and create saved replies with global scope.,エージェントは、グローバルスコープの保存済み返信の表示および作成ができなくなります。
 Aggregate,集計
@@ -2690,6 +2727,7 @@ All items have already been transferred for this Work Order.,この製造指示�
 All items in this document already have a linked Quality Inspection.,このドキュメント内のすべての品目には、すでにリンクされた品質検査があります。
 All items must be linked to a Sales Order or Subcontracting Inward Order for this Sales Invoice.,この売上請求書の場合、すべての品目は受注または外注受入指示にリンクされている必要があります。
 All its pages,すべてのページ
+All knowledge bases,すべてのナレッジベース
 All linked Sales Orders must be subcontracted.,リンクされたすべての受注は外注されている必要があります。
 All members,すべてのメンバー
 All members removed from selection,すべてのメンバーを選択から外しました
@@ -3106,6 +3144,7 @@ An Error Occurred,エラーが発生しました
 An Inpatient Medication Order {0} against Patient Encounter {1} already exists.,An Inpatient Medication Order {0} against Patient Encounter {1}は既に存在します
 An SLA set as default cannot be disabled,デフォルトとして設定されたSLAは無効化できません
 An active contract for this Insurance Payor already exists: {0},この保険支払者に対する有効な契約が既に存在します: {0}
+An admin needs to connect a provider first.,先に管理者がプロバイダーを接続する必要があります。
 "An advertisement's copy, image and landing page.",広告の文言・画像・ランディングページ。
 "An advertising account on a channel, optionally imported automatically by a connector.",媒体の広告アカウント。コネクタで自動で取り込むこともできます。
 "An advertising channel (media): social, search, display, conversational AI (ChatGPT), offline and others.",広告媒体：SNS、検索、ディスプレイ、対話型 AI（ChatGPT）、オフラインなど。
@@ -3202,6 +3241,7 @@ Another transaction is blocking this one. Please try again in a few seconds.,別
 "Another {0} with name {1} exists, select another name",名前が{1}の別の{0}が存在します。別の名前を選択してください。
 Answer,回答
 Answer all questions before you submit. You can navigate freely between them.,提出する前にすべての質問に回答してください。質問の間を自由に移動できます。
+Answer the approval before sending another message.,次のメッセージを送る前に、承認の依頼に答えてください。
 Answer:,回答:
 Answers must be a JSON object.,回答はJSONオブジェクトである必要があります。
 Answers of the post-seminar survey. Created only by registrants from the survey link.,セミナー後アンケートの回答。アンケートのリンクから申込者だけが作成します。
@@ -3217,6 +3257,7 @@ Any failed lead syncs will show up here,失敗した見込み客の同期はこ�
 "Any one of following filters required: warehouse, Item Code, Item Group",以下のいずれかのフィルターが必要です: 倉庫、品目コード、品目グループ
 Any other details,その他の詳細
 "Any other remarks, noteworthy effort that should go in the records",その他の備考、記録に残すべき特筆すべき努力
+"Any server that speaks the OpenAI API, such as vLLM, LM Studio or a LiteLLM proxy.",vLLM、LM Studio、LiteLLM プロキシなど、OpenAI 互換の API を持つサーバー。
 Any source,すべてのソース
 Any status,すべてのステータス
 Any string-based printer languages can be used. Writing raw commands requires knowledge of the printer's native language provided by the printer manufacturer. Please refer to the developer manual provided by the printer manufacturer on how to write their native commands. These commands are rendered on the server side using the Jinja Templating Language.,任意の文字列ベースのプリンター言語を使用できます。生のコマンドを記述するには、プリンターメーカーが提供するプリンターのネイティブ言語の知識が必要です。ネイティブコマンドの記述方法については、プリンターメーカーが提供する開発者マニュアルを参照してください。これらのコマンドは、Jinjaテンプレート言語を使用してサーバー側でレンダリングされます。
@@ -3225,6 +3266,7 @@ Anyone,誰でも
 "Anyone can create a portal account. When off, system managers register new users.",誰でもポータルアカウントを作成できます。オフの場合、システムマネージャーが新しいユーザーを登録します。
 Anyone can view but is not a member by default,誰でも閲覧できますが、既定ではメンバーになりません
 Anyone chatting with an agent that has this skill can start it by typing /skill: and its name. Agents can load it either way.,このスキルを持つエージェントとチャットしている人は誰でも、/skill: とその名前を入力することで開始できます。エージェントはどちらの方法でもロードできます。
+Anyone chatting with the agent can start it by typing /skill: and its name.,エージェントとチャットしている人が、/skill: と名前を入力して開始できます。
 Anyone from your organisation can join this channel and view its message history.,組織の誰でもこのチャンネルに参加し、過去のメッセージを閲覧できます。
 Anyone in the organization can view,組織内の全員が閲覧可能
 "Anyone matching these is kept in this channel, and in its workspace.",これらに一致するすべての人が、このチャンネルおよびそのワークスペースに保持されます。
@@ -3358,6 +3400,7 @@ Applies to Company,会社に適用
 Applies to DocType,DocTypeに適用
 Applies to all pages,すべてのページに適用
 Applies to deposits,預金に適用
+Applies to new chats and the current one.,新しいチャットと、今のチャットに適用されます。
 Applies to this device only.,このデバイスにのみ適用されます。
 Applies to withdrawals,引き出しに適用
 Applies to withdrawals and deposits,引き出しと預金に適用
@@ -3365,6 +3408,7 @@ Applies to withdrawals and deposits,引き出しと預金に適用
 Applies {0} actions when sent,送信時に{0}件のアクションを適用します
 Apply,適用
 Apply / Approve Leaves,休暇の申請 / 承認
+Apply 1 edit to {0}?,{0} に 1 か所の編集を適用しますか？
 Apply Additional Discount On,適用追加値引き
 Apply Assignment Rule,割り当てルールを適用
 Apply Discount On,値引き適用先
@@ -3404,6 +3448,7 @@ Apply to Document,適用文書
 Apply to all Documents Types,すべてのドキュメントタイプに適用
 Apply to customer portal,カスタマーポータルに適用
 Apply to knowledge base,ナレッジベースに適用
+Apply {0} edits to {1}?,{1} に {0} か所の編集を適用しますか？
 "Applying ""{0}"" discards the reply you have now, along with its {1} action(s).",「{0}」を適用すると、現在の返信内容およびその{1}件のアクションが破棄されます。
 "Applying a Discount Amount? When this Sales Order is partially fulfilled through multiple Delivery Notes and Sales Invoices, the Discount Amount is allocated on a FIFO basis. The earlier transactions receive a larger share of the discount. To spread the discount proportionally across item prices, use Additional Discount Percentage instead.",値引き額を適用しますか？この受注が複数の納品書と売上請求書を通じて部分的に履行される場合、値引き額は先入先出法に基づいて配分されます。以前の取引がより多くの値引きを受け取ります。値引きを品目価格に比例して配分するには、代わりに「追加値引き率」を使用してください。
 Applying recommended settings,推奨設定を適用中
@@ -3484,13 +3529,16 @@ Approval Required,承認が必要です
 Approval Seq,承認シーケンス
 Approval Status,承認ステータス
 Approval Status must be 'Approved' or 'Rejected',承認ステータスは「承認済」または「却下済」である必要があります
+Approval mode,承認モード
 "Approval mode must be Ask, Auto or Auto-approve.",承認モードは「尋ねる」、「自動」、または「自動承認」である必要があります。
+Approval mode: {0},承認モード：{0}
 "Approval route of ringis by type, company and amount range (the ringi authority rules).",稟議の種類・会社・金額の範囲ごとの承認ルート（稟議の決裁権限規程）。
 Approve,承認
 Approve & Merge,承認してマージ
 Approve & merge,承認してマージ
 Approve / Send Back / Reject: the approver. Apply / Withdraw: the applicant. Confirm Read: a circulation recipient. Facility bookings: Approve and Reject only,承認・差し戻し・却下：承認者。申請・取り下げ：申請者。既読確認：回覧の受信者。施設予約は承認と却下のみ
 Approve and merge in one step,1ステップで承認してマージ
+Approve {0}?,{0} を承認しますか？
 Approved,承認済
 "Approved / Rejected / Paid Amount connot be more than Claim Amount, please update row #{}",承認/却下/支払済金額は請求金額を超えることはできません。行 #{} を更新してください。
 Approved Amount,承認済金額
@@ -3682,15 +3730,23 @@ Ask a Wiki Manager to turn on page view tracking.,Wikiマネージャーにペ�
 Ask a question and add options for people to vote on.,質問を入力し、投票用の選択肢を追加してください。
 Ask a question or share something useful. Everyone in this batch can read and reply here.,質問をするか、役立つ情報を共有してください。このバッチの全員がここで読み書きできます。
 Ask a question to get help from the community.,コミュニティからヘルプを得るために質問を投稿してください。
+Ask an administrator to enable an agent.,エージェントを有効にするよう管理者に依頼してください。
+Ask flow…,Flow に質問…
+Ask for approval,承認を求める
+Ask for changes,変更を依頼
 Ask for contact details,連絡先の詳細を求める
 "Ask learners to upload a file, write an answer or share a link, then grade their work.",学習者にファイルのアップロード、回答の記述、またはリンクの共有を求め、その成果物を評価します。
 Ask stops at every confirmation-gated tool call. Auto lets the helper model approve the calls the user asked for and asks about the rest. Auto-approve runs everything; always so for Trigger sessions.,「尋ねる」は、確認が必要なツール呼び出しごとに停止します。「自動」は、ヘルパーモデルがユーザーが要求した呼び出しを承認し、残りの呼び出しについて尋ねます。「自動承認」はすべてを実行します。トリガーセッションでは常にそうです。
 Ask suppliers for prices on the items you need.,必要な品目の価格を仕入先に問い合わせます。
+Ask the user before it runs.,実行する前に利用者に確認します。
 Ask your administrator for access to its reports or document types.,レポートまたはドキュメントタイプへのアクセスについては、管理者にお問い合わせください。
 "Ask your manager to set up the Exchange Rate Provider, as default provider does not support currency conversion for {0} to {1}.",デフォルトのプロバイダーが {0} から {1} への通貨換算をサポートしていないため、管理者に為替レートプロバイダーの設定を依頼してください。
 Ask your site administrator to add a Google Calendar to this Google Meet account.,Google Meet アカウントに Google カレンダーを追加するようサイト管理者に依頼してください。
 "Ask your site administrator to set up Google in Google Settings. Until then, evaluations are booked without a calendar event or meeting link.",サイト管理者にお願いしてGoogle設定でGoogleをセットアップしてもらってください。それまで、評価はカレンダーイベントやミーティングリンクなしで予約されます。
 Ask your site administrator to set up your Google Calendar to schedule Zoom classes.,Zoom クラスをスケジュールするために Google カレンダーを設定するようサイト管理者に依頼してください。
+Ask {0}…,{0}に質問…
+Asks before changing anything.,変更する前に確認します。
+Asks before edits and commands.,編集やコマンドの前に確認します。
 Assemblies {0} and {1} are mapped to item {2} but have different raw materials.,アセンブリ {0} と {1} は品目 {2} にマッピングされていますが、異なる原材料を使用しています。
 Assembly Items,アセンブリ
 Assessment,評価
@@ -3996,6 +4052,7 @@ Attach files / urls and add in table.,ファイル/URLを添付し、テーブ�
 Attach files to document,ドキュメントにファイルを添付
 "Attach files, polls and more",ファイル、投票などを添付
 Attach file…,ファイルを添付…
+Attach images,画像を添付
 Attach to document,ドキュメントに添付
 Attached File,添付ファイル
 Attached To DocType,DocTypeに添付
@@ -4003,6 +4060,7 @@ Attached To Field,フィールドに添付
 Attached To Name,Attached To名
 Attached To Name must be a string or an integer,添付先名は文字列または整数である必要があります
 Attached to {0},{0} に添付済み
+Attached: {0},添付：{0}
 Attachment,添付
 Attachment Gallery,添付ファイルギャラリー
 Attachment Gallery filters must target File.,添付ファイルギャラリーのフィルターはファイルをターゲットにする必要があります。
@@ -4190,6 +4248,7 @@ Auto repeat skipped. The owner cannot access the reference document.,自動繰�
 Auto reserve Serial and Batch Nos,シリアルおよびバッチ番号を自動予約
 Auto reserve Stock for Sales Order on Purchase,購買時に受注の在庫を自動予約
 Auto reserve stock,在庫を自動予約
+Auto sync,自動同期
 "Auto theme (picked from the name, same name same color)",自動テーマ (名前から選択、同じ名前は同じ色)
 Auto update Expected Deal Value,予想商談値を自動更新
 Auto update status,ステータスの自動更新
@@ -4313,6 +4372,7 @@ Available for use date is required,使用可能日は必須です
 "Available quantity is {0}, you need {1}",利用可能数量は {0} です。必要な数量は {1} です
 Available slots,利用可能なスロット
 Available to All Agents,すべてのエージェントが利用可能
+Available to all agents,すべてのエージェントで使える
 Available to all users,すべてのユーザーが利用可能
 Available to later steps,後のステップで使用可能
 Available {0},利用可能 {0}
@@ -4474,19 +4534,24 @@ Back to all templates,すべてのテンプレートに戻る
 Back to automations,自動化に戻る
 Back to builder,ビルダーに戻る
 Back to channels,チャンネル一覧に戻る
+Back to chat,チャットに戻る
 Back to current version,現在のバージョンに戻る
 Back to editing,編集に戻る
 Back to functions,関数一覧に戻る
 Back to instruction templates,指示テンプレート一覧に戻る
 Back to message actions,メッセージアクション一覧に戻る
+Back to models,モデルの一覧に戻る
 Back to notifications,通知一覧に戻る
+Back to presets,プリセットの一覧に戻る
 Back to scheduled messages,予約メッセージ一覧に戻る
 Back to sign in,サインインに戻る
+Back to skills,スキルの一覧に戻る
 Back to the editor,エディターに戻る
 Back to top,トップに戻る
 Back to topics,トピックに戻る
 Back to webhooks,Webhook 一覧に戻る
 Back to workspaces,ワークスペース一覧に戻る
+Back to {0},{0}に戻る
 Backdated Entry Before Adjustment Entry,調整入力前の遡及入力
 Backdated Leave Application is restricted. Please set the {} in {},過去日付の休暇申請は制限されています。{}で{}を設定してください。
 Backdated Stock Entry,遡及在庫入力
@@ -4521,6 +4586,7 @@ Backups,バックアップ
 Backups (MB),バックアップ (MB)
 Bad,悪い
 Bad Cron Expression,不正なCron式
+Bad response,良くない回答
 Badge,バッジ
 Badge Assignment,バッジの割り当て
 Badge Description,バッジの説明
@@ -4562,6 +4628,7 @@ Balance Type is required for Account Data,勘定科目データには残高タ�
 Balance Value,残高金額
 Balance for Account {0} must always be {1},勘定科目{0}の残高は常に{1}である必要があります。
 Balance must be,残高
+Balanced depth,バランスのとれた深さ
 Balances as per bank statement before {0},{0} 以前の銀行取引明細書による残高
 Bank,銀行
 Bank / Cash Account,銀行/現金勘定
@@ -4689,6 +4756,7 @@ Based on Permissions For User,ユーザーの権限に基づく
 "Based on the above entries, the balance amount (debit or credit) will be set for the last row to balance the journal entry.",上記の入力に基づいて、仕訳伝票のバランスを取るために、最終行に残高 (借方または貸方) が設定されます。
 "Based on your HR Policy, select your leave allocation period's end date",貴社の人事ポリシーに基づき、休暇割当期間の終了日を選択してください。
 "Based on your HR Policy, select your leave allocation period's start date",貴社の人事ポリシーに基づき、休暇割当期間の開始日を選択してください。
+Bases,ベース
 Basic,基本
 Basic (active + completed states),基本 (アクティブ + 完了状態)
 "Basic (add a section, Remove puts its button back)",基本 (セクションを追加、削除するとボタンが元に戻ります)
@@ -5032,6 +5100,7 @@ Branch,支店
 Branch Code,支店コード
 Branch Details,支店詳細
 Branch for step {0} must be If or Else,ステップ {0} のブランチは「If」または「Else」である必要があります
+Branch from before your last message,最後のメッセージの前から分岐
 Branch: {0},支店: {0}
 Brand,ブランド
 Brand Defaults,ブランドデフォルト
@@ -5082,6 +5151,7 @@ Browse articles,記事を閲覧
 Browser,ブラウザ
 Browser Version,ブラウザバージョン
 Browser not supported,ブラウザはサポートされていません
+Browse…,参照…
 Brute Force Security,ブルートフォースセキュリティ
 Btu (It),Btu (国際蒸気表)
 Btu (Mean),Btu (平均)
@@ -5370,7 +5440,10 @@ Call using {0},{0} を使用して発信
 Callback,コールバック
 Callback Message,コールバックメッセージ
 Callback Title,コールバックタイトル
+Called APIs,API を呼び出しました
+Called {0},{0} を呼び出しました
 Caller,発信者
+Calling API,API を呼び出し中
 Calling Medium,発信媒体
 Calling...,発信中...
 Calls,通話
@@ -5462,6 +5535,7 @@ Cancellation Queued,キャンセル待ち
 Cancelled,キャンセル済
 Cancelled Document restored as Draft,キャンセルされた文書を下書きとして復元しました
 Cancelled Job Card cannot be processed.,キャンセルされた作業指示書は処理できません。
+Cancelled by user,利用者が取り消しました
 Cancelled transactions cannot be deleted when Immutable Ledger is enabled.,不変元帳が有効な場合、キャンセルされた取引は削除できません。
 Cancelled {0} linked documents.,{0} 件のリンクされたドキュメントをキャンセルしました。
 Cancelling,キャンセル中
@@ -5476,6 +5550,7 @@ Cannot Cancel Timesheet,タイムシートをキャンセルできません
 Cannot Change Inventory Account Setting,在庫勘定科目設定を変更できません
 Cannot Combine Orders,注文を結合できません
 Cannot Create Return,作成返品
+Cannot Delete,削除できません
 Cannot Download Report due to insufficient permissions,権限不足のためレポートをダウンロードできません
 Cannot Fetch Values,値を取得できません
 Cannot Merge,統合
@@ -5503,6 +5578,7 @@ Cannot apply taxes from this address,この住所から税金を適用できま�
 Cannot assign a disabled Department,無効な部署を割り当てることはできません
 Cannot assign this role,このロールを割り当てることはできません
 Cannot attach a folder to a document,フォルダーを文書に添付することはできません
+Cannot be 0. Using the default.,0 にはできません。既定値を使います。
 Cannot be a fixed asset item as Stock Ledger is created.,在庫元帳が作成されているため、固定資産品目にはできません。
 Cannot break shift after end date,終了日以降にシフトを分割できません
 Cannot break shift before start date,開始日より前にシフトを分割できません
@@ -5883,12 +5959,14 @@ Change Title,タイトルの変更
 Change access,アクセス権の変更
 Change access for 1 article,1件の記事のアクセス権を変更
 Change access for {0} articles,{0} 件の記事のアクセス権を変更
+Change and re-embed,変更して埋め込み直す
 Change article access,記事のアクセス権を変更
 Change category access,カテゴリのアクセス権を変更
 Change double-tap reaction,ダブルタップのリアクションを変更
 Change form type?,フォームの種類を変更しますか？
 Change in Item,品目の変更
 Change in Stock Value,変更在庫金額
+Change key,キーを変更
 Change language of the application.,アプリケーションの言語を変更します。
 Change logo,ロゴを変更
 "Change member roles, remove members and change the organization's logo.",メンバーのロールの変更、メンバーの削除、および組織のロゴの変更を行います。
@@ -5915,17 +5993,20 @@ Change status,ステータスの変更
 Change team,チームの変更
 Change the Finished Good Quantity to make more.,さらに製造するには、完成品の数量を変更してください。
 Change the account type to Receivable or select a different account.,勘定科目タイプを売掛金に変更するか、別の勘定科目を選択してください。
+Change the embedding model?,埋め込みモデルを変更しますか？
 "Change the starting / current sequence number of an existing series. <br>
 
 Warning: Incorrectly updating counters can prevent documents from getting created.","既存のシリーズの開始番号/現在の連番を変更します。<br>
 
 警告：カウンターの不正な更新はドキュメントの作成を妨げる可能性があります。"
+Change the {0},{0}を変更
 Change this date manually to setup the next synchronization start date,この日付を手動で変更して、次回の同期開始日を設定します
 Change ticket type,チケット種類の変更
 Change timezone of the application.,アプリケーションのタイムゾーンを変更します。
 Change to a {0} channel?,{0} チャンネルに変更しますか？
 Change to {0},{0} に変更
 Change who is a member?,メンバーを変更しますか？
+Change working directory,作業フォルダーを変更
 Change your account password for security.,セキュリティのためアカウントのパスワードを変更します。
 Changed at,変更日時
 Changed by,変更者
@@ -6052,7 +6133,12 @@ Chat Message Translation,チャットメッセージの翻訳
 Chat Style,チャットのスタイル
 Chat Translate,チャット翻訳
 Chat Translate Settings,チャット翻訳の設定
+Chat deleted,チャットを削除しました
+Chat name,チャットの名前
+Chat options,チャットのオプション
+Chat renamed,チャットの名前を変更しました
 Chat style updated,チャットのスタイルを更新しました
+Chats,チャット
 Check,確認
 Check <a href='/app/List/Error Log?reference_doctype={0}'>{1}</a> for more details,詳細については、<a href='/app/List/Error Log?reference_doctype={0}'>{1}</a> を確認してください
 Check Availability,空き状況を確認
@@ -6135,6 +6221,7 @@ Checking this will remove channels without any activity in the last 30 days from
 Checking this will restrict printing and emailing of Lab Test documents unless they have the status as Approved.,これをチェックすると、検査文書のステータスが承認済みでない限り、印刷およびメール送信が制限されます。
 Checking this will round off the tax amount to the nearest integer,これをチェックすると、税額を最も近い整数に丸めます
 Checking this will show a text area where you can write custom javascript that will run on this page.,これをチェックすると、このページで実行されるカスタムJavaScriptを記述できるテキストエリアが表示されます。
+Checking {0}…,{0} を確認中…
 Checklist,チェックリスト
 Checkout,チェックアウト
 Checkout Courses,コースのチェックアウト
@@ -6199,6 +6286,7 @@ Choose Existing,既存を選択
 Choose Existing Card or create New Card,既存のカードを選択するか、新しいカードを作成してください
 Choose Existing Contact,既存の連絡先を選択
 Choose Existing Organization,既存の組織を選択
+Choose Model,モデルを選択
 "Choose a bank account in this chart's filters, or set a default bank account on {0}, to see its balance.",このチャートのフィルターで銀行口座を選択するか、{0} でデフォルトの銀行口座を設定して、残高を確認してください。
 Choose a block or continue typing,ブロックを選択するか、入力を続けてください
 Choose a color,色を選択
@@ -6221,11 +6309,15 @@ Choose a payment to link for {0},{0}にリンクする支払いを選択して�
 Choose a plan,プランを選択
 Choose a plan to keep using your site.,サイトの利用を継続するプランを選択してください。
 Choose a plan to keep your site after the trial.,試用期間終了後もサイトを維持するためのプランを選択してください。
+Choose a project folder before sending a message.,メッセージを送る前に、プロジェクトのフォルダーを選んでください。
+Choose a project folder to start,始めるにはプロジェクトのフォルダーを選んでください
+Choose a provider,プロバイダーを選択
 Choose a provider to configure its credentials.,プロバイダを選択して資格情報を設定してください。
 "Choose a shorter date range, or show the chart by a longer period.",より短い日付範囲を選択するか、より長い期間でチャートを表示してください。
 Choose a starting point for your print format.,印刷フォーマットの開始点を選択してください。
 "Choose a template to get a head start, or start from scratch.",テンプレートを選択してスムーズに開始するか、最初から作成してください。
 Choose all answers that apply,該当する回答をすべて選択してください
+Choose an agent,エージェントを選択
 Choose an end date on or after the start date.,開始日以降の終了日を選択してください。
 Choose an event,イベントを選択
 Choose an existing document processor for this bot. Processors can be shared across multiple bots.,このボットで使う既存のドキュメントプロセッサーを選択してください。プロセッサーは複数のボットで共有できます。
@@ -6254,10 +6346,12 @@ Choose how you appear to others,他のユーザーからの見え方を選択し
 Choose how you want to use the application by setting your preferences.,環境設定を行ってアプリケーションの使用方法を選択します。
 Choose how {0} are assigned among salespeople.,{0} が営業担当者の間でどのように割り当てられるかを選択します。
 Choose one answer,1つ回答を選択してください
+Choose the agent,エージェントを選ぶ
 Choose the date on which you want to create these components as arrears.,これらの構成要素を未払いとして作成する日付を選択してください。
 Choose the days of the week when this rule should be active.,このルールを有効にする曜日を選択します。
 Choose the duration of this holiday list.,この休日リストの期間を選択してください。
 Choose the email service provider you want to configure.,設定するメールサービスプロバイダーを選択します。
+Choose the model,モデルを選ぶ
 Choose time,時刻を選択
 Choose value,値を選択
 Choose what Raven should do when you message someone outside working hours ({0}). Silent messages don't ping anyone - they'll see it when they're back.,勤務時間外（{0}）に誰かにメッセージを送るとき、Raven がどうするかを選択してください。サイレントメッセージは通知されず、相手は戻ったときに確認できます。
@@ -6289,8 +6383,11 @@ Chunk Overlap,チャンク重複
 Chunk Overlap must be smaller than Chunk Size.,チャンク重複はチャンクサイズより小さくなければなりません。
 Chunk Size,チャンクサイズ
 Chunk Size must be at least 1.,チャンクサイズは1以上である必要があります。
+Chunk overlap,チャンクの重なり
 Chunk settings changed. The {0} existing chunks for this source will be deleted and rebuilt with the new settings. Re-process now?,チャンク設定が変更されました。このソースの既存の {0} 個のチャンクは削除され、新しい設定で再構築されます。今すぐ再処理しますか？
+Chunk size,チャンクのサイズ
 Chunking,チャンク化
+Chunks,チャンク
 Circular Reference Error,循環参照エラー
 Circular dependency detected: {0},循環依存が検出されました: {0}
 Circular parent reference for {0},{0} の循環親参照
@@ -6475,8 +6572,10 @@ Close Loan,ローン終了
 Close Replied Opportunity After Days,返信済み商談をクローズする日数
 Close change requests,変更リクエストを閉じる
 Close details,詳細を閉じる
+Close file,ファイルを閉じる
 Close inspector,インスペクターを閉じる
 Close page settings,ページ設定を閉じる
+Close panel,パネルを閉じる
 Close poll,投票を締め切る
 Close preview,プレビューを閉じる
 Close properties,プロパティを閉じる
@@ -6655,6 +6754,7 @@ Combination of Grant Type (<code>{0}</code>) and Response Type (<code>{1}</code>
 Combinations,組み合わせ
 Combine two or more accounts into one.,2つ以上の勘定科目を1つに結合します。
 Combined invoice portion must equal 100%,結合された請求書部分は100%である必要があります
+"Comes with an app, so greyed-out fields can't be changed.",アプリに含まれているため、灰色の項目は変更できません。
 Comma separated email addresses,カンマ区切りのメールアドレス
 Comma separated emails to invite.,招待するメールアドレスをカンマ区切りで入力します。
 Comma separated keywords,カンマ区切りのキーワード
@@ -6720,6 +6820,7 @@ Compact,コンパクト
 Compact (narrow layouts),コンパクト (狭いレイアウト)
 Compact Item Print,コンパクト品目印刷
 Compact Layout,コンパクトレイアウト
+Compacting context,コンテキストを圧縮中
 Companies,企業
 Company,会社
 Company Abbreviation,会社略称
@@ -6824,6 +6925,7 @@ Complete Your Enrollment - Don't miss out!,登録を完了する - お見逃し�
 Complete and Consume,完了して消費
 Complete in Job Card,ジョブカードで完了
 Complete registration,登録を完了する
+Complete sign-in,サインインを完了
 Complete the earlier steps before continuing.,続行する前に、以前のステップを完了してください。
 Complete the previous lesson before marking this one as done.,これを完了としてマークする前に、前のレッスンを完了してください。
 Complete the previous lessons to unlock this one,このレッスンをロック解除するには、前のレッスンを完了してください
@@ -7036,10 +7138,15 @@ Connect ERPNext to Frappe CRM,ERPNextをFrappe CRMに接続
 Connect GitHub,GitHubを接続
 Connect Gmail,Gmailを接続
 Connect MCP clients to {0}.,MCPクライアントを {0} に接続します。
+Connect a provider,プロバイダーを接続
+Connect a provider to get started.,まずプロバイダーを接続してください。
+"Connect a provider, then add the models chats can use.",プロバイダーを接続してから、チャットで使うモデルを追加してください。
 Connect account,アカウントを接続
 Connect email,メールの接続
 Connect email accounts to send and receive emails from CRM. Set one as the default for incoming and outgoing emails.,メールアカウントを接続して、CRMからメールの送受信を行います。一方を受信および送信メールのデフォルトとして設定します。
 Connect mailbox,メールボックスを接続
+Connect model providers,モデルのプロバイダーを接続
+Connect provider,プロバイダーを接続
 Connect to ClickHouse,ClickHouseに接続
 Connect to ClickHouse database,ClickHouseデータベースに接続
 Connect to DuckDB,DuckDBに接続
@@ -7055,6 +7162,7 @@ Connect your Google Calendar,Googleカレンダーを接続
 Connect your HR system to Raven to sync employee data and send notifications.,HR システムを Raven に接続して、従業員データを同期し通知を送信します。
 Connect your email,メールの接続
 Connect your support email,サポートメールの接続
+Connect {0},{0} を接続
 Connected,接続済
 Connected App,接続済みアプリ
 Connected User,接続済みユーザー
@@ -7062,7 +7170,9 @@ Connected for receiving only,受信専用として接続済み
 Connected to QZ Tray!,QZ Trayに接続しました！
 Connected {0},接続済み {0}
 Connecting to GitHub…,GitHubに接続中…
+Connecting…,接続中…
 Connection,接続
+Connection Failed,接続に失敗しました
 Connection Lost,接続が失われました
 Connection OK,接続OK
 Connection String,接続文字列
@@ -7198,6 +7308,7 @@ Content Fields is required for a DocType source.,DocTypeソースにはコンテ
 Content Hash,コンテンツハッシュ
 Content Type,コンテンツ種類
 Content data shoud be a list,コンテンツデータはリストである必要があります
+Content fields,本文の項目
 Content is required,コンテンツは必須です
 Content must be a JSON object,コンテンツはJSONオブジェクトである必要があります
 Content must be valid JSON,コンテンツは有効なJSONである必要があります
@@ -7207,6 +7318,8 @@ Context,コンテキスト
 Context Error,コンテキストエラー
 Context Script,コンテキストスクリプト
 Context Window,コンテキストウィンドウ
+Context compacted ({0}),コンテキストを圧縮しました（{0}）
+Context used,使用中のコンテキスト
 Continue,続行
 Continue Learning,学習を続ける
 Continue editing,編集を続ける
@@ -7321,6 +7434,7 @@ Copy link to {0},{0} へのリンクをコピー
 Copy message link,メッセージのリンクをコピー
 Copy of Invitation/Announcement,招待状/お知らせのコピー
 Copy page as Markdown,ページをMarkdownとしてコピー
+Copy response,回答をコピー
 Copy steps for your admin,管理者向けの手順をコピー
 Copy this board to change its setup,このボードをコピーして設定を変更
 Copy ticket URL,チケットURLをコピー
@@ -7334,6 +7448,7 @@ Copyright,著作権
 Core,コア
 Core DocTypes cannot be customized.,コアDocTypeはカスタマイズできません。
 Core Modules {0} cannot be searched in Global Search.,コアモジュール {0} はグローバル検索で検索できません。
+Core tools and the built-in prompt.,基本のツールと組み込みのプロンプト。
 Corporate,コーポレート
 Corporate Guarantee Only,法人保証のみ
 Corporate Organization,法人組織
@@ -7506,6 +7621,7 @@ Could not load the dock. Please try again.,ドックを読み込めませんで�
 Could not load the members,メンバーを読み込めませんでした
 Could not load the options,オプションを読み込めませんでした
 Could not load the overview. Project details are still on the other tabs.,概要を読み込めませんでした。プロジェクトの詳細は他のタブにあります。
+Could not load the page.,ページを読み込めませんでした。
 Could not load the question,問題を読み込めませんでした
 Could not load the saved field rules,保存されたフィールドルールを読み込めませんでした
 Could not load the selected template. Please try again.,選択したテンプレートを読み込めませんでした。もう一度お試しください。
@@ -7538,6 +7654,7 @@ Could not parse field: {0},フィールド {0} を解析できませんでした
 Could not pin message,メッセージをピン留めできませんでした
 Could not pin the comment,コメントをピン留めできませんでした
 Could not prepare the PDF for printing. Try Download PDF.,印刷用のPDFを準備できませんでした。PDFをダウンロードしてみてください。
+Could not prepare {0}: {1},{0} を準備できませんでした：{1}
 Could not re-extract the table.,テーブルを再抽出できませんでした。
 "Could not reach Twilio to confirm {0}. Check the Twilio credentials and connectivity, or disable SMS to save.",{0}の確認のためにTwilioに接続できませんでした。Twilioの認証情報と接続を確認するか、保存のためにSMSを無効にしてください。
 Could not reach the Builder Hub at {0}.,{0} のBuilder Hubに接続できませんでした。
@@ -7562,6 +7679,7 @@ Could not retrieve information for {0}.,{0}の情報を取得できませんで�
 Could not run this action,このアクションを実行できませんでした
 Could not save,保存できませんでした
 Could not save automation,自動化を保存できませんでした
+Could not save feedback.,フィードバックを保存できませんでした。
 Could not save message,メッセージを保存できませんでした
 Could not save settings,設定を保存できませんでした
 Could not save the column mapping.,列マッピングを保存できませんでした。
@@ -7652,6 +7770,7 @@ Couldn't reach the server. Check the address is right and that it's running.,サ
 Couldn't reach {0} from this server.,このサーバーから{0}に到達できませんでした。
 Couldn't render this letter head for the previewed document,プレビューされたドキュメントのこのレターヘッドをレンダリングできませんでした
 Couldn't render this template for the previewed document,プレビューされたドキュメントのこのテンプレートをレンダリングできませんでした
+Couldn't save it. Please try again.,保存できませんでした。もう一度お試しください。
 "Couldn't save, please check the data you have entered",保存できませんでした。入力したデータを確認してください
 Coulomb,クーロン
 Count,件数
@@ -7923,11 +8042,13 @@ Create a channel for each department,部門ごとにチャンネルを作成
 Create a chapter,チャプターを作成する
 Create a course,コースを作成する
 "Create a journal entry for expenses, income or split transactions",経費、収入、または分割取引の仕訳伝票を作成
+Create a key in the {0} and paste it here.,{0}でキーを作成し、ここに貼り付けてください。
 Create a live class,ライブクラスを作成する
 Create a new Customer,新規顧客を作成
 Create a new channel,新しいチャンネルを作成
 Create a new document,新規ドキュメントを作成
 Create a new entry based on the rule,ルールに基づいて新しい入力を作成
+Create a new key,新しいキーを作成
 Create a new page,新規ページを作成
 Create a new processor,新しいプロセッサーを作成
 Create a new rule to automatically classify transactions.,取引を自動的に分類するための新しいルールを作成します。
@@ -7935,6 +8056,7 @@ Create a new space with the same structure,同じ構造で新しいスペース�
 Create a new {0},新規 {0} を作成
 Create a notification to alert users about {0} events.,{0}イベントについてユーザーに警告する通知を作成します。
 Create a poll,投票を作成
+Create a preset,プリセットを作成
 Create a print format to customize how {0} prints.,{0}の印刷方法をカスタマイズするための印刷フォーマットを作成します。
 Create a quotation from this deal to see it here.,このディールから見積書を作成すると、ここに表示されます。
 Create a record named after the file's value when the import runs.,インポート実行時に、ファイルの値を名前にしたレコードを作成します。
@@ -8030,6 +8152,7 @@ Created On,作成日
 Created by,作成者
 Created by {0},{0} によって作成
 Created from scan result {0},スキャン結果 {0} から作成
+Created records,レコードを作成しました
 Created through Portal,ポータル経由で作成
 Created {0},{0}を作成しました
 Created {0} by {1},{0} が {1} によって作成されました
@@ -8071,6 +8194,7 @@ Creating a course,コースを作成中
 Creating a ticket,チケットの作成中
 Creating an editable copy...,編集可能なコピーを作成中...
 Creating page from template...,テンプレートからページを作成中...
+Creating records,レコードを作成中
 Creating your company,会社を作成中
 Creating {0},{0} を作成中
 Creating {0} Service Units,{0}個のサービスユニットを作成中
@@ -8248,6 +8372,7 @@ Current Streak,現在の連続日数
 Current Valuation Rate,現在評価単価
 Current Value,現在の値
 Current Work Experience,現在の職務経験
+Current context,現在のコンテキスト
 Current icon,現在のアイコン
 Current pipeline distribution,現在のパイプラインの分布
 Current status,現在のステータス
@@ -8337,6 +8462,7 @@ Custom component {0} is ambiguous: {1},カスタムコンポーネント{0}は�
 Custom date & time…,日時を指定…
 Custom delimiters,カスタム区切り文字
 Custom email,カスタムメール
+Custom endpoint,カスタムエンドポイント
 Custom event,カスタムイベント
 Custom field renamed to {0} successfully.,カスタムフィールドの名前が {0} に正常に変更されました。
 "Custom get_list method for {0} must return a QueryBuilder object or None, got {1}",{0} のカスタム get_list メソッドは QueryBuilder オブジェクトまたは None を返す必要がありますが、{1} が返されました
@@ -8346,6 +8472,10 @@ Custom hint text,カスタムヒントテキスト
 Custom icon,カスタムアイコン
 Custom icon + footer,カスタムアイコン + フッター
 Custom image,カスタム画像
+Custom instructions,カスタム指示
+Custom instructions saved,カスタム指示を保存しました
+"Custom instructions, defaults and theme",カスタム指示・既定値・テーマ
+Custom provider,カスタムプロバイダー
 Custom range,カスタム範囲
 Custom rows (footer) and empty state,カスタム行 (フッター) および空の状態
 Custom?,カスタム？
@@ -8733,7 +8863,9 @@ Declare opportunities lost one at a time,商談を一つずつ失注として宣
 Declared Amount,申告額
 Decline this review,このレビューを辞退
 Declined,辞退済
+Declined: {0},拒否しました：{0}
 Decrease,減少
+Decrease font size,文字を小さく
 Decrease indent,インデントを減らす
 Deduct,控除
 Deduct Full Tax on Selected Payroll Date,選択された給与支払日に全税額を控除する
@@ -8934,6 +9066,7 @@ Default: 10 mins,デフォルト: 10分
 DefaultValue,デフォルト値
 Defaults,デフォルト
 Defaults Updated,デフォルトが更新されました
+Defaults for new chats.,新しいチャットの既定値。
 "Defaults to ""s3v4"". Some providers only support ""s3"".",デフォルトは「s3v4」です。一部のプロバイダーは「s3」のみをサポートしています。
 Defaults to `en`,デフォルトは `en`
 Defaults to the company's Stock Adjustment Account,会社の在庫調整勘定科目がデフォルトです
@@ -9045,6 +9178,7 @@ Delete categories and articles,カテゴリと記事を削除
 Delete category,カテゴリを削除
 Delete category?,カテゴリを削除しますか？
 Delete channel,チャンネルを削除
+Delete chat?,チャットを削除しますか？
 Delete column,列を削除
 Delete comment?,コメントを削除しますか？
 Delete emoji,絵文字を削除
@@ -9060,6 +9194,7 @@ Delete naming rule {0}?,命名ルール{0}を削除しますか？
 Delete or unlink linked documents,リンクされたドキュメントの削除またはリンク解除
 Delete or unlink these linked documents before deleting this document,このドキュメントを削除する前に、リンクされたこれらのドキュメントを削除するかリンクを解除してください
 Delete page,ページを削除
+Delete preset?,プリセットを削除しますか？
 Delete program,プログラムを削除
 Delete reminder?,リマインダーを削除しますか？
 Delete row,行を削除
@@ -9068,6 +9203,7 @@ Delete scheduled message?,予約メッセージを削除しますか？
 Delete section,セクションを削除
 Delete selected courses,選択したコースを削除
 Delete series {0}?,シリーズ{0}を削除しますか？
+Delete skill?,スキルを削除しますか？
 Delete snippet,スニペットを削除
 Delete step,ステップの削除
 Delete tab,タブを削除
@@ -9081,6 +9217,7 @@ Delete this channel?,このチャンネルを削除しますか？
 Delete this chapter?,このチャプターを削除しますか？
 Delete this coupon?,このクーポンを削除しますか？
 Delete this lesson?,このレッスンを削除しますか？
+Delete this provider?,このプロバイダーを削除しますか？
 Delete this quiz?,このクイズを削除しますか？
 Delete this record to allow sending to this email address,このメールアドレスへの送信を許可するには、このレコードを削除してください
 Delete this rule?,このルールを削除しますか？
@@ -9088,10 +9225,12 @@ Delete this thread?,このスレッドを削除しますか？
 Delete this transaction?,このトランザクションを削除しますか？
 Delete this user permission?,このユーザー権限を削除しますか？
 Delete this version,このバージョンを削除
+Delete this {0}?,この{0}を削除しますか？
 Delete thread,スレッドを削除
 Delete trigger,トリガーの削除
 Delete user,ユーザーを削除
 Delete with Files,ファイルごと削除
+Delete workspace?,ワークスペースを削除しますか？
 Delete {0},{0}を削除
 Delete {0} Item(s),{0} 件の品目を削除
 Delete {0} Variables,{0} 個の変数を削除
@@ -9109,6 +9248,7 @@ Deleted Name,削除済名
 Deleted custom fields related to the dimension {0},ディメンション {0} に関連するカスタムフィールドを削除しました
 Deleted in this draft. Merge to remove it for everyone.,この下書きで削除されました。全員に対して削除するにはマージしてください。
 Deleted job + {0} source file(s) + {1} result file(s),ジョブと、元ファイル {0} 件、結果ファイル {1} 件を削除しました
+Deleted records,レコードを削除しました
 Deleted successfully.,正常に削除されました。
 Deleted successfully. 1 linked article was archived.,正常に削除されました。リンクされた1件の記事がアーカイブされました。
 Deleted successfully. {0} linked articles were archived.,正常に削除されました。リンクされた {0} 件の記事がアーカイブされました。
@@ -9127,6 +9267,7 @@ Deleting note...,メモを削除中...
 Deleting page,ページを削除中
 Deleting questions…,質問を削除中...
 Deleting quizzes…,クイズを削除中...
+Deleting records,レコードを削除中
 Deleting redirect...,リダイレクトを削除中...
 Deleting rule...,ルールを削除中...
 Deleting submissions…,提出物を削除中...
@@ -9230,6 +9371,8 @@ Demo data cleared,デモデータがクリアされました
 Demo data cleared successfully,デモデータが正常にクリアされました
 Demo data restored successfully.,デモデータが正常に復元されました。
 Denied,拒否されました
+Denied by user,利用者が拒否しました
+Denied {0},{0} を拒否しました
 Denormalized so the run survives deletion of its Automation Flow.,実行がAutomation Flowの削除後も存続するように非正規化されています。
 Deny,拒否
 "Denylist (subdomain-aware). A host that equals or is a subdomain of any entry is always rejected by the SSRF guard — e.g. blocking ""acme.com"" also blocks ""shop.acme.com"". Use it to permanently exclude internal domains, known-bad hosts, or link shorteners. Always wins over the allowlist.",拒否リスト（サブドメイン対応）。任意のエントリと一致するか、そのサブドメインであるホストは、SSRFガードによって常に拒否されます（例：「acme.com」をブロックすると、「shop.acme.com」もブロックされます）。内部ドメイン、既知の不正ホスト、またはリンク短縮サービスを恒久的に除外するために使用します。常に許可リストよりも優先されます。
@@ -9298,9 +9441,11 @@ Descendants Of (inclusive),子孫 (自身を含む)
 Descending,降順
 Describe the change,変更内容の説明
 Describe what this function does.,この関数の動作を説明してください。
+Describe what you want instead…,代わりにどうしてほしいかを書いてください…
 Describe your issue…,問題について説明してください…
 Description,説明
 Description (LLM-facing),説明 (LLM向け)
+Description (for the model),説明（モデル向け）
 Description Rules,説明ルール
 Description Template,説明テンプレート
 Description Too Long,説明が長すぎます
@@ -9409,6 +9554,7 @@ Different UOM for items will lead to incorrect (Total) Net Weight value. Make su
 Different addresses for these {0} students,これら{0}人の受講者の異なる住所
 Difficult,困難
 Difficulty Level,難易度
+Diffs,差分
 Digits,桁数
 Dimension,ディメンション
 Dimension Defaults,ディメンションデフォルト
@@ -9480,6 +9626,7 @@ Disable last purchase rate,最終仕入単価を無効化
 Disable saved replies with scope 'Global',スコープが「グローバル」の保存済み返信を無効化
 Disable signups,サインアップを無効にする
 Disable template to prevent use in reports,レポートでの使用を防ぐためにテンプレートを無効化
+Disable word wrap,折り返しをやめる
 "Disable {0} for the {1} component, to prevent the amount from being deducted twice, as its formula already uses a payment-days-based component.",{1}コンポーネントの{0}を無効にしてください。その数式がすでに支払日数ベースのコンポーネントを使用しているため、金額が二重に控除されるのを防ぎます。
 Disable {0} or {1} to proceed.,続行するには{0}または{1}を無効にしてください。
 Disabled,無効
@@ -9706,6 +9853,7 @@ Doc Status Reset,ドキュメントステータスリセット済
 Doc Submitted,ドキュメント提出済
 Doc Updated,ドキュメント更新済
 Doc Values,ドキュメント値
+Doc event,ドキュメントのイベント
 DocName,ドキュメント名
 "DocStatus of the following states have changed:<br><strong>{0}</strong><br>
 				Do you want to update the docstatus of existing documents in those states?<br>
@@ -9917,6 +10065,7 @@ Download Data,データをダウンロード
 Download Failed,ダウンロード失敗
 Download Failed Rows,ダウンロード失敗行
 Download Files Backup,ファイルバックアップをダウンロード
+Download JSON,JSON をダウンロード
 Download Link,ダウンロードリンク
 Download PDF,PDFをダウンロード
 Download PDF for Supplier,仕入先向けPDFをダウンロード
@@ -9969,6 +10118,7 @@ Drag to change {0} {1},ドラッグして{0} {1}を変更
 "Drag to reorder, and under a section to put an entry in it. The eye takes an entry off the sidebar; the pencil renames one and says how a section draws.",ドラッグして並べ替え、セクションの下にエントリを配置します。目のアイコンはサイドバーからエントリを削除し、鉛筆アイコンは名前を変更し、セクションの描画方法を指定します。
 Drag to reorder. The eye takes an entry off the dock.,ドラッグして並べ替えます。目のアイコンはドックからエントリを削除します。
 Drag to resize,ドラッグしてサイズ変更
+Drag to resize · double-click to reset,ドラッグで幅を変更 · ダブルクリックで元に戻す
 Drain Seconds,ドレイン秒数
 Dram,ドラム
 Draw charts the way earlier versions did. Sites updated from an earlier version start with this on.,以前のバージョンと同じ方法でチャートを描画します。以前のバージョンから更新されたサイトでは、これが有効になっています。
@@ -10008,6 +10158,7 @@ Drop Ship,ドロップシッピング
 "Drop a file here, or click to select a file",ファイルをここにドロップするか、クリックしてファイルを選択します
 Drop fields here,ここにフィールドをドロップ
 Drop files here,ここにファイルをドロップ
+Drop files to attach,ドロップして添付
 Drop files to upload,ドロップしてファイルをアップロード
 Drop image to attach,画像をドロップして添付
 Drop or paste a new logo here,ここに新しいロゴをドロップまたは貼り付け
@@ -10020,6 +10171,7 @@ Dropdown,ドロップダウン
 Dropdown items,ドロップダウンアイテム
 Dropdowns,ドロップダウン
 "Drops every person's own arrangement of this rail as well as the site's, so everybody is back on what the app ships.",このレールの各個人の配置とサイトの配置を破棄し、全員がアプリが出荷する状態に戻ります。
+Drops the built-in guidance. Project context and skills stay.,組み込みの指示を外します。プロジェクトの情報とスキルは残ります。
 Drug,薬剤
 Drug Code,薬剤コード
 Drug Name,Drug名
@@ -10303,10 +10455,13 @@ Edit layout,レイアウトを編集
 Edit member,メンバーの編集
 Edit message...,メッセージを編集...
 Edit mode,編集モード
+Edit model,モデルを編集
 Edit name,名前の編集
 Edit on GitHub,GitHubで編集
 Edit page,ページを編集
+Edit preset,プリセットを編集
 Edit profile,プロフィールを編集
+Edit provider,プロバイダーを編集
 Edit question,質問の編集
 Edit question {0},質問 {0} の編集
 Edit reminder,リマインダーを編集
@@ -10330,10 +10485,12 @@ Editable after creation,作成後編集可能
 Edited,編集済
 Edited after approval. Back in review.,承認後に編集されました。レビューに戻ります。
 Edited by,編集者:
+Edited files,ファイルを編集しました
 Edited {0},{0} を編集しました
 Editing Row,行を編集中
 Editing Row {0},行 {0} を編集中
 Editing Studio code files is only allowed in developer mode.,Studioコードファイルの編集は開発者モードでのみ許可されています。
+Editing file,ファイルを編集中
 Editing is disabled while the site is being updated. Please try again in a few minutes.,サイトの更新中は編集が無効になります。数分後にもう一度お試しください。
 Editing {0},{0}を編集中
 Editing {0} files is not allowed.,{0}ファイルの編集は許可されていません。
@@ -10517,6 +10674,7 @@ Embedding Dimension Mismatch,埋め込みディメンションの不一致
 Embedding Failed,埋め込みに失敗しました
 Embedding Model,埋め込みモデル
 Embedding Model In Use,使用中の埋め込みモデル
+Embedding dimension,埋め込みの次元数
 Embedding model,埋め込みモデル
 Embedding provider returned {0} vectors for {1} inputs.,埋め込みプロバイダーは、{1}個の入力に対して{0}個のベクトルを返しました。
 Emergency,緊急
@@ -10805,6 +10963,7 @@ Enable Upload First Workflow,アップロード優先ワークフローを有効
 Enable View Tracking,閲覧追跡を有効化
 Enable YouTube Tracking,YouTubeトラッキングを有効にする
 Enable an Automation Flow only after adding at least one action,少なくとも1つのアクションを追加した後にのみ自動化フローを有効にしてください
+Enable an agent,エージェントを有効にする
 Enable automatic party matching,取引先の自動照合を有効にする
 Enable bulk edit for child table fields in Form view.,フォームビューで子テーブルフィールドの一括編集を有効にします。
 Enable bulk update of this field across child table rows.,子テーブルの行全体でこのフィールドの一括更新を有効にします。
@@ -11050,6 +11209,7 @@ Enter an amount above zero.,ゼロより大きい金額を入力してくださ�
 Enter an amount for each of the {0} periods,{0} 期間それぞれに金額を入力してください
 Enter an email first,最初にあメールアドレスを入力してください
 Enter brand name,ブランド名を入力
+Enter callback URL,コールバックの URL を入力
 Enter client secret,クライアントシークレットを入力
 Enter customer's email,顧客のメールアドレスを入力してください
 Enter customer's phone number,顧客の電話番号を入力してください
@@ -11071,6 +11231,7 @@ Enter filter label...,フィルターラベルを入力...
 Enter folder name,フォルダ名を入力
 Enter group name,グループ名を入力
 Enter image URL or upload one,画像URLを入力するかアップロードしてください
+"Enter it here, not in the chat",チャットではなく、ここに入力してください
 Enter key behaviour,Enter キーの動作
 Enter link title,リンクタイトルを入力
 "Enter list of Options, each on a new line.",オプションのリストを、各行に1つずつ入力してください。
@@ -11348,9 +11509,11 @@ Every 4 Weeks,4週間ごと
 Every 5 Minutes,5分ごと
 Every Day,毎日
 Every Day of the week,毎週の指定曜日
+Every Flow user,Flow のすべての利用者
 Every Valid Check-in and Check-out,有効なすべてのチェックインとチェックアウト
 Every Week,毎週
 Every address value must be text.,住所の値はすべてテキストである必要があります。
+"Every agent can use it, not only the ones it is added to.",追加したエージェントだけでなく、すべてのエージェントが使えます。
 "Every agent gets this skill without binding it. Use it for site-wide conventions, and to give the built-in assistant skills.",すべてのエージェントはこのスキルをバインドせずに取得します。サイト全体の慣習に使用したり、組み込みアシスタントにスキルを与えたりするために使用します。
 "Every article in this category will be readable by anyone, including visitors who aren't logged in.",このカテゴリ内のすべての記事は、ログインしていない訪問者を含む誰でも閲覧できるようになります。
 "Every article in this category will be readable only by agents, and the category will no longer appear on the customer portal.",このカテゴリ内のすべての記事はエージェントのみが閲覧可能になり、カテゴリはカスタマーポータルに表示されなくなります。
@@ -11361,12 +11524,14 @@ Every day from {0} to {1} is a holiday for Sales Person {2}.,{0} から {1} ま�
 "Every depreciation posted, asset by asset.",資産ごとに計上されたすべての減価償却。
 Every member of this workspace was added by a rule.,このワークスペースのすべてのメンバーはルールによって追加されました。
 Every member of {0} was added by a rule.,{0} のすべてのメンバーはルールによって追加されました。
+"Every model is set, but no agent is enabled.",モデルは設定済みですが、有効なエージェントがありません。
 "Every movement of every item, in and out, with the balance after each. See [Stock Ledger](https://docs.frappe.io/erpnext/user/manual/en/stock-ledger).",すべての品目の出入りと、それぞれの後の残高。 [在庫元帳](https://docs.frappe.io/erpnext/user/manual/en/stock-ledger)を参照してください。
 "Every movement of every item, in and out.",すべての品目の出入り。
 Every operator,すべてのオペレーター
 "Every posting from your invoices and payments, with its debit and credit. See [General Ledger](https://docs.frappe.io/erpnext/user/manual/en/general-ledger).",請求書と支払いからのすべての仕訳、借方と貸方。 [総勘定元帳](https://docs.frappe.io/erpnext/user/manual/en/general-ledger)を参照してください。
 "Every posting, with its debit and credit.",すべての仕訳、借方と貸方。
 Every row of Item {0} in {1} {2} already has a Quality Inspection,{1} {2} の品目 {0} のすべての行には既に品質検査があります
+Every step and what it cost in tokens,各ステップと、使ったトークン数
 Every task finished on time,すべてのタスクが時間通りに完了しました
 Every time,毎回
 "Every work order, how far along it is, and what is late.",すべての製造指示、その進捗状況、および遅延しているもの。
@@ -11383,6 +11548,8 @@ Everyone lets both agents and customers see this field. Agents shows it only in 
 "Everyone, let’s congratulate them on their work anniversary!",皆さん、彼らの勤続記念日をお祝いしましょう！
 "Everyone, let’s congratulate {0} on their birthday.",皆さん、{0} の誕生日をお祝いしましょう。
 Everything,すべて
+Everything from this point is removed from the conversation. Changes made by tools are not reverted.,ここから後は会話から削除されます。ツールによる変更は元に戻りません。
+Everything the model has,モデルの能力をすべて使う
 Ex Works,工場渡し
 "Ex: ""colors"": [""#d1d8dd"", ""#ff5858""]","例: ""colors"": [""#d1d8dd"", ""#ff5858""]"
 Exact,完全一致
@@ -11697,6 +11864,10 @@ Expression,式
 Expression (old style),式 (旧形式)
 "Expression, Optional",式、オプション
 Extended Bank Statement,拡張銀行取引明細書
+Extension error: {0},拡張機能のエラー：{0}
+Extensions,拡張機能
+Extensions reloaded: none loaded,拡張機能を再読み込みしました：読み込んだものはありません
+Extensions reloaded: {0},拡張機能を再読み込みしました：{0}
 External,外部
 External Link,外部リンク
 External Referral,外部紹介
@@ -11709,6 +11880,7 @@ Extra Job Card Quantity,追加ジョブカード数量
 Extra Large,エクストララージ
 Extra Light,極細
 "Extra LiteLLM params sent with every call to this model, e.g. <code>{""provider"": {""zdr"": true}}</code> for OpenRouter's zero data retention. Flow Users can read them, so keep keys out.","このモデルへのすべての呼び出しで送信される追加のLiteLLMパラメーター。例: OpenRouterのゼロデータ保持のための<code>{""provider"": {""zdr"": true}}</code>。フローユーザーはこれらを読み取ることができるため、キーを含めないでください。"
+"Extra LiteLLM params sent with every call to this model. Anyone who can use Flow can read them, so keep keys out.",このモデルへの呼び出しごとに送る LiteLLM の追加パラメーター。Flow の利用者なら誰でも読めるため、キーは入れないでください。
 Extra Material Transfer,追加資材移動
 Extra Parameters,追加パラメータ
 Extra Params,追加パラメーター
@@ -11716,6 +11888,8 @@ Extra Params must be a JSON object.,追加パラメーターはJSONオブジェ�
 Extra Params must be valid JSON.,追加パラメーターは有効なJSONである必要があります。
 Extra Small,エクストラスモール
 Extra check that must also pass; use Expression for Python logic.,追加のパス必須チェック。Pythonロジックには式を使用してください。
+Extra params,追加のパラメーター
+Extra thorough,さらにじっくり
 Extracted Text,抽出されたテキスト
 Extraction Fields,抽出する項目
 FAILURE,失敗
@@ -12319,6 +12493,8 @@ Find Previous (Shift+Enter),前を検索 (Shift+Enter)
 Find out all of the variables that can be used in the content,コンテンツで使用できるすべての変数を確認する
 Find {0} in {1},{1}で{0}を検索
 Find...,検索...
+Finding APIs,API を検索中
+Finding DocTypes,DocType を検索中
 Findings,所見
 Fingerprint,フィンガープリント
 Fingerprint Stats,フィンガープリント統計
@@ -12369,6 +12545,7 @@ Finished on plan,計画通りに完了
 Finished {0},{0} 完了
 Finished {0} days after plan,計画より {0} 日遅れて完了
 Finished {0} days ahead of plan,計画より {0} 日早く完了
+Finishing sign-in…,サインインを完了中…
 Finishing up...,仕上げ中...
 Fire webhooks on specific events like when a message is sent or channel is created.,メッセージの送信やチャンネルの作成など、特定のイベントで Webhook を実行します。
 First,最初
@@ -12504,6 +12681,12 @@ Flow Trigger {0} is declared more than once.,Flowトリガー {0} が複数回�
 "Flow Trigger {0} needs a doctype or a cron, not both.",Flowトリガー {0} にはDocTypeまたはcronが必要です。両方は指定できません。
 Flow User,Flowユーザー
 Flow can't connect {0} here. Add it in Settings.,Flowはここに {0} を接続できません。設定で追加してください。
+Flow could not start,Flow を開始できませんでした
+"Flow currently supports PNG, JPEG, GIF, WebP, and BMP images only.",Flow で扱える画像は、PNG・JPEG・GIF・WebP・BMP だけです。
+Flow is in beta and can make mistakes,Flow はベータ版のため、誤りを含むことがあります
+Flow menu,Flow のメニュー
+Flow settings,Flow の設定
+Flow uses a third-party inference provider for its AI features. See the {0}.,Flow の AI 機能は外部の推論プロバイダーを使います。{0}を参照してください。
 Fluid,液体
 Fluid Ounce (UK),液量オンス (英国)
 Fluid Ounce (US),液量オンス (米国)
@@ -12530,6 +12713,7 @@ Follow,フォロー
 Follow Calendar Months,カレンダー月に従う
 Follow Up Date,フォローアップ日
 Follow every movement,すべての動きを追跡
+"Follow the system, or pick one.",システムに合わせるか、選んでください。
 Follow up on unpaid invoices,未払い請求書のフォローアップ
 Follow via Email,メールでフォロー
 Follow-up,フォローアップ
@@ -12552,6 +12736,7 @@ Font Name,フォント名
 Font Properties,フォントプロパティ
 Font Size,フォントサイズ
 Font size,フォントサイズ
+Font weight,文字の太さ
 Fonts,フォント
 Food,食事
 "Food, Beverage & Tobacco",食品、飲料、たばこ
@@ -12614,6 +12799,7 @@ For Work Order,作業注文
 "For a dynamic subject, use Jinja tags like this: <code>{{ doc.name }} Delivered</code>",動的な件名には、<code>{{ doc.name }} Delivered</code> のように Jinja タグを使用してください。
 "For an item {0}, quantity must be negative number",品目 {0} の数量は負の数でなければなりません
 "For an item {0}, quantity must be positive number",品目 {0} の数量は正の数でなければなりません
+"For anything else, like Ollama, LM Studio or a gateway, pick OpenAI-compatible endpoint or LiteLLM proxy and set its Base URL.",Ollama、LM Studio、ゲートウェイなどは、「OpenAI 互換エンドポイント」か「LiteLLM プロキシ」を選び、ベース URL を設定してください。
 "For anything that isn't an invoice or a payment: accruals, depreciation, or fixing a mistake. See [Journal Entry](https://docs.frappe.io/erpnext/user/manual/en/journal-entry).",請求書や支払いではないものすべてに適用されます: 未払金、減価償却、または間違いの修正。[仕訳伝票](https://docs.frappe.io/erpnext/user/manual/en/journal-entry) を参照してください。
 "For backdated process loan classification, a Loan account is mandatory.",遡及処理のローン分類には、ローンアカウントが必須です。
 "For comparison, use >5, <10 or =324.
@@ -12738,6 +12924,8 @@ Forward message,メッセージを転送
 Forward query parameters,クエリパラメータを転送
 Forwarded,転送済み
 Forwarding,転送中
+Found APIs,API を検索しました
+Found DocTypes,DocType を検索しました
 "Found and managed by Builder: switched on while the model is on the frontier, off once newer ones replace it. Switching it on or off by hand makes it yours.",Builderによって検出および管理されます: モデルが最先端の間はオンになり、新しいモデルに置き換えられるとオフになります。手動でオンまたはオフにすると、ユーザーの設定になります。
 Found in: {0},見つかった場所: {0}
 Found {0}. Keep only one sidebar config file.,{0}が見つかりました。サイドバーの設定ファイルは1つだけ保持してください。
@@ -12941,6 +13129,7 @@ Function Name,関数名
 Function Name {0} is reserved for Flow's own tools and app tools.,関数名 {0} はFlow自身のツールおよびアプリツール用に予約されています。
 Function Path,関数パス
 Function Path is required.,関数パスは必須です。
+Function name,関数名
 Function name cannot be one of the core functions. Please choose a different name.,関数名にコア関数の名前は使えません。別の名前を選んでください。
 Function not found,関数が見つかりません
 Function path is required for Custom Functions,カスタム関数には関数パスが必須です
@@ -13129,6 +13318,7 @@ Get Template,Getテンプレート
 Get Timesheets,タイムシートを取得
 Get Unreconciled Entries,未照合の入力を取得
 Get Value,値を取得
+Get a key,キーを取得
 Get a preview of generated names with a series.,シリーズで生成された名前のプレビューを取得します。
 Get around Raven quickly with keyboard shortcuts.,キーボードショートカットで Raven をすばやく操作できます。
 Get around the system quickly with keyboard shortcuts,キーボードショートカットでシステムを素早く操作する
@@ -13206,6 +13396,7 @@ Go to,移動
 Go to <a href='/banking/statement-importer' target='_blank' style='text-decoration: underline;'>Bank Statement Importer</a> in the Banking module to use this importer.,このインポーターを使用するには、バンキングモジュール内の<a href='/banking/statement-importer' target='_blank' style='text-decoration: underline;'>銀行取引明細書インポーター</a>に移動してください。
 Go to Access Control section,アクセス制御セクションに移動
 Go to Dashboard,ダッシュボードへ移動
+Go to Desk,デスクへ移動
 Go to Desktop,デスクトップに移動
 Go to Helpdesk,Helpdeskへ移動
 Go to Invite Page,招待ページへ移動
@@ -13224,6 +13415,7 @@ Go to next record,次のレコードへ移動
 Go to original,元のファイルへ移動
 Go to pinned comment {0},ピン留めされたコメント {0} に移動
 Go to previous record,前のレコードへ移動
+Go to prompt,プロンプトへ移動
 Go to the <a href='/banking' target='_blank' style='text-decoration: underline;'>Banking module</a> to setup this rule.,このルールを設定するには、<a href='/banking' target='_blank' style='text-decoration: underline;'>バンキングモジュール</a>に移動してください。
 Go to the document,ドキュメントへ移動
 Go to this URL after completing the form,フォーム完了後、このURLへ移動
@@ -13253,6 +13445,7 @@ Good evening,こんばんは
 "Good evening, {0}",こんばんは、{0} 様
 Good morning,おはようございます
 "Good morning, {0}",おはようございます、{0} 様
+Good response,良い回答
 Goods,商品
 Goods In Transit,製品中継
 Goods Transferred,製品移動済
@@ -13417,6 +13610,7 @@ Group Object Class,グループオブジェクトクラス
 Group Same Items,グループ同じ
 Group Tests,グループテスト
 Group Warehouses cannot be used in transactions. Please change the value of {0},グループ倉庫は取引で使用できません。{0} の値を変更してください。
+Group and sort,グループと並べ替え
 Group by,グループ
 Group by Dimension,ディメンションでグループ化
 Group by Item,品目でグループ化
@@ -13454,9 +13648,12 @@ Groups assets that share accounts and depreciation rules.,勘定科目と減価�
 Groups organize pages but have no content.,グループはページを整理しますが、コンテンツはありません。
 "Groups suppliers, for terms and reporting.",条件とレポート作成のために仕入先をグループ化します。
 "Groups, shortcuts and disabled rows",グループ、ショートカット、無効な行
+Grove Turned Off,Grove はオフです
+"Grove is turned off. Turn it on, or pick another model, in Settings → Models.",Grove はオフになっています。「設定 → モデル」でオンにするか、別のモデルを選んでください。
 Grow,拡大
 Growth View,成長ビュー
 Guest,ゲスト
+Guest messages per hour,来訪者のメッセージ数（1 時間あたり）
 Guests are not allowed to upload files for {0} Doctype,ゲストは {0} DocTypeのファイルをアップロードできません
 Guests can now select {0} records.,ゲストは {0} 件のレコードを選択できるようになりました。
 Guests can't see {0} records. Grant select access to list them publicly.,ゲストは {0} 件のレコードを表示できません。公開して一覧表示するには、選択アクセス権を付与してください。
@@ -13631,6 +13828,7 @@ Hello,こんにちは
 Hello Learner,こんにちは、学習者様
 "Hello {{ contact }}, \n\nWe are sorry for the inconvenience, we will get back to you soon. \n\nRegards, \n{{ full_name }}",こんにちは {{ contact }}、 \n\nご不便をおかけして申し訳ありません。まもなく対応いたします。 \n\nよろしくお願いいたします。 \n{{ full_name }}
 "Hello,",こんにちは、
+"Hello, {0}",こんにちは、{0}さん
 Help,ヘルプ
 Help Article,ヘルプ記事
 Help Articles,ヘルプ記事
@@ -13646,6 +13844,7 @@ Help us improve by providing your feedback.,フィードバックを提供して
 Helpdesk Reports,Helpdeskレポート
 Helper Model,ヘルパーモデル
 Helper Text,ヘルプテキスト
+Helper model,ヘルパーモデル
 Helper text under the field (optional),項目の下のヘルプテキスト（オプション）
 Helpful,役立つ
 Here are some variables you can use in your instruction. Simply copy by clicking on the variable.,指示で使える変数の一覧です。変数をクリックするとコピーできます。
@@ -13717,10 +13916,12 @@ Hide Unavailable Items,在庫なし品目を非表示
 Hide Weekends,週末を非表示
 Hide actions,アクションを非表示
 Hide channels that have not been active in the last 30 days,過去 30 日間アクティビティのないチャンネルを隠す
+Hide code,コードを隠す
 Hide colon,コロンを非表示にする
 Hide descendant records of <b>For Value</b>.,<b>対象値</b>の子孫レコードを非表示にする。
 Hide details,詳細を非表示
 Hide document preview in the notification message,通知メッセージでドキュメントのプレビューを隠す
+Hide files,ファイルを隠す
 Hide footer,フッターを非表示
 Hide footer in auto email reports,自動メールレポートのフッターを非表示
 Hide footer signup,フッターのサインアップを非表示
@@ -13728,6 +13929,7 @@ Hide link preview,リンクのプレビューを隠す
 Hide my Private Information from others,プライベート情報を他のユーザーから隠す
 Hide navbar,ナビゲーションバーを非表示
 Hide on sidebar,サイドバーで非表示
+Hide sidebar,サイドバーを隠す
 Hide the Getting Started checklist and Help panel for all users.,すべてのユーザーに対して、スタートガイドのチェックリストとヘルプパネルを非表示にします。
 Hide the item quantity and rate on the printed proforma.,印刷されたプロフォーマに品目数量と単価を非表示にします。
 "Hide this item. Explicit rather than implied by the row's presence, which is what lets a user's `hidden: 0` un-hide something the site hid.",この項目を非表示にします。行の存在によって暗黙的に非表示にするのではなく、明示的に非表示にします。これにより、ユーザーの `hidden: 0` がサイトによって非表示にされたものを再表示できるようになります。
@@ -13814,6 +14016,7 @@ House rented dates required for exemption calculation,控除計算には家賃�
 House rented dates should be atleast 15 days apart,家賃支払い日は少なくとも15日間隔である必要があります。
 Hover card (rest the pointer on an avatar),ホバーカード (アバターにポインタを置く)
 Hover me,私にカーソルを合わせてください
+How Flow looks.,Flow の表示。
 "How Link fields to this DocType load their options. Search: fetch matches as the user types. Select: load the whole list once, without a search box (for short lists).",このDocTypeへのリンクフィールドがオプションを読み込む方法。検索: ユーザーが入力するたびに一致するものを取得します。選択: 検索ボックスなしでリスト全体を一度に読み込みます (短いリストの場合)。
 How Pricing Rule is applied?,価格ルールはどのように適用されますか？
 How big is the team?,チームの規模はどのくらいですか？
@@ -13833,6 +14036,7 @@ How long it takes to get or make an item.,品目を入手または作成する�
 How many employees do you have?,従業員は何人ですか？
 "How many of one unit make another, like 1000 g in a kg.",ある単位が別の単位を構成する数。例: 1kg に 1000g。
 How many options each person can select,1 人が選択できる選択肢の数
+How many steps the agent may take before giving up.,エージェントが諦めるまでに進められるステップ数。
 "How many times a claimed row is retried when its run fails outside the flow's own steps, before the row is marked Failed.",クレームされた行が、フロー自身のステップ外で実行に失敗した場合に、その行が「失敗」とマークされるまでに再試行される回数。
 How many times an automation may trigger another before the chain is refused.,自動化が別の自動化をトリガーできる回数。この回数を超えると連鎖は拒否されます。
 How many times this code has been used so far,このコードがこれまでに使用された回数
@@ -13880,6 +14084,7 @@ I heard from the community,コミュニティから知りました
 I noticed {0} has lessons now. Publish it so learners can find it and start.,{0}にレッスンが追加されました。学習者が見つけて開始できるように公開してください。
 "I noticed {0} is live. The next step is your first learners, so you can follow their progress as they go.",{0}が公開されました。次のステップは最初の学習者です。学習者の進捗を追跡できます。
 "I understand, add conditions",理解しました、条件を追加する
+"I understand, continue",理解したうえで続ける
 I'll add leads later,後でリードを追加します
 I'm a student building my first site,最初のサイトを作っている学生です
 ICD-10-CM (United States),ICD-10-CM (米国)
@@ -14287,6 +14492,7 @@ Import is running. Progress updates will appear shortly.,インポートが実�
 Import job has been queued,インポートジョブがキューに追加されました
 Import leads from CSV,CSVから見込み客をインポート
 Import log,インポートログ
+Import path,インポートパス
 Import path {0} is not a Tool or callable.,インポートパス {0} はツールまたは呼び出し可能ではありません。
 Import settings,インポート設定
 Import steps,インポート手順
@@ -14370,6 +14576,7 @@ In Words will be visible once you save the Sales Order.,金額表記は、受注
 In less than a minute,1分未満
 In mins,分
 In minutes,分
+In one list,1 つの一覧で
 In points. Default is 9.,ポイント単位。デフォルトは9です。
 In print,印刷中
 In review,レビュー中
@@ -14538,6 +14745,7 @@ Incoterm,インコタームズ
 Increase,増やす
 Increase In Asset Life (Months),資産耐用年数の増加 (月数)
 Increase In Asset Life(Months),資産耐用年数の増加(月数)
+Increase font size,文字を大きく
 Increase indent,インデントを増やす
 Increment,増分
 Increment for Attribute {0} cannot be 0,属性{0}の増分は0にできません
@@ -14720,6 +14928,7 @@ Instruction Templates,指示テンプレート
 Instruction is required,指示は必須です
 Instruction view,指示の表示
 Instructions,手順
+Instructions agents can use for specific tasks.,特定の作業でエージェントが使える手順。
 Instructions to be printed on the worksheet,ワークシートに印刷する指示
 Instructor,講師
 Instructor Content,講師用コンテンツ
@@ -14855,6 +15064,8 @@ Internet,インターネット
 Internet Publishing,インターネット公開
 Interpretation,解釈
 Interpretation Template,Interpretationテンプレート
+Interrupt the running turn,実行中のターンを中断
+Interrupted by user,利用者が中断しました
 Interval,間隔
 Interval UOM,間隔単位
 Interval must be one of {0},間隔は次のいずれかである必要があります: {0}
@@ -15040,6 +15251,7 @@ Invalid Path,無効なパス
 Invalid Payroll Payable Account. The account currency must be {0} or {1},無効なPayroll Payable Account. The account currency must be {0} or {1}
 Invalid Phone Number,無効なPhone Number
 Invalid Posting Time,無効な転記時間
+Invalid Preference,設定が正しくありません
 Invalid Price List,無効な価格表
 Invalid Primary Role,無効な主要ロール
 Invalid Print Format,無効な印刷フォーマット
@@ -15074,6 +15286,7 @@ Invalid Serial and Batch Bundle,無効なシリアルバッチバンドル
 "Invalid Service Template, Insurance Coverage can only be created for Templates marked <b>Is Billable</b>","無効なService Template, Insurance Coverage can only be created for Templates marked <b>Is Billable</b>"
 "Invalid Service Template, Item is required to create Insurance Coverage","無効なService Template, Item is required to create Insurance Coverage"
 Invalid Session,無効なセッション
+Invalid Session Retention Days,セッションの保存日数が正しくありません
 Invalid Shift Times,無効なShift Times
 Invalid Shipping Account,無効な配送勘定科目
 Invalid Signature,無効な署名
@@ -15238,6 +15451,7 @@ Invalid parameters provided. Please pass the required arguments.,無効なparame
 Invalid party type: {0},無効な取引先タイプ: {0}
 Invalid payment gateway credentials,無効な決済ゲートウェイ認証情報
 Invalid phone number,無効な電話番号です
+Invalid preference: {0},設定が正しくありません：{0}
 Invalid quiz results submitted.,無効なクイズ結果が提出されました。
 Invalid quiz.,無効なクイズです。
 Invalid recipient variable type: {0},無効な受信者変数タイプ：{0}
@@ -15647,6 +15861,7 @@ It clears their bill and takes the money out of your bank or cash account. See [
 It expires in 1 minute.,有効期限は1分です。
 It expires in {0} minutes.,有効期限は{0}分です。
 It has no stock transactions by then.,その時点までに在庫取引はありません。
+It is hidden once saved.,保存すると表示されなくなります。
 It is needed to fetch Item Details.,品目詳細を取得するために必要です。
 "It is recommended that you start your first heading with h2, as the title will be the h1.",タイトルがh1になるため、最初の見出しはh2から始めることをお勧めします。
 It is risky to delete this file: {0}. Please contact your System Manager.,このファイル {0} を削除するのは危険です。システムマネージャーに連絡してください。
@@ -16081,6 +16296,7 @@ Keep this source in sync with a daily incremental sweep.,このソースを日�
 Keep together,一緒に保持
 Keep track of all update feeds,すべての更新フィードを追跡する
 Keep track of your stock,在庫を追跡する
+Keeps Flow's built-in guidance and adds yours.,Flow の組み込みの指示を残し、あなたの指示を加えます。
 Keeps track of all communications,すべてのコミュニケーションを追跡する
 Kelvin,ケルビン
 "Kept in the row so an explicitly hidden entry stays hidden when its app later adds entries, instead of reappearing because it is simply absent.",明示的に非表示のエントリが、アプリが後でエントリを追加したときに、単に存在しないために再表示されるのではなく、非表示のままになるように行に保持されます。
@@ -16119,7 +16335,8 @@ Kip,キップ
 Knocking on your inbox…,受信トレイをノック中…
 Knot,ノット
 Know what you own and owe,所有物と負債を把握する
-Knowledge,知識
+Know-how the agent can use when a task calls for it.,作業に応じてエージェントが使えるノウハウ。
+Knowledge,ナレッジ
 Knowledge Base,ナレッジベース
 Knowledge Base Contributor,ナレッジベース貢献者
 Knowledge Base Editor,ナレッジベース編集者
@@ -16129,8 +16346,11 @@ Knowledge Store Not Ready,知識ストアの準備ができていません
 Knowledge base,ナレッジベース
 Knowledge base must be public to turn on {0},{0} を有効にするには、ナレッジベースを公開する必要があります
 Knowledge base title is required.,ナレッジベースのタイトルは必須です。
+Knowledge bases,ナレッジベース
 "Knowledge bases this agent can search. Anyone who can use the agent can read them, whatever their own access.",このエージェントが検索できるナレッジベース。エージェントを使用できるすべてのユーザーは、自身のアクセス権に関わらず、それらを読み取ることができます。
 Knowledge search requires at least one knowledge base.,知識検索には、少なくとも1つのナレッジベースが必要です。
+Knowledge settings,ナレッジの設定
+"Knowledge sources and memories will be embedded again with the new model. Knowledge search finds nothing until that finishes, and the model's provider charges for it. Files attached in earlier chats can no longer be searched.",ナレッジのソースとメモリは、新しいモデルで埋め込み直されます。終わるまでナレッジ検索では何も見つからず、モデルのプロバイダーの料金がかかります。以前のチャットで添付したファイルは検索できなくなります。
 Knowledge store has dimension {0} but {1} was requested. Rebuild the knowledge store.,知識ストアはディメンション {0} を持っていますが、{1} が要求されました。知識ストアを再構築してください。
 Knowledge store is not initialized. Configure Flow Knowledge Settings and ingest a source.,知識ストアは初期化されていません。Flow Knowledge Settings を設定し、ソースを取り込んでください。
 LDAP Auth,LDAP認証
@@ -16364,6 +16584,7 @@ Last Year,昨年
 Last YouTube Update,最終YouTube更新
 Last carbon check date cannot be a future date,最終炭素チェック日は未来の日付にすることはできません
 Last edited,最終編集日時
+Last fired,最終実行日時
 Last modified,最終更新
 Last modified by,最終更新者
 Last modified on,最終更新日
@@ -16371,10 +16592,12 @@ Last month,先月
 Last name,姓
 Last name must be less than 140 characters,姓は 140 文字未満にしてください
 Last seen,最終アクセス日時
+Last synced,最終同期日時
 Last synced cursor value (set automatically),最終同期カーソル値 (自動設定)
 Last synced {0},最終同期: {0}
 Last time this scheduled trigger fired. Set by the system.,このスケジュールされたトリガーが最終実行された日時。システムによって設定されます。
 Last transacted,最終取引日
+Last updated,最終更新日時
 Last updated {0},最終更新日: {0}
 Last user assigned by this rule,このルールによって最後に割り当てられたユーザー
 Last {0} Amount,最終 {0} 金額
@@ -16552,12 +16775,15 @@ Leave blank to use the standard Delivery Note format,標準の納品書フォー
 "Leave cannot be applied/cancelled before {0}, as leave balance has already been carry-forwarded in the future leave allocation record {1}",休暇は{0}より前に申請/キャンセルすることはできません。休暇残高が将来の休暇割り当てレコード{1}で既に繰り越されているためです。
 Leave channel,チャンネルから退出
 Leave empty for a gateway that needs no key. An OpenRouter provider without a key uses the one in Builder Settings.,キーを必要としないゲートウェイの場合は空のままにします。キーのないOpenRouterプロバイダーは、Builder設定のものを使用します。
+Leave empty for local runtimes,ローカルで動かす場合は空欄
 Leave empty for open access to all logged-in users. Add the <b>Guest</b> role for public/anonymous access.,ログインユーザー全員にアクセスを許可する場合は空のままにします。公開/匿名アクセスを許可するには <b>Guest</b> ロールを追加します。
 Leave empty to fall back to the OpenRouter key in Builder Settings.,Builder設定のOpenRouterキーにフォールバックする場合は空のままにしてください。
 Leave empty to grant {0} directly.,{0} を直接付与するには、空のままにしてください。
+Leave empty to keep the saved key,空欄なら保存済みのキーを使い続けます
 Leave empty to use the ANTHROPIC_API_KEY environment variable.,空欄にすると、環境変数 ANTHROPIC_API_KEY を使います。
 Leave empty to use the GEMINI_API_KEY (or GOOGLE_API_KEY) environment variable.,空欄にすると、環境変数 GEMINI_API_KEY（または GOOGLE_API_KEY）を使います。
 Leave empty to use the OPENAI_API_KEY environment variable.,空欄にすると、環境変数 OPENAI_API_KEY を使います。
+Leave empty to use the default.,空欄なら既定値を使います。
 Leave empty to use the page title,ページタイトルを使用する場合は空のままにします
 Leave for optional holiday,オプショナル休日の休暇
 Leave it empty to keep the one it inherits.,継承するものを保持するには、空のままにしてください。
@@ -16665,6 +16891,7 @@ Lessons Completed,完了したレッスン
 "Let customers know they're raising a ticket outside working hours, and when they can expect a reply.",営業時間外にチケットが起票されたこと、および返信の目安を顧客に通知します。
 Let readers download wiki pages as PDF,読者がWikiページをPDFとしてダウンロードできるようにする
 Let readers propose edits via change requests. Users with write access can always edit.,読者が変更リクエストを通じて編集を提案できるようにする。書き込み権限を持つユーザーは常に編集できます。
+Let the provider decide,プロバイダーに任せる
 Let users enroll themselves.,ユーザー自身による登録を許可する。
 Let's Get Started,始めましょう
 Let's Set Up the Healthcare Module.,ヘルスケアモジュールをセットアップしましょう。
@@ -16846,6 +17073,7 @@ LiteLLM Virtual Key,LiteLLM の仮想キー
 LiteLLM is not installed. Run <code>bench setup requirements</code>.,LiteLLM はインストールされていません。<code>bench setup requirements</code> を実行してください。
 "LiteLLM model identifier (e.g. gemini/gemini-2.0-flash, openai/gpt-4o, anthropic/claude-sonnet-4-5-20250929)",LiteLLM のモデル名（例：gemini/gemini-2.0-flash、openai/gpt-4o、anthropic/claude-sonnet-4-5-20250929）
 "LiteLLM model identifier. With a Provider linked, pick or type just the model (e.g. <code>claude-sonnet-4-6</code>); otherwise use <code>provider/model</code> form, e.g. <code>anthropic/claude-sonnet-4-6</code>, <code>openai/gpt-4.1</code>, <code>ollama/llama3.1</code>","LiteLLMモデル識別子。プロバイダーがリンクされている場合は、モデルのみを選択または入力してください (例: <code>claude-sonnet-4-6</code>)。それ以外の場合は <code>provider/model</code> 形式を使用してください (例: <code>anthropic/claude-sonnet-4-6</code>, <code>openai/gpt-4.1</code>, <code>ollama/llama3.1</code>)。"
+LiteLLM proxy,LiteLLM プロキシ
 Litre,リットル
 Litre-Atmosphere,リットル-アトモスフィア
 Live,ライブ
@@ -16856,6 +17084,7 @@ Live activity updates will appear here.,ライブアクティビティの更新�
 Live answer checking is not enabled for this quiz.,このクイズではリアルタイムの解答確認が有効になっていません。
 Live class invites and evaluation bookings are sent from it. Changes save on their own.,ライブクラスの招待と評価の予約がここから送信されます。変更は自動的に保存されます。
 Live now,ライブ中
+Live updates are unavailable for this conversation. Reopen it to refresh.,この会話では更新がリアルタイムに届きません。開き直すと最新になります。
 Live with limited access,アクセス制限付きで公開
 Load All Criteria,すべての条件を読み込む
 Load Balancing,ロードバランシング
@@ -16869,6 +17098,7 @@ Load more…,さらに読み込む…
 Load older messages,古いメッセージを読み込む
 Load the template from a file in a module instead of the Template field. Requires developer mode.,テンプレートフィールドからではなく、モジュール内のファイルからテンプレートを読み込みます。開発者モードが必要です。
 Load {0} more,さらに {0} 件読み込む
+Loaded skills,スキルを読み込みました
 Loading,読み込み中
 Loading 3D model...,3Dモデルを読み込み中...
 Loading Filters...,フィルターを読み込み中...
@@ -16885,9 +17115,11 @@ Loading import log,インポートログを読み込み中
 Loading import preview...,インポートプレビューを読み込み中...
 Loading more threads...,スレッドをさらに読み込んでいます...
 Loading more...,さらに読み込み中...
+Loading more…,読み込み中…
 Loading pages…,ページを読み込み中…
 Loading preview...,プレビューを読み込み中...
 Loading repositories…,リポジトリを読み込み中…
+Loading skill,スキルを読み込み中
 Loading tree preview...,ツリープレビューを読み込み中...
 Loading...,読み込み中...
 Loading\u2026,読み込み中…
@@ -17039,6 +17271,7 @@ Local LLM,ローカル LLM
 Local LLM API URL,ローカル LLM の API URL
 Local LLM API URL is not configured in Raven Settings,Raven の設定でローカル LLM の API URL が設定されていません
 Local LLM Provider,ローカル LLM のプロバイダー
+Local Ollama,ローカルの Ollama
 Locale,ロケール
 Locating...,位置特定中...
 Location,場所
@@ -17177,6 +17410,7 @@ Lower effort answers faster; raise it if translations miss nuance. OpenAI: sent 
 Lower numbers come first; spaces that tie are ordered by name,数字が小さい方が優先されます。同値の場合は名前順で並び替えられます
 "Lower rank is applied first. 0 means unranked, and is applied last.",ランクが低い方が先に適用されます。0はランクなしを意味し、最後に適用されます。
 Lowercase,小文字
+"Lowercase letters, digits, and single hyphens.",小文字の英字・数字と、1 つずつのハイフン。
 Loyalty Amount,ロイヤルティ
 Loyalty Point Entry,ポイント入力
 Loyalty Point Entry Redemption,ロイヤルティポイント入力交換
@@ -17583,6 +17817,7 @@ Materials To Be Transferred,移動する資材
 Materials are already received against the {0} {1},{0} {1} に対して資材はすでに受領されています
 Materials row #{0},材料行 #{0}
 Maturity Date,満期日
+Max,最大
 Max 500 records at a time,一度に最大500レコード
 Max Amount,最大金額
 Max Amount Eligible For Claim,請求可能な最大金額
@@ -17627,6 +17862,7 @@ Max attachment size,最大添付ファイルサイズ
 Max auto email report per user,ユーザーあたりの自動メールレポートの最大数
 Max discount allowed for item: {0} is {1}%,品目 {0} に許容される最大割引率は {1}% です
 "Max input tokens. Auto-detected from the model on save; managed by Flow, not user-editable. 0 = unknown.",最大入力トークン数。保存時にモデルから自動検出されます。Flowによって管理され、ユーザーは編集できません。0 = 不明。
+Max iterations,最大ステップ数
 Max number of visit,最大訪問回数
 Max signups allowed per hour,1時間あたりの最大サインアップ数
 Max width for type Currency is 100px in row {0},行 {0} の通貨タイプの最大幅は100pxです
@@ -17774,6 +18010,7 @@ Members must be a list of users.,メンバーはユーザーのリストであ�
 Members of this workspace will show up here.,このワークスペースのメンバーがここに表示されます。
 Membership,メンバーシップ
 Membership conditions,メンバーシップ条件
+Memories,メモリ
 Memory Limit,メモリ制限
 Memory Limit (MB),メモリ制限 (MB)
 Memory Too Long,メモリが長すぎます
@@ -17869,6 +18106,7 @@ Message will be sent to the users to get their status on the Project,プロジ�
 Message-id,メッセージID
 Messages,メッセージ
 Messages greater than 160 characters will be split into multiple messages,160文字を超えるメッセージは複数のメッセージに分割されます
+Messages one address may send to public agents in an hour. Leave empty to use the default of 30.,1 つのアドレスから公開エージェントに 1 時間に送れるメッセージ数。空欄なら既定の 30。
 Messages you've scheduled to send later.,後で送信するよう予約したメッセージ。
 Messaging,メッセージ
 Messaging CRM Campaign,メッセージングCRMキャンペーン
@@ -18086,13 +18324,17 @@ Mode of Payments,支払い方法
 Mode of Travel,移動手段
 Mode of payment is required to make a payment,支払いを行うには、支払方法が必要です
 Model,モデル
+Model Deleted,モデルが削除されました
 Model Disabled,モデル無効
 Model ID,モデルID
 Model ID is required,モデルIDは必須です
 "Model ID must be in <code>provider/model</code> form (e.g. <code>anthropic/claude-sonnet-4-6</code>). Only lowercase provider names and alphanumerics, dashes, dots, colons or slashes in the model part are allowed. The model part may start with ~.",モデルIDは<code>provider/model</code>形式である必要があります（例：<code>anthropic/claude-sonnet-4-6</code>）。プロバイダー名は小文字のみ、モデル部分は英数字、ダッシュ、ドット、コロン、スラッシュのみが許可されます。モデル部分は~で始まる場合があります。
 Model Not Permitted,モデルは許可されていません
 Model Provider,モデルのプロバイダー
+Model and thinking,モデルと思考
+Model calls,モデルの呼び出し
 Model is required.,モデルは必須です。
+Models,モデル
 Moderate Sensitivity,中感度
 Moderator,モデレーター
 Modes of Payment,支払い方法
@@ -18174,8 +18416,11 @@ More actions for question {0},質問 {0} のその他のアクション
 More articles on {0},{0}に関するその他の記事
 More content for the bottom of the page.,ページ下部の追加コンテンツ。
 More info,詳細情報
+More matches not shown — narrow the search,ほかにも一致があります。検索を絞り込んでください
+More matches than shown — keep typing to narrow.,表示しきれない一致があります。続けて入力して絞り込んでください。
 More options,その他のオプション
 More page actions,その他のページアクション
+More providers,その他のプロバイダー
 More reactions,その他のリアクション
 More send options,その他の送信オプション
 More than one selection for {0} not allowed,{0} の複数選択は許可されていません
@@ -18634,6 +18879,8 @@ New and updated customers sync automatically between Helpdesk and ERPNext.,新�
 "New batches wait here until you publish them, so learners never see a half-ready batch.",新規バッチは公開されるまでここで待機するため、学習者が未完成のバッチを見ることはありません。
 New category,新規カテゴリ
 New change request,新規変更リクエスト
+New chat,新しいチャット
+New chat in {0},{0} で新しいチャット
 New comment in batch {0},バッチ {0} の新規コメント
 New contact will be created based on the person's details,人物の詳細に基づいて新しい連絡先が作成されます
 New courses wait here while you build them. Publish one when it is ready.,新規コースは作成中にここで待機します。準備ができたら公開してください。
@@ -18648,6 +18895,7 @@ New group,新しいグループ
 New group to be created,作成する新しいグループ
 "New industry, created on save",新しい業界（保存時に作成されます）
 New invoices will be generated as per schedule even if current invoices are unpaid or past due date,現在の請求書が未払いまたは期日を過ぎていても、新しい請求書はスケジュール通りに生成されます
+New key for {0},{0} の新しいキー
 New lesson,新規レッスン
 New line,改行
 "New line separated list of allowed public client URLs (eg <code>https://frappe.io</code>), or <code>*</code> to accept all.
@@ -18670,6 +18918,7 @@ New password cannot be the same as current password,新しいパスワードは�
 New password cannot be the same as current password. Please choose a different password.,新しいパスワードは現在のパスワードと同じにすることはできません。別のパスワードを選択してください。
 New passwords do not match,新しいパスワードが一致しません
 New payment,新規支払い
+New preset,新しいプリセット
 "New programs wait here until you publish them, so learners only see finished paths.",新規プログラムは公開されるまでここで待機するため、学習者には完了したパスのみが表示されます。
 New question,新規質問
 New release date should be in the future,新しいリリース日は将来の日付である必要があります
@@ -18678,8 +18927,10 @@ New revised budget created successfully,新しい改訂予算が正常に作成�
 New role created successfully.,新しいロールが正常に作成されました。
 New route is the same as current route,新しいルートが現在のルートと同じです
 New shift assignments will be created after this date.,新規shift assignments will be created after this date.
+New skill,新しいスキル
 New space,新規スペース
 New subcategory,新規サブカテゴリ
+New tab,新しいタブ
 New task,新規タスク
 New team,新規チーム
 New title is required,新しいタイトルが必要です
@@ -18688,6 +18939,7 @@ New updates are available,新規updates are available
 New users will have to be manually registered by system managers.,新規users will have to be manually registered by system managers.
 New value to be set,新規value to be set
 New visitors,新規訪問者
+New workspace,新しいワークスペース
 New {0},新規{0}
 New {0} Created,新規{0} Created
 New {0} account,新しい{0}アカウント
@@ -18797,6 +19049,7 @@ No Favorites,お気に入りはありません
 No Filters Set,フィルターが設定されていません
 No Google Calendar Event to sync.,同期するGoogleカレンダーイベントがありません。
 No Google Project ID is set. Please set a Project ID in Raven Settings,Google プロジェクト ID が設定されていません。Raven の設定でプロジェクト ID を設定してください
+No Grove Key,Grove のキーがありません
 No HTML content yet.,まだHTMLコンテンツがありません。
 No Holiday List was found for Employee {0} or their company {1} for date {2}. Please assign through {3},従業員 {0} またはその会社 {1} の日付 {2} の休日リストが見つかりませんでした。{3} を通じて割り当ててください。
 No Holiday list found,休日リストが見つかりません
@@ -18994,6 +19247,9 @@ No channels or people found.,チャンネルや人が見つかりません。
 No channels yet,チャンネルはまだありません
 No charts added,チャートが追加されていません
 No charts or cards yet,まだチャートやカードはありません
+No chats match,一致するチャットはありません
+No chats yet,チャットはまだありません
+No chats yet — start one.,チャットはまだありません。始めてみましょう。
 No check-ins yet,チェックインはまだありません
 No closed jobs,クローズされた求人はありません
 No color tokens yet,カラーツールのトークンがまだありません
@@ -19084,6 +19340,7 @@ No evaluations yet,評価はまだありません
 No event details were recorded for this attempt.,この試行ではイベントの詳細が記録されませんでした。
 No excess amount pending for refund,返金対象の超過金額はありません
 No expenses added,経費は追加されていません
+No extended thinking,拡張思考なし
 No face detected,顔が検出されません
 No face detected — look at the camera,顔が検出されません — カメラを見てください
 No failed log entries,失敗したログエントリなし
@@ -19100,6 +19357,7 @@ No fields match,一致するフィールドなし
 No file attached,ファイルが添付されていません
 No file content received,ファイルコンテンツが受信されませんでした
 No file found on this message,このメッセージにファイルが見つかりません
+No file open,開いているファイルはありません
 No file uploaded or URL provided.,ファイルがアップロードされていないか、URLが提供されていません。
 No files are waiting for review.,レビュー待ちのファイルはありません。
 No files attached yet. Upload a file or select one from your file sources.,まだファイルが添付されていません。ファイルをアップロードするか、ファイルソースから選択してください。
@@ -19107,6 +19365,7 @@ No files found,ファイルが見つかりません
 No files found matching your search.,検索に一致するファイルはありません。
 No files found on these messages,これらのメッセージにファイルが見つかりません
 No files have been attached yet. Upload files to see them here.,ファイルがまだ添付されていません。ファイルをアップロードしてここで確認してください。
+No files here,ここにファイルはありません
 No files provided for scanning.,スキャンするファイルがありません。
 No files provided. Send files via the multipart 'files' field or select existing files via 'drive_files'.,ファイルがありません。multipart の files 項目で送るか、drive_files で既存のファイルを選んでください。
 No files shared in this channel yet.,このチャンネルではまだファイルが共有されていません。
@@ -19114,9 +19373,11 @@ No filters applied,フィルターが適用されていません
 No filters available for this report,このレポートで利用可能なフィルターはありません
 No filters found,filtersが見つかりません
 No filters selected,フィルターが選択されていません
+No folder dialog on this host — use /cwd <path> instead.,この環境ではフォルダーを選ぶ画面が使えません。代わりに /cwd <パス> を使ってください。
 No folders yet,フォルダがまだありません
 No font tokens yet,フォントトークンがまだありません
 No further records,それ以上のレコードはありません
+No global skills yet.,グローバルのスキルはまだありません。
 No history yet,まだ履歴がありません
 No holiday list found,休日リストが見つかりません
 No icons found,アイコンが見つかりません
@@ -19142,6 +19403,7 @@ No leave record found for employee {0} on {1},従業員 {0} の {1} の休暇記
 No leaves have been allocated.,休暇は割り当てられていません。
 No ledger entries for this project in {0},{0} のこのプロジェクトの元帳入力はありません
 No letter head,レターヘッドなし
+No limit,上限なし
 No limits set. Every item can be bought from this supplier.,制限は設定されていません。すべての品目をこの仕入先から購入できます。
 No limits set. Every item can be sold to this customer.,制限は設定されていません。すべての品目をこの顧客に販売できます。
 No linked field set,リンクされたフィールドが設定されていません
@@ -19155,13 +19417,21 @@ No login methods are available. Please contact your administrator.,ログイン�
 No matches,一致なし
 No matches occurred via auto reconciliation,自動消込による一致はありませんでした
 "No matching Patient Insurance Coverages found, please check the filters",一致する患者保険適用範囲が見つかりません。フィルターを確認してください
+No matching agents,一致するエージェントはありません
+No matching chats,一致するチャットはありません
+No matching commands,一致するコマンドはありません
 No matching entries in the current results,現在の結果に一致するエントリはありません
 No matching field,一致するフィールドなし
+No matching files,一致するファイルはありません
+No matching levels,一致するレベルはありません
+No matching models,一致するモデルはありません
 No matching pages found.,一致するページが見つかりません。
+No matching presets,一致するプリセットはありません
 No matching properties,一致するプロパティはありません
 No matching records,一致するレコードなし
 No matching records.,一致するレコードがありません。
 No matching records. Search something new,一致するレコードがありません。新しいものを検索してください
+No matching skills,一致するスキルはありません
 No matching threads,一致するスレッドはありません
 No matching users,一致するユーザーがいません
 No material request created,資材要求は作成されていません
@@ -19181,6 +19451,8 @@ No messages found,メッセージが見つかりません
 No messages yet,メッセージはまだありません
 No messages yet.,まだメッセージはありません。
 No models available,利用できるモデルはありません
+No models yet,モデルはまだありません
+No models yet.,モデルはまだありません。
 No module,モジュールなし
 No more children on Left,左側にこれ以上子要素はありません
 No more children on Right,右側にこれ以上子要素はありません
@@ -19235,6 +19507,7 @@ No organizations,組織なし
 No organizations found,組織が見つかりません
 No organizations yet,組織がまだありません
 No other document types.,他のドキュメントタイプはありません。
+No other models from {0},{0} のほかのモデルはありません
 No other published courses available,利用可能な他の公開済みコースはありません
 No outstanding invoices found,未回収の請求書は見つかりません
 No outstanding invoices require exchange rate revaluation,為替レート再評価が必要な未回収請求書はありません
@@ -19283,6 +19556,8 @@ No problem. You can try it anytime from Desktop Settings.,問題ありません�
 No processors created yet. Select a type below to create your first processor.,プロセッサはまだ作成されていません。下で種類を選んで、最初のプロセッサを作成してください。
 No products found.,製品が見つかりません。
 No proforma invoices yet.,まだプロフォーマインボイスはありません。
+No providers found,プロバイダーが見つかりません
+No providers yet,プロバイダーはまだありません
 No purchase orders from this supplier yet.,この仕入先からの発注書はまだありません。
 No questions found.,質問が見つかりません。
 No questions were attempted in this submission.,この提出では質問が回答されませんでした。
@@ -19321,6 +19596,7 @@ No replies from,返信なし
 No reports found.,レポートが見つかりません。
 No repository configured,リポジトリが設定されていません
 No reserved stock to unreserve.,予約解除する予約在庫はありません。
+No result,結果なし
 No results,結果なし
 No results for,一致する結果なし:
 "No results for ""{0}""",「{0}」の結果はありません
@@ -19355,6 +19631,8 @@ No sections yet,まだセクションはありません
 No session defaults configured.,セッションのデフォルトが設定されていません。
 No settings from other areas are linked to {0}.,他の領域からの設定は{0}にリンクされていません。
 No skill named {0}. Available: {1},{0}という名前のスキルはありません。利用可能: {1}
+No skills,スキルはありません
+No skills in {0} yet.,{0} にはまだスキルがありません。
 No slots added yet.,スロットはまだ追加されていません。
 No slots available for booking,予約可能なスロットがありません
 No slots available for the selected course.,選択したコースに利用可能なスロットがありません。
@@ -19407,6 +19685,7 @@ No transaction selected,取引が選択されていません
 No transactions found for the given filters.,指定されたフィルターの取引は見つかりませんでした。
 No transactions yet,まだ取引がありません
 No unapplied payments,未適用支払いなし
+No uncommitted changes,コミットしていない変更はありません
 No unpublished batches,未公開のバッチはありません
 No unpublished courses,未公開のコースはありません
 No unpublished programs,未公開のプログラムはありません
@@ -19465,6 +19744,7 @@ No {0} match this filter,フィルターに一致する {0} はありません
 No {0} match {1},{1} に一致する {0} はありません
 No {0} records yet,まだ{0}レコードがありません
 No {0} yet,{0} はまだありません
+No {0} yet.,{0}はまだありません。
 "No, it wasn't helpful",いいえ、役に立ちませんでした
 "No, just blocks",いいえ、ブロックのみです
 No.,番号
@@ -19578,6 +19858,7 @@ Not Used,未使用
 Not a CRM form,CRMフォームではありません
 Not a Text File,テキストファイルではありません
 Not a field in {0}. Unselect to remove it.,{0}のフィールドではありません。選択を解除して削除してください。
+Not a git repository,Git リポジトリではありません
 Not a member,メンバーではありません
 Not a valid Comma Separated Value (CSV File),有効なカンマ区切り値 (CSVファイル) ではありません
 Not a valid User Image.,有効なユーザー画像ではありません。
@@ -19609,6 +19890,7 @@ Not applied to {0} unpaid invoices,{0} 件の未払い請求書に適用され�
 Not authorized,権限がありません
 Not authorized since {0} exceeds limits,{0} が制限を超過しているため、承認されていません。
 Not authorized to edit frozen Account {0},凍結された勘定科目 {0} を編集する権限がありません。
+Not auto-approved: {0},自動承認されませんでした：{0}
 Not available,利用不可
 Not available with your permissions,あなたの権限では利用できません
 Not billed yet,まだ請求されていません
@@ -19620,6 +19902,7 @@ Not dismissible (only its action closes it),閉じることができません (�
 Not due,期日未到来
 Not enrolled in batch,バッチに登録されていません
 Not equals,次と等しくない
+Not every skill is shown: this folder has too many entries.,このフォルダーは項目が多すぎるため、一部のスキルは表示していません。
 Not found,見つかりません
 Not found: {0},見つかりません: {0}
 Not implemented yet!,まだ実装されていません！
@@ -19634,6 +19917,7 @@ Not installed,未インストール
 Not like,次に一致しない
 Not linked,リンクされていません
 Not made in the Print Format Editor,印刷フォーマットエディタで作成されていません
+Not needed for local servers such as Ollama.,Ollama などのローカルのサーバーでは不要です。
 Not now,後で
 Not ordered by this customer yet,この顧客からまだ発注されていません
 Not permitted,許可されていません
@@ -19724,6 +20008,7 @@ Nothing overdue,期限超過はありません
 Nothing picked in this Pick List is left to deliver.,このピッキングリストでピッキングされた品目で、まだ納品されていないものはありません。
 Nothing recent yet,最近の項目はまだありません
 Nothing selected,何も選択されていません
+Nothing sent yet.,まだ何も送っていません。
 Nothing synced yet,まだ同期されたものはありません
 Nothing to Import,インポートするものはありません
 Nothing to Resume,再開するものはありません
@@ -19980,6 +20265,7 @@ Oldest Of Invoice Or Advance,請求書または前払いの最も古いもの
 Oldest Unscheduled Job,最も古い未スケジュールジョブ
 Oldest {0},最も古い{0}
 Ollama isn't answering on this server any more.,Ollamaはこのサーバーで応答していません。
+"Ollama, LM Studio, or any OpenAI-compatible URL",Ollama、LM Studio、または OpenAI 互換の URL
 On Active,アクティブ時
 On Complete,完了時
 On Date,日付
@@ -20065,10 +20351,13 @@ One customer can be part of only single Loyalty Program.,1人の顧客は1つの
 One filter,1つのフィルター
 "One import of an ad account through its connector: period, rows, leads and the error if it failed.",コネクタによる広告アカウントの取り込み1回分：期間、行数、リード、失敗したときのエラー。
 "One layer of one app's dock. Three of them share this table, told apart by `app`, `user` and `standard`: the app's own dock, which an app ships as an exported document and a developer authors; the site's arrangement of it, curated by a Workspace Manager and applying to everyone; and one person's own, applied last and winning. A dock belongs to an app, so arranging ERPNext's rail does not touch frappe's -- and a layer is addressed by app plus user rather than by user alone. Same shape at all three, because the rows are identical and the parent is what says whose they are; see `Custom Sidebar`, which layers a sidebar the same way in a table of its own.",1つのアプリのドックの1つのレイヤー。そのうち3つがこのテーブルを共有し、`app`、`user`、`standard`によって区別されます。アプリ自身のドック（アプリがエクスポートされたドキュメントとして出荷し、開発者が作成するもの）、サイトによるその配置（ワークスペースマネージャーが管理し、全員に適用されるもの）、そして個人のもの（最後に適用され、優先されるもの）です。ドックはアプリに属するため、ERPNextのレールを配置してもFrappeのレールには影響しません。そしてレイヤーはユーザー単独ではなく、アプリとユーザーによってアドレス指定されます。行が同一であり、親がそれらが誰のものであるかを指定するため、3つすべてで同じ形状です。独自のテーブルでサイドバーを同じ方法でレイヤー化する`Custom Sidebar`を参照してください。
+One line on what this covers and when to use it.,対象と使いどころを 1 行で。
 One line: extra values show as +N,1行: 追加の値は+Nとして表示されます
 One of,いずれか
 "One ordered list holding both references to base items (`added` unset -- non-empty fields override, empty fields mean no opinion) and items this layer added (`added` set -- full items, rendered as they stand). Row order is the arrangement; base items not named here keep their base order and follow the ones that are, which is how a newly installed app's items still reach someone who has already reordered.",ベースアイテムへの参照（`added`が未設定の場合 - 空でないフィールドが上書きし、空のフィールドは意見なしを意味します）と、このレイヤーが追加したアイテム（`added`が設定されている場合 - 完全なアイテムとしてそのままレンダリングされます）の両方を含む順序付きリスト。行の順序が配置です。ここで指定されていないベースアイテムは、そのベース順序を維持し、指定されたアイテムの後に続きます。これは、新しくインストールされたアプリのアイテムが、すでに並べ替えを行ったユーザーにも届く仕組みです。
+"One per line (or comma separated). Each id needs a prefix, e.g. {0}.",1 行に 1 つ（またはカンマ区切り）。ID にはそれぞれ接頭辞が必要です（例：{0}）。
 One person only,1名のみ
+One short fact.,短い事実を 1 つ。
 "One short, self-contained fact.",1つの短い、自己完結型の事実。
 One {0} record,{0} 件のレコード
 Ongoing,進行中
@@ -20162,6 +20451,7 @@ Only existing assets,既存の資産のみ
 Only expired allocation can be cancelled,期限切れの割り当てのみキャンセルできます
 Only files up to {0} MB are supported for preview.,プレビューでサポートされているファイルは{0}MBまでです。
 Only for,～のみ
+Only for a proxy or a self-hosted server.,プロキシか自社運用のサーバーの場合のみ。
 Only if Creator,作成者のみ
 Only if the PDF is password protected,PDFがパスワードで保護されている場合のみ
 Only image and video files are allowed.,画像および動画ファイルのみ許可されています。
@@ -20188,11 +20478,13 @@ Only one {0} entry can be created against the Work Order {1},製造指示 {1} �
 Only own,自分のもののみ
 Only pending invitations can be resent,保留中の招待のみ再送信できます
 Only people who can edit this file can see its versions.,このファイルを編集できるユーザーのみがバージョンを表示できます。
+Only people you add,追加したユーザーのみ
 Only published articles customers can read can be pinned,顧客が閲覧できる公開済みの記事のみをピン留めできます
 Only records belonging to {0} will be deleted,{0}に属するレコードのみが削除されます
 Only reports of type Report Builder can be deleted,レポートビルダータイプのレポートのみ削除できます
 Only reports of type Report Builder can be edited,レポートビルダータイプのレポートのみ編集できます
 Only run when,条件付き実行
+"Only run when this is true, for example doc.status == ""Open"". A multi-line condition must set result to True or False.","この条件が真のときだけ実行します（例：doc.status == ""Open""）。複数行の条件では result に True か False を設定してください。"
 Only sales users can access WhatsApp features.,営業ユーザーのみがWhatsApp機能にアクセスできます。
 Only show Customer of these Customer Groups,これらの顧客グループの顧客のみを表示
 Only show Items from these Item Groups,これらの品目グループの品目のみを表示
@@ -20221,6 +20513,7 @@ Only the authors of this quiz can edit it.,このクイズの作成者のみが�
 Only the batch's instructors can change who teaches it.,バッチの担当講師のみが担当者を変更できます。
 Only the batch's instructors can schedule live classes.,バッチの担当講師のみがライブクラスをスケジュールできます。
 Only the job's poster can email an applicant.,求人情報の投稿者のみが応募者にメールを送信できます。
+Only the owner of this chat can send messages.,このチャットでメッセージを送れるのは所有者だけです。
 Only the owning company field may be used for {0},{0} には所有会社フィールドのみ使用できます
 Only the poll owner can close the poll,投票を締め切れるのは投票の作成者のみです
 Only to be used for Subcontracting Inward.,外注受入にのみ使用されます。
@@ -20237,6 +20530,7 @@ Only zip files are allowed,zipファイルのみ許可されています
 Only {0} Goals can be {1},{0}の目標のみ{1}にできます
 Only {0} Loyalty Points of Customer {1} are free. The other points are used in open Shopping Cart orders.,顧客 {1} のロイヤルティポイント {0} のみが利用可能です。他のポイントは未処理のショッピングカート注文で使用されています。
 Only {0} are supported,{0} のみがサポートされています。
+Only {0} can send messages in this chat.,このチャットでメッセージを送れるのは {0} だけです。
 Only {0} emailed reports are allowed per user.,ユーザーごとに{0}件のメールレポートのみが許可されています。
 Only {0} file is allowed.,{0}ファイルのみ許可されています。
 Only {0} {1} of {2} is pending in Work Order {3}.,製造指示 {3} では、{2} の {0} {1} のみが保留中です。
@@ -20379,6 +20673,7 @@ Open list item,リスト項目を開く
 Open live page,ライブページを開く
 Open navigation menu,ナビゲーションメニューを開く
 Open page analytics,ページアナリティクスを開く
+Open panel,パネルを開く
 Open purchase orders + material requests,未処理の発注書 + 資材要求
 Open reference document,参照ドキュメントを開く
 Open reply box,返信ボックスを開く
@@ -20387,11 +20682,13 @@ Open settings,設定を開く
 Open the,開く: 
 Open the Batch,バッチを開く
 Open the Course,コースを開く
+Open the Desk,デスクを開く
 Open the app dock,アプリドックを開く
 "Open the chapters below to choose a lesson, or add a new one.",以下の章を開いてレッスンを選択するか、新しいレッスンを追加してください。
 Open the link popover for the selected text.,選択したテキストのリンク入力ポップオーバーを開きます。
 "Open the search page. With the palette open, it carries the typed query along.",検索ページを開きます。パレットが開いている場合は、入力中の検索語を引き継ぎます。
 Open the settings dialog,設定ダイアログを開く
+Open the sign-in page,サインインのページを開く
 "Open this board in the new Kanban experience. When off, the classic Kanban is used. Same List / Kanban route either way.",このボードを新しいカンバンエクスペリエンスで開きます。オフの場合、従来のカンバンが使用されます。いずれの場合も同じリスト/カンバンルートです。
 Open to,対象:
 Open to Work,仕事探し中
@@ -20649,6 +20946,7 @@ Order Time,指示時刻
 Order Type,注文タイプ
 Order Type:,指示タイプ:
 Order Value,注文金額
+Order by,並べ替え
 "Order from the supplier. When the goods arrive, receive them and record the bill from the order itself. See [Purchase Order](https://docs.frappe.io/erpnext/user/manual/en/purchase-order).",仕入先からの注文です。商品が到着したら、それらを受け取り、注文自体から請求書を記録します。[発注書](https://docs.frappe.io/erpnext/user/manual/en/purchase-order)を参照してください。
 Order from your suppliers,仕入先からの注文
 Order lines received by their due date,期日までに受領された注文明細
@@ -20864,6 +21162,7 @@ Owned,所有
 "Owned by an app: exported to its module's folder -- or to the app's own folder when it has no module -- and re-imported by migrate. Set via the Mark as Standard action, not by hand -- a standard sidebar with no exported file is an orphan and gets deleted on the next migrate. Everything else belongs to this site, however it got here.",アプリが所有: そのモジュールのフォルダ、またはモジュールがない場合はアプリ自身のフォルダにエクスポートされ、migrateによって再インポートされます。「標準としてマーク」アクションで設定され、手動ではありません。エクスポートされたファイルがない標準サイドバーは孤立し、次回のmigrateで削除されます。それ以外のすべては、どのようにここに来たかに関わらず、このサイトに属します。
 "Owned by the app: exported to `<app>/dock/<app>/<app>.json` and re-imported by migrate. This is the app layer, and the layer the other two are laid over. Ordinarily set via the Export to App action rather than by hand, which is why it is writable only in developer mode -- a standard dock with no exported file is an orphan and gets deleted on the next migrate.",アプリが所有: `<app>/dock/<app>/<app>.json` にエクスポートされ、migrateによって再インポートされます。これはアプリレイヤーであり、他の2つのレイヤーが重ねられるレイヤーです。通常、「アプリにエクスポート」アクションで設定され、手動ではありません。そのため開発者モードでのみ書き込み可能です。エクスポートされたファイルがない標準ドックは孤立し、次回のmigrateで削除されます。
 Owner,所有者
+Owner (you),所有者（あなた）
 Ownership,所有権
 P&L Closing Balance,損益計算書期末残高
 PAN No,PAN
@@ -21309,7 +21608,10 @@ Paste a YouTube link,YouTubeのリンクを貼り付け
 "Paste a YouTube link, or upload a video file (MP4, WebM, or OGG) to show a preview on the course page.",YouTubeのリンクを貼り付けるか、ビデオファイル（MP4、WebM、またはOGG）をアップロードして、コースページにプレビューを表示します。
 Paste a key first,最初にキーを貼り付けてください
 Paste a link,リンクを貼り付け
+Paste the key,キーを貼り付け
 Paste the key first.,まずキーを貼り付けてください。
+Paste your API key,API キーを貼り付け
+Paste your key,キーを貼り付け
 Pasting a page!,ページを貼り付けています
 Pasting...,貼り付け中...
 Patch,パッチ
@@ -21849,6 +22151,7 @@ Pick a delivery time,配信時刻を選択
 Pick a field,フィールドを選択
 Pick a function type,関数タイプを選択
 Pick a lesson to edit,編集するレッスンを選択
+Pick a model,モデルを選択
 Pick a module,モジュールを選択
 Pick a page to edit,編集するページを選択
 Pick a record in the toolbar above to preview it.,上のツールバーでレコードを選択してプレビューしてください。
@@ -21859,11 +22162,13 @@ Pick a time in the future,将来の時刻を選択してください
 Pick a time in the future.,将来の時刻を選択してください。
 "Pick a wider date range, or share your page to start collecting data.",より広い日付範囲を選択するか、ページを共有してデータの収集を開始してください。
 Pick a {0},{0} を選択
+Pick a {0} model,{0} のモデルを選択
 Pick a {0} to preview...,プレビューする {0} を選択...
 Pick an action,アクションを選択
 Pick an action type,アクションタイプを選択
 Pick an event,イベントを選択
 Pick another title,別のタイトルを選択
+Pick answers,回答を選ぶ
 Pick at least one day.,少なくとも 1 つの曜日を選択してください。
 Pick at least one model,モデルを少なくとも1つ選択してください
 Pick color,色を選択
@@ -21871,8 +22176,11 @@ Pick columns,列を選択
 Pick date & time,日時を選択
 Pick how the copy should look.,コピーの外観を選択します。
 Pick initial trigger,初期トリガーを選択
+"Pick one of the provider's models, or type any other id. Without a provider, add its prefix: anthropic/claude-sonnet-4-6.",プロバイダーのモデルから選ぶか、ほかの ID を入力してください。プロバイダーがない場合は接頭辞を付けます（例：anthropic/claude-sonnet-4-6）。
+"Pick one, then add the models chats can use.",1 つ選んでから、チャットで使うモデルを追加してください。
 Pick something for it to open.,開くものを選択してください。
 Pick the finished good serial / batch each raw material went into. The Serial No and Batch Traceability report uses this mapping.,各原材料が投入された完成品のシリアル/バッチを選択してください。シリアル番号およびバッチトレーサビリティレポートはこのマッピングを使用します。
+Pick the model chats start with.,チャットの開始時に使うモデルを選びます。
 Pick when to be reminded about this message.,このメッセージのリマインド日時を選択してください。
 Pick {0},{0} を選択
 Picked Qty,ピッキング済数量
@@ -22668,6 +22976,7 @@ Please switch to a larger screen to edit,編集するにはより大きな画面
 Please take appropriate action at {0},{0} で適切なアクションを実行してください
 Please try again,もう一度お試しください
 Please try again in an hour.,1時間後にもう一度お試しください。
+Please try again.,もう一度お試しください。
 Please uncheck 'Show in Bucket View' to create Orders,注文を作成するには、「バケットビューに表示」のチェックを外してください
 Please understand that when you archive,次の点をご確認ください。アーカイブするチャンネル
 Please understand that when you make,次の点をご確認ください。チャンネル
@@ -22877,6 +23186,7 @@ Prepared report render failed,準備済みレポートのレンダリングに�
 Preparing PDF...,PDFを準備中...
 Preparing Report,Preparingレポート
 Preparing import...,インポートを準備中...
+Preparing {0},{0} を準備中
 Preparing…,準備中...
 Prepayment Charges,繰り上げ返済手数料
 Prescribed Procedures,処方された処置
@@ -22888,6 +23198,8 @@ Prescriptions,処方箋
 Presence of a fever (temp &gt; 38.5 °C/101.3 °F or sustained temp &gt; 38 °C/100.4 °F),発熱の有無 (体温 &gt; 38.5 °C/101.3 °F または持続的な体温 &gt; 38 °C/100.4 °F)
 Present,出席
 Present Records,出席記録
+Preset deleted,プリセットを削除しました
+Preset saved,プリセットを保存しました
 Presets,プリセット
 President,社長
 Press Alt Key to trigger additional shortcuts in Menu and Sidebar,Altキーを押して、メニューとサイドバーで追加のショートカットをトリガーします
@@ -23346,6 +23658,7 @@ Project master.,プロジェクトマスター。
 Project will be accessible on the website to these users,このプロジェクトはこれらのユーザーにウェブサイト上でアクセス可能になります
 Project wise Stock Tracking,プロジェクト別在庫追跡
 Project {0} is only {1} complete. Complete or cancel its tasks first.,プロジェクト {0} は {1} しか完了していません。まずそのタスクを完了またはキャンセルしてください。
+Project · {0},プロジェクト · {0}
 Project-wise data is not available for Quotation,見積書にはプロジェクト別データが利用できません
 Projected,予測
 Projected On Hand,予測手持在庫
@@ -23369,6 +23682,7 @@ Promotional Scheme Product Discount,プロモーション製品値引き
 Prompt,プロンプト
 Prompt Qty,プロンプト数量
 Prompt Template,プロンプトテンプレート
+Prompt template,プロンプトのテンプレート
 Properties,プロパティ
 "Properties of the linked Item, you may further configure Batch Number and Expiry, Serial Number, Shelf Life etc. in the Item master",リンクされた品目のプロパティ。品目マスターで、バッチ番号と有効期限、シリアル番号、貯蔵寿命などをさらに設定できます。
 Property,プロパティ
@@ -23408,6 +23722,8 @@ Provide Email Address registered in company,会社に登録されているメー
 Provident Fund Deductions,確定拠出年金控除
 Provider,プロバイダ
 Provider Name,プロバイダ名
+Providers,プロバイダー
+Providers and their models.,プロバイダーとそのモデル。
 Providing,提供中
 Provision Rate,引当率
 Provisional Account,仮
@@ -23590,6 +23906,7 @@ Putaway Rule already exists for Item {0} in Warehouse {1}.,倉庫 {1} の品目 
 Python expression evaluated on the server. Use doc.fieldname for the row and parent.fieldname for the parent document. When it evaluates to true the dimension becomes mandatory. Example: doc.t_warehouse and doc.qty > 0,サーバーで評価されるPython式。行にはdoc.fieldnameを、親ドキュメントにはparent.fieldnameを使用します。trueと評価された場合、ディメンションは必須になります。例: doc.t_warehouse and doc.qty > 0
 Python source. Must define a top-level <code>main</code> function. Executed in a server-script sandbox. Requires server scripts to be enabled in the bench configuration.,Pythonソース。トップレベルの<code>main</code>関数を定義する必要があります。サーバスクリプトサンドボックスで実行されます。ベンチ設定でサーバスクリプトが有効になっている必要があります。
 "Python, evaluated against doc, target and context.",Python。doc、target、contextに対して評価されます。
+"Python, with the logic in a main() function.",Python。処理は main() 関数に書きます。
 Q1,第1四半期
 Q2,第2四半期
 Q3,第3四半期
@@ -23783,6 +24100,7 @@ Quick filters updated successfully,クイックフィルターが正常に更新
 Quick links,クイックリンク
 Quick reactions,クイックリアクション
 Quick reactions and composer preferences,クイックリアクションと入力欄の設定
+Quick reasoning,手短に推論
 Quickly import {0}s?,{0} をまとめてインポートしますか？
 Quiet Hours,通知を控える時間
 Quiet Hours Nudge,通知を控える時間の案内
@@ -23848,8 +24166,13 @@ Raise the limit or choose a smaller plan to end your trial.,制限を引き上�
 Raised By,起票者
 Raised By (Email),起票者 (メール)
 Raised By Username,起票者ユーザー名
+Ran code,コードを実行しました
+Ran commands,コマンドを実行しました
+Ran document actions,ドキュメントの操作を実行しました
 Ran in {0}s,{0}秒で実行されました
+Ran reports,レポートを実行しました
 Ran script,スクリプトを実行しました
+Ran sub-agents,サブエージェントを実行しました
 Random,ランダム
 Randomize the order of questions for each attempt.,試行ごとに問題の順序をランダム化する。
 Range,範囲
@@ -24007,6 +24330,7 @@ Re-allocate Leaves,休暇の再割り当て
 Re-check filters and condition in the worker before executing.,実行前にワーカー内のフィルターと条件を再確認してください。
 Re-enrich this record?,このレコードのエンリッチメントを再実行しますか？
 Re-extracting,再抽出中
+Re-import server extensions,サーバーの拡張機能を読み込み直す
 Re-ingestion started,再取り込みが開始されました
 Re-open,再オープン
 Re-order Level,再発注レベル
@@ -24024,6 +24348,8 @@ Reaction Escaped,リアクション（エスケープ済み）
 Reactions,リアクション
 Reactions are only supported on ticket comments,リアクションはチケットのコメントでのみサポートされます
 Read,読み取り
+Read APIs,API を読み込みました
+Read DocType meta,DocType の定義を読み込みました
 Read Only,読み取り専用
 Read Only Depends On,読み取り専用の依存関係
 Read Only Depends On (JS),読み取り専用の依存関係 (JS)
@@ -24032,13 +24358,17 @@ Read Through the REST API,REST API で読み取る
 Read by,既読
 Read by Recipient,受信者による既読
 Read by Recipient On,受信者による既読日時
+Read files,ファイルを読み込みました
 Read from the coupon above every time this is saved.,これが保存されるたびに、上記のクーポンから読み取ります。
 Read mode,読み取りモード
+Read pages,ページを読み込みました
 Read receipts,既読表示
 Read receipts are not available for anonymous polls.,匿名の投票では既読情報を利用できません。
+Read records,レコードを読み込みました
 Read the docs,ドキュメントを読む
 Read the documentation to know more,詳細についてはドキュメントをお読みください
 Read the migration guide,移行ガイドを読む
+Read the screen,画面を読み取りました
 Read-Only queries are allowed,読み取り専用クエリが許可されています
 Read-only,読み取り専用
 Read-only if,読み取り専用条件
@@ -24055,14 +24385,21 @@ Reading 6,測定値 6
 Reading 7,測定値 7
 Reading 8,測定値 8
 Reading 9,測定値 9
+Reading DocType meta,DocType の定義を読み込み中
 Reading Google Sheet,Googleシートを読み込み中
 Reading Value,読取値金額
+Reading an API,API を読み込み中
+Reading file,ファイルを読み込み中
+Reading page,ページを読み込み中
 Reading passwords is not allowed,パスワードの読み取りは許可されていません
+Reading records,レコードを読み込み中
+Reading screen,画面を読み取り中
 Reading time,読取時間
 Reading {0},{0} を読み込み中
 Readings,測定値
 Readme,リードミー
 Ready,準備完了
+Ready to use,使用できます
 Real Estate,不動産
 Real-time Sync,リアルタイム同期
 Realtime (SocketIO),リアルタイム (SocketIO)
@@ -24090,6 +24427,7 @@ Reassign the maintenance tasks of {0} before removing them from the team.,{0} �
 Rebuild,再構築
 Rebuild Bins,ビンを再構築
 Rebuild Tree,ツリーの再構築
+Rebuild started,再構築を開始しました
 Rebuilding BTree for period ...,期間のBTreeを再構築中...
 Rebuilding of tree is not supported for {},{} のツリーの再構築はサポートされていません
 Rebuilds the ledger entries of transactions that were posted wrongly.,誤って転記された取引の元帳入力が再構築されます。
@@ -24159,6 +24497,7 @@ Recent Shift Requests,最近のシフト申請
 Recent Tickets,最近のチケット
 Recent Transactions,最近の取引
 Recent activity,最近のアクティビティ
+Recent chats,最近のチャット
 Recent years are easy to guess.,最近の年は推測しやすいです。
 Recently used,最近使用したもの
 Recently viewed,最近閲覧したアイテム
@@ -24396,6 +24735,8 @@ Refresh Stored Tables,保存されたテーブルを更新
 Refresh Tables,テーブルを更新
 Refresh Token,リフレッシュトークン
 Refresh Token Expires At,リフレッシュトークン有効期限
+Refresh models,モデルを更新
+Refresh providers,プロバイダーを更新
 Refresh session,セッションを更新
 Refresh to see changes,変更を表示するには更新してください
 Refreshing,更新中
@@ -24443,6 +24784,7 @@ Reject Call,通話を拒否
 Reject Change Request,変更リクエストを却下
 Reject Employee Referral,従業員紹介を却下
 Reject review,レビューを却下
+Reject to connect your own provider instead.,自社のプロバイダーを接続する場合は、拒否してください。
 Rejected,却下 
 Rejected Amount,却下金額
 Rejected At,却下日時
@@ -24502,6 +24844,7 @@ Reload Columns,列を再読み込み
 Reload List,再読み込みリスト
 Reload Report,再読み込みレポート
 Reload Tree,ツリーを再読み込み
+Reload extensions,拡張機能を再読み込み
 Reload latest,最新を再読み込み
 Reload latest before merging,マージする前に最新を再読み込み
 Reload latest before submitting,提出する前に最新を再読み込み
@@ -24570,6 +24913,7 @@ Remove all customizations?,すべてのカスタマイズを削除しますか�
 Remove all fields in the column,列内のすべてのフィールドを削除
 Remove and move columns to {0} section,列を削除して {0} セクションに移動
 Remove answer {0},回答 {0} を削除
+Remove attachment,添付を外す
 Remove blocked link,ブロック済みリンクを削除
 Remove break,休憩の削除
 Remove column,列を削除
@@ -24588,6 +24932,7 @@ Remove from BOM,部品表から削除
 Remove from Group,グループから削除
 Remove from channel,チャンネルから外す
 Remove from organization,組織から削除
+Remove from queue,キューから外す
 Remove header,ヘッダーを削除
 Remove if Zero Valued,ゼロ値の場合削除
 Remove image,画像の削除
@@ -24603,7 +24948,9 @@ Remove parent,親の削除
 Remove photo,写真を削除
 Remove primary,プライマリーの削除
 Remove quiz,クイズを削除
+Remove quote,引用を外す
 Remove recipient,受信者を外す
+Remove reference,参照を外す
 Remove row,行の削除
 Remove row {0},行 {0} を削除
 Remove section,セクションを削除
@@ -24625,9 +24972,11 @@ Remove {0} from the hierarchy. What should happen to their direct reports?,階�
 Remove {0} from this role?,このロールから {0} を削除しますか？
 Remove {0} from {1}?,{1} から {0} を削除しますか？
 Remove {0} members,{0} 人のメンバーを削除
+Remove {0}'s access,{0} のアクセスを外す
 Removed,削除済
 Removed Icons,削除済みアイコン
 Removed Roles,削除されたロール
+Removed from agent memory.,エージェントのメモリから削除しました。
 Removed from global search,グローバル検索から削除されました
 Removed from hierarchy.,階層から削除されました。
 Removed items with no change in quantity or value.,数量または価値に変化のない品目を削除しました。
@@ -24648,13 +24997,16 @@ Rename Tool,名前変更ツール
 Rename Tool: {0} of {1} {2} rows could not be renamed,名前変更ツール: {1} {2} 行のうち {0} 行の名前を変更できませんでした
 Rename Workspace,ワークスペース名を変更
 Rename calendar,カレンダー名を変更
+Rename chat,チャットの名前を変更
 Rename group,グループ名を変更
 Rename jobs for doctype {0} have been enqueued.,DocType {0} の名前変更ジョブがキューに追加されました。
 Rename jobs for doctype {0} have not been enqueued.,DocType {0} の名前変更ジョブはキューに追加されていません。
 Rename team,チーム名の変更
 Rename the alias {0}: it is the full name of a table the query reads,エイリアス {0} の名前を変更してください: クエリが読み取るテーブルのフルネームです
 Rename view,ビュー名の変更
+Rename workspace,ワークスペースの名前を変更
 Rename {0},{0}の名前変更
+Renamed,名前を変更しました
 "Renamed files and replaced code in controllers, please check!",ファイル名を変更し、コントローラー内のコードを置換しました。確認してください！
 Renaming,名前を変更中
 "Renaming it is only allowed via parent company {0}, to avoid mismatch.",不一致を避けるため、親会社 {0} 経由でのみ名前変更が許可されています。
@@ -24728,9 +25080,11 @@ Replace Component,コンポーネントを置換
 Replace Next,次を置換
 Replace With,置換後の文字列
 "Replace a BOM everywhere it is used, or update the cost of all BOMs.",部品表が使用されているすべての場所で部品表を置き換えるか、すべての部品表のコストを更新します。
+Replace file,ファイルを差し替え
 Replace filter,フィルターの置換
 Replace image,画像の置換
 Replace saved reply,定型文の置換
+Replace the default prompt,既定のプロンプトを置き換える
 "Replace the message body with a placeholder once the email has been sent, so that sensitive content like password reset links is not retained in the queue.",メール送信後、メッセージ本文をプレースホルダーに置き換えることで、パスワードリセットリンクなどの機密性の高いコンテンツがキューに残らないようにします。
 Replace with an icon...,アイコンに置き換える...
 Replace with...,置換...
@@ -24739,6 +25093,7 @@ Replaced,置換済
 Replaced in {0},{0} で置換されました
 Replaced in {0} block,{0} ブロックで置換されました
 Replaced in {0} blocks,{0} ブロックで置換されました
+Replaces prompt,プロンプトを置き換える
 Replicate,複製
 Replicate Role,ロールを複製
 Replicating Role...,ロールを複製中...
@@ -24761,6 +25116,7 @@ Reply and send from the CRM,CRMから返信および送信
 Reply cannot be empty.,返信を空にすることはできません。
 Reply from agent,担当者からの返信
 Reply from contact,お客様からの返信
+Reply in short sentences. Prefer Python over shell scripts.,短い文で答える。シェルスクリプトより Python を使う。
 Reply on a ticket,チケットへの返信
 Reply-To Addresses,返信先アドレス
 Reply-To Addresses still include {0}. Change it to {1} as well?,返信先アドレスにはまだ{0}が含まれています。これも{1}に変更しますか？
@@ -24908,6 +25264,7 @@ Request a Leave,休暇を申請
 Request a Shift,シフトを申請
 Request an Advance,前払いを申請
 Request changes,変更をリクエスト
+Request failed,リクエストに失敗しました
 Request for,依頼
 Request for Account Deletion,アカウント削除のリクエスト
 Request for Information,依頼情報
@@ -24966,6 +25323,7 @@ Requires address,住所が必要です
 "Requires any valid fdn path. i.e. ou=groups,dc=example,dc=com","有効なfdnパスが必要です。例: ou=groups,dc=example,dc=com"
 "Requires any valid fdn path. i.e. ou=users,dc=example,dc=com","有効なfdnパスが必要です。例: ou=users,dc=example,dc=com"
 Requires approval for transactions above a limit.,制限を超える取引には承認が必要です。
+Requires confirmation,確認が必要
 Res: {0},結果: {0}
 Reschedule,再スケジュール
 Reschedule Appointment,予約の再スケジュール
@@ -25240,6 +25598,7 @@ Retry Successful,再試行成功
 Retry Sync,同期を再試行
 Retry upload,アップロードを再試行
 Retry uploading {0},{0} のアップロードを再試行
+Retry {0},{0} を再試行
 Retrying,再試行中
 Retrying allocations,割り当てを再試行中
 Retrying {0},{0} を再試行中
@@ -25275,6 +25634,7 @@ Returned by Customer,顧客から返品済
 Returned exchange rate must be a positive finite number.,返された為替レートは正の有限数である必要があります。
 Returned to Customer,顧客に返品済
 Returns,返品
+Reusable instructions the agent can load.,エージェントが読み込める、使い回しのきく手順。
 Reuse email templates when emailing {0}.,{0}にメールを送信する際にメールテンプレートを再利用します。
 Reuse it as a template,テンプレートとして再利用する
 Reused Deal {0},再利用された商談 {0}
@@ -25327,7 +25687,10 @@ Revoke Invite,招待の取り消し
 Revoke Manager Access,マネージャーアクセスの取り消し
 Revoked,失効済
 Rewards customers with points they can spend on later purchases.,顧客にポイントを付与し、後の購入で利用できるようにします。
+Rewind,巻き戻す
 Rewind target must be a whole number.,巻き戻しターゲットは整数である必要があります。
+Rewind to this message,このメッセージまで巻き戻す
+Rewind to this message?,このメッセージまで巻き戻しますか？
 Rgt,右
 Rich Text,リッチテキスト
 "Rich rows: avatar, description, badge, disabled",リッチ行: アバター、説明、バッジ、無効
@@ -26029,12 +26392,17 @@ Run a manual bi-directional sync between ERPNext Items and CRM Products.,ERPNext
 Run a manual synchronization to pull the latest Items from ERPNext.,手動同期を実行して、ERPNextから最新の品目を取得します。
 Run action,アクションを実行
 Run against,に対して実行
+Run an agent when a document changes or on a schedule.,ドキュメントの変更時や、決まった日時にエージェントを実行します。
 Run an initial sync to reconcile existing records. New ones update automatically.,既存のレコードを照合するために初期同期を実行します。新しいレコードは自動的に更新されます。
+Run as,実行ユーザー
 Run before or after a date stored on the record.,レコードに保存されている日付の前または後に実行します。
 Run code,コードを実行
 "Run each call in a background job, so a slow tool doesn't hold a web worker.",各呼び出しをバックグラウンドジョブで実行し、遅いツールがウェブワーカーを占有しないようにします。
+Run failed,実行に失敗しました
 Run in Background,バックグラウンドで実行
+Run in background,バックグラウンドで実行
 Run is required.,実行は必須です。
+"Run it in a background job, for slow tools.",時間のかかるツール向けに、バックグラウンドのジョブで実行します。
 Run on a repeating schedule you define with cron.,cronで定義した繰り返しスケジュールで実行します。
 Run on new transactions,新規取引で実行
 Run only when someone starts it from a record.,誰かがレコードから開始したときにのみ実行します。
@@ -26043,15 +26411,22 @@ Run rules automatically,ルールを自動的に実行
 Run rules on unreconciled transactions that haven't been evaluated yet,まだ評価されていない未照合の取引に対してルールを実行
 Run scheduled jobs only if checked,チェックされている場合のみスケジュールされたジョブを実行
 "Run the agent as this user, so its tools act with a defined, least-privilege permission scope. Defaults to the trigger's owner when empty; only System Managers can pick another user. Prefer a purpose-scoped service user over a full administrator.",このユーザーとしてエージェントを実行し、そのツールが定義された最小権限の範囲で動作するようにします。空の場合、トリガーの所有者にデフォルト設定されます。システムマネージャーのみが別のユーザーを選択できます。完全な管理者よりも、目的別にスコープされたサービスユーザーを推奨します。
+Run this command?,このコマンドを実行しますか？
 Run when the app raises a named event you pick.,アプリが選択した名前付きイベントを発生させたときに実行します。
 Run your code to check the test cases,テストケースを確認するためにコードを実行してください
 Run {0},{0} を実行
 Run {0} of {1},{0} / {1} を実行
 Running,実行中
+Running code,コードを実行中
+Running command,コマンドを実行中
+Running document actions,ドキュメントの操作を実行中
+Running report,レポートを実行中
 Running your code…,コードを実行中…
+Running {0},{0} を実行中
 Running...,実行中...
 Running…,実行中…
 Runs,実行
+Runs everything without asking.,確認せずにすべて実行します。
 "Runs on the knowledge base pages only, for every reader, including visitors who are not signed in when the knowledge base is public.",ナレッジベースが公開されている場合、サインインしていないビジターを含むすべてのリーダーに対して、ナレッジベースページでのみ実行されます。
 Runtime in Minutes,実行時間 (分)
 Runtime in Seconds,実行時間 (秒)
@@ -26381,6 +26756,8 @@ Saturday,土曜日
 Save,保存
 Save & Apply,保存して適用
 Save & Apply Print Format,印刷フォーマットを保存して適用
+Save (⌘S),保存（⌘S）
+Save API key,API キーを保存
 Save Anyway,とにかく保存
 Save As,名前を付けて保存
 Save Changes,変更を保存
@@ -26411,6 +26788,7 @@ Save commonly used instructions as templates for your bots.,よく使う指示�
 Save current version,現在のバージョンを保存
 Save failed,保存に失敗しました
 Save filters,フィルターを保存
+Save first,先に保存してください
 Save name,名前を保存
 Save on Completion,完了時に保存
 Save or discard your other changes to this customer first.,まず、この顧客に対する他の変更を保存または破棄してください。
@@ -26447,11 +26825,18 @@ Saved Replies,定型文
 Saved Reports,保存済みレポート
 Saved Snippets,保存済みスニペット
 Saved Views,保存されたビュー
+Saved a password,パスワードを保存しました
+Saved as {0},{0} として保存しました
+Saved memory,メモリに保存しました
 Saved replies,定型文
 Saved reply deleted successfully.,定型文が正常に削除されました。
 Saved reply duplicated successfully.,定型文が正常に複製されました。
 Saved reply saved successfully.,定型文が正常に保存されました。
 Saved reply updated successfully.,定型文が正常に更新されました。
+Saved setups for new chats. Pick the one to use.,新しいチャット用に保存した設定。使うものを選んでください。
+Saved straight into the field. The assistant and this chat never see it.,項目に直接保存されます。アシスタントとこのチャットからは見えません。
+Saved to agent memory for everyone.,全員向けのエージェントのメモリに保存しました。
+Saved to your memory: the assistant uses it in your chats.,あなたのメモリに保存しました。あなたのチャットで使われます。
 Saved versions,保存済みバージョン
 "Saved, leave blank to keep it",保存済み、保持する場合は空白のままにします
 Saved. This format can't be previewed here.,保存されました。この形式はここではプレビューできません。
@@ -26459,6 +26844,8 @@ Saved. This format can't be previewed here.,保存されました。この形式
 Saving,保存中
 Saving Changes...,変更を保存中...
 Saving Customization...,カスタマイズを保存中...
+Saving a password,パスワードを保存中
+Saving memory,メモリに保存中
 Saving template,テンプレートを保存中
 Saving this will export this document as well as the steps linked here as json.,これを保存すると、このドキュメントとここにリンクされている手順がJSONとしてエクスポートされます。
 Saving your language and region,言語と地域を保存中
@@ -26614,11 +27001,13 @@ Scripting,スクリプト
 Scripting / Style,スクリプト / スタイル
 Scripts,スクリプト
 Scroll,スクロール
+Scroll to bottom,一番下へスクロール
 Search,検索
 Search (Google),検索 (Google)
 Search 143 items...,143項目を検索...
 Search 412 accounts...,412アカウントを検索...
 Search API Key,検索APIキー
+Search API key,検索 API のキー
 Search APIs,APIを検索
 Search Bar,検索バー
 Search Block,ブロックを検索
@@ -26639,6 +27028,7 @@ Search User,ユーザーを検索
 Search account...,勘定科目を検索...
 Search accounts,勘定科目を検索
 Search agents...,担当者を検索...
+Search agents…,エージェントを検索…
 Search and pick a document,ドキュメントを検索して選択
 Search and pick an option to filter results,検索して選択し、結果を絞り込みます
 Search anywhere,どこからでも検索
@@ -26668,6 +27058,8 @@ Search category must be text.,検索カテゴリはテキストである必要�
 Search channels,チャンネルを検索
 Search channels and people,チャンネルとユーザーを検索
 "Search channels, people and messages, or run a command.",チャンネル、ユーザー、メッセージを検索するか、コマンドを実行します。
+Search chats,チャットを検索
+Search chats…,チャットを検索…
 Search commands,コマンドを検索
 Search commands for {0},{0} のコマンドを検索
 Search commands...,コマンドを検索...
@@ -26687,6 +27079,7 @@ Search fields updated.,検索フィールドが更新されました。
 Search fields...,フィールドを検索...
 Search fields…,フィールドを検索...
 Search fieldtypes...,フィールドタイプを検索...
+Search files,ファイルを検索
 Search for Jobs,求人を検索
 Search for a user and start a conversation.,ユーザーを検索して会話を始めましょう。
 Search for an icon,アイコンを検索
@@ -26711,12 +27104,15 @@ Search is temporarily unavailable. Please try again later.,検索は一時的に
 Search is turned off for you,検索はあなたに対してオフになっています
 Search jobs,求人を検索
 Search members,メンバーを検索
+Search models…,モデルを検索…
 Search navigation,ナビゲーションを検索
 Search nodes\u2026,ノードを検索…
 Search or create tags,タグを検索または作成
 Search or type a command,検索またはコマンドを入力
+Search or type a model id,モデル ID を検索または入力
 Search pages...,ページを検索...
 Search people...,ユーザーを検索...
+Search presets…,プリセットを検索…
 Search properties,プロパティを検索
 Search properties...,プロパティを検索...
 Search query must be at least 2 characters,検索クエリは2文字以上である必要があります
@@ -26731,6 +27127,7 @@ Search results for,検索結果
 Search role to add,追加するロールを検索
 Search saved messages,保存済みメッセージを検索
 Search settings...,設定を検索...
+Search skills…,スキルを検索…
 Search spaces...,スペースを検索...
 Search students,生徒を検索
 Search team members,チームメンバーを検索
@@ -26753,8 +27150,18 @@ Search your blocks,自分のブロックを検索
 Search {0}...,{0}を検索...
 Search...,検索...
 "Searchable multi-select (search in the header, a count in the footer)",検索可能な複数選択 (ヘッダーで検索、フッターにカウント)
+Searched attachments,添付ファイルを検索しました
+Searched code,コードを検索しました
 Searched for:,検索キーワード:
+Searched knowledge,ナレッジを検索しました
+Searched the docs,ドキュメントを検索しました
+Searched the web,ウェブを検索しました
 Searching ...,検索中...
+Searching attachments,添付ファイルを検索中
+Searching code,コードを検索中
+Searching knowledge,ナレッジを検索中
+Searching the docs,ドキュメントを検索中
+Searching the web,ウェブを検索中
 Searching...,検索中...
 Searching…,検索中…
 Search…,検索…
@@ -26997,6 +27404,7 @@ Select a Value,値を選択
 Select a bank account to reconcile,照合する銀行口座を選択
 Select a block to edit properties,プロパティを編集するブロックを選択してください
 Select a category,カテゴリを選択
+Select a changed file to review its diff,変更されたファイルを選ぶと差分を確認できます
 Select a channel,チャンネルを選択
 Select a channel type,チャンネルの種類を選択
 Select a collection,コレクションを選択
@@ -27008,6 +27416,7 @@ Select a document,ドキュメントを選択
 Select a field,フィールドを選択
 Select a field to edit its properties.,プロパティを編集するフィールドを選択してください。
 Select a file to preview it,プレビューするファイルを選択してください
+Select a file to view or edit it,ファイルを選ぶと表示・編集できます
 Select a function type from the dropdown above.,上のドロップダウンから関数タイプを選択してください。
 Select a group,グループを選択
 Select a group {0} first.,まずグループ{0}を選択してください。
@@ -27191,6 +27600,7 @@ Selected students,選択した生徒
 Selected {0} does not contain the Item Code {1},選択された {0} には品目コード {1} が含まれていません。
 Selection,選択
 Selections,選択内容
+Select…,選択…
 Self Appraisal,自己人事評価
 Self Appraisal Pending: {0},自己人事評価保留中: {0}
 Self Appraisal Score,自己人事評価スコア
@@ -27301,6 +27711,7 @@ Send feedback to the author,作者にフィードバックを送信
 Send feedback when,フィードバックを送信するタイミング
 Send invite,招待を送信
 Send invites,招待を送信
+Send it now,今すぐ送信
 Send login link,ログインリンクを送信
 Send materials for Job Card {0} to the supplier from its Subcontracting Order.,ジョブカード {0} の資材を、その外注指示から仕入先に送付します。
 Send me a copy,コピーを送信
@@ -27514,6 +27925,7 @@ Server Scripts are disabled. Enable them from the bench configuration.,サーバ
 Server Scripts are disabled. Please enable server scripts from bench configuration.,サーバースクリプトは無効になっています。ベンチ設定からサーバースクリプトを有効にしてください。
 Server Scripts feature is not available on this site.,サーバースクリプト機能はこのサイトでは利用できません。
 Server Tool,サーバーツール
+Server URL,サーバーの URL
 Server error during upload. The file might be corrupted.,アップロード中にサーバーエラーが発生しました。ファイルが破損している可能性があります。
 Server failed to process this request because of a concurrent conflicting request. Please try again.,同時実行の競合するリクエストのため、サーバーはこのリクエストの処理に失敗しました。もう一度お試しください。
 Server is busy. Please try again in a few seconds.,サーバーがビジー状態です。数秒後にもう一度お試しください。
@@ -27594,6 +28006,7 @@ Session End Time,セッション終了時刻
 Session Expired,セッションの有効期限切れ
 Session Expiry (idle timeout),セッションの有効期限 (アイドルタイムアウト)
 Session Expiry must be in format {0},セッションの有効期限は{0}の形式である必要があります
+Session Retention Days can be at most {0}.,セッションの保存日数は最大 {0} 日です。
 Session Start Time,セッション開始時刻
 Session User,セッションユーザー
 Session is required.,セッションは必須です。
@@ -27811,6 +28224,7 @@ Set the name of your brand. Appears in the left sidebar.,ブランド名を設�
 	""route"": [""query-report"", ""Permitted Documents For User""]
 }</code></pre>"
 Set the properties that should be updated in the Employee master on promotion submission,昇進提出時に従業員マスターで更新されるべきプロパティを設定
+Set the reasoning effort,推論の深さを設定
 Set the status manually.,ステータスを手動で設定します。
 Set the status to {0} if required.,必要に応じてステータスを {0} に設定します。
 Set this if the customer is a Public Administration company.,顧客が公共機関である場合にこれを設定します。
@@ -27943,6 +28357,7 @@ Share Type,株式の種類
 Share With,共有先
 Share anonymous usage data to help improve Helpdesk,Helpdeskの改善に役立てるため、匿名化された利用データを共有する
 Share balances can only be changed through Share Transfer,株式残高は株式振替によってのみ変更できます
+Share chat,チャットを共有
 Share feedback,フィードバックを共有
 Share on,共有先
 "Share openings with the people who learn on your site, from internships to full-time roles.",インターンシップからフルタイムの役割まで、サイトで学習している人々と求人を共有します。
@@ -27964,6 +28379,7 @@ Shared with everyone,全員と共有
 Shared with the following Users with Read access:{0},以下の読み取りアクセス権を持つユーザーと共有されています:{0}
 Shared {0},{0} が共有
 Shareholder,株主
+"Sharing ""{0}""",「{0}」を共有中
 Sharing Parameter,分担パラメータ
 Shelf Life In Days,有効日数
 Shelf Life in Days,日数での賞味期限
@@ -28197,6 +28613,7 @@ Show all activity,すべてのアクティビティを表示
 Show all filters,すべてのフィルターを表示
 Show all records,すべてのレコードを表示
 "Show all records, not only the ones the user created.",ユーザーが作成したものだけでなく、すべてのレコードを表示します。
+Show all {0} files,{0} 個のファイルをすべて表示
 Show an auto-generated table of contents on wiki pages,wikiページに自動生成された目次を表示する
 Show as cc,CCとして表示
 Show attachments,添付ファイルを表示
@@ -28206,6 +28623,7 @@ Show barcode field in stock transactions,在庫取引でバーコードフィー
 Show camera,カメラを表示
 Show changes only,変更のみを表示
 Show channels that I have joined,参加しているチャンネルを表示
+Show code,コードを表示
 Show column when,列を表示する条件
 Show custom icon,カスタムアイコンを表示
 Show dashboard,ダッシュボードを表示
@@ -28213,8 +28631,10 @@ Show day view in timetable,時間割で日表示を表示
 Show desktop and in-app notifications for activity on your account.,アカウントのアクティビティに関するデスクトップ通知とアプリ内通知を表示します。
 Show details,詳細を表示
 "Show document tags on cards (left of footer date), using the standard colored tag style.",標準の色付きタグスタイルを使用して、カードにドキュメントタグを表示します (フッター日付の左側)。
+Show each step separately,各ステップを分けて表示
 Show end users a different view,エンドユーザーに異なるビューを表示する
 Show error details,エラーの詳細を表示
+Show files,ファイルを表示
 Show footer on login,ログイン時にフッターを表示
 Show full form instead of a quick entry modal,クイック入力モーダルの代わりに完全なフォームを表示
 Show if a user is on leave,ユーザーが休暇中かどうかを表示
@@ -28280,6 +28700,7 @@ Show with upcoming revenue/expense,今後の収益/費用とともに表示
 Show zero values,ゼロ値を表示
 Show {0},{0}を表示
 Show {0} more,さらに {0} 件表示
+Show {0} more ({1} remaining),さらに {0} 件を表示（残り {1} 件）
 Showing,表示中
 Showing all {0} rows,全{0}行を表示中
 Showing first {0} rows of {1},{1}件中最初の{0}行を表示中
@@ -28359,6 +28780,7 @@ Signed By (Company),署名者 (会社)
 Signed On,署名日
 Signed Up,サインアップ済
 "Signed file {0} is not supported, import the XML file instead",署名済みファイル {0} はサポートされていません。代わりにXMLファイルをインポートしてください。
+Signed in as,ログイン中のユーザー
 Signee,署名者
 Signee (Company),署名者 (会社)
 Signee Details,署名者の詳細
@@ -28430,6 +28852,9 @@ Skill Assessment,スキル評価
 Skill Details,スキルの詳細
 Skill Name,Skill名
 Skill Unavailable,スキルが利用できません
+Skill deleted,スキルを削除しました
+Skill management is turned off by this daemon's policy.,このデーモンの設定で、スキルの管理は無効になっています。
+Skill saved,スキルを保存しました
 Skill {0} has no file {1}.,スキル{0}にはファイル{1}がありません。
 Skill {0} has no files.,スキル{0}にはファイルがありません。
 Skills,スキル
@@ -28635,10 +29060,13 @@ Source enabled successfully,ソースが有効化されました
 Source is required.,ソースは必須です。
 Source of Funds (Liabilities),資金源 (負債)
 Source ticket does not exist,ソースチケットが存在しません
+Source type,ソースの種類
 Source warehouse is mandatory for row {0},行 {0} のソース倉庫は必須です
 Source warehouse required for stock item {0},在庫品目 {0} にはソース倉庫が必須です
 Sourced by Supplier,仕入先から調達
+Sources,ソース
 Sources Processing,ソース処理
+Sources agents can search.,エージェントが検索できる情報源。
 South Africa VAT Account,南アフリカVAT勘定科目
 South Africa VAT Settings,南アフリカVAT設定
 Space,スペース
@@ -28782,6 +29210,7 @@ Standard list layout {0} already exists with a similar name,標準リストレ�
 Standard list layouts can only be changed in developer mode,標準リストレイアウトは開発者モードでのみ変更できます
 Standard list layouts can only be deleted in developer mode,標準リストレイアウトは開発者モードでのみ削除できます
 Standard maps are shipped with an app and can only be changed in Developer Mode. Leave unchecked for user-created (custom) maps.,標準マップはアプリに同梱されており、開発者モードでのみ変更できます。ユーザーが作成した (カスタム) マップの場合はチェックを外してください。
+Standard preset,標準のプリセット
 Standard print formats can only be converted in developer mode,標準印刷フォーマットは開発者モードでのみ変換できます
 Standard print formats can only be restored in developer mode,標準印刷フォーマットは開発者モードでのみ復元できます
 Standard rated supplies in {0},{0} における標準税率供給
@@ -28821,7 +29250,9 @@ Start Timer,タイマー開始
 Start URL,開始URL
 Start Year,開始年
 Start Year and End Year are mandatory,開始年終了年
+Start a chat in a folder to see its skills.,フォルダーでチャットを始めると、そのスキルが表示されます。
 Start a conversation now!,今すぐ会話を開始しましょう！
+Start a fresh conversation,新しい会話を始める
 Start a new discussion,新しいディスカッションを開始
 Start a new line,改行
 Start a new line without sending.,送信せずに改行します。
@@ -28882,6 +29313,7 @@ Starting location from left edge,左端からの開始位置
 Starting position from top edge,上端からの開始位置
 Starting the SLA clocks…,SLAクロックを開始しています…
 Starting...,開始中...
+Starting…,開始中…
 Starts With,で始まる
 Starts on,開始日
 Starts with,で始まる
@@ -28943,6 +29375,7 @@ Stay,このまま
 Stay here,ここに留まる
 Stay in the Loop,最新情報を受け取る
 Stay on this tab,このタブにとどまる
+Steer,方向を修正
 Step,ステップ
 Step Condition,ステップ条件
 Step Key,ステップキー
@@ -29101,6 +29534,9 @@ Stop on Error,エラー時に停止
 Stop users from making Leave Applications on following days.,以下の日にユーザーが休暇申請を行うのを停止します。
 Stopped,停止済
 "Stopped Work Order cannot be cancelled, Unstop it first to cancel",停止中の製造指示はキャンセルできません。キャンセルするにはまず停止を解除してください。
+Stopped — model hit its length limit,停止しました（モデルの出力の長さの上限）
+Stopped — token budget reached,停止しました（トークンの上限）
+Stopped — turn limit reached,停止しました（ターン数の上限）
 Stops members from finding each other by name or email when sharing. Turn this on for a site where anyone can sign up.,共有時にメンバーが名前やメールアドレスで相互に見つけられないようにします。誰でもサインアップできるサイトではこれを有効にしてください。
 Stops on expenses,経費の停止
 Stops on orders,注文の停止
@@ -29179,7 +29615,9 @@ Sub Procedure,サブプロシージャ
 Sub assembly item references are missing. Please fetch the sub assemblies and raw materials again.,サブアセンブリ品目の参照がありません。サブアセンブリと原材料を再度取得してください。
 Sub-Assembly,サブアセンブリ
 Sub-Assembly BOM,サブアセンブリ部品表
+Sub-agent,サブエージェント
 "Sub-agent {0} runs on Flow Model {1}, which is disabled.",サブエージェント {0} は、無効になっているフローモデル {1} で実行されます。
+Sub-agent: {0},サブエージェント：{0}
 Sub-agents,サブエージェント
 Sub-assembly BOM Count,サブアセンブリ部品表数
 Sub-assembly item,サブアセンブリ品目
@@ -29376,6 +29814,7 @@ Suggested Indexes,推奨インデックス
 Suggested Transfer to {0},{0} への提案された移動
 Suggested Username: {0},推奨ユーザー名: {0}
 Suggested based on your recent usage,最近の利用状況に基づくおすすめ
+Suggested replies,返信の候補
 Suggested:,おすすめ：
 Suggestions,提案
 Sum,合計
@@ -29383,11 +29822,14 @@ Sum of all previous slabs,すべての以前のスラブの合計
 Sum of benefit amounts {0} exceeds maximum limit of {1},給付金額の合計 {0} が最大制限 {1} を超えています
 Sum of {0},{0} の合計
 Sum of...,の合計...
+Summarize and shrink context,要約してコンテキストを縮める
 Summarized View,要約ビュー
 Summary, 概要
+Summary (for people),概要（人向け）
 Summary (human-facing),サマリー (人間向け)
 Summary for this month and pending activities,今月のサマリーと保留中のアクティビティ
 Summary for this week and pending activities,今週のサマリーと保留中のアクティビティ
+Summary of the chat so far,ここまでのチャットの要約
 Sun,日
 Sunday,日曜日
 Superscript,上付き文字
@@ -29608,6 +30050,7 @@ System default,システムデフォルト
 System generated folder cannot be edited or deleted,システム生成フォルダは編集または削除できません
 System managers are allowed by default,システムマネージャーはデフォルトで許可されています
 "System message shown to the LLM. Describe the agent's role, scope, and rules. Jinja tags {{ user }}, {{ full_name }} and {{ today }} are filled in when a session starts.",LLMに表示されるシステムメッセージ。エージェントの役割、範囲、ルールを記述します。Jinjaタグ {{ user }}、{{ full_name }}、{{ today }} はセッション開始時に入力されます。
+System prompt,システムプロンプト
 System types can not be deleted,システムタイプは削除できません
 System will automatically create the serial numbers / batch for the Finished Good on submission of work order,製造指示の提出時に、システムは完成品のシリアル番号/バッチを自動的に作成します。
 "System will do an implicit conversion using the pegged currency. <br>
@@ -29973,6 +30416,7 @@ Test Run: {0},テスト実行: {0}
 Test Spanish,スペイン語テスト
 Test Template,テストテンプレート
 Test cases,テストケース
+Test connection,接続をテスト
 Testing connection…,接続をテスト中…
 Tests,テスト
 Text,テキスト
@@ -30120,6 +30564,9 @@ The activity described by the request has been fully performed. No further activ
 The address for {0},{0}の住所
 The address this payment is billed to.,この支払いが請求される住所。
 The agency or channel that invoices the ad spend,広告費を請求する代理店または媒体
+The agent acts as this user. Empty means whoever created the trigger.,エージェントはこのユーザーとして動きます。空欄ならトリガーを作成した人。
+The agent is fixed once the conversation starts.,会話を始めた後は、エージェントを変更できません。
+The agents you can chat with.,チャットできるエージェント。
 The allocated amount is greater than the outstanding amount of Payment Request {0},割り当てられた金額が、支払リクエスト {0} の未回収金額より大きいです。
 The amount exceeds the available balance for Employee Advance {0}. Available amount for return: {1}.,金額が従業員前払い {0} の利用可能残高を超えています。返金可能な金額: {1}
 The amount format detected in the statement file. This is used to parse the deposit and withdrawal values from each row.,明細ファイルで検出された金額形式。これは、各行から預け入れと引き出しの値を解析するために使用されます。
@@ -30164,6 +30611,7 @@ The certificate cannot be bought separately on a paid course. Turn off the certi
 The change to {0} cannot be carried by a customization.,{0} への変更はカスタマイズでは実行できません。
 The changes have been reverted.,変更は元に戻されました。
 The channel is already in this workspace,このチャンネルはすでにこのワークスペースにあります
+The chat's model,チャットのモデル
 The classic builder can no longer create formats,クラシックビルダーではフォーマットを作成できなくなりました
 The classic builder will be removed in version 17.,クラシックビルダーはバージョン17で削除されます。
 The classic builder will be removed in version 17. Convert this format to the new builder to keep editing it.,クラシックビルダーはバージョン17で削除されます。このフォーマットを新しいビルダーに変換して編集を続けてください。
@@ -30206,6 +30654,8 @@ The currency of {0} should be same as the company's default currency. Please sel
 The currency the amount above is in.,上記の金額の通貨。
 The current POS opening entry is outdated. Please close it and create a new one.,現在のPOS開始伝票は古くなっています。閉じて新しいものを作成してください。
 The current user language,現在のユーザーの言語
+The daemon did not report any tools.,デーモンからツールの報告がありませんでした。
+The daemon is running older code than this UI — restart it and retry.,デーモンのコードがこの画面より古いため、デーモンを再起動してからやり直してください。
 "The database cannot store these files, so they would be deleted with {0}: {1}",データベースはこれらのファイルを保存できないため、{0} とともに削除されます: {1}
 The date format detected in the statement file. This is used to parse the date values.,明細ファイルで検出された日付形式。これは、日付値を解析するために使用されます。
 The date of the transaction,取引日
@@ -30324,6 +30774,7 @@ The items {0} and {1} are present in the following {2} :,品目 {0} と {1} は�
 The items {items} are not marked as {type_of} item. You can enable them as {type_of} item from their Item masters.,品目 {items} は {type_of} 品目としてマークされていません。品目マスターから {type_of} 品目として有効にできます。
 The job card {0} is in {1} state and you cannot complete.,作業指示書 {0} は {1} 状態であり、完了できません。
 The job card {0} is in {1} state and you cannot start it again.,作業指示書 {0} は {1} 状態であり、再度開始できません。
+The key and endpoint come from the provider.,キーとエンドポイントはプロバイダーの設定を使います。
 "The key is valid, but that model isn't available on this account.",キーは有効ですが、そのモデルはこのアカウントでは利用できません。
 "The key is valid, but the account has no credit or is rate limited right now.",キーは有効ですが、アカウントにクレジットがないか、レート制限がかかっています。
 "The kind of thing you own, marked as a fixed asset. See [Item](https://docs.frappe.io/erpnext/user/manual/en/item).",所有しているものの種類で、固定資産としてマークされます。[品目](https://docs.frappe.io/erpnext/user/manual/en/item)を参照してください。
@@ -30515,6 +30966,7 @@ The selected change account {} doesn't belongs to Company {}.,選択された変
 The selected customer {0} is not linked to the contact {1}.Please select a valid customer or update the contact's linked customers.,選択した顧客 {0} は連絡先 {1} にリンクされていません。有効な顧客を選択するか、連絡先のリンクされた顧客を更新してください。
 The selected document {0} is not a {1}.,選択されたドキュメント{0}は{1}ではありません。
 The selected item cannot have Batch,選択された品目はバッチを持つことはできません。
+The selected model cannot view images. Switch to a vision-capable model before sending.,選んだモデルは画像を扱えません。送信する前に、画像に対応したモデルに切り替えてください。
 The sell quantity is less than the total asset quantity. The remaining quantity will be split into a new asset. This action cannot be undone. <br><br><b>Do you want to continue?</b>,売却数量が総資産数量より少ないです。残りの数量は新しい資産に分割されます。このアクションは元に戻せません。<br><br><b>続行しますか？</b>
 The seller and the buyer cannot be the same,売主と買主は同じにできません。
 The serial and batch bundle {0} not linked to {1} {2},シリアルおよびバッチバンドル {0} は {1} {2} にリンクされていません。
@@ -30530,6 +30982,7 @@ The sidebar as this arrangement leaves it.,この配置が残すサイドバー�
 The signature of a signed contract cannot be changed. Amend the contract instead.,署名済み契約の署名は変更できません。代わりに契約を修正してください。
 The site is in read-only mode right now. Please wait while the site is being updated.,サイトは現在読み取り専用モードです。サイトの更新が完了するまでお待ちください。
 "The site's editor.js block layout for this workspace, shown verbatim. Once set, the app's later changes to this workspace's layout stop reaching the site; roles, icon and visibility keep updating. Managed by the workspace editor.",このワークスペースのサイトのeditor.jsブロックレイアウトがそのまま表示されます。一度設定されると、このワークスペースのレイアウトに対するアプリのその後の変更はサイトに反映されなくなります。ロール、アイコン、および表示設定は更新され続けます。ワークスペースエディタによって管理されます。
+The size of the chat's text. The rest of Flow scales with it.,チャットの文字の大きさ。Flow のほかの部分もこれに合わせて変わります。
 The slot is already booked by another participant.,この枠はすでに他の参加者によって予約されています。
 "The space at /{0} is not git-synced, so a preview cannot replace its pages.",/{0} のスペースはgit同期されていないため、プレビューでそのページを置き換えることはできません。
 The specified batch does not exist.,指定されたバッチが存在しません。
@@ -30540,6 +30993,7 @@ The status of a Hub install. It is Installing while a background job downloads t
 The status of your application has changed.,申請のステータスが変更されました。
 The step condition that skipped this step.,このステップをスキップしたステップ条件。
 The steps of a process you follow to keep quality in check.,品質を管理するために従うプロセスの手順。
+The steps to follow.,従う手順。
 "The steps your team follows, so it is done the same way every time. See [Quality Management](https://docs.frappe.io/erpnext/user/manual/en/quality-management).",チームが従う手順で、毎回同じ方法で行われるようにします。[品質管理](https://docs.frappe.io/erpnext/user/manual/en/quality-management)を参照してください。
 "The stock for the item {0} in the {1} warehouse was negative on the {2}. You should create a positive entry {3} before the date {4} and time {5} to post the correct valuation rate. For more details, please read the <a href='https://docs.erpnext.com/docs/user/manual/en/stock-adjustment-cogs-with-negative-stock'>documentation<a>.",{1} 倉庫の品目 {0} の在庫は {2} にマイナスでした。正しい評価レートを計上するために、日付 {4} と時刻 {5} の前にプラスの入力 {3} を作成する必要があります。詳細については、<a href='https://docs.erpnext.com/docs/user/manual/en/stock-adjustment-cogs-with-negative-stock'>ドキュメント<a>を参照してください。
 "The stock has been reserved for the following Items and Warehouses, un-reserve the same to {0} the Stock Reconciliation: <br /><br /> {1}",以下の品目と倉庫に対して在庫が引当済みです。在庫照合を {0} するには、引当を解除してください: <br /><br /> {1}
@@ -30611,6 +31065,7 @@ The warehouse where your Items will be transferred when you begin production. Gr
 The webhook will be triggered if this expression is true,この式が真の場合、ウェブフックがトリガーされます。
 The webhook will be triggered if this expression is true.,この式が真の場合に Webhook が実行されます。
 The webhook will trigger if the channel type equals the value selected here.,チャンネルの種類がここで選択した値と一致する場合に Webhook が実行されます。
+The weight of the chat's text.,チャットの文字の太さ。
 The withdrawal or deposit amounts - only required if there's no amount column.,引き出しまたは預け入れ金額 - 金額列がない場合にのみ必要です。
 The wording and fee for a kind of payment reminder.,支払いリマインダーの種類の文言と手数料。
 The work done for one operation of a work order.,製造指示の1つの作業に対して行われた作業。
@@ -30773,6 +31228,9 @@ They get an email with a link to join your Helpdesk.,Helpdeskへの参加リン�
 They'll get access to tickets raised by everyone in the organisation.,組織内の全員によって起票されたチケットにアクセスできるようになります。
 They'll only see their own tickets going forward.,今後は自身のチケットのみが表示されます。
 Thin,細い
+Thinking,考え中
+Thinking is encrypted for this model.,このモデルの思考は暗号化されています。
+"Thinking, not shown by the provider.",思考中（プロバイダーは内容を表示しません）。
 Third Party Apps,サードパーティアプリ
 Third Party Authentication,サードパーティ認証
 This Account has '0' balance in either Base Currency or Account Currency,この勘定科目は、基本通貨または勘定科目通貨のいずれかで残高が「0」です
@@ -30852,6 +31310,9 @@ This chart is not available.,このグラフは利用できません。
 This chart will be available to all Users if this is set,これが設定されている場合、このチャートはすべてのユーザーが利用できるようになります
 "This chat approves calls by itself, so it cannot show the password box. Ask the user to switch the chat to Ask for approval, then call this again.",このチャットは通話を自動承認するため、パスワードボックスを表示できません。ユーザーにチャットを「承認を求める」に切り替えるよう依頼し、再度これを呼び出してください。
 This chat belongs to another user,このチャットは別のユーザーのものです
+This chat is not available.,このチャットは利用できません。
+This chat keeps the preset it started with. Start a new chat to switch.,このチャットは開始時のプリセットのままです。切り替えるには新しいチャットを始めてください。
+This chat's model was deleted. Pick another model.,このチャットのモデルは削除されました。別のモデルを選んでください。
 "This check-in is outside assigned shift hours and will not be considered for attendance. If a shift is assigned, adjust its time window and Fetch Shift again.",このチェックインは割り当てられたシフト時間外であり、勤怠として考慮されません。シフトが割り当てられている場合は、その時間枠を調整し、再度シフトを取得してください。
 This class has ended,このクラスは終了しました
 "This code changes something, so it can't run as read_only. Call execute again without read_only; the user approves it before it runs.",このコードは何かを変更するため、read_onlyとして実行できません。read_onlyなしで再度executeを呼び出してください。ユーザーが承認してから実行されます。
@@ -31131,6 +31592,7 @@ This site is in read-only mode - it is undergoing maintenance or being updated.,
 This site is in read-only mode.,このサイトは読み取り専用モードです。
 This site is running in developer mode. Any change made here will be updated in code.,このサイトは開発者モードで実行されています。ここで行われた変更はコードに反映されます。
 This site needs a migration,このサイトには移行が必要です。
+This site no longer has a Grove key. Connect another provider in Settings → Models.,このサイトには Grove のキーがありません。「設定 → モデル」で別のプロバイダーを接続してください。
 This site sends push notifications through Frappe Cloud.,このサイトは Frappe Cloud 経由でプッシュ通知を送信します。
 This software is built on top of many open source packages.,このソフトウェアは多くのオープンソースパッケージの上に構築されています。
 This space doesn't have any pages yet.,このスペースにはまだページがありません。
@@ -31203,6 +31665,8 @@ This workspace is hidden from other users. You can see it because you're a Works
 "This workspace isn't in any module's sidebar yet, so there's no way to navigate to it. Pick the module it belongs to.",このワークスペースはまだどのモジュールのサイドバーにもないため、そこに移動する方法がありません。所属するモジュールを選択してください。
 This {0} account is out of credit.,この {0} 勘定科目はクレジットが不足しています。
 This {} will be treated as material transfer.,この {} は倉庫間移動として扱われます。
+Thorough reasoning,じっくり推論
+Thought,考えた内容
 Thread,スレッド
 Thread Bot,スレッドボット
 Thread deleted,スレッドを削除しました
@@ -31581,12 +32045,16 @@ Token Name,トークン名
 Token Type,トークン種類
 Token URI,トークンURI
 Token Usage,トークン使用量
+Token budget,トークンの上限
 Token created,トークンを作成しました
 Token is required.,トークンは必須です。
 Token name,トークン名
 Token updated,トークンを更新しました
 Tokens,トークン
+"Tokens a single run may spend, shared with its sub-agents. Cached reads are not counted.",1 回の実行で使えるトークン数。サブエージェントと共有します。キャッシュからの読み込みは数えません。
 "Tokens a single run may spend, shared with its sub-agents. Cached reads are not counted. 0 means no limit.",1回の実行で消費される可能性のあるトークンで、サブエージェントと共有されます。キャッシュされた読み取りはカウントされません。0は制限なしを意味します。
+Tokens used so far,これまでに使ったトークン
+"Tokens, step by step",ステップごとのトークン
 Tomorrow,明日
 Tomorrow at {0},明日 {0}
 Ton (Long)/Cubic Yard,トン (ロング)/立方ヤード
@@ -31604,6 +32072,7 @@ Too Many Pages,ページが多すぎます
 Too Many Requests,リクエストが多すぎます
 Too Many Rows,行が多すぎます
 Too Many Skills,スキルが多すぎます
+Too large to show here,大きすぎるため表示できません
 Too many changes to database in single action.,単一のアクションでデータベースへの変更が多すぎます。
 Too many columns. Export the report and print it using a spreadsheet application.,列が多すぎます。レポートをエクスポートし、スプレッドシートアプリケーションを使用して印刷してください。
 Too many duplicate columns,重複する列が多すぎます
@@ -32159,6 +32628,7 @@ Trigger this webhook based on a condition,条件に基づいてこの Webhook �
 Triggered At,トリガー日時
 Triggered By,トリガー元
 Triggering User,トリガーユーザー
+Triggers,トリガー
 Trim Table,テーブルをトリム
 True,真
 True Label,正解ラベル
@@ -32188,7 +32658,9 @@ Tue,火
 Tuesday,火曜日
 "Tuning for the automation engine: dispatch limits, drain behaviour, retention and payload limits.",自動化エンジンのチューニング: ディスパッチ制限、ドレイン動作、保持、ペイロード制限。
 Turn into a Group,グループに変換
+Turn off,オフにする
 Turn off to enroll without a payment record.,支払い記録なしで登録するにはオフにします。
+Turn on,オンにする
 "Turn on 2-Step Verification, then create a 16-character app password in your Google Account.",2段階認証を有効にし、Googleアカウントで16桁のアプリパスワードを作成します。
 Turn on AI features across Raven.,Raven 全体で AI 機能を有効にします。
 "Turn on Google in Google Settings and add a client ID and secret. Until then, evaluations are booked without a calendar event or meeting link.",Google設定でGoogleを有効にし、クライアントIDとシークレットを追加してください。それまで、評価はカレンダーイベントやミーティングリンクなしで予約されます。
@@ -32415,6 +32887,7 @@ Undo a payment's match against invoices.,支払いの請求書に対するマッ
 Undo enrichment?,エンリッチメントを元に戻しますか？
 Undo last action,最後のアクションを元に戻す
 Undo last enrichment,最後のエンリッチメントを元に戻す
+Undo rating,評価を取り消す
 Undo skip,スキップを取り消す
 Undo {}?,{}を元に戻しますか？
 Undone By,元に戻したユーザー
@@ -32426,10 +32899,12 @@ Unfollow,フォロー解除
 Unfreeze Date,凍結解除日
 Unfulfilled,未達成
 Ungroup Conditions,グループ解除条件
+Ungrouped,グループなし
 Ungrouped {0} token,未分類の {0} トークン
 Ungrouped {0} tokens,未分類の {0} トークン
 Unhandled Email,未処理のメール
 Unhandled Emails,未処理のメール
+Unified view,統合表示
 Unique,一意
 Unique Count of...,のユニーク件数...
 Unique Customer,一意の顧客
@@ -32574,6 +33049,7 @@ Unsave,保存を解除
 Unsaved,未保存
 Unsaved Changes,未保存の変更
 Unsaved changes,未保存の変更
+Unsaved changes — close file,未保存の変更があります — ファイルを閉じる
 Unscheduled,未スケジュール
 Unsecured,無担保
 Unsecured Loans,無担保借入金
@@ -32736,6 +33212,8 @@ Updated To A New Version \u{1F389},新しいバージョンに更新されまし
 Updated To A New Version 🎉,新しいバージョンに更新されました🎉
 Updated global settings: {0},グローバル設定を更新しました: {0}
 Updated on {0},{0}に更新
+Updated once a day.,1 日 1 回更新します。
+Updated records,レコードを更新しました
 Updated reports to,レポートの報告先
 Updated status from {0} to {1} for date {2} in the attendance record {3},勤怠記録 {3} の {2} 日付のステータスを {0} から {1} に更新しました
 Updated successfully,更新に成功しました
@@ -32762,6 +33240,7 @@ Updating details.,詳細を更新中。
 Updating global search,グローバル検索を更新中
 Updating naming series options,採番シリーズオプションを更新中
 Updating primary domain…,プライマリドメインを更新中…
+Updating records,レコードを更新中
 Updating redirect...,リダイレクトを更新中...
 Updating related fields...,関連フィールドを更新中...
 Updating routes...,ルートを更新中...
@@ -32902,6 +33381,7 @@ Use a name that is different from previous project name,以前のプロジェク
 "Use agents to send reminders, run AI assistants, and more.",エージェントを使って、リマインダーの送信や AI アシスタントの実行などを行います。
 Use all {0} pages,すべての {0} ページを使用
 Use ampersand to match multiple terms,複数の用語を一致させるにはアンパサンドを使用してください
+Use another provider,別のプロバイダーを使う
 Use custom value,カスタム値を使用
 Use different Email ID,別のメールIDを使用
 Use existing address,既存の住所を使用
@@ -32920,6 +33400,7 @@ Use template,テンプレートを使用
 Use the item as a raw material without its own BOM.,品目を独自の部品表なしで原材料として使用します。
 "Use the new Combobox for Link, Autocomplete and MultiSelect fields.",リンク、オートコンプリート、複数選択フィールドには新しいコンボボックスを使用してください。
 "Use the no-code builder to create functions that allow AI bots to perform actions within the system when requested, like creating documents, or fetching reports to analyze.",ノーコードビルダーで関数を作成すると、AI ボットが依頼に応じてシステム内で操作（ドキュメントの作成や、分析用レポートの取得など）を行えるようになります。
+Use the typed id,入力した ID を使う
 Use these to add custom actions - like creating an issue/task from a message.,メッセージから課題／タスクを作成するなど、独自のアクションを追加できます。
 Use this fieldname to generate title,このフィールド名を使用してタイトルを生成
 Use this if your DNS provider doesn't support CNAME for subdomains.,DNSプロバイダーがサブドメインのCNAMEをサポートしていない場合はこれを使用します。
@@ -32930,6 +33411,7 @@ Use your most-used emojis as quick reactions,よく使う絵文字をクイッ�
 Use {0},{0}を使用
 Use {0} for values from the document.,ドキュメントからの値には{0}を使用してください。
 Use {otp} and {expiry_minutes} as placeholders. Used for both SMS and Email.,プレースホルダーとして{otp}および{expiry_minutes}を使用します。SMSとメールの両方で使用されます。
+Use “{0}”,「{0}」を使う
 Used,使用済み
 Used In,使用場所
 Used Leave(s),使用済休暇
@@ -33008,6 +33490,7 @@ User actions,ユーザーの操作
 User added to Raven,ユーザーを Raven に追加しました
 User added to hierarchy,ユーザーが階層に追加されました
 User added.,ユーザーが追加されました。
+User asked for changes,利用者が変更を依頼しました
 User can login using Email id or Mobile number,ユーザーはメールアドレスまたは携帯電話番号を使用してログインできます
 User can login using Email id or User Name,User can login using Email id or User名
 User changed,ユーザーが切り替わりました
@@ -33020,6 +33503,7 @@ User exists with Email {},ユーザーがメールアドレス {} で存在し�
 User has a role profile set. Please set the role to Raven User manually.,ユーザーにロールプロファイルが設定されています。ロールを Raven User に手動で設定してください。
 User has not applied rule on the invoice {0},ユーザーは請求書 {0} にルールを適用していません
 User input,ユーザー入力
+User invocable,利用者が呼び出せる
 User is already a member of the workspace,ユーザーはすでにこのワークスペースのメンバーです
 User is disabled,ユーザーは無効です
 User is disabled: {0},ユーザーが無効化されています: {0}
@@ -33416,6 +33900,7 @@ View live site,ライブサイトを表示
 View message,メッセージを表示
 View older transaction,古い取引を表示
 View older transactions,古い取引を表示
+View only,閲覧のみ
 View poll details,投票の詳細を表示
 View profile,プロフィールを表示
 View reactions,リアクションを表示
@@ -33527,6 +34012,7 @@ Waited for {0} (simulated),{0}を待機しました (シミュレート)
 Waited {0} {1} (simulated),{0} {1}待機しました (シミュレート)
 Waiting,待機中
 Waiting for payment...,支払いを待っています...
+Waiting for sign-in…,サインインを待っています…
 Waiting for {0},{0}を待機中
 Waiting on Customer,顧客待ち
 Waiting {0} seconds,{0}秒待機中
@@ -33693,6 +34179,8 @@ Web View,ウェブビュー
 Web address,ウェブアドレス
 Web app UI,ウェブアプリ UI
 Web page added to sidebar,ウェブページがサイドバーに追加されました
+Web search,ウェブ検索
+Web search saved,ウェブ検索を保存しました
 Webhook,ウェブフック
 Webhook Data,ウェブフックデータ
 Webhook Data keys should be unique,Webhook データのキーは一意である必要があります
@@ -33788,6 +34276,7 @@ Welcome! Please sign in to continue.,ようこそ！続行するにはサイン�
 Welcome. Set your password,ようこそ。パスワードを設定してください
 What Enter does can be changed in Preferences.,Enter キーの動作は「環境設定」で変更できます。
 "What a subscription bills for, and at what price.",サブスクリプションが請求する内容と価格。
+What agents have remembered.,エージェントが覚えたこと。
 What an employee costs and bills per hour for an activity.,従業員のコストと、活動ごとの時間単価。
 What are you changing?,何を変更していますか？
 What are you using today to manage learning?,現在、学習管理に何を使用していますか？
@@ -33798,6 +34287,7 @@ What do you need help with?,どのようなヘルプが必要ですか？
 What do you use for HR today?,本日の人事管理に何を使用しますか？
 What do you use today?,今日は何を使用しますか？
 What do you want to build first?,最初に何を構築しますか？
+"What is in here, in one line.",内容を 1 行で。
 What is this badge awarded for?,このバッジは何のために授与されますか？
 What is this channel about?,このチャンネルは何のためのものですか？
 What is this workspace for?,このワークスペースは何のためのものですか？
@@ -33810,14 +34300,22 @@ What prints now,現在印刷されるもの
 What should happen to the articles in {0}?,{0}内の記事はどうしますか？
 What shows up in your Notifications tab,通知タブに表示する内容
 "What the action threw as a message, if it failed.",アクションが失敗した場合にメッセージとしてスローしたもの。
+"What the agent can search. Anyone who can use the agent can read them, whatever their own access.",エージェントが検索できるもの。エージェントを使える人は、本人のアクセス権にかかわらず読めます。
+"What the agent does, and the rules it follows. {{ user }}, {{ full_name }} and {{ today }} are filled in when a chat starts.",エージェントの役割と従うルール。{{ user }}、{{ full_name }}、{{ today }} はチャットの開始時に置き換わります。
 "What the customer searched for, cut to 140 characters.",顧客が検索した内容（140文字に切り詰め）。
 "What the rail draws this entry with. Required when the row *adds* an entry, because nothing below it holds one; optional when it references an entry a lower layer already has, where blank means inherit and filled is an override.",レールがこのエントリを描画する方法。行がエントリを*追加*する場合に必須です。なぜなら、その下には何も保持されていないからです。下位レイヤーがすでに持っているエントリを参照する場合はオプションで、空白は継承を意味し、入力されている場合は上書きを意味します。
 What the recipient receives by email when this notification fires. Mirrors Title/Description by default; set these to make the email differ from the in-app text.,この通知がトリガーされたときに受信者がメールで受け取る内容です。デフォルトではタイトル/説明を反映しますが、メールをアプリ内テキストと異なるものにするにはこれらを設定してください。
+"What this agent is for, read by an agent that has it as a sub-agent.",このエージェントの用途。サブエージェントとして持つエージェントが読みます。
 "What this agent is for, shown to an agent that has it as a sub-agent.",このエージェントの目的。これをサブエージェントとして持つエージェントに表示されます。
 What this payment paid for.,この支払いの対象。
 "What this sidebar is called, on screen and as its record name (`autoname: field:title`). Defaults to the module's name, and the default is stored -- so a module's own sidebar keeps the name it has always had, and a second sidebar under that module is told apart by being called something else. `unique` on top of that adds one thing the primary key does not: it refuses a second sidebar claiming the title of a row whose name has drifted away from it -- a legacy row, or one written straight to the table.",このサイドバーの画面上の名称とレコード名（`autoname: field:title`）。デフォルトはモジュールの名前であり、デフォルトは保存されます。そのため、モジュール自身のサイドバーは常に持っていた名前を保持し、そのモジュールの下の2番目のサイドバーは別の名前で区別されます。さらに`unique`は、主キーが持たない1つのことを追加します。それは、名前がそこから離れてしまった行（レガシー行、またはテーブルに直接書き込まれた行）のタイトルを主張する2番目のサイドバーを拒否することです。
+What to ask the agent. {{ doc.name }} inserts the record's name.,エージェントへの依頼内容。{{ doc.name }} はレコードの名前に置き換わります。
+What went wrong?,何が問題でしたか？
+What went wrong? How should it respond instead?,何が問題でしたか？代わりにどう答えるべきでしたか？
 What will be deleted:,削除されるもの:
 What would you like to ask?,何を質問しますか？
+What would you like to build?,何を作りますか？
+What would you like to do?,何をしますか？
 What you did to fix or prevent a quality problem.,品質問題を修正または防止するために行ったこと。
 What you enter applies to these {0}. Empty fields use the details for all.,入力した内容はこれらの {0} に適用されます。空のフィールドにはすべての詳細が使用されます。
 "What you have in each warehouse, and what it is worth.",各倉庫にあるものと、その価値。
@@ -33852,6 +34350,7 @@ When,いつ
 "When learners finish a course, you will see how many completed out of everyone enrolled.",学習者がコースを完了すると、登録者全体の何名が完了したかを確認できます。
 "When more than one policy matches, the lower rank is applied first. 0 means unranked, and is applied last.",複数のポリシーが一致する場合、ランクが低い方が最初に適用されます。0はランクなしを意味し、最後に適用されます。
 "When off, others won't see when you've read messages - and you won't be able to view read receipts on messages either.",オフにすると、あなたがメッセージを読んだことは他の人に表示されません。また、あなたもメッセージの既読情報を見ることができなくなります。
+"When off, steps are grouped into one line.",オフのときは、ステップを 1 行にまとめます。
 "When on, anyone can preview this lesson without enrolling. Otherwise it is visible only to enrolled students.",有効にすると、登録なしで誰でもこのレッスンをプレビューできます。そうでない場合は、登録済み受講生のみに表示されます。
 When over,超過時
 "When part of an invoice is due, like 50% in 30 days.",請求書の一部が期日を迎えるとき、例えば30日後に50%。
@@ -33908,7 +34407,9 @@ Who are you setting this up for?,誰のためにこれを設定しますか？
 Who can find and join this channel,このチャンネルを検索・参加できる人
 Who can see this workspace,このワークスペースを表示できるユーザー
 "Who can use this agent directly; empty means every Flow User. As a sub-agent it works for anyone using an agent that has it. Disabling a role also drops it here, which can leave the agent open to every Flow User.",このエージェントを直接使用できるユーザー。空の場合はすべてのFlowユーザーを意味します。サブエージェントとして、それを持つエージェントを使用する誰にでも機能します。ロールを無効にすると、ここからも削除され、エージェントがすべてのFlowユーザーに公開される可能性があります。
+"Who can use this agent directly; empty means every Flow user. As a sub-agent it works for anyone using an agent that has it. Disabling a role also drops it here, which can leave the agent open to every Flow user.",このエージェントを直接使える人。空欄なら Flow のすべての利用者。サブエージェントとしては、それを持つエージェントの利用者なら誰でも使えます。ロールを無効にするとここからも外れ、エージェントが Flow のすべての利用者に開かれることがあります。
 "Who can use this model; empty means every Flow User. Others pick another model for agents that run on it, but a sub-agent on it works for anyone using its agent. Disabling a role also drops it here, which can leave the model open to every Flow User.",このモデルを使用できるユーザー。空の場合はすべてのFlowユーザーを意味します。他のユーザーは、その上で実行されるエージェントに別のモデルを選択しますが、その上のサブエージェントは、そのエージェントを使用する誰にでも機能します。ロールを無効にすると、ここからも削除され、モデルがすべてのFlowユーザーに公開される可能性があります。
+Who can use this model; empty means every Flow user. A sub-agent on it still works for anyone using its agent.,このモデルを使える人。空欄なら Flow のすべての利用者。このモデルを使うサブエージェントは、そのエージェントの利用者なら誰でも使えます。
 "Who does what, by when. Tasks roll up into the project's progress. See [Task](https://docs.frappe.io/erpnext/user/manual/en/task).",誰が何をいつまでに実行するか。タスクはプロジェクトの進捗に集約されます。[タスク](https://docs.frappe.io/erpnext/user/manual/en/task)を参照してください。
 "Who else may view this conversation: only the people it is shared with, or every Flow user. Set from its Share dialog.",この会話を他に誰が見ることができるか: 共有されている人だけ、またはすべてのFlowユーザー。共有ダイアログから設定します。
 Who has read this message,このメッセージを読んだ人
@@ -33988,6 +34489,7 @@ With icon,アイコンあり
 With image,画像あり
 With indicator,インジケーターあり
 "With the message box empty, open your last message for editing.",メッセージ欄が空のときに、最後に送ったメッセージを編集します。
+With their own key,独自のキーを持つもの
 "With this certification, you can now showcase your updated skills and share your achievement with your colleagues and on LinkedIn. To access your certificate, please click on the link provided below. Make sure you are logged in to the portal.",この認定により、更新されたスキルを披露し、同僚や LinkedIn で成果を共有できるようになりました。証明書にアクセスするには、以下のリンクをクリックしてください。ポータルにログインしていることを確認してください。
 Withdraw,取り下げ
 Withdrawal,引き出し
@@ -34070,7 +34572,9 @@ Workday,稼働日
 Workday added successfully.,稼働日が正常に追加されました。
 Workday updated successfully.,稼働日が正常に更新されました。
 Workday {0} has been repeated.,稼働日 {0} が重複しています。
+Worked,作業しました
 Worked On Holiday,休日勤務
+Worked for {0},{0} 作業しました
 Worker Information,Worker情報
 Worker Name,Worker名
 Workflow,ワークフロー
@@ -34179,6 +34683,7 @@ Would you like to unpublish this comment? This means it will no longer be visibl
 Would {0} {1} (not sent),{0} {1}になるでしょう (未送信)
 Wrap,ラップ
 Wrap in Container,コンテナにラップ
+Wrap text,折り返す
 Wrap text in double bars to hide it until clicked.,テキストを二重の縦棒で囲むと、クリックするまで非表示になります。
 Write,書き込み
 Write Off,償却
@@ -34217,11 +34722,13 @@ Write your article here...,ここに記事を記入してください...
 Write your email signature here.,ここにメール署名を記入してください。
 Write your reply...,返信を記入してください...
 Write {0} into {1} so the app ships it?,アプリが出荷できるように{0}を{1}に書き込みますか？
+Write {0}?,{0} を書き込みますか？
 Writeoff,償却
 Writer,ライター
 Writer Settings,ライター設定
 Writes,書き込み
 Writing a message,メッセージの作成
+Writing file,ファイルを書き込み中
 Written Down Value,定率法
 Written Off,償却済み
 Written Off Amount,償却済み金額
@@ -34231,9 +34738,11 @@ Wrong Fetch From value,不正な取得元値
 Wrong Password,誤ったパスワード
 Wrong Template,誤ったテンプレート
 Wrong answers deduct {0} {1}.,不正解の場合、{0} {1} が減点されます。
+Wrote files,ファイルを書き込みました
 X Axis Field,X軸フィールド
 X Field,Xフィールド
 X Offset,X オフセット
+X-High,非常に高い
 XML Files Processed,処理されたXMLファイル
 XMLHttpRequest Error,XMLHttpRequest エラー
 Y Axis,Y軸
@@ -34271,6 +34780,7 @@ You already have a password,すでにパスワードをお持ちです
 You already have an evaluation on {0} at {1} for the course {2}.,コース {2} の評価が、{0} の {1} にすでに予約されています。
 You already have the maximum number of bulk PDF exports in progress. Please wait for one to finish.,一括PDFエクスポートの最大数に達しています。いずれか1つが完了するまでお待ちください。
 You appear to be offline. Raven will load as soon as you're back online.,オフラインのようです。オンラインに戻るとすぐに Raven が読み込まれます。
+You are a careful reviewer.,あなたは慎重なレビュアーです。
 "You are about to open an external link. To confirm, click the link again.",外部リンクを開こうとしています。確認するには、もう一度リンクをクリックしてください。
 You are about to paste a page with settings and scripts. Do you want to update the current page or create a new one?,設定とスクリプトが含まれるページを貼り付けようとしています。現在のページを更新しますか、それとも新しいページを作成しますか？
 You are about to permanently delete data for {0} entries for company {1}.,会社 {1} の {0} 件のエントリのデータを完全に削除しようとしています。
@@ -34551,6 +35061,7 @@ You changed {0} to {1},{0} を {1} に変更しました
 You created this,これを作成しました
 You created this document,このドキュメントを作成しました
 You created this document {0},このドキュメント {0} を作成しました
+You declined this action,この操作を拒否しました
 You do not have Exotel Number set in your Telephony Agent,テレphonyエージェントにExotel番号が設定されていません
 You do not have a <b>Raven User</b> role. Please contact your administrator to add your user profile as a <b>Raven User</b>.,<b>Raven User</b> ロールがありません。ユーザープロファイルを <b>Raven User</b> として追加するよう管理者に連絡してください。
 You do not have access to Cloud Settings for this site.,このサイトのクラウド設定にアクセスする権限がありません。
@@ -34821,6 +35332,8 @@ You selected the account group {1} as {2} Account in row {0}. Please select a si
 You signed in to a different mailbox. Sign in to this account's mailbox.,別のメールボックスにサインインしました。このアカウントのメールボックスにサインインしてください。
 You signed in with another Google account,別のGoogleアカウントでサインインしました
 You signed up as,サインアップ時のアカウント:
+You stopped after {0},{0} の後に停止しました
+You stopped this response,この回答を停止しました
 You submitted this document,このドキュメントを提出しました。
 You submitted this document {0},このドキュメント{0}を提出しました。
 You viewed this,これを閲覧しました。
@@ -34881,6 +35394,8 @@ Your Name (required),あなたの名前 (必須)
 Your PDF is ready for download,PDFのダウンロード準備ができました。
 Your Profile,プロフィール
 Your Shortcuts,あなたのショートカット
+Your account and how Flow looks.,アカウントと Flow の表示。
+Your account and site settings.,アカウントとサイトの設定。
 Your account details couldn't be loaded. Please try again in a moment.,アカウント情報を読み込めませんでした。しばらくしてからもう一度お試しください。
 Your account has been deleted,Your accountが削除されました
 Your account has been locked and will resume after {0} seconds,あなたのアカウントはロックされました。{0}秒後に再開されます。
@@ -34901,8 +35416,11 @@ Your browser does not support the video tag.,お使いのブラウザは動画�
 Your change request “{0}” was approved.,変更リクエスト「{0}」が承認されました。
 Your change request “{0}” was merged.,変更リクエスト「{0}」がマージされました。
 Your change request “{0}” was rejected.,変更リクエスト「{0}」が却下されました。
+Your changes to this {0} are not saved.,この{0}への変更は保存されていません。
 Your class on {0} is today,{0} のクラスは今日です
 Your connection request to Google Calendar was successfully accepted,Googleカレンダーへの接続リクエストが正常に承認されました。
+Your edits to this preset have not been saved.,このプリセットへの変更は保存されていません。
+Your edits to this skill have not been saved.,このスキルへの変更は保存されていません。
 Your email address,あなたのメールアドレス
 Your email has been verified and your appointment has been confirmed for {0},メールアドレスが確認され、{0} の予約が確定しました。
 Your email has been verified and your appointment has been scheduled,メールアドレスが確認され、予約がスケジュールされました。
@@ -34913,6 +35431,8 @@ Your evaluator is {0},あなたの評価者は {0} です
 Your exported report: {0},エクスポートされたレポート: {0}
 Your first course is one step away,最初のコースまであと1ステップです
 Your form has been successfully updated,フォームが正常に更新されました。
+"Your free AI credits are used up. Grove is coming soon. Until then, connect another provider.",無料の AI クレジットを使い切りました。Grove は近日提供予定です。それまでは別のプロバイダーを接続してください。
+"Your free AI credits have expired. Grove is coming soon. Until then, connect another provider.",無料の AI クレジットの期限が切れました。Grove は近日提供予定です。それまでは別のプロバイダーを接続してください。
 Your help portal lives at,ヘルプポータルはこちらにあります:
 "Your icons and their layout stay just as they are, and you can switch back anytime from Desktop Settings.",アイコンとそのレイアウトはそのまま維持され、デスクトップ設定からいつでも元に戻すことができます。
 Your invitation has been cancelled,招待は取り消されました
@@ -35000,6 +35520,7 @@ a open channel:,をオープンチャンネルにすると：
 a private channel:,をプライベートチャンネルにすると：
 a public channel:,を公開チャンネルにすると：
 a schedule,スケジュール
+aborted,中止
 account_type,勘定科目タイプ
 action,アクション
 actions must be a list of objects,アクションはオブジェクトのリストである必要があります
@@ -35013,6 +35534,7 @@ added {0} row(s) to {1},{1}に{0}行を追加しました
 after,後
 after date,指定日以降
 after {0} committed,{0} コミット済み後
+agent,エージェント
 amber,アンバー
 amend,修正
 amount,金額
@@ -35062,6 +35584,7 @@ branch,ブランチ
 but didn’t complete your payment,支払いが完了していません
 by Role,ロール別
 by week,週ごと
+by {0},提供：{0}
 by {},{}によって
 cProfile Output,cProfile出力
 calendar,カレンダー
@@ -35077,6 +35600,7 @@ card,カード
 certificate,修了証
 certificates,修了証
 change,変更
+change requested,変更を依頼
 changed {0},{0}を変更しました
 changes,変更内容
 changes from,変更元
@@ -35145,6 +35669,7 @@ delete_node operation requires doc_key,delete_node操作にはdoc_keyが必要�
 deleted,削除済
 deliveries,配送
 delivery,配送
+denied,拒否
 depends-on,依存する
 deprecated,非推奨
 desc,降順
@@ -35156,11 +35681,13 @@ desk,デスク
 dev-dependency,開発時の依存
 development,開発
 device,デバイス
+diff,差分
 dimension name must not be null/undefined.,ディメンション名をnull/undefinedにすることはできません。
 disabled,無効
 discount applied,値引き適用済
 doc_type,ドキュメントタイプ
 docs,ドキュメント
+docs.frappe.io answered HTTP {0},docs.frappe.io が HTTP {0} を返しました
 "doctype, name and fieldname are required.",doctype、name、および fieldname は必須です。
 documentation,ドキュメント
 does not contain,含まない
@@ -35224,6 +35751,7 @@ example: Next Day Shipping,例: 翌日配送
 excellent,優れている
 excluded,除外
 exercise must be a string,演習は文字列である必要があります
+exit {0},終了コード {0}
 expense claims,経費精算
 export,エクスポート
 facebook,Facebook
@@ -35246,6 +35774,7 @@ frappe.sendmail takes no sender here: mail goes out from the site's own account.
 "frappectl is a command-line client for Frappe sites, built for people and AI agents.",frappectlは、Frappeサイト用のコマンドラインクライアントで、人間とAIエージェントのために構築されています。
 from this email onwards will be moved to new ticket.,このメール以降は新しいチケットに移動されます。
 from {0},{0} から
+full output: {0},出力全体：{0}
 function builder,関数ビルダー
 generated-from,生成元
 good,良い
@@ -35311,6 +35840,7 @@ its app,そのアプリ
 just now,たった今
 kanban,カンバン
 kind must be 'incoming' or 'outgoing',kind は 'incoming' または 'outgoing' である必要があります
+knowledge base,ナレッジベース
 label,ラベル
 labour cost by person and activity,担当者および活動別人件費
 last Name,last名
@@ -35324,6 +35854,7 @@ library,ライブラリ
 light-blue,水色
 linkedin,LinkedIn
 list,リスト
+list of data processors,データ処理者の一覧
 listed,登録済み
 live class,ライブクラス
 live classes,ライブクラス
@@ -35343,6 +35874,7 @@ material_request_item,資材要求品目
 medium,中
 member,メンバー
 members,メンバー
+memory,メモリ
 mentioned you in a note on {0},{0} のメモであなたをメンションしました
 mentioned you in {0},{0} であなたをメンションしました
 merged,マージ済
@@ -35352,6 +35884,7 @@ meta,メタ
 method and setting the user_id parameter. This method also accepts markdown and document link parameters.,メソッドを呼び出し、user_id パラメーターを設定します。このメソッドは Markdown とドキュメントリンクのパラメーターも受け付けます。
 min,分
 minutes,分
+model,モデル
 month ago,1ヶ月前
 months ago,ヶ月前
 move_node operation requires doc_key,move_node操作にはdoc_keyが必要です
@@ -35380,9 +35913,11 @@ notified,通知済み
 now,今
 number card,数値カード
 of,の
+of {0},/ {0}
 oldest 1 day late,最も古い1日遅れ
 oldest {0} days late,最も古い {0} 日遅れ
 on,に
+on this server,このサーバー上
 on {0},{0} に
 onboarding,オンボーディング
 opened {0},{0}を開きました
@@ -35399,6 +35934,7 @@ others,その他
 ours,ローカル
 out of 5,5点中
 out of {0}, {0}中
+output,出力
 outputs must be a list,出力はリストである必要があります
 page,ページ
 page-route,ページルート
@@ -35433,6 +35969,7 @@ product bundle item row's name in sales order. Also indicates that picked item i
 production,生産
 products,製品
 provided-by,提供元
+provider,プロバイダー
 public,パブリック
 published,公開済
 purchase invoices,仕入請求書
@@ -35456,6 +35993,7 @@ received from,受領元
 records,レコード
 red,赤
 removed {0} row(s) from {1},{1}から{0}行を削除しました
+renamed,名前を変更しました
 renamed from {0},{0}から名前変更
 renamed from {0} to {1},{0}から{1}に名前が変更されました
 report,レポート
@@ -35492,10 +36030,12 @@ see Frappe's Jinja documentation,Frappe の Jinja ドキュメントを参照
 select,選択
 series.data or dataset.source must be an array.,series.dataまたはdataset.sourceは配列である必要があります。
 service must be a string,サービスは文字列である必要があります
+session,セッション
 set {0} to,{0}をに設定
 set {0} to {1} in row #{2},{0}を{1}に設定（行#{2}）
 setup_wizard_text,セットアップウィザードテキスト
 share,共有
+shared,共有
 short,短い
 shortcut,ショートカット
 since last month,先月から
@@ -35503,10 +36043,12 @@ since last week,先週から
 since last year,昨年から
 since yesterday,昨日から
 since {0},{0}以降
+skill,スキル
 slots available for booking,予約可能なスロット
 sme,中小企業
 sold,販売済
 sort_order,ソート順
+source,ソース
 stars,スター
 start must be a number,start は数値である必要があります
 started,開始済み
@@ -35565,11 +36107,14 @@ to view your feedback.,フィードバックを表示するには。
 to your browser,あなたのブラウザへ
 today,今日
 tomorrow,明日
+tool,ツール
 transaction,取引
 transaction selected,取引が選択されました
 transactions,取引
 transactions selected,取引が選択されました
 tree,ツリー
+trigger,トリガー
+truncated,省略
 twitter,Twitter
 unattempted,未受験
 unique e.g. SAVE20  To be used to get discount,一意の値 例: SAVE20  値引き取得に使用
@@ -35660,6 +36205,7 @@ you must select Capital Work in Progress Account in accounts table,勘定科目�
 {0} ({1}) cannot be greater than planned quantity ({2}) in Work Order {3},製造指示 {3} の {0} ({1}) は計画数量 ({2}) より大きくすることはできません
 {0} <b>{1}</b> has submitted Assets. Remove Item <b>{2}</b> from table to continue.,{0} <b>{1}</b> が資産を提出しました。続行するには、テーブルから品目 <b>{2}</b> を削除してください。
 {0} <br> This error can be due to missing or deleted field.,{0} <br> このエラーは、フィールドの欠落または削除が原因である可能性があります。
+{0} API key,{0} の API キー
 {0} Account not found against Customer {1}.,顧客 {1} に対して {0} 勘定科目が見つかりません。
 {0} Account: {1} ({2}) must be in either customer billing currency: {3} or Company default currency: {4},{0} 勘定科目: {1} ({2}) は、顧客の請求通貨: {3} または会社のデフォルト通貨: {4} のいずれかである必要があります
 {0} Appraisal(s) are not submitted yet,{0}件の人事評価はまだ提出されていません
@@ -35770,6 +36316,7 @@ you must select Capital Work in Progress Account in accounts table,勘定科目�
 {0} assigned {1}: {2},{0} が {1}: {2} を割り当てました
 {0} at {1},{1} に {0}
 {0} attached {1},{0} が {1} を添付しました
+{0} attachment(s),添付ファイル {0} 個
 {0} attachments,{0} 件の添付ファイル
 {0} balance,{0} 残高
 {0} belongs to its app and can only be edited in developer mode. Customize the sidebar instead to change it for this site.,{0} はそのアプリに属しており、開発者モードでのみ編集できます。このサイトで変更するには、代わりにサイドバーをカスタマイズしてください。
@@ -35777,6 +36324,7 @@ you must select Capital Work in Progress Account in accounts table,勘定科目�
 {0} bills,{0} 請求書
 {0} block,{0} ブロック
 {0} blocks,{0} ブロック
+{0} cached,キャッシュ {0}
 {0} can be either {1} or {2}.,{0} は {1} または {2} のいずれかです。
 {0} can not be more than {1},{0} は {1} より大きくすることはできません
 {0} can not be negative,{0} は負の値にできません
@@ -35813,14 +36361,17 @@ you must select Capital Work in Progress Account in accounts table,勘定科目�
 {0} changed the values for {1} {2},{0} が {1} {2} の値を変更しました
 {0} changed {1} to {2},{0} が {1} を {2} に変更しました
 {0} channels,{0} 個のチャンネル
+{0} chars,{0} 文字
 {0} columns selected,{0} 列が選択されました
 {0} completed {1} {2},{0} が {1} {2} を完了しました
 {0} components,{0} コンポーネント
 {0} conflict(s) still unresolved.,{0}件の競合がまだ未解決です。
 {0} connected,{0}件接続済み
+{0} console,{0} のコンソール
 "{0} contains an invalid Fetch From expression, Fetch From can't be self-referential.",{0} には無効な「Fetch From」式が含まれています。「Fetch From」は自己参照できません。
 {0} contains invalid field(s): {1},{0}には無効なフィールドが含まれています: {1}
 {0} contains {1},{0} には {1} が含まれています
+{0} context,コンテキスト {0}
 {0} converted,{0} 変換済
 {0} correct,{0} 正解
 {0} created,{0} 作成済
@@ -35842,8 +36393,10 @@ you must select Capital Work in Progress Account in accounts table,勘定科目�
 {0} days early,{0} 日早く
 {0} days late,{0} 日遅れ
 {0} days to pay,{0} 日で支払い
+{0} deleted,{0} を削除しました
 {0} deleted successfully,{0} が正常に削除されました
 {0} deleted successfully!,{0} が正常に削除されました！
+{0} details,{0}の詳細
 {0} didn't accept this email and password. Check them and try again.,{0}はこのメールアドレスとパスワードを受け入れませんでした。確認してもう一度お試しください。
 {0} didn't accept this key.,{0} はこのキーを受け入れませんでした。
 {0} documents become searchable for everyone in this site,{0} 件のドキュメントがこのサイトの全員に検索可能になります
@@ -35865,15 +36418,18 @@ you must select Capital Work in Progress Account in accounts table,勘定科目�
 {0} draft {1} documents already exist for this Pick List: {2}. Do you still want to create a new one?,{0} 下書きの {1} ドキュメントがこのピッキングリスト {2} に対して既に存在します。それでも新しいものを作成しますか？
 {0} due in the next {1} days,{0} は今後 {1} 日以内に期限が到来します
 {0} edited,{0}編集済
+{0} edits,{0} か所の編集
 {0} entered twice in Item Tax,品目税で {0} が2回入力されています
 {0} entered twice {1} in Item Taxes,品目税で {0} が {1} で2回入力されています
 {0} entries were invalid,{0} 件のエントリが無効です
 {0} entry was invalid,{0} 件のエントリが無効です
 {0} equals {1},{0} は {1} と等しい
 {0} expiring this week,{0} 今週期限切れ
+{0} failed,{0} に失敗しました
 {0} failed!,{0} が失敗しました！
 "{0} field cannot be set as unique in {1}, as there are non-unique existing values",{0} フィールドは、既存の値に一意でないものがあるため、{1} で一意に設定することはできません
 {0} fields,{0} フィールド
+{0} files changed,{0} 個のファイルを変更
 {0} filters applied,{0} 件のフィルターが適用されました
 {0} for {1},{1} 用 {0}
 {0} format could not be determined from the values in this column. Defaulting to {1}.,この列の値から {0} 形式を判別できませんでした。{1} にデフォルト設定されます。
@@ -35913,11 +36469,14 @@ you must select Capital Work in Progress Account in accounts table,勘定科目�
 {0} has submitted assets linked to it. You need to cancel the assets to create purchase return.,{0} には関連付けられた提出済みの資産があります。仕入返品を作成するには、資産をキャンセルする必要があります。
 {0} has submitted the assignment {1},{0} が課題 {1} を提出しました
 {0} has {1} enabled,{0} は {1} が有効です
+{0} hits,{0} 件ヒット
 {0} hours,{0} 時間
 {0} hours ago,{0} 時間前
 {0} icon,{0} アイコン
 {0} if you are not redirected within {1} seconds,{1} 秒以内にリダイレクトされない場合は {0}
 {0} imported,{0} 件をインポートしました
+{0} in,入力 {0}
+{0} in context,コンテキスト内 {0}
 {0} in row {1},行 {1} で {0}
 {0} in row {1} cannot have both URL and child items,{1} 行目の {0} は、URLと子アイテムの両方を持つことはできません
 {0} in the archive is compressed too heavily to extract safely,アーカイブ内の {0} は圧縮率が高すぎるため安全に解凍できません
@@ -35970,6 +36529,8 @@ you must select Capital Work in Progress Account in accounts table,勘定科目�
 {0} is between {1} and {2},{0} は {1} と {2} の間です
 {0} is blocked so this transaction cannot proceed,{0} はブロックされているため、この取引は続行できません
 "{0} is both a finished good serial no and batch no in {1}, please specify which one",{0} は {1} の完成品のシリアル番号とバッチ番号の両方です。どちらか指定してください。
+{0} is connected,{0} は接続済みです
+{0} is connected for everyone,{0} はすべての利用者向けに接続されています
 {0} is currently away.,{0}は現在退席中です。
 {0} is currently unavailable.,{0}は現在利用できません。
 {0} is currently {1},{0} は現在 {1} です
@@ -36118,6 +36679,7 @@ you must select Capital Work in Progress Account in accounts table,勘定科目�
 {0} is your evaluator,{0} はあなたの評価者です
 {0} is {1},{0} は {1} です
 {0} isn't a linkable field on a CRM form.,{0} は CRM フォームのリンク可能なフィールドではありません。
+{0} isn't available to you. Pick a different model.,{0} は使えません。別のモデルを選んでください。
 {0} isn't in this channel and won't be added to this thread.,{0} はこのチャンネルに参加していないため、このスレッドには追加されません。
 {0} isn't in this channel and won't be notified.,{0} はこのチャンネルに参加していないため、通知されません。
 {0} item(s) deleted successfully,{0}件のアイテムが正常に削除されました
@@ -36134,7 +36696,9 @@ you must select Capital Work in Progress Account in accounts table,勘定科目�
 {0} items to return,{0} 品目返品する
 {0} joined.,{0} が参加しました。
 {0} just impersonated as you. They gave this reason: {1},{0} があなたとして偽装しました。理由は次のとおりです: {1}
+{0} key saved,{0} のキーを保存しました
 {0} knowledge chunks were embedded with the current model. Delete all knowledge sources before changing the embedding model.,{0} 件の知識チャンクが現在のモデルで埋め込まれました。埋め込みモデルを変更する前に、すべての知識ソースを削除してください。
+{0} knowledge chunks were embedded with the current model. Delete all knowledge sources before removing the embedding model.,現在のモデルで埋め込んだナレッジのチャンクが {0} 件あります。埋め込みモデルを外す前に、ナレッジのソースをすべて削除してください。
 {0} languages are marked as default languages. Please select only one of them.,{0} の言語がデフォルト言語としてマークされています。そのうちの1つのみを選択してください。
 {0} last edited this,{0} がこれを最後に編集しました
 {0} last edited this document,{0} がこのドキュメントを最後に編集しました
@@ -36147,6 +36711,7 @@ you must select Capital Work in Progress Account in accounts table,勘定科目�
 {0} left,{0} 残り
 {0} left.,{0} が退出しました。
 {0} liked,{0}がいいねしました
+{0} lines,{0} 行
 {0} linked to {1},{0} が {1} にリンクされました
 {0} links blocked,{0} 件のリンクをブロック中
 {0} logged in,{0} がログインしました
@@ -36170,6 +36735,7 @@ you must select Capital Work in Progress Account in accounts table,勘定科目�
 {0} minutes,{0} 分
 {0} minutes ago,{0} 分前
 {0} missing,{0} が不足しています
+{0} models,{0} 個のモデル
 {0} models still use this provider: {1},{0} 個のモデルが引き続きこのプロバイダーを使用しています: {1}
 {0} months ago,{0} ヶ月前
 {0} more,あと {0} 件
@@ -36215,6 +36781,8 @@ you must select Capital Work in Progress Account in accounts table,勘定科目�
 {0} not found for item {1},品目 {1} の {0} が見つかりません
 {0} not yet synced,{0} はまだ同期されていません
 {0} now has no rail; its exported dock has been removed.,{0} にはレールがなくなりました。エクスポートされたドックは削除されました。
+{0} of 1 record,1 件中 {0} 件のレコード
+{0} of 1 row,1 行中 {0} 行
 {0} of 120 files,120 ファイル中 {0} 件
 {0} of billable time not invoiced,請求可能な時間のうち請求されていない {0}
 {0} of billed,請求済みの {0}
@@ -36237,14 +36805,18 @@ you must select Capital Work in Progress Account in accounts table,勘定科目�
 {0} of {1} passed,{1} 名中 {0} 名が合格
 {0} of {1} questions deleted; the rest remain selected: {2},{1} 問中 {0} 問の質問が削除されました。残りは選択されたままになります: {2}
 {0} of {1} quizzes deleted; the rest remain selected: {2},{1} 件中 {0} 件のクイズが削除されました。残りは選択されたままになります: {2}
+{0} of {1} records,{1} 件中 {0} 件のレコード
 {0} of {1} records match (filtered on visible rows only),{1} 件のレコードのうち {0} 件が一致しました (表示されている行のみでフィルタリング)
+{0} of {1} rows,{1} 行中 {0} 行
 {0} of {1} steps done,{1}ステップ中{0}が完了しました
 {0} of {1} steps ran,{1} ステップ中 {0} ステップが実行されました
 {0} of {1} steps to publish,公開までの {1} ステップ中 {0} ステップ
 {0} of {1} submissions could not be deleted: {2},{1} 件の提出物中 {0} 件を削除できませんでした: {2}
 {0} of {1} tasks need a due date,{1} タスクのうち {0} には期日が必要です
+{0} of {1} tools,{1} 個中 {0} 個のツール
 "{0} of {1} uploaded rows need fixing. Correct the file and upload it again, or skip the invalid rows to continue.",{1}行中{0}行に修正が必要です。ファイルを修正して再度アップロードするか、無効な行をスキップして続行してください。
 {0} of {1} used,{1} のうち {0} 使用済
+{0} on,{0}：オン
 {0} on {1},{1} に {0}
 {0} only.,{0} のみ。
 {0} open,{0} 未処理
@@ -36255,6 +36827,7 @@ you must select Capital Work in Progress Account in accounts table,勘定科目�
 {0} or {1},{0} または {1}
 {0} orders,{0} 注文
 {0} others,他 {0} 人
+{0} out,出力 {0}
 {0} out of {1},{0} / {1}
 {0} over the estimate,{0} 見積もりを超過
 {0} over {1} expected,予想 {1} を {0} 超過
@@ -36282,6 +36855,7 @@ you must select Capital Work in Progress Account in accounts table,勘定科目�
 {0} reacted with {1},{0} が {1} でリアクションしました
 {0} record,{0} レコード
 {0} record deleted,{0} 件のレコードが削除されました
+{0} records,{0} 件のレコード
 {0} records are not automatically deleted.,{0} 件のレコードは自動的に削除されません。
 {0} records are retained for {1} days.,{0} 件のレコードは {1} 日間保持されます。
 {0} records deleted,{0} 件のレコードが削除されました
@@ -36326,6 +36900,7 @@ you must select Capital Work in Progress Account in accounts table,勘定科目�
 {0} session completed,{0} セッション完了
 {0} sessions completed,{0} セッション完了
 {0} set as primary,{0} をプライマリに設定しました
+{0} settings,{0} の設定
 {0} shared a document {1} {2} with you,{0} がドキュメント {1} {2} をあなたと共有しました
 {0} shared the chat {1} with you,{0}がチャット「{1}」をあなたと共有しました
 {0} shared this document with everyone,{0} がこのドキュメントを全員と共有しました
@@ -36356,6 +36931,7 @@ you must select Capital Work in Progress Account in accounts table,勘定科目�
 {0} to stop receiving emails of this type,この種類のメールの受信を停止するには {0}
 {0} to {1},{0} から {1}
 {0} to {1} employee(s)?,{0} を {1} 人の従業員に？
+{0} tools,{0} 個のツール
 {0} transactions will be imported into the system. Please review the details below and click the 'Import' button to proceed.,{0} 件の取引がシステムにインポートされます。以下の詳細を確認し、「インポート」ボタンをクリックして続行してください。
 "{0} tried to write, so it is not a read. Nothing was saved.",{0}が書き込みを試行したため、読み取りではありません。何も保存されませんでした。
 {0} trigger requires a Document Type,{0}トリガーにはドキュメントタイプが必要です
@@ -36380,6 +36956,7 @@ you must select Capital Work in Progress Account in accounts table,勘定科目�
 {0} updated successfully!,{0} が正常に更新されました！
 "{0} updated, {1} skipped, save to apply",{0}件更新、{1}件スキップ、適用するには保存してください
 {0} uploaded files are waiting for review.,{0}件のアップロード済みファイルがレビュー待ちです。
+{0} used,{0} 使用
 {0} users added to hierarchy,{0} 人のユーザーを階層に追加しました
 {0} vacancies and {1} budget for {2} already planned for subsidiary companies of {3}. You can only plan for upto {4} vacancies and and budget {5} as per staffing plan {6} for parent company {3}.,{3}の子会社に対して、{2}の{0}件の欠員と{1}の予算はすでに計画されています。親会社{3}の人員計画{6}に従って、{4}件までの欠員と{5}の予算のみを計画できます。
 {0} valid serial nos for Item {1},品目 {1} の {0} 個の有効なシリアル番号
@@ -36492,9 +37069,11 @@ you must select Capital Work in Progress Account in accounts table,勘定科目�
 {0} · Last active {1},{0} · 最終アクティビティ {1}
 {0} · about {1} of labour not counted,{0} · 約 {1} の労働がカウントされていません
 {0} · longest wait,{0} · 最長待機時間
+{0} · thinking {1},{0} · 思考 {1}
 {0}%,{0}％
 {0}% Billed,{0}％ 請求済
 {0}% Delivered,{0}％ 納品済
+{0}% cached,{0}% キャッシュ
 {0}% complete,{0}% 完了
 {0}% of total invoice value will be given as discount.,請求書合計金額の {0}％ が値引きとして適用されます。
 {0}% of {1} expected,{1} の {0}% が期待されます
@@ -36628,7 +37207,16 @@ you must select Capital Work in Progress Account in accounts table,勘定科目�
 {} {} is already linked with {} {},{} {} はすでに {} {} にリンクされています
 {} {} is not affecting bank account {},{} {} は銀行口座 {} に影響を与えていません
 {} {} open for this position.,このポジションには {} {} が空いています。
+“{0}” and its 1 model will be permanently removed.,「{0}」と、そのモデル 1 個は完全に削除されます。
+“{0}” and its full history will be permanently removed.,「{0}」とその履歴はすべて完全に削除されます。
+“{0}” and its {1} models will be permanently removed.,「{0}」と、そのモデル {1} 個は完全に削除されます。
+“{0}” has unsaved changes.,「{0}」には保存していない変更があります。
+"“{0}” leaves the sidebar. Its folder and chats are kept, and the chats move to Ungrouped.",「{0}」はサイドバーから外れます。フォルダーとチャットは残り、チャットは「グループなし」に移ります。
+“{0}” will be permanently removed.,「{0}」は完全に削除されます。
+“{0}” will be removed from disk.,「{0}」はディスクから削除されます。
+“{0}” will be removed.,「{0}」は削除されます。
 ← Back to upload files,← ファイルのアップロードに戻る
+⏎ send · esc cancel,⏎ 送信 · esc 取り消し
 ⏰ Reminder,⏰ リマインダー
 "⚠️ Avoid using ""trigger"" as a field name — it conflicts with the built-in trigger() method.","⚠️ フィールド名として ""trigger"" を使用しないでください。組み込みの trigger() メソッドと競合します。"
 "⚠️ Method ""{0}"" not found in class.","⚠️ メソッド ""{0}"" がクラス内に見つかりません。"

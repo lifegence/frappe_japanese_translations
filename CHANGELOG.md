@@ -4,6 +4,20 @@ All notable changes to this project are recorded here.
 
 ## [Unreleased]
 
+### Added (2026-12-14 Frappe Flow)
+- `frappe_flow`: the screens of Frappe Flow, the AI assistant in Frappe 16.60 and
+  later (the `frappe.flow.chat` island on /flow and in the Desk panel). Its
+  strings are not in frappe's POT, so about 570 of them showed in English; 588
+  entries written by hand, with the terms frappe already uses (承認モード,
+  ヘルパーモデル, メモリ, ナレッジベース). Add-only.
+- `scripts/flow-strings.py`: lists the strings of Flow's screens the shipped
+  file does not translate, for the frappe checkout of a bench. Run it after a
+  Frappe update and add what it lists to the `frappe_flow` set.
+- Override: Knowledge → ナレッジ (was 知識), to match ナレッジベース.
+- Not translatable here: the hidden heading of frappe-ui's settings dialog
+  (read by screen readers only) and the tool type shown as written in Flow's
+  tool list.
+
 ### Added (2026-12-09 Lifegence Cloud standard apps)
 - New version-16 sets for the standard apps of Lifegence Cloud: Frappe CRM,
   Helpdesk, Telephony, Wiki, LMS, Insights, Builder and Payments. CRM and

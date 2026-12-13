@@ -39,6 +39,20 @@ bench --site your.site install-app frappe_japanese_translations
 `apps/{app}/{app}/translations/ja.csv`. It is the faster path while translating;
 the app is the one that survives a rebuild.
 
+### Frappe Flow's screens
+
+Flow's chat screens (Frappe 16.60 and later) take their strings from
+`flow/frontend` and `flow/harness/ui/core` in the frappe repository, which
+frappe's POT does not cover. They live in `translations/frappe_flow/version-16/ja.csv`.
+After a Frappe update:
+
+```bash
+python3 scripts/flow-strings.py --frappe ../frappe            # what is untranslated
+python3 scripts/flow-strings.py --frappe ../frappe --csv new.csv
+# translate new.csv, append it to translations/frappe_flow/version-16/ja.csv, then
+python3 scripts/build-app-translations.py --version version-16
+```
+
 ### Branches
 
 | Branch | Ships | Built from |
